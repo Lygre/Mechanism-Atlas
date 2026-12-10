@@ -1,0 +1,10 @@
+.codex/
+docs/
+.trigger-tree/
+.build/
+DerivedData/
+.build-artifacts/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+.swiftpm/

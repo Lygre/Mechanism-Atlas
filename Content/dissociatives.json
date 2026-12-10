@@ -1,0 +1,1179 @@
+{
+  "sources": {
+    "dis-clamp": {
+      "title": "Ketamine and MK-801 in voltage-clamped cultured neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2647206/"
+    },
+    "dis-krystal": {
+      "title": "Krystal et al. · Subanesthetic ketamine in healthy volunteers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8122957/"
+    },
+    "dis-ltp": {
+      "title": "Coan et al. · MK-801 and hippocampal long-term potentiation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2821457/"
+    },
+    "dis-ca": {
+      "title": "MK-801 and NMDA-evoked calcium responses in cultured hippocampal neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2165437/"
+    },
+    "dis-stereo": {
+      "title": "Differential effects of ketamine enantiomers on NMDA receptor currents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1386806/"
+    },
+    "dis-rodents": {
+      "title": "Pharmacological and behavioral divergence of ketamine enantiomers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517038/"
+    },
+    "dis-ema": {
+      "title": "EMA · Spravato assessment, discussion of the antidepressant mechanism",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/spravato-h-c-4535-ii-0001-g-epar-assessment-report-variation_en.pdf"
+    },
+    "dis-trd": {
+      "title": "Esketamine monotherapy in adults with treatment-resistant depression",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40601310/"
+    },
+    "dis-roth": {
+      "title": "Roth et al. · Comparative NMDA binding of ketamine and PCP analogues",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3602154/"
+    },
+    "dis-mxe": {
+      "title": "Methoxetamine and sensorimotor gating in rodents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26758284/"
+    },
+    "dis-drebrin": {
+      "title": "Mitsuoka et al. · Drebrin-based assessment of NMDA receptor inhibition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31082488/"
+    },
+    "dis-wallach": {
+      "title": "Wallach et al. · Diphenidine and methoxphenidine in receptor, slice and animal experiments",
+      "url": "https://doi.org/10.1371/journal.pone.0157021"
+    },
+    "dis-dxm": {
+      "title": "Dextromethorphan at NMDA receptor channels in hippocampal neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7533633/"
+    },
+    "dis-met": {
+      "title": "CYP2D6- and CYP3A-dependent metabolism of dextromethorphan in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8220439/"
+    },
+    "dis-dxo": {
+      "title": "High-affinity dextrorphan binding in rat brain membranes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1370704/"
+    },
+    "dis-spinal": {
+      "title": "Dextrorphan and amino-acid-evoked excitation of spinal neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2990951/"
+    },
+    "dis-gas": {
+      "title": "Nitrous oxide and xenon at recombinant ligand-gated channels",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020766/"
+    },
+    "dis-amyg": {
+      "title": "Nitrous oxide and NMDA-mediated synaptic transmission in the amygdala",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17123554/"
+    },
+    "dis-ntrial": {
+      "title": "Nitrous oxide in treatment-resistant depression · Proof-of-concept crossover study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25577164/"
+    },
+    "dis-will": {
+      "title": "Williams et al. · Opioid receptor blockade and ketamine response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30153752/"
+    },
+    "dis-yoon": {
+      "title": "Yoon et al. · Ketamine and naltrexone in depression with alcohol use disorder",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40795937/"
+    }
+  },
+  "nodes": {
+    "dis-nmda": {
+      "name": "NMDA receptor channel",
+      "kind": "Target",
+      "definition": "A glutamate-gated ion channel. Binding, channel current, and synaptic transmission can be measured separately."
+    },
+    "dis-channelblock": {
+      "name": "NMDA channel blockade",
+      "kind": "Event",
+      "definition": "A reduction in ion flow through activated NMDA receptor channels."
+    },
+    "dis-curr": {
+      "name": "NMDA-evoked current",
+      "kind": "Endpoint",
+      "definition": "Electrical current evoked by activating NMDA receptors in a voltage-clamped cell."
+    },
+    "dis-diss": {
+      "name": "Dissociative symptoms",
+      "kind": "Endpoint",
+      "definition": "Alterations of perception or experience rated in a controlled human study."
+    },
+    "dis-improve": {
+      "name": "Antidepressant response to ketamine",
+      "kind": "Endpoint",
+      "definition": "Improvement in depressive symptoms following ketamine treatment in a defined study population."
+    },
+    "dis-opioidblock": {
+      "name": "Opioid receptor blockade during ketamine treatment",
+      "kind": "Event",
+      "definition": "A pharmacological intervention used to test a possible contribution of opioid signaling."
+    },
+    "dis-ppi": {
+      "name": "Prepulse inhibition of acoustic startle",
+      "kind": "Endpoint",
+      "definition": "Reduction of a startle response by a preceding weak stimulus. It measures sensorimotor gating in the tested animal."
+    },
+    "dis-drebrin": {
+      "name": "Glutamate-induced loss of drebrin clusters",
+      "kind": "Event",
+      "definition": "A change in the distribution of a dendritic spine protein quantified after stimulation of neurons."
+    },
+    "dis-fEPSP": {
+      "name": "NMDA-mediated hippocampal field response",
+      "kind": "Endpoint",
+      "definition": "The extracellular synaptic response recorded in a hippocampal slice under conditions isolating NMDA signaling."
+    },
+    "dis-ltp": {
+      "name": "CA1 long-term potentiation",
+      "kind": "Endpoint",
+      "definition": "Sustained strengthening of a synaptic response after an induction protocol in a hippocampal slice."
+    },
+    "dis-nca": {
+      "name": "NMDA-evoked intracellular calcium rise",
+      "kind": "Endpoint",
+      "definition": "Change in neuronal intracellular calcium after NMDA stimulation."
+    },
+    "dis-spiking": {
+      "name": "NMDA-evoked spinal neuronal excitation",
+      "kind": "Endpoint",
+      "definition": "The response of spinal neurons to a locally delivered excitatory amino acid."
+    },
+    "dis-amyg": {
+      "name": "NMDA-mediated amygdala synaptic current",
+      "kind": "Endpoint",
+      "definition": "A current evoked at a basolateral amygdala synapse and isolated with pharmacological controls."
+    },
+    "dis-movement": {
+      "name": "Open-field movement",
+      "kind": "Endpoint",
+      "definition": "Distance traveled by a laboratory animal during a defined recording period."
+    }
+  },
+  "drugs": [
+    {
+      "id": "ketamine",
+      "name": "Ketamine",
+      "aliases": [
+        "Racemic ketamine"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Channel recordings and human symptom ratings can be traced to separate experiments.",
+      "claims": [
+        {
+          "id": "dis-ketamine-nmda",
+          "from": "ketamine",
+          "predicate": "blocks",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "NMDA responses in cultured rat neurons.",
+          "strength": "Well supported",
+          "rationale": "A head-to-head voltage-clamp study measured both the block and recovery of NMDA-evoked currents.",
+          "evidence": [
+            {
+              "source": "dis-clamp",
+              "locator": "Abstract, experiments 2–4",
+              "system": "Cultured rat hippocampal and cortical neurons",
+              "measure": "NMDA-evoked current during antagonist exposure and washout.",
+              "result": "The current was inhibited in a voltage-dependent fashion and recovered during washout.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "ketamine",
+                "dizocilpine"
+              ]
+            }
+          ],
+          "event": "dis-channelblock"
+        },
+        {
+          "id": "dis-ketamine-diss",
+          "from": "ketamine",
+          "predicate": "elicits",
+          "to": "dis-diss",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute effects in a blinded, placebo-controlled study in healthy adults.",
+          "strength": "Limited",
+          "rationale": "The experiment measured participant-level symptoms independently of the molecular experiments.",
+          "evidence": [
+            {
+              "source": "dis-krystal",
+              "locator": "Abstract, Methods and Results",
+              "system": "Nineteen healthy volunteers in a randomized, double-blind study",
+              "measure": "Behavioral and perceptual measures including dissociative symptoms.",
+              "result": "Ketamine elicited more dissociative phenomena under the study conditions.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-ketamine-improve",
+          "from": "dis-opioidblock",
+          "predicate": "may attenuate",
+          "to": "dis-improve",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Clinical studies testing naltrexone pretreatment during ketamine treatment for depression.",
+          "strength": "Uncertain",
+          "rationale": "The findings differ across trial designs. Comorbidity, treatment schedule, and response to the active control complicate comparison.",
+          "evidence": [
+            {
+              "source": "dis-will",
+              "locator": "Results, day-one depression ratings",
+              "system": "Small randomized crossover study of treatment-resistant depression",
+              "measure": "Depression rating after ketamine with naltrexone versus placebo pretreatment.",
+              "result": "Improvement was attenuated in the naltrexone condition.",
+              "stance": "Supports",
+              "directness": "Direct"
+            },
+            {
+              "source": "dis-yoon",
+              "locator": "Abstract, primary MADRS outcome",
+              "system": "Randomized trial in adults with depression and alcohol use disorder",
+              "measure": "Change in depression rating during treatment.",
+              "result": "The study found no significant difference between treatment groups on its primary endpoint.",
+              "stance": "Challenges",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-ketamine-binding",
+          "from": "ketamine",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Comparative radioligand displacement at the channel-associated PCP site.",
+          "strength": "Well supported",
+          "rationale": "Competition measured affinity at this site. A functional assay is needed for a claim about current.",
+          "evidence": [
+            {
+              "source": "dis-roth",
+              "locator": "Results, NMDA binding and supplementary Ki dataset",
+              "system": "In vitro NMDA receptor binding preparation",
+              "measure": "Displacement of a labeled ligand at the PCP recognition site.",
+              "result": "Ketamine competed for the channel-associated binding site.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "ketamine",
+                "phencyclidine",
+                "methoxetamine",
+                "3-meo-pcp"
+              ]
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "dis-shared-curr"
+      ]
+    },
+    {
+      "id": "esketamine",
+      "name": "Esketamine",
+      "aliases": [
+        "S-ketamine",
+        "Spravato"
+      ],
+      "collections": [
+        "Dissociatives",
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare the S-enantiomer’s channel activity with controlled studies of intranasal treatment.",
+      "claims": [
+        {
+          "id": "dis-esketamine-nmda",
+          "from": "esketamine",
+          "predicate": "blocks",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Isolated ketamine enantiomers tested in rat hippocampal neurons.",
+          "strength": "Well supported",
+          "rationale": "The same experiment compared both enantiomers by whole-cell voltage clamp.",
+          "evidence": [
+            {
+              "source": "dis-stereo",
+              "locator": "Abstract, comparison of R- and S-ketamine",
+              "system": "Cultured rat hippocampal neurons",
+              "measure": "NMDA-evoked cation currents.",
+              "result": "Both enantiomers inhibited current. The S-enantiomer was more potent in this preparation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "esketamine",
+                "arketamine"
+              ]
+            }
+          ],
+          "event": "dis-channelblock"
+        },
+        {
+          "id": "dis-esketamine-depression",
+          "from": "esketamine",
+          "predicate": "reduces",
+          "to": "ad-madrs",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Intranasal monotherapy in adults with treatment-resistant depression.",
+          "strength": "Well supported",
+          "rationale": "A blinded placebo-controlled trial directly tested the symptom endpoint.",
+          "evidence": [
+            {
+              "source": "dis-trd",
+              "locator": "Abstract, primary efficacy endpoint at day 28",
+              "system": "Randomized clinical trial in adults with treatment-resistant depression",
+              "measure": "Change from baseline on the Montgomery–Åsberg Depression Rating Scale.",
+              "result": "Both esketamine groups had greater improvement than the intranasal placebo group.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-esketamine-possible-mediation",
+          "from": "dis-channelblock",
+          "predicate": "may contribute to improvement in",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Proposed link between NMDA receptor antagonism and improvement during esketamine treatment.",
+          "strength": "Uncertain",
+          "rationale": "Evidence establishes receptor effects and clinical outcomes separately. The regulatory assessment describes their precise causal link as unresolved.",
+          "evidence": [
+            {
+              "source": "dis-ema",
+              "locator": "Assessment report, Mechanism of action, p. 30",
+              "system": "Regulatory assessment of preclinical and clinical results",
+              "measure": "Assessment of evidence for the antidepressant mechanism.",
+              "result": "Downstream glutamatergic and plasticity-related mechanisms remain proposed explanations.",
+              "stance": "Qualifies",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arketamine",
+      "name": "Arketamine",
+      "aliases": [
+        "R-ketamine"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Investigational compound",
+      "summary": "A ketamine enantiomer studied separately in neuronal and animal preparations.",
+      "claims": [
+        {
+          "id": "dis-arketamine-nmda",
+          "from": "arketamine",
+          "predicate": "blocks",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Isolated ketamine enantiomers tested in rat hippocampal neurons.",
+          "strength": "Well supported",
+          "rationale": "The same experiment compared both enantiomers by whole-cell voltage clamp.",
+          "evidence": [
+            {
+              "source": "dis-stereo",
+              "locator": "Abstract, comparison of R- and S-ketamine",
+              "system": "Cultured rat hippocampal neurons",
+              "measure": "NMDA-evoked cation currents.",
+              "result": "Both enantiomers inhibited current. The S-enantiomer was more potent in this preparation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "esketamine",
+                "arketamine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-arketamine-movement",
+          "from": "arketamine",
+          "predicate": "increases",
+          "to": "dis-movement",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "An open-field experiment with isolated R-ketamine.",
+          "strength": "Limited",
+          "rationale": "Behavior was sensitive to experimental exposure and is specific to the mouse model.",
+          "evidence": [
+            {
+              "source": "dis-rodents",
+              "locator": "Figure 4A",
+              "system": "Male mice in an open-field arena",
+              "measure": "Distance traveled during observation.",
+              "result": "An increase occurred at the highest R-ketamine exposure in the experiment.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phencyclidine",
+      "name": "Phencyclidine",
+      "aliases": [
+        "PCP"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Historical medicine",
+      "summary": "An early dissociative anesthetic and comparator in binding and neuronal assays.",
+      "claims": [
+        {
+          "id": "dis-phencyclidine-binding",
+          "from": "phencyclidine",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Comparative radioligand displacement at the channel-associated PCP site.",
+          "strength": "Well supported",
+          "rationale": "Competition measured affinity at this site. A functional assay is needed for a claim about current.",
+          "evidence": [
+            {
+              "source": "dis-roth",
+              "locator": "Results, NMDA binding and supplementary Ki dataset",
+              "system": "In vitro NMDA receptor binding preparation",
+              "measure": "Displacement of a labeled ligand at the PCP recognition site.",
+              "result": "Phencyclidine competed for the channel-associated binding site.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "ketamine",
+                "phencyclidine",
+                "methoxetamine",
+                "3-meo-pcp"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-phencyclidine-drebrin",
+          "from": "phencyclidine",
+          "predicate": "attenuates",
+          "to": "dis-drebrin",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Cultured hippocampal neurons challenged with glutamate.",
+          "strength": "Limited",
+          "rationale": "Drebrin staining is a cellular readout sensitive to NMDA inhibition. Its concentration-response is specific to the assay.",
+          "evidence": [
+            {
+              "source": "dis-drebrin",
+              "locator": "Abstract, Results · immunocytochemical assay",
+              "system": "Hippocampal neurons from embryonic rats",
+              "measure": "Density of drebrin clusters along dendrites after glutamate.",
+              "result": "Phencyclidine opposed the loss of drebrin clusters with an IC₅₀ of 2.02 µM.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "phencyclidine",
+                "3-meo-pcp"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-phencyclidine-ppi",
+          "from": "phencyclidine",
+          "predicate": "reduces",
+          "to": "dis-ppi",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Startle testing in rats after a preceding acoustic prepulse.",
+          "strength": "Limited",
+          "rationale": "The observed endpoint reflects animal sensorimotor gating.",
+          "evidence": [
+            {
+              "source": "dis-mxe",
+              "locator": "Abstract, Results · prepulse inhibition",
+              "system": "Rat acoustic startle study",
+              "measure": "Percentage inhibition of the startle response after a prepulse.",
+              "result": "Phencyclidine disrupted prepulse inhibition.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "methoxetamine",
+                "phencyclidine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dextromethorphan",
+      "name": "Dextromethorphan",
+      "aliases": [
+        "DXM"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Parent drug and active metabolite have separate identities and measurements.",
+      "claims": [
+        {
+          "id": "dis-dextromethorphan-nmda",
+          "from": "dextromethorphan",
+          "predicate": "blocks",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Outside-out patch recordings from hippocampal pyramidal neurons.",
+          "strength": "Well supported",
+          "rationale": "Recordings resolved individual channel openings.",
+          "evidence": [
+            {
+              "source": "dis-dxm",
+              "locator": "Abstract, single-channel analysis",
+              "system": "Cultured rat hippocampal neurons",
+              "measure": "Unitary current, opening frequency, and mean opening duration.",
+              "result": "Openings shortened and became less frequent. Unitary current amplitude was preserved.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-dextromethorphan-nca",
+          "from": "dextromethorphan",
+          "predicate": "reduces",
+          "to": "dis-nca",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "NMDA stimulation of dye-loaded hippocampal pyramidal neurons.",
+          "strength": "Limited",
+          "rationale": "Intracellular calcium was measured independently of the channel recordings.",
+          "evidence": [
+            {
+              "source": "dis-dxm",
+              "locator": "Abstract, Fura-2 measurements",
+              "system": "Cultured rat hippocampal pyramidal neurons",
+              "measure": "NMDA-evoked change in intracellular calcium.",
+              "result": "Dextromethorphan reduced the rise in calcium.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-dextromethorphan-dextrorphan",
+          "from": "dextromethorphan",
+          "predicate": "is metabolized to",
+          "to": "dextrorphan",
+          "branch": "Metabolism",
+          "stage": "Signaling",
+          "scope": "O-demethylation in humans with varying CYP2D6 activity.",
+          "strength": "Well supported",
+          "rationale": "Parent-to-metabolite ratios were measured in study participants.",
+          "evidence": [
+            {
+              "source": "dis-met",
+              "locator": "Abstract, urinary metabolite analysis",
+              "system": "155 adult volunteers",
+              "measure": "Urinary dextromethorphan and dextrorphan concentrations.",
+              "result": "Metabolite ratios differed between extensive and poor metabolizers.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dextrorphan",
+      "name": "Dextrorphan",
+      "aliases": [
+        "DXO"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Active metabolite",
+      "summary": "An active metabolite of dextromethorphan studied in binding and electrophysiology experiments.",
+      "claims": [
+        {
+          "id": "dis-dextrorphan-nmda",
+          "from": "dextrorphan",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Activated NMDA channel complexes in rat brain membrane assays.",
+          "strength": "Limited",
+          "rationale": "Pharmacological competition localized high-affinity tracer binding to activated channel complexes.",
+          "evidence": [
+            {
+              "source": "dis-dxo",
+              "locator": "Abstract, washed forebrain membrane experiments",
+              "system": "Rat forebrain membranes",
+              "measure": "Binding of radiolabeled dextrorphan.",
+              "result": "High-affinity binding predominantly labeled an activated NMDA channel-associated site.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-dextrorphan-spiking",
+          "from": "dextrorphan",
+          "predicate": "attenuates",
+          "to": "dis-spiking",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Spinal neurons exposed to locally applied excitatory amino acids.",
+          "strength": "Limited",
+          "rationale": "Direct electrophysiological measurements were obtained in anesthetized rats.",
+          "evidence": [
+            {
+              "source": "dis-spinal",
+              "locator": "Abstract, amino-acid excitation experiments",
+              "system": "Spinal neurons in anesthetized rats",
+              "measure": "Excitation induced by N-methyl-DL-aspartate.",
+              "result": "Dextrorphan reduced the spinal excitatory response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nitrous-oxide",
+      "name": "Nitrous oxide",
+      "aliases": [
+        "N₂O",
+        "N2O"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare ligand-gated channel effects, amygdala recordings, and a clinical endpoint.",
+      "claims": [
+        {
+          "id": "dis-nitrous-oxide-nmda",
+          "from": "nitrous-oxide",
+          "predicate": "inhibits",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Recombinant receptors expressed in oocytes.",
+          "strength": "Well supported",
+          "rationale": "The authors measured receptor currents across a panel of channels.",
+          "evidence": [
+            {
+              "source": "dis-gas",
+              "locator": "Abstract, Results · NMDA receptors",
+              "system": "Xenopus oocytes expressing recombinant channels",
+              "measure": "Agonist-evoked currents by two-electrode voltage clamp.",
+              "result": "Nitrous oxide inhibited the NMDA receptor response noncompetitively.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-nitrous-oxide-amyg",
+          "from": "nitrous-oxide",
+          "predicate": "reduces",
+          "to": "dis-amyg",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "NMDA-mediated afferent transmission in basolateral amygdala slices.",
+          "strength": "Limited",
+          "rationale": "Electrical stimulation and patch-clamp measurements resolved synaptic responses.",
+          "evidence": [
+            {
+              "source": "dis-amyg",
+              "locator": "Abstract, NMDA-mediated EPSC results",
+              "system": "Principal neurons in adult mouse basolateral amygdala slices",
+              "measure": "Amplitude of evoked NMDA-mediated synaptic currents.",
+              "result": "Nitrous oxide attenuated NMDA-mediated synaptic transmission.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-nitrous-oxide-depression",
+          "from": "nitrous-oxide",
+          "predicate": "was associated with lower",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Small proof-of-concept trial with a 24-hour endpoint.",
+          "strength": "Limited",
+          "rationale": "The trial enrolled 20 patients and assessed a short interval. It did not test whether NMDA signaling mediated the change.",
+          "evidence": [
+            {
+              "source": "dis-ntrial",
+              "locator": "Abstract, primary endpoint",
+              "system": "Blinded crossover study in treatment-resistant depression",
+              "measure": "Change in 21-item Hamilton Depression Rating Scale at 24 hours.",
+              "result": "Depression scores improved more after nitrous oxide than after placebo gas.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methoxetamine",
+      "name": "Methoxetamine",
+      "aliases": [
+        "MXE"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Nonmedical substance",
+      "summary": "A nonmedical dissociative with receptor-binding and animal sensorimotor data.",
+      "claims": [
+        {
+          "id": "dis-methoxetamine-binding",
+          "from": "methoxetamine",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Comparative radioligand displacement at the channel-associated PCP site.",
+          "strength": "Well supported",
+          "rationale": "Competition measured affinity at this site. A functional assay is needed for a claim about current.",
+          "evidence": [
+            {
+              "source": "dis-roth",
+              "locator": "Results, NMDA binding and supplementary Ki dataset",
+              "system": "In vitro NMDA receptor binding preparation",
+              "measure": "Displacement of a labeled ligand at the PCP recognition site.",
+              "result": "Methoxetamine competed for the channel-associated binding site.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "ketamine",
+                "phencyclidine",
+                "methoxetamine",
+                "3-meo-pcp"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-methoxetamine-ppi",
+          "from": "methoxetamine",
+          "predicate": "reduces",
+          "to": "dis-ppi",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Startle testing in rats after a preceding acoustic prepulse.",
+          "strength": "Limited",
+          "rationale": "The observed endpoint reflects animal sensorimotor gating.",
+          "evidence": [
+            {
+              "source": "dis-mxe",
+              "locator": "Abstract, Results · prepulse inhibition",
+              "system": "Rat acoustic startle study",
+              "measure": "Percentage inhibition of the startle response after a prepulse.",
+              "result": "Methoxetamine disrupted prepulse inhibition.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "methoxetamine",
+                "phencyclidine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diphenidine",
+      "name": "Diphenidine",
+      "aliases": [
+        "DPH"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Nonmedical substance",
+      "summary": "Compare binding, hippocampal synaptic responses, and startle tests in rats.",
+      "claims": [
+        {
+          "id": "dis-diphenidine-nmda",
+          "from": "diphenidine",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "NMDA receptor binding in rat forebrain preparations.",
+          "strength": "Well supported",
+          "rationale": "Both diarylethylamines were tested against a common radioligand.",
+          "evidence": [
+            {
+              "source": "dis-wallach",
+              "locator": "Table 1, NMDA receptor binding",
+              "system": "Rat forebrain membranes",
+              "measure": "Displacement of radiolabeled MK-801.",
+              "result": "Diphenidine competed with the radioligand.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diphenidine",
+                "methoxphenidine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-diphenidine-fEPSP",
+          "from": "diphenidine",
+          "predicate": "reduces",
+          "to": "dis-fEPSP",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Hippocampal CA1 synapses during afferent stimulation.",
+          "strength": "Limited",
+          "rationale": "The investigators isolated the NMDA component of the field response.",
+          "evidence": [
+            {
+              "source": "dis-wallach",
+              "locator": "Figures 3–4, hippocampal field responses",
+              "system": "Rat hippocampal slices",
+              "measure": "Field EPSP during Schaffer collateral stimulation.",
+              "result": "Diphenidine reduced the NMDA-mediated response during superfusion.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diphenidine",
+                "methoxphenidine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-diphenidine-ppi",
+          "from": "diphenidine",
+          "predicate": "reduces",
+          "to": "dis-ppi",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Startle and prepulse testing in rats.",
+          "strength": "Limited",
+          "rationale": "The result applies to particular experimental conditions and does not measure a human perceptual state.",
+          "evidence": [
+            {
+              "source": "dis-wallach",
+              "locator": "Figure 5A",
+              "system": "Rats undergoing acoustic startle testing",
+              "measure": "Prepulse inhibition of startle.",
+              "result": "Prepulse inhibition decreased in the tested range.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methoxphenidine",
+      "name": "Methoxphenidine",
+      "aliases": [
+        "2-MXP",
+        "2-methoxydiphenidine"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Nonmedical substance",
+      "summary": "An analogue of diphenidine with distinct behavioral results under matched testing.",
+      "claims": [
+        {
+          "id": "dis-methoxphenidine-nmda",
+          "from": "methoxphenidine",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "NMDA receptor binding in rat forebrain preparations.",
+          "strength": "Well supported",
+          "rationale": "Both diarylethylamines were tested against a common radioligand.",
+          "evidence": [
+            {
+              "source": "dis-wallach",
+              "locator": "Table 1, NMDA receptor binding",
+              "system": "Rat forebrain membranes",
+              "measure": "Displacement of radiolabeled MK-801.",
+              "result": "Methoxphenidine competed with the radioligand.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diphenidine",
+                "methoxphenidine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-methoxphenidine-fEPSP",
+          "from": "methoxphenidine",
+          "predicate": "reduces",
+          "to": "dis-fEPSP",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Hippocampal CA1 synapses during afferent stimulation.",
+          "strength": "Limited",
+          "rationale": "The investigators isolated the NMDA component of the field response.",
+          "evidence": [
+            {
+              "source": "dis-wallach",
+              "locator": "Figures 3–4, hippocampal field responses",
+              "system": "Rat hippocampal slices",
+              "measure": "Field EPSP during Schaffer collateral stimulation.",
+              "result": "Methoxphenidine reduced the NMDA-mediated response during superfusion.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diphenidine",
+                "methoxphenidine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-methoxphenidine-ppi",
+          "from": "methoxphenidine",
+          "predicate": "reduces",
+          "to": "dis-ppi",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Startle and prepulse testing in rats.",
+          "strength": "Limited",
+          "rationale": "The result applies to particular experimental conditions and does not measure a human perceptual state.",
+          "evidence": [
+            {
+              "source": "dis-wallach",
+              "locator": "Figure 5B",
+              "system": "Rats undergoing acoustic startle testing",
+              "measure": "Prepulse inhibition of startle.",
+              "result": "A decrease was evident only at the higher test exposure.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-meo-pcp",
+      "name": "3-MeO-PCP",
+      "aliases": [
+        "3-methoxyphencyclidine"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Nonmedical substance",
+      "summary": "Binding and immunocytochemistry probe different aspects of the NMDA response.",
+      "claims": [
+        {
+          "id": "dis-3-meo-pcp-binding",
+          "from": "3-meo-pcp",
+          "predicate": "binds",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Comparative radioligand displacement at the channel-associated PCP site.",
+          "strength": "Well supported",
+          "rationale": "Competition measured affinity at this site. A functional assay is needed for a claim about current.",
+          "evidence": [
+            {
+              "source": "dis-roth",
+              "locator": "Results, NMDA binding and supplementary Ki dataset",
+              "system": "In vitro NMDA receptor binding preparation",
+              "measure": "Displacement of a labeled ligand at the PCP recognition site.",
+              "result": "3-MeO-PCP competed for the channel-associated binding site.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "ketamine",
+                "phencyclidine",
+                "methoxetamine",
+                "3-meo-pcp"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dis-3-meo-pcp-drebrin",
+          "from": "3-meo-pcp",
+          "predicate": "attenuates",
+          "to": "dis-drebrin",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Cultured hippocampal neurons challenged with glutamate.",
+          "strength": "Limited",
+          "rationale": "Drebrin staining is a cellular readout sensitive to NMDA inhibition. Its concentration-response is specific to the assay.",
+          "evidence": [
+            {
+              "source": "dis-drebrin",
+              "locator": "Abstract, Results · immunocytochemical assay",
+              "system": "Hippocampal neurons from embryonic rats",
+              "measure": "Density of drebrin clusters along dendrites after glutamate.",
+              "result": "3-MeO-PCP opposed the loss of drebrin clusters with an IC₅₀ of 1.51 µM.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "phencyclidine",
+                "3-meo-pcp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dizocilpine",
+      "name": "Dizocilpine",
+      "aliases": [
+        "MK-801",
+        "MK801"
+      ],
+      "collections": [
+        "Dissociatives"
+      ],
+      "role": "Research probe",
+      "summary": "An experimental channel blocker with slow reversal in cultured neuronal preparations.",
+      "claims": [
+        {
+          "id": "dis-dizocilpine-nmda",
+          "from": "dizocilpine",
+          "predicate": "blocks",
+          "to": "dis-nmda",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "NMDA responses in cultured rat neurons.",
+          "strength": "Well supported",
+          "rationale": "A head-to-head voltage-clamp study measured both the block and recovery of NMDA-evoked currents.",
+          "evidence": [
+            {
+              "source": "dis-clamp",
+              "locator": "Abstract, experiments 2–4",
+              "system": "Cultured rat hippocampal and cortical neurons",
+              "measure": "NMDA-evoked current during antagonist exposure and washout.",
+              "result": "Block developed with receptor use and reversed slowly under the stated voltage-clamp conditions.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "ketamine",
+                "dizocilpine"
+              ]
+            }
+          ],
+          "event": "dis-channelblock"
+        },
+        {
+          "id": "dis-dizocilpine-nca",
+          "from": "dizocilpine",
+          "predicate": "reduces",
+          "to": "dis-nca",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Cultured hippocampal neurons during NMDA stimulation.",
+          "strength": "Limited",
+          "rationale": "A separate experiment measured an intracellular consequence of NMDA activation.",
+          "evidence": [
+            {
+              "source": "dis-ca",
+              "locator": "Abstract, calcium measurements",
+              "system": "Cultured mouse hippocampal neurons",
+              "measure": "NMDA-evoked rise in intracellular calcium.",
+              "result": "MK-801 suppressed the calcium response with use- and temperature-dependent properties.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-dizocilpine-ltp",
+          "from": "dizocilpine",
+          "predicate": "blocks induction of",
+          "to": "dis-ltp",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Stimulation of CA1 synapses in isolated rat hippocampus.",
+          "strength": "Limited",
+          "rationale": "The tissue experiment directly tested synaptic potentiation during channel blockade.",
+          "evidence": [
+            {
+              "source": "dis-ltp",
+              "locator": "Abstract, CA1 synaptic events",
+              "system": "Rat hippocampal slices",
+              "measure": "Synaptic response following a long-term potentiation induction stimulus.",
+              "result": "MK-801 blocked induction of long-term potentiation under the experimental protocol.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "dis-shared-curr"
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "id": "dis-shared-curr",
+      "from": "dis-channelblock",
+      "predicate": "reduces",
+      "to": "dis-curr",
+      "branch": "Receptor pharmacology",
+      "stage": "Signaling",
+      "scope": "NMDA-evoked responses in voltage-clamped rat neurons.",
+      "strength": "Well supported",
+      "rationale": "Both blockers inhibited the current in a common experimental system. Their voltage and recovery profiles differed.",
+      "evidence": [
+        {
+          "source": "dis-clamp",
+          "locator": "Abstract, experiments 2–4",
+          "system": "Cultured rat neurons",
+          "measure": "Electrical current evoked by NMDA.",
+          "result": "Ketamine and MK-801 each reduced current under the tested conditions.",
+          "stance": "Supports",
+          "directness": "Direct",
+          "comparedSubstances": [
+            "ketamine",
+            "dizocilpine"
+          ]
+        }
+      ]
+    }
+  ]
+}

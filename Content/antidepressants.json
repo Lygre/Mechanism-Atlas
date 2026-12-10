@@ -1,0 +1,1485 @@
+{
+  "sources": {
+    "ad-meyer": {
+      "title": "Meyer et al. (2004) · Striatal serotonin-transporter occupancy in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15121647/"
+    },
+    "ad-ssri-aff": {
+      "title": "Owens et al. (2001) · Selectivity of SSRIs at human monoamine transporters",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11543737/"
+    },
+    "ad-tat": {
+      "title": "Tatsumi et al. (1997) · Antidepressant binding affinities at human transporters",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9537821/"
+    },
+    "ad-esc-pet": {
+      "title": "Regional serotonin-transporter occupancy after escitalopram (2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27557550/"
+    },
+    "ad-esc-dial": {
+      "title": "Ceglia et al. (2004) · Escitalopram and extracellular serotonin in rat prefrontal cortex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15148253/"
+    },
+    "ad-esc-label": {
+      "title": "FDA · Lexapro prescribing information (2024)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021323s058lbl.pdf"
+    },
+    "ad-flu-label": {
+      "title": "Prozac · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299"
+    },
+    "ad-ser-label": {
+      "title": "Zoloft · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
+    },
+    "ad-par-label": {
+      "title": "Paxil · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+    },
+    "ad-ven-label": {
+      "title": "Effexor XR · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+    },
+    "ad-dul-label": {
+      "title": "Duloxetine · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39e293d5-c575-49db-8389-7ac2269c49bb"
+    },
+    "ad-bup-label": {
+      "title": "Bupropion hydrochloride · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a6c6e3-f30f-6541-e063-6394a90ae11d"
+    },
+    "ad-mir-label": {
+      "title": "Mirtazapine · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb134141-6069-4b86-abac-7783bf5df60d"
+    },
+    "ad-tra-label": {
+      "title": "Trazodone hydrochloride · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ec27d5d-1a88-428e-8de2-7418a3535a18"
+    },
+    "ad-vor-label": {
+      "title": "Trintellix · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=239215eb-be32-4286-9677-1e5556c6cccf"
+    },
+    "ad-ven-net": {
+      "title": "Arakawa et al. (2019) · Cerebral NET occupancy with venlafaxine ER",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30649319/"
+    },
+    "ad-dul-net": {
+      "title": "Longitudinal PET measurements of NET during duloxetine treatment (2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41035416/"
+    },
+    "ad-bup-pet1": {
+      "title": "Learned-Coughlin et al. (2003) · Striatal DAT occupancy during bupropion treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14550679/"
+    },
+    "ad-bup-pet2": {
+      "title": "Meyer et al. (2002) · DAT occupancy in depressed patients receiving bupropion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12185406/"
+    },
+    "ad-mir-h1": {
+      "title": "Sato et al. (2013) · Mirtazapine, H₁ occupancy, and subjective sleepiness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23728612/"
+    },
+    "ad-tca-tissue": {
+      "title": "Hyttel et al. (1980) · Neuropharmacology of amitriptyline, nortriptyline and their metabolites",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7395525/"
+    },
+    "ad-tca-met": {
+      "title": "The metabolic fate of amitriptyline and nortriptyline in humans (2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15554244/"
+    },
+    "ad-nor-recur": {
+      "title": "Reynolds et al. (1999) · Maintenance treatment in recurrent late-life depression",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9892449/"
+    },
+    "ad-phen-platelet": {
+      "title": "Platelet MAO inhibition during phenelzine treatment (1978)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/345826/"
+    },
+    "ad-phen-corr": {
+      "title": "Bresnahan et al. (1990) · MAO inhibition and depression scores on phenelzine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2298705/"
+    },
+    "ad-tran-platelet": {
+      "title": "Platelet MAO B activity and concentration after tranylcypromine (1983)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6871302/"
+    },
+    "ad-maoi-trial": {
+      "title": "Birkenhäger et al. (2004) · Tranylcypromine versus phenelzine in depressed inpatients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15554763/"
+    },
+    "ad-network": {
+      "title": "Cipriani et al. (2018) · Comparative efficacy of 21 antidepressants in adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/"
+    },
+    "ad-bup-dopamine": {
+      "title": "Egerton et al. (2010) · Bupropion and striatal dopamine-sensitive PET in humans and rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19969097/"
+    }
+  },
+  "nodes": {
+    "ad-sert": {
+      "name": "Serotonin transporter (SERT)",
+      "kind": "Target",
+      "definition": "A membrane protein that moves serotonin back into cells. PET can estimate the fraction of its binding sites occupied during treatment."
+    },
+    "ad-esc-block": {
+      "name": "Serotonin uptake inhibition by escitalopram",
+      "kind": "Event",
+      "definition": "Reduced removal of serotonin from extracellular space by the transporter during escitalopram exposure."
+    },
+    "ad-pfc-5ht": {
+      "name": "Extracellular prefrontal serotonin",
+      "kind": "Endpoint",
+      "definition": "Serotonin in fluid outside cells in the prefrontal cortex. A microdialysis probe can collect samples for chemical analysis."
+    },
+    "ad-ham": {
+      "name": "Hamilton depression score",
+      "kind": "Endpoint",
+      "definition": "Clinician-rated depressive symptoms. Studies use specified versions of the Hamilton scale and report the total or individual items."
+    },
+    "ad-madrs": {
+      "name": "MADRS depression score",
+      "kind": "Endpoint",
+      "definition": "The Montgomery–Åsberg Depression Rating Scale totals ten clinician-rated symptoms. A lower score indicates fewer symptoms."
+    },
+    "ad-response": {
+      "name": "Depression treatment response",
+      "kind": "Endpoint",
+      "definition": "A prespecified reduction from baseline on a validated depression scale. Response and remission have different definitions."
+    },
+    "ad-relapse": {
+      "name": "Recurrence of a depressive episode",
+      "kind": "Endpoint",
+      "definition": "A new depressive episode during follow-up after initial recovery."
+    },
+    "ad-h1": {
+      "name": "Histamine H₁ receptor",
+      "kind": "Target",
+      "definition": "A central and peripheral histamine receptor involved in arousal and other responses."
+    },
+    "ad-h1occ": {
+      "name": "Neocortical H₁ receptor occupancy",
+      "kind": "Event",
+      "definition": "The fraction of cortical H₁ sites unavailable to a PET tracer following drug administration."
+    },
+    "ad-sleepy": {
+      "name": "Subjective sleepiness",
+      "kind": "Endpoint",
+      "definition": "Sleepiness rated by an awake participant at the time of measurement."
+    },
+    "ad-a2": {
+      "name": "Presynaptic α₂-adrenoceptors",
+      "kind": "Target",
+      "definition": "Inhibitory adrenergic receptors on nerve terminals. They can regulate local transmitter release."
+    },
+    "ad-2a": {
+      "name": "Serotonin 5-HT₂A receptor",
+      "kind": "Target",
+      "definition": "A G-protein-coupled serotonin receptor. Antagonism and transporter inhibition describe different actions."
+    },
+    "ad-1a": {
+      "name": "Serotonin 5-HT₁A receptor",
+      "kind": "Target",
+      "definition": "A serotonin receptor expressed on serotonergic neurons and on cells receiving their signals."
+    },
+    "ad-maob": {
+      "name": "Platelet monoamine oxidase B",
+      "kind": "Target",
+      "definition": "A platelet mitochondrial enzyme that metabolizes monoamines. Catalytic activity and the amount of enzyme protein are different readouts."
+    },
+    "ad-maoinhib": {
+      "name": "Platelet MAO inhibition during phenelzine treatment",
+      "kind": "Event",
+      "definition": "Reduction of monoamine oxidase activity measured in platelets during phenelzine exposure."
+    },
+    "ad-bup-engagement": {
+      "name": "DAT engagement during bupropion treatment",
+      "kind": "Event",
+      "definition": "Measured reduction in the availability of striatal dopamine transporters during treatment with bupropion, which forms active metabolites."
+    }
+  },
+  "drugs": [
+    {
+      "id": "fluoxetine",
+      "name": "Fluoxetine",
+      "aliases": [
+        "Prozac"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "An SSRI with an active, persistent metabolite. Brain imaging measures transporter occupancy during exposure to both.",
+      "claims": [
+        {
+          "id": "ad-fluoxetine-uptake-ad-sert",
+          "from": "fluoxetine",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-flu-label",
+              "locator": "§12.1–12.2, serotonin uptake",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Serotonin uptake",
+              "result": "Fluoxetine inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-fluoxetine-sert-pet",
+          "from": "fluoxetine",
+          "predicate": "occupies",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "In vivo striatal SERT after four weeks of treatment",
+          "strength": "Well supported",
+          "rationale": "A paired PET measurement before and during treatment estimates occupancy in the same region.",
+          "evidence": [
+            {
+              "source": "ad-meyer",
+              "locator": "Abstract, methods and striatal occupancy results",
+              "system": "Human participants studied before and after fluoxetine",
+              "measure": "[¹¹C]DASB binding potential in striatum",
+              "result": "Fluoxetine reduced transporter availability; the five treatment groups showed substantial occupancy at their minimum therapeutic doses.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-fluoxetine-symptoms",
+          "from": "fluoxetine",
+          "predicate": "reduces",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adults with major depression studied for five or six weeks",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-flu-label",
+              "locator": "§14.1, adult short-term studies",
+              "system": "Adults with major depression studied for five or six weeks",
+              "measure": "Change from baseline on the depression scale",
+              "result": "Fluoxetine improved total Hamilton depression ratings more than placebo.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sertraline",
+      "name": "Sertraline",
+      "aliases": [
+        "Zoloft"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Serotonin-transporter activity is measurable in humans. Its additional affinity for DAT is evident in a separate binding assay.",
+      "claims": [
+        {
+          "id": "ad-sertraline-uptake-ad-sert",
+          "from": "sertraline",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-ser-label",
+              "locator": "§12.1–12.2, inhibition of neuronal serotonin reuptake",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Serotonin uptake",
+              "result": "Sertraline inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-sertraline-sert-pet",
+          "from": "sertraline",
+          "predicate": "occupies",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "In vivo striatal SERT after four weeks of treatment",
+          "strength": "Well supported",
+          "rationale": "A paired PET measurement before and during treatment estimates occupancy in the same region.",
+          "evidence": [
+            {
+              "source": "ad-meyer",
+              "locator": "Abstract, methods and striatal occupancy results",
+              "system": "Human participants studied before and after sertraline",
+              "measure": "[¹¹C]DASB binding potential in striatum",
+              "result": "Sertraline reduced transporter availability; the five treatment groups showed substantial occupancy at their minimum therapeutic doses.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-sertraline-dat-bind",
+          "from": "sertraline",
+          "predicate": "binds",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Cloned human transporter in a radioligand competition assay",
+          "strength": "Limited",
+          "rationale": "The affinity is assay-specific. Its clinical contribution during sertraline treatment remains unresolved.",
+          "evidence": [
+            {
+              "source": "ad-tat",
+              "locator": "Abstract, sertraline DAT affinity",
+              "system": "In vitro human dopamine transporter",
+              "measure": "Equilibrium dissociation constant",
+              "result": "Sertraline showed measurable DAT affinity, with a reported Kᴅ of 25 ± 2 nM.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-sertraline-symptoms",
+          "from": "sertraline",
+          "predicate": "reduces",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adults with major depression in controlled trials",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-ser-label",
+              "locator": "§14.1, Studies MDD-1 and MDD-2",
+              "system": "Adults with major depression in controlled trials",
+              "measure": "Change from baseline on the depression scale",
+              "result": "The sertraline groups improved more on the 17-item Hamilton scale than the placebo groups.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escitalopram",
+      "name": "Escitalopram",
+      "aliases": [
+        "S-citalopram",
+        "Lexapro",
+        "Cipralex"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The S-enantiomer of citalopram. Follow selective uptake inhibition into prefrontal serotonin measurements, then examine the separate human symptom evidence.",
+      "claims": [
+        {
+          "id": "ad-escitalopram-uptake",
+          "from": "escitalopram",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional studies of neuronal serotonin uptake",
+          "strength": "Limited",
+          "rationale": "The FDA label summarizes functional uptake studies. A separate trace shows in vivo occupancy, a different measurement.",
+          "evidence": [
+            {
+              "source": "ad-esc-label",
+              "locator": "§12.1–12.2, Mechanism of Action and Pharmacodynamics",
+              "system": "Preclinical studies summarized in the FDA review",
+              "measure": "Neuronal serotonin reuptake",
+              "result": "Escitalopram selectively inhibits the uptake of serotonin.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ],
+          "event": "ad-esc-block"
+        },
+        {
+          "id": "ad-escitalopram-sert-pet",
+          "from": "escitalopram",
+          "predicate": "occupies",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Regional PET estimates in healthy human volunteers",
+          "strength": "Well supported",
+          "rationale": "Serial scans in 12 volunteers directly compared two brain regions under the same protocol.",
+          "evidence": [
+            {
+              "source": "ad-esc-pet",
+              "locator": "Abstract, regional occupancy results",
+              "system": "Healthy volunteers; serial [¹¹C]DASB PET",
+              "measure": "Modeled SERT occupancy in dorsal raphe and putamen",
+              "result": "Estimated occupancy was higher in the dorsal raphe than in the putamen.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-escitalopram-serotonin",
+          "from": "ad-esc-block",
+          "predicate": "is associated with increased",
+          "to": "ad-pfc-5ht",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Rat prefrontal cortex during escitalopram exposure",
+          "strength": "Limited",
+          "rationale": "The study measured extracellular serotonin after drug exposure. Other processes also regulate serotonin in this region.",
+          "evidence": [
+            {
+              "source": "ad-esc-dial",
+              "locator": "Results, extracellular 5-HT during acute and chronic escitalopram",
+              "system": "Rat prefrontal cortex in vivo",
+              "measure": "Serotonin in microdialysis samples",
+              "result": "Prefrontal extracellular serotonin increased during escitalopram exposure.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-escitalopram-symptoms",
+          "from": "escitalopram",
+          "predicate": "reduces",
+          "to": "ad-madrs",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adult depression trials with an eight-week primary endpoint",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-esc-label",
+              "locator": "§14.1, adult controlled trials",
+              "system": "Adult depression trials with an eight-week primary endpoint",
+              "measure": "Change from baseline on the depression scale",
+              "result": "The escitalopram groups showed greater improvement in MADRS total scores than placebo.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-escitalopram-mediation",
+          "from": "ad-esc-block",
+          "predicate": "may contribute to improvement in",
+          "to": "ad-madrs",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Proposed link between serotonin uptake inhibition and human depressive symptoms",
+          "strength": "Uncertain",
+          "rationale": "The pharmacology and symptom trials establish separate observations. The fraction of clinical improvement mediated by this molecular step is unknown.",
+          "evidence": [
+            {
+              "source": "ad-esc-label",
+              "locator": "§12.1 and §14.1, proposed mechanism and adult studies",
+              "system": "Mechanism summary considered alongside randomized adult trials",
+              "measure": "Antidepressant response and serotonin uptake were assessed separately",
+              "result": "FDA labeling describes the link to enhanced serotonergic activity as presumed.",
+              "stance": "Qualifies",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paroxetine",
+      "name": "Paroxetine",
+      "aliases": [
+        "Paxil",
+        "Seroxat"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "An SSRI with measurable serotonin-transporter occupancy. Its norepinephrine-transporter affinity can also be tested in vitro.",
+      "claims": [
+        {
+          "id": "ad-paroxetine-uptake-ad-sert",
+          "from": "paroxetine",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-par-label",
+              "locator": "§12.1–12.2, serotonin uptake",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Serotonin uptake",
+              "result": "Paroxetine inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-paroxetine-sert-pet",
+          "from": "paroxetine",
+          "predicate": "occupies",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "In vivo striatal SERT after four weeks of treatment",
+          "strength": "Well supported",
+          "rationale": "A paired PET measurement before and during treatment estimates occupancy in the same region.",
+          "evidence": [
+            {
+              "source": "ad-meyer",
+              "locator": "Abstract, methods and striatal occupancy results",
+              "system": "Human participants studied before and after paroxetine",
+              "measure": "[¹¹C]DASB binding potential in striatum",
+              "result": "Paroxetine reduced transporter availability; the five treatment groups showed substantial occupancy at their minimum therapeutic doses.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-paroxetine-net-bind",
+          "from": "paroxetine",
+          "predicate": "binds",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Human norepinephrine transporter in a binding assay",
+          "strength": "Limited",
+          "rationale": "Competition establishes affinity in vitro. The experiment does not establish NET occupancy in patients.",
+          "evidence": [
+            {
+              "source": "ad-ssri-aff",
+              "locator": "Abstract, transporter binding affinities",
+              "system": "Human transporter radioligand binding assay",
+              "measure": "Affinity for human NET",
+              "result": "Paroxetine had measurable NET affinity below 50 nM.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-paroxetine-symptoms",
+          "from": "paroxetine",
+          "predicate": "reduces",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Six-week placebo-controlled studies in adults with major depression",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-par-label",
+              "locator": "§14.1, studies MDD-1 through MDD-6",
+              "system": "Six-week placebo-controlled studies in adults with major depression",
+              "measure": "Change from baseline on the depression scale",
+              "result": "The studies favored paroxetine on depression measures, including the Hamilton depressed-mood item.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venlafaxine",
+      "name": "Venlafaxine",
+      "aliases": [
+        "Effexor",
+        "Efexor"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Cerebral serotonin- and norepinephrine-transporter occupancy have been assessed using different tracers. Extended-release studies also capture exposure to its active metabolite.",
+      "claims": [
+        {
+          "id": "ad-venlafaxine-sert-pet",
+          "from": "venlafaxine",
+          "predicate": "occupies",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "In vivo striatal SERT after four weeks of treatment",
+          "strength": "Well supported",
+          "rationale": "A paired PET measurement before and during treatment estimates occupancy in the same region.",
+          "evidence": [
+            {
+              "source": "ad-meyer",
+              "locator": "Abstract, methods and striatal occupancy results",
+              "system": "Human participants studied before and after venlafaxine",
+              "measure": "[¹¹C]DASB binding potential in striatum",
+              "result": "Venlafaxine reduced transporter availability; the five treatment groups showed substantial occupancy at their minimum therapeutic doses.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-venlafaxine-net-pet",
+          "from": "venlafaxine",
+          "predicate": "occupies",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Extended-release treatment in people with major depressive disorder",
+          "strength": "Limited",
+          "rationale": "The PET study estimated NET occupancy in treated patients using a control group. Exposure included parent drug and active metabolite.",
+          "evidence": [
+            {
+              "source": "ad-ven-net",
+              "locator": "Results, NET occupancy and exposure relationship",
+              "system": "Patients receiving venlafaxine ER and healthy controls",
+              "measure": "[¹⁸F]FMeNER-D₂ PET estimate of thalamic NET occupancy",
+              "result": "Individual occupancy estimates ranged from 8% to 61%.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-venlafaxine-symptoms",
+          "from": "venlafaxine",
+          "predicate": "reduces",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Eight- and twelve-week outpatient studies of extended-release venlafaxine",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-ven-label",
+              "locator": "§14.1, Studies 1 and 2",
+              "system": "Eight- and twelve-week outpatient studies of extended-release venlafaxine",
+              "measure": "Change from baseline on the depression scale",
+              "result": "Change in the 21-item Hamilton total score favored venlafaxine over placebo in both studies.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duloxetine",
+      "name": "Duloxetine",
+      "aliases": [
+        "Cymbalta"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A serotonin and norepinephrine reuptake inhibitor. A longitudinal imaging study examines NET engagement in the human brain.",
+      "claims": [
+        {
+          "id": "ad-duloxetine-uptake-ad-sert",
+          "from": "duloxetine",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-dul-label",
+              "locator": "§12.2, Pharmacodynamics",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Serotonin uptake",
+              "result": "Duloxetine inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-duloxetine-uptake-st-net",
+          "from": "duloxetine",
+          "predicate": "inhibits transport by",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-dul-label",
+              "locator": "§12.2, Pharmacodynamics",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Norepinephrine uptake",
+              "result": "Duloxetine inhibited norepinephrine uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-duloxetine-net-pet",
+          "from": "duloxetine",
+          "predicate": "occupies",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Longitudinal PET in adults with major depressive disorder",
+          "strength": "Limited",
+          "rationale": "Repeated PET scans estimate central target occupancy in this patient sample.",
+          "evidence": [
+            {
+              "source": "ad-dul-net",
+              "locator": "Abstract, longitudinal NET occupancy results",
+              "system": "Adults with major depressive disorder receiving duloxetine",
+              "measure": "[¹⁸F]FMeNER-D₂ binding potential",
+              "result": "The investigators estimated NET occupancy of about 30–40% across the exposures studied.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-duloxetine-response",
+          "from": "duloxetine",
+          "predicate": "increases odds of",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute treatment of major depression in adult randomized trials",
+          "strength": "Limited",
+          "rationale": "The estimate combines direct and indirect trials. It applies to the acute response endpoint and the included populations.",
+          "evidence": [
+            {
+              "source": "ad-network",
+              "locator": "Figure 3A, Duloxetine versus placebo",
+              "system": "Network meta-analysis of randomized trials in adults with major depressive disorder",
+              "measure": "Odds ratio for a reduction of at least 50% on the depression scale",
+              "result": "1.85 versus placebo (95% credible interval 1.66–2.07).",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bupropion",
+      "name": "Bupropion",
+      "aliases": [
+        "Amfebutamone",
+        "Wellbutrin",
+        "Zyban"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Human PET measures modest DAT occupancy during bupropion treatment. Both the parent and metabolites contribute to circulating exposure.",
+      "claims": [
+        {
+          "id": "ad-bupropion-dat-pet",
+          "from": "bupropion",
+          "predicate": "is associated with occupancy of",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Striatal PET during bupropion treatment in humans",
+          "strength": "Limited",
+          "rationale": "Two small studies found modest occupancy with different tracers and populations. PET cannot attribute it uniquely to the parent compound.",
+          "evidence": [
+            {
+              "source": "ad-bup-pet1",
+              "locator": "Abstract, steady-state PET results",
+              "system": "Six healthy men receiving sustained-release bupropion",
+              "measure": "Striatal DAT occupancy",
+              "result": "The mean estimate three hours after the final study dose was 26%.",
+              "stance": "Supports",
+              "directness": "Direct"
+            },
+            {
+              "source": "ad-bup-pet2",
+              "locator": "Abstract, occupancy and test–retest comparison",
+              "system": "Eight patients with depression; PET before and during treatment",
+              "measure": "Change in [¹¹C]RTI-32 binding potential",
+              "result": "Estimated occupancy was 14% (confidence interval 6–22%); test–retest change was 7%.",
+              "stance": "Qualifies",
+              "directness": "Direct"
+            }
+          ],
+          "event": "ad-bup-engagement"
+        },
+        {
+          "id": "ad-bupropion-symptoms",
+          "from": "bupropion",
+          "predicate": "reduces",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute placebo-controlled studies of immediate-release bupropion in depression",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-bup-label",
+              "locator": "§14, immediate-release adult MDD studies",
+              "system": "Acute placebo-controlled studies of immediate-release bupropion in depression",
+              "measure": "Change from baseline on the depression scale",
+              "result": "In the reported inpatient trial, total Hamilton depression scores improved more with bupropion.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-bupropion-dopamine",
+          "from": "ad-bup-engagement",
+          "predicate": "may increase",
+          "to": "st-extrada",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Proposed acute human striatal response to bupropion",
+          "strength": "Uncertain",
+          "rationale": "The rat experiment supported a dopamine increase at its tested exposures. The human PET comparison challenged extrapolation of that response to healthy volunteers.",
+          "evidence": [
+            {
+              "source": "ad-bup-dopamine",
+              "locator": "Results, human study; striatal PET during task",
+              "system": "Healthy volunteers; oral bupropion SR or placebo during a cognitive task",
+              "measure": "Change in striatal [¹¹C]raclopride binding",
+              "result": "The human experiment detected no significant reduction in tracer binding indicative of a dopamine increase.",
+              "stance": "Challenges",
+              "directness": "Indirect"
+            },
+            {
+              "source": "ad-bup-dopamine",
+              "locator": "Results, rat study; striatal specific binding",
+              "system": "Rats receiving bupropion compared with saline",
+              "measure": "Striatal [¹¹C]raclopride binding",
+              "result": "The tracer signal fell in rats. The rat exposures produced higher DAT occupancy than expected in the human experiment.",
+              "stance": "Qualifies",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mirtazapine",
+      "name": "Mirtazapine",
+      "aliases": [
+        "Remeron"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Separate branches show presynaptic adrenergic antagonism and histamine-receptor occupancy, the latter studied alongside sleepiness.",
+      "claims": [
+        {
+          "id": "ad-mirtazapine-adrenergic",
+          "from": "mirtazapine",
+          "predicate": "antagonizes",
+          "to": "ad-a2",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Central presynaptic inhibitory adrenergic receptors",
+          "strength": "Limited",
+          "rationale": "The pharmacology summary identifies this receptor action. Its contribution to symptom improvement is proposed.",
+          "evidence": [
+            {
+              "source": "ad-mir-label",
+              "locator": "§12.1–12.2, Mechanism of Action and Pharmacodynamics",
+              "system": "Preclinical receptor pharmacology summarized in the label",
+              "measure": "Presynaptic α₂ antagonism",
+              "result": "The source identifies antagonism of central presynaptic inhibitory α₂ receptors.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-mirtazapine-h1",
+          "from": "mirtazapine",
+          "predicate": "occupies",
+          "to": "ad-h1",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Neocortex in a PET study of five healthy male volunteers",
+          "strength": "Limited",
+          "rationale": "The tracer provided a regional target-engagement measure in a small sample.",
+          "evidence": [
+            {
+              "source": "ad-mir-h1",
+              "locator": "Abstract, neocortical occupancy results",
+              "system": "Healthy volunteers; [¹¹C]doxepin PET",
+              "measure": "Cortical H₁ occupancy",
+              "result": "Estimated neocortical occupancy was 80–90% after mirtazapine.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "ad-h1occ"
+        },
+        {
+          "id": "ad-mirtazapine-sleep",
+          "from": "ad-h1occ",
+          "predicate": "is associated with",
+          "to": "ad-sleepy",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Single-exposure PET crossover study in five healthy men",
+          "strength": "Limited",
+          "rationale": "The investigators correlated receptor occupancy with sleepiness in the same participants. The small observational correlation limits causal attribution.",
+          "evidence": [
+            {
+              "source": "ad-mir-h1",
+              "locator": "Abstract, subjective sleepiness relationship",
+              "system": "Five healthy male volunteers",
+              "measure": "Relation of H₁ occupancy to participant-rated sleepiness",
+              "result": "Greater occupancy was associated with greater subjective sleepiness.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-mirtazapine-response",
+          "from": "mirtazapine",
+          "predicate": "increases odds of",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute treatment of major depression in adult randomized trials",
+          "strength": "Limited",
+          "rationale": "The estimate combines direct and indirect trials. It applies to the acute response endpoint and the included populations.",
+          "evidence": [
+            {
+              "source": "ad-network",
+              "locator": "Figure 3A, Mirtazapine versus placebo",
+              "system": "Network meta-analysis of randomized trials in adults with major depressive disorder",
+              "measure": "Odds ratio for a reduction of at least 50% on the depression scale",
+              "result": "1.89 versus placebo (95% credible interval 1.64–2.20).",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trazodone",
+      "name": "Trazodone",
+      "aliases": [
+        "Desyrel"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Trazodone combines transporter inhibition and antagonism of a serotonin receptor. Their relative contributions to symptom change remain uncertain.",
+      "claims": [
+        {
+          "id": "ad-trazodone-uptake-ad-sert",
+          "from": "trazodone",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-tra-label",
+              "locator": "§12.2, serotonin reuptake assay",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Serotonin uptake",
+              "result": "Trazodone inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-trazodone-5ht2a",
+          "from": "trazodone",
+          "predicate": "antagonizes",
+          "to": "ad-2a",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Preclinical serotonin receptor pharmacology",
+          "strength": "Limited",
+          "rationale": "The label identifies functional antagonism and reports a separate receptor affinity estimate.",
+          "evidence": [
+            {
+              "source": "ad-tra-label",
+              "locator": "§12.2, Pharmacodynamics",
+              "system": "Preclinical receptor studies summarized in the label",
+              "measure": "5-HT₂A antagonist activity",
+              "result": "The source reports 5-HT₂A antagonism with a Kᵢ of 35.6 nM.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-trazodone-response",
+          "from": "trazodone",
+          "predicate": "increases odds of",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute treatment of major depression in adult randomized trials",
+          "strength": "Limited",
+          "rationale": "The estimate combines direct and indirect trials. It applies to the acute response endpoint and the included populations.",
+          "evidence": [
+            {
+              "source": "ad-network",
+              "locator": "Figure 3A, Trazodone versus placebo",
+              "system": "Network meta-analysis of randomized trials in adults with major depressive disorder",
+              "measure": "Odds ratio for a reduction of at least 50% on the depression scale",
+              "result": "1.51 versus placebo (95% credible interval 1.25–1.83).",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amitriptyline",
+      "name": "Amitriptyline",
+      "aliases": [
+        "Elavil"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A tricyclic whose active metabolite nortriptyline has its own pharmacology. Tissue preparations show effects on both serotonin and norepinephrine uptake.",
+      "claims": [
+        {
+          "id": "ad-amitriptyline-serotonin",
+          "from": "amitriptyline",
+          "predicate": "reduces uptake of serotonin through",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Rabbit platelet uptake assay",
+          "strength": "Well supported",
+          "rationale": "Serotonin accumulation was measured directly in an isolated preparation.",
+          "evidence": [
+            {
+              "source": "ad-tca-tissue",
+              "locator": "Abstract, uptake assays and comparative effects",
+              "system": "Rabbit platelets in vitro",
+              "measure": "Serotonin uptake",
+              "result": "Amitriptyline inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "amitriptyline",
+                "nortriptyline"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ad-amitriptyline-net",
+          "from": "amitriptyline",
+          "predicate": "reduces uptake of norepinephrine through",
+          "to": "st-net",
+          "branch": "Cardiac",
+          "stage": "Target",
+          "scope": "Noradrenergic uptake assays in mouse cardiac tissue",
+          "strength": "Well supported",
+          "rationale": "The authors measured norepinephrine uptake in cardiac preparations, independently of clinical mood effects.",
+          "evidence": [
+            {
+              "source": "ad-tca-tissue",
+              "locator": "Abstract, mouse atrial and cardiac assays",
+              "system": "Mouse atria in vitro and mouse heart in vivo",
+              "measure": "Norepinephrine uptake",
+              "result": "Amitriptyline inhibited norepinephrine uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "amitriptyline",
+                "nortriptyline"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ad-amitriptyline-metabolite",
+          "from": "amitriptyline",
+          "predicate": "is converted to",
+          "to": "nortriptyline",
+          "branch": "Metabolism",
+          "stage": "Signaling",
+          "scope": "Human metabolism of the parent tricyclic",
+          "strength": "Limited",
+          "rationale": "A review of human metabolism identifies the conversion. The evidence item is the review’s synthesis of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-tca-met",
+              "locator": "Abstract, metabolic products of amitriptyline",
+              "system": "Human drug metabolism",
+              "measure": "Identity of side-chain metabolites",
+              "result": "Nortriptyline was identified as the secondary amine formed from amitriptyline.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-amitriptyline-response",
+          "from": "amitriptyline",
+          "predicate": "increases odds of",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute treatment of major depression in adult randomized trials",
+          "strength": "Limited",
+          "rationale": "The estimate combines direct and indirect trials. It applies to the acute response endpoint and the included populations.",
+          "evidence": [
+            {
+              "source": "ad-network",
+              "locator": "Figure 3A, Amitriptyline versus placebo",
+              "system": "Network meta-analysis of randomized trials in adults with major depressive disorder",
+              "measure": "Odds ratio for a reduction of at least 50% on the depression scale",
+              "result": "2.13 versus placebo (95% credible interval 1.89–2.41).",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nortriptyline",
+      "name": "Nortriptyline",
+      "aliases": [
+        "Pamelor",
+        "Desmethylamitriptyline"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "An active metabolite of amitriptyline that is also administered as a medicine. Cardiac tissue experiments characterize norepinephrine uptake.",
+      "claims": [
+        {
+          "id": "ad-nortriptyline-net",
+          "from": "nortriptyline",
+          "predicate": "inhibits transport by",
+          "to": "st-net",
+          "branch": "Cardiac",
+          "stage": "Target",
+          "scope": "Norepinephrine uptake in mouse heart preparations",
+          "strength": "Well supported",
+          "rationale": "The assay directly measured uptake in cardiac tissue and compared the parent tricyclic and its metabolites.",
+          "evidence": [
+            {
+              "source": "ad-tca-tissue",
+              "locator": "Abstract, mouse atrial and cardiac uptake assays",
+              "system": "Mouse atria in vitro and mouse heart in vivo",
+              "measure": "Norepinephrine uptake",
+              "result": "Nortriptyline inhibited norepinephrine uptake; its potency exceeded its effect in the serotonin uptake preparation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "amitriptyline",
+                "nortriptyline"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ad-nortriptyline-recurrence",
+          "from": "nortriptyline",
+          "predicate": "reduces",
+          "to": "ad-relapse",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Maintenance after recovery from recurrent late-life depression",
+          "strength": "Limited",
+          "rationale": "A randomized study measured recurrence in older patients who had already recovered with combination treatment. That selection matters when interpreting the result.",
+          "evidence": [
+            {
+              "source": "ad-nor-recur",
+              "locator": "Abstract, three-year outcomes by randomized group",
+              "system": "Patients older than 59 years who recovered with nortriptyline plus psychotherapy",
+              "measure": "Recurrence of major depression over three years",
+              "result": "With medication-clinic visits, recurrence was 43% on nortriptyline and 90% on placebo.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phenelzine",
+      "name": "Phenelzine",
+      "aliases": [
+        "Nardil"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Platelet enzyme activity provides a peripheral readout of MAO inhibition. Depression ratings come from a separate clinical measurement.",
+      "claims": [
+        {
+          "id": "ad-phenelzine-maob",
+          "from": "phenelzine",
+          "predicate": "inhibits",
+          "to": "ad-maob",
+          "branch": "Blood",
+          "stage": "Target",
+          "scope": "Enzyme activity measured in platelets from treated patients",
+          "strength": "Well supported",
+          "rationale": "The assay measured peripheral enzyme activity during treatment. Central MAO activity requires separate evidence.",
+          "evidence": [
+            {
+              "source": "ad-phen-platelet",
+              "locator": "Abstract, platelet enzyme measurements",
+              "system": "Nineteen inpatients receiving phenelzine",
+              "measure": "Platelet monoamine oxidase activity",
+              "result": "Platelet MAO activity fell during treatment.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "ad-maoinhib"
+        },
+        {
+          "id": "ad-phenelzine-correlation",
+          "from": "ad-maoinhib",
+          "predicate": "is associated with improvement in",
+          "to": "ad-ham",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Depressed inpatients during phenelzine treatment",
+          "strength": "Limited",
+          "rationale": "The week-two association is observational. Other changes during treatment could contribute to symptom improvement.",
+          "evidence": [
+            {
+              "source": "ad-phen-corr",
+              "locator": "Abstract, week-two correlation and covariate adjustment",
+              "system": "Forty-seven depressed inpatients",
+              "measure": "Relationship between percent MAO inhibition and concurrent improvement",
+              "result": "Greater enzyme inhibition correlated with greater symptom improvement at week two (r = 0.35).",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-phenelzine-inpatient-response",
+          "from": "phenelzine",
+          "predicate": "is associated with",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Five-week head-to-head trial in antidepressant-refractory inpatients",
+          "strength": "Limited",
+          "rationale": "The double-blind active-comparator trial measured response directly. It had no placebo group.",
+          "evidence": [
+            {
+              "source": "ad-maoi-trial",
+              "locator": "Abstract, Results; response by randomized treatment arm",
+              "system": "Seventy-seven inpatients randomized to phenelzine or tranylcypromine",
+              "measure": "At least a 50% reduction in Hamilton depression score",
+              "result": "18 of 38 patients receiving phenelzine met the response criterion.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "phenelzine",
+                "tranylcypromine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tranylcypromine",
+      "name": "Tranylcypromine",
+      "aliases": [
+        "Parnate"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "An irreversible monoamine oxidase inhibitor. Paired measures of platelet MAO activity and protein concentration distinguish enzyme inhibition from protein loss.",
+      "claims": [
+        {
+          "id": "ad-tranylcypromine-maob",
+          "from": "tranylcypromine",
+          "predicate": "inhibits",
+          "to": "ad-maob",
+          "branch": "Blood",
+          "stage": "Target",
+          "scope": "Human platelets following a single oral exposure",
+          "strength": "Well supported",
+          "rationale": "The investigators measured both enzyme activity and protein concentration in platelet extracts.",
+          "evidence": [
+            {
+              "source": "ad-tran-platelet",
+              "locator": "Abstract, activity and immunoreactive MAO B",
+              "system": "Healthy human participants; platelet extracts",
+              "measure": "Catalytic activity and immunoreactive enzyme concentration",
+              "result": "Catalytic activity fell rapidly while enzyme concentration was preserved.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-tranylcypromine-inpatient-response",
+          "from": "tranylcypromine",
+          "predicate": "is associated with",
+          "to": "ad-response",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Five-week head-to-head trial in antidepressant-refractory inpatients",
+          "strength": "Limited",
+          "rationale": "The double-blind active-comparator trial measured response directly. It had no placebo group.",
+          "evidence": [
+            {
+              "source": "ad-maoi-trial",
+              "locator": "Abstract, Results; response by randomized treatment arm",
+              "system": "Seventy-seven inpatients randomized to phenelzine or tranylcypromine",
+              "measure": "At least a 50% reduction in Hamilton depression score",
+              "result": "17 of 39 patients receiving tranylcypromine met the response criterion.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "phenelzine",
+                "tranylcypromine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vortioxetine",
+      "name": "Vortioxetine",
+      "aliases": [
+        "Brintellix",
+        "Trintellix"
+      ],
+      "collections": [
+        "Antidepressants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "This compound acts at both the serotonin transporter and several serotonin receptor subtypes. The clinical contribution of each receptor action is unresolved.",
+      "claims": [
+        {
+          "id": "ad-vortioxetine-uptake-ad-sert",
+          "from": "vortioxetine",
+          "predicate": "inhibits transport by",
+          "to": "ad-sert",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional uptake in preclinical experiments",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-vor-label",
+              "locator": "§12.2, Pharmacodynamics",
+              "system": "Preclinical uptake studies summarized in the prescribing information",
+              "measure": "Serotonin uptake",
+              "result": "Vortioxetine inhibited serotonin uptake.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-vortioxetine-5ht1a",
+          "from": "vortioxetine",
+          "predicate": "agonizes",
+          "to": "ad-1a",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Functional profile summarized in the prescribing information",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "ad-vor-label",
+              "locator": "§12.2, receptor profile",
+              "system": "In vitro serotonin-receptor pharmacology",
+              "measure": "5-HT₁A receptor activity",
+              "result": "Vortioxetine acted as a 5-HT₁A agonist.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "ad-vortioxetine-symptoms",
+          "from": "vortioxetine",
+          "predicate": "reduces",
+          "to": "ad-madrs",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adults with major depression studied in placebo-controlled trials",
+          "strength": "Well supported",
+          "rationale": "Controlled trials measured the change in symptoms during treatment and placebo.",
+          "evidence": [
+            {
+              "source": "ad-vor-label",
+              "locator": "§14, short-term adult MDD studies; efficacy table",
+              "system": "Adults with major depression studied in placebo-controlled trials",
+              "measure": "Change from baseline on the depression scale",
+              "result": "Several vortioxetine arms improved more than placebo on MADRS; estimates varied between trials and arms.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": []
+}

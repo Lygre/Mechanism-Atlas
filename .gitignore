@@ -1,5 +1,6 @@
 .codex/
 docs/
+/docs/
 .trigger-tree/
 .build/
 DerivedData/

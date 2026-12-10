@@ -97,6 +97,7 @@ private struct CollectionCard: View {
     let section: CollectionGuide
     let count: Int
     let pair: String
+    @Environment(\.dynamicTypeSize) private var typeSize
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
@@ -106,7 +107,8 @@ private struct CollectionCard: View {
                 Image(systemName: "arrow.up.right").font(.caption).accessibilityHidden(true)
             }.foregroundStyle(section.accent)
             Text(section.name).font(.system(.title3, design: .serif, weight: .semibold))
-                .fixedSize(horizontal: false, vertical: true)
+                .lineLimit(typeSize.isAccessibilitySize ? nil : 1)
+                .minimumScaleFactor(0.8)
             Text("\(count) substances").font(.caption).foregroundStyle(Color.atlasMuted)
             Divider().padding(.vertical, 2)
             Text(pair).font(.subheadline).foregroundStyle(Color.atlasMuted).fixedSize(horizontal: false, vertical: true)

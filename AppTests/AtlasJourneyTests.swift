@@ -6,14 +6,26 @@ final class AtlasJourneyTests: XCTestCase {
     @MainActor
     func testFollowAConnectionAndCompareAcrossCollections() throws {
         let app = XCUIApplication()
+        #if os(iOS)
+        app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
+        #endif
         app.launch()
         let opioids = app.buttons["collection-Opioids"]
         XCTAssertTrue(opioids.waitForExistence(timeout: 15), app.debugDescription)
+        try app.performAccessibilityAudit(for: [.contrast, .trait, .sufficientElementDescription])
+        let library = XCTAttachment(screenshot: app.screenshot())
+        library.name = "Collection library"
+        library.lifetime = .keepAlways
+        add(library)
         opioids.clickOrTap()
         let left = app.buttons["select-left"]
         XCTAssertTrue(left.waitForExistence(timeout: 8))
         let first = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "edge-")).firstMatch
         XCTAssertTrue(first.waitForExistence(timeout: 8))
+        let trace = XCTAttachment(screenshot: app.screenshot())
+        trace.name = "Paired evidence trace"
+        trace.lifetime = .keepAlways
+        add(trace)
         first.clickOrTap()
         XCTAssertTrue(app.staticTexts["Study findings"].waitForExistence(timeout: 6))
         XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@", "What was measured")).firstMatch.exists)

@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "date": "2026-12-10",
+  "packs": [
+    "opioids.json",
+    "sedatives.json",
+    "stimulants.json",
+    "antidepressants.json",
+    "dissociatives.json",
+    "autonomic.json"
+  ],
+  "collections": [
+    {
+      "name": "Opioids",
+      "symbol": "waveform.path.ecg",
+      "question": "How can two drugs act differently at the same opioid receptor?",
+      "featured": [
+        "morphine",
+        "naloxone"
+      ],
+      "required": [
+        "morphine",
+        "codeine",
+        "diamorphine",
+        "hydromorphone",
+        "oxycodone",
+        "fentanyl",
+        "remifentanil",
+        "methadone",
+        "buprenorphine",
+        "tramadol",
+        "tapentadol",
+        "loperamide",
+        "naloxone",
+        "naltrexone",
+        "damgo"
+      ]
+    },
+    {
+      "name": "Sedatives",
+      "symbol": "moon.stars",
+      "question": "Which molecular actions lead to a measurable change in arousal?",
+      "featured": [
+        "midazolam",
+        "dexmedetomidine"
+      ],
+      "required": [
+        "diazepam",
+        "midazolam",
+        "lorazepam",
+        "temazepam",
+        "zolpidem",
+        "eszopiclone",
+        "phenobarbital",
+        "propofol",
+        "etomidate",
+        "dexmedetomidine",
+        "sodium-oxybate",
+        "suvorexant",
+        "ramelteon",
+        "flumazenil"
+      ]
+    },
+    {
+      "name": "Stimulants",
+      "symbol": "bolt.horizontal",
+      "question": "Which experiments distinguish transmitter uptake from release?",
+      "featured": [
+        "dextroamphetamine",
+        "methylphenidate"
+      ],
+      "required": [
+        "amphetamine",
+        "dextroamphetamine",
+        "lisdexamfetamine",
+        "methamphetamine",
+        "methylphenidate",
+        "dexmethylphenidate",
+        "cocaine",
+        "modafinil",
+        "armodafinil",
+        "solriamfetol",
+        "caffeine",
+        "nicotine",
+        "cathinone",
+        "methcathinone"
+      ]
+    },
+    {
+      "name": "Antidepressants",
+      "symbol": "point.3.connected.trianglepath.dotted",
+      "question": "How far can a target measurement explain a change in symptoms?",
+      "featured": [
+        "escitalopram",
+        "esketamine"
+      ],
+      "required": [
+        "fluoxetine",
+        "sertraline",
+        "escitalopram",
+        "paroxetine",
+        "venlafaxine",
+        "duloxetine",
+        "bupropion",
+        "mirtazapine",
+        "trazodone",
+        "amitriptyline",
+        "nortriptyline",
+        "phenelzine",
+        "tranylcypromine",
+        "vortioxetine",
+        "esketamine"
+      ]
+    },
+    {
+      "name": "Dissociatives",
+      "symbol": "wave.3.forward",
+      "question": "What does a channel recording tell us about a whole-organism effect?",
+      "featured": [
+        "ketamine",
+        "dizocilpine"
+      ],
+      "required": [
+        "ketamine",
+        "esketamine",
+        "arketamine",
+        "phencyclidine",
+        "dextromethorphan",
+        "dextrorphan",
+        "nitrous-oxide",
+        "methoxetamine",
+        "diphenidine",
+        "methoxphenidine",
+        "3-meo-pcp",
+        "dizocilpine"
+      ]
+    },
+    {
+      "name": "Autonomic Drugs",
+      "symbol": "heart",
+      "question": "How do receptor measurements carry through to heart and airway responses?",
+      "featured": [
+        "metoprolol",
+        "propranolol"
+      ],
+      "required": [
+        "metoprolol",
+        "propranolol",
+        "epinephrine",
+        "norepinephrine",
+        "isoproterenol",
+        "phenylephrine",
+        "albuterol",
+        "clonidine",
+        "dexmedetomidine",
+        "prazosin",
+        "phenoxybenzamine",
+        "atropine",
+        "ipratropium",
+        "pilocarpine",
+        "bethanechol",
+        "neostigmine",
+        "nicotine",
+        "ici-118551"
+      ]
+    }
+  ]
+}

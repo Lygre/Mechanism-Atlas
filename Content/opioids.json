@@ -1,0 +1,1276 @@
+{
+  "sources": {
+    "op-imp": {
+      "title": "Cellular impedance after activation of human μ-opioid receptors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189789/"
+    },
+    "op-olson": {
+      "title": "Olson et al. · Functional screening of nine opioids",
+      "url": "https://doi.org/10.1371/journal.pone.0217371"
+    },
+    "op-b": {
+      "title": "Receptor affinities of common opioids · Opioid modulation of prefrontal cortex cells and circuits",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0028390824000583"
+    },
+    "op-resp": {
+      "title": "Fentanyl and remifentanil · Ventilatory depression in awake volunteers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22440314/"
+    },
+    "op-rem": {
+      "title": "Carfentanil and comparator opioids · μ-receptor signaling",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40317337/"
+    },
+    "op-miosis": {
+      "title": "Morphine and hydromorphone · Double-blind human crossover study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37014986/"
+    },
+    "op-cod": {
+      "title": "CYP2D6 genotype and codeine response in clinical records",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33750887/"
+    },
+    "op-codpk": {
+      "title": "CYP2D6 activity and codeine metabolism in surgical patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39441506/"
+    },
+    "op-dia": {
+      "title": "Arterial and venous pharmacokinetics of diamorphine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11557911/"
+    },
+    "op-6mam": {
+      "title": "G-protein activation by heroin metabolites in receptor preparations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448454/"
+    },
+    "op-met": {
+      "title": "Agonist efficacy, desensitization and μ-receptor endocytosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12642578/"
+    },
+    "op-tram": {
+      "title": "Tramadol and norepinephrine uptake into rat cortical synaptosomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10378231/"
+    },
+    "op-tap": {
+      "title": "Tapentadol in rat locus coeruleus neurons",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4292960/"
+    },
+    "op-lop": {
+      "title": "Loperamide and μ-opioid signaling in intestinal transit",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22493554/"
+    },
+    "op-gut": {
+      "title": "Human intestinal motor activity and transport after loperamide",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3940260/"
+    },
+    "op-nal": {
+      "title": "Naloxone antagonism of loperamide-induced transit delay",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3608730/"
+    },
+    "op-ntx": {
+      "title": "Duration of μ-opioid receptor occupancy by naltrexone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2839637/"
+    },
+    "op-challenge": {
+      "title": "Extended-release naltrexone and opioid challenge in adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22079773/"
+    },
+    "op-eff": {
+      "title": "Agonist efficacy for signaling and μ-opioid receptor internalization",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2981392/"
+    },
+    "op-qt": {
+      "title": "Wedam et al. · QT intervals during randomized opioid treatments",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18071169/"
+    },
+    "op-bupr": {
+      "title": "Buprenorphine and ventilation in healthy volunteers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16547090/"
+    },
+    "op-oxyresp": {
+      "title": "Ventilatory response during an oxycodone and buprenorphine comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32978722/"
+    }
+  },
+  "nodes": {
+    "op-mor": {
+      "name": "μ-opioid receptor",
+      "kind": "Target",
+      "definition": "A G-protein-coupled receptor through which many opioid ligands change cellular activity."
+    },
+    "op-kor": {
+      "name": "κ-opioid receptor",
+      "kind": "Target",
+      "definition": "A distinct opioid receptor with its own ligands and signaling profile."
+    },
+    "op-act": {
+      "name": "μ-receptor activation in CHO cells",
+      "kind": "Event",
+      "definition": "Activation of the human μ receptor in the cell line used for impedance recordings."
+    },
+    "op-block": {
+      "name": "μ-receptor antagonism in CHO cells",
+      "kind": "Event",
+      "definition": "Interference with agonist-evoked activity at a human μ receptor expressed in cultured cells."
+    },
+    "op-impedance": {
+      "name": "Agonist-evoked impedance response",
+      "kind": "Endpoint",
+      "definition": "An electrical readout integrating changes in cell shape and attachment at an electrode."
+    },
+    "op-pupil": {
+      "name": "Pupil diameter",
+      "kind": "Endpoint",
+      "definition": "The width of the pupil under specified lighting and measurement conditions."
+    },
+    "op-vent": {
+      "name": "Minute ventilation",
+      "kind": "Endpoint",
+      "definition": "The volume of air breathed in one minute under the stated respiratory test conditions."
+    },
+    "op-pain": {
+      "name": "Pain relief recorded in clinical care",
+      "kind": "Endpoint",
+      "definition": "A clinician’s or patient’s recorded response to treatment for pain."
+    },
+    "op-6mam": {
+      "name": "6-monoacetylmorphine",
+      "kind": "Event",
+      "definition": "An active metabolite detected after administration of diamorphine."
+    },
+    "op-arrestin": {
+      "name": "Arrestin recruitment",
+      "kind": "Event",
+      "definition": "Association of a regulatory protein with an activated receptor, measured in a cell assay."
+    },
+    "op-net": {
+      "name": "Norepinephrine uptake",
+      "kind": "Event",
+      "definition": "Removal of extracellular norepinephrine through membrane transport."
+    },
+    "op-girk": {
+      "name": "Outward potassium current",
+      "kind": "Endpoint",
+      "definition": "A membrane current recorded under voltage clamp in locus coeruleus neurons."
+    },
+    "op-jej": {
+      "name": "Jejunal transit time",
+      "kind": "Endpoint",
+      "definition": "Time taken for intestinal contents to move through the jejunum."
+    },
+    "op-oro": {
+      "name": "Loperamide-induced transit delay",
+      "kind": "Event",
+      "definition": "Prolongation of measured transit time from ingestion to arrival at the cecum."
+    },
+    "op-rating": {
+      "name": "Hydromorphone effect ratings",
+      "kind": "Endpoint",
+      "definition": "Participant ratings of a drug challenge under controlled study conditions."
+    },
+    "op-qt": {
+      "name": "Corrected QT interval",
+      "kind": "Endpoint",
+      "definition": "An ECG measure of ventricular electrical recovery adjusted for heart rate."
+    }
+  },
+  "drugs": [
+    {
+      "id": "morphine",
+      "name": "Morphine",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare μ-receptor signaling in cells with pupil responses measured in volunteers.",
+      "claims": [
+        {
+          "id": "op-morphine-mor",
+          "from": "morphine",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in cultured CHO cells.",
+          "strength": "Well supported",
+          "rationale": "The agonist-evoked cell response was abolished by naloxone in this receptor-expressing preparation.",
+          "evidence": [
+            {
+              "source": "op-imp",
+              "locator": "Figure 1A–C",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors",
+              "measure": "Cell-index trajectory with agonist and antagonist controls.",
+              "result": "Morphine elicited an electrical response that naloxone pretreatment prevented.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "op-act"
+        },
+        {
+          "id": "op-morphine-pupil",
+          "from": "morphine",
+          "predicate": "reduces",
+          "to": "op-pupil",
+          "branch": "Ocular",
+          "stage": "Clinical observation",
+          "scope": "Dark-adapted pupils in a blinded human crossover study.",
+          "strength": "Limited",
+          "rationale": "Both treatments were tested in the same volunteers. Their time courses differed.",
+          "evidence": [
+            {
+              "source": "op-miosis",
+              "locator": "Abstract, Methods and Results · miosis",
+              "system": "Healthy adult volunteers",
+              "measure": "Repeated dark-adapted pupillometry during the observation period.",
+              "result": "Morphine produced measurable pupil constriction.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone"
+              ]
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "op-shared-impedance"
+      ]
+    },
+    {
+      "id": "codeine",
+      "name": "Codeine",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Conversion to morphine provides a link between enzyme variation and measured clinical response.",
+      "claims": [
+        {
+          "id": "op-codeine-mor",
+          "from": "codeine",
+          "predicate": "binds",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Published comparative μ-receptor binding data for the parent compound.",
+          "strength": "Limited",
+          "rationale": "This affinity estimate comes from a binding-data compilation.",
+          "evidence": [
+            {
+              "source": "op-b",
+              "locator": "Table 1, codeine row",
+              "system": "Receptor binding assays summarized in a review",
+              "measure": "Displacement-derived μ-receptor affinity.",
+              "result": "Codeine showed measurable affinity in the reported assay.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "op-codeine-morphine",
+          "from": "codeine",
+          "predicate": "is metabolized to",
+          "to": "morphine",
+          "branch": "Metabolism",
+          "stage": "Signaling",
+          "scope": "Human CYP2D6-mediated O-demethylation.",
+          "strength": "Well supported",
+          "rationale": "Patient metabolite measurements and pharmacokinetic modeling support conversion in people.",
+          "evidence": [
+            {
+              "source": "op-codpk",
+              "locator": "Abstract, pharmacokinetic analysis of codeine and metabolites",
+              "system": "Ambulatory surgical patients",
+              "measure": "Codeine and metabolite concentrations in the pharmacokinetic model.",
+              "result": "The model quantified formation of morphine and variation with CYP2D6 activity.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-codeine-pain",
+          "from": "codeine",
+          "predicate": "is associated with",
+          "to": "op-pain",
+          "branch": "Pain",
+          "stage": "Clinical observation",
+          "scope": "Codeine-treated patients stratified by CYP2D6 activity.",
+          "strength": "Limited",
+          "rationale": "Retrospective records associate genotype with recorded response. Other factors can influence pain relief.",
+          "evidence": [
+            {
+              "source": "op-cod",
+              "locator": "Abstract, propensity-adjusted analysis",
+              "system": "Clinical records of patients treated with codeine",
+              "measure": "Recorded analgesic response by metabolizer phenotype.",
+              "result": "Poorer CYP2D6 function was associated with reduced response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diamorphine",
+      "name": "Diamorphine",
+      "aliases": [
+        "Diacetylmorphine",
+        "Heroin"
+      ],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Follow the parent compound through 6-monoacetylmorphine to a receptor signaling assay.",
+      "claims": [
+        {
+          "id": "op-diamorphine-6mam",
+          "from": "diamorphine",
+          "predicate": "is metabolized to",
+          "to": "op-6mam",
+          "branch": "Metabolism",
+          "stage": "Signaling",
+          "scope": "Measured parent drug and metabolites in human plasma.",
+          "strength": "Well supported",
+          "rationale": "Sampling from both arterial and venous sites directly distinguished parent and metabolite.",
+          "evidence": [
+            {
+              "source": "op-dia",
+              "locator": "Abstract, Methods and Conclusions",
+              "system": "Adults studied during supervised clinical administration",
+              "measure": "Chromatographic measurements of diamorphine, monoacetylmorphine and morphine.",
+              "result": "Monoacetylmorphine appeared alongside further conversion to morphine.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-diamorphine-mor",
+          "from": "op-6mam",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "The metabolite 6-monoacetylmorphine in recombinant human μ-receptor preparations.",
+          "strength": "Limited",
+          "rationale": "The assay isolates the activity of the metabolite.",
+          "evidence": [
+            {
+              "source": "op-6mam",
+              "locator": "Abstract, cloned human receptor experiment",
+              "system": "C6 glioma cells expressing the human μ receptor",
+              "measure": "Receptor-stimulated G-protein activation.",
+              "result": "6-monoacetylmorphine stimulated signaling with greater efficacy than morphine in this assay.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hydromorphone",
+      "name": "Hydromorphone",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A μ agonist with cellular activity and human pupillometry measurements.",
+      "claims": [
+        {
+          "id": "op-hydromorphone-pupil",
+          "from": "hydromorphone",
+          "predicate": "reduces",
+          "to": "op-pupil",
+          "branch": "Ocular",
+          "stage": "Clinical observation",
+          "scope": "Dark-adapted pupils in a blinded human crossover study.",
+          "strength": "Limited",
+          "rationale": "Both treatments were tested in the same volunteers. Their time courses differed.",
+          "evidence": [
+            {
+              "source": "op-miosis",
+              "locator": "Abstract, Methods and Results · miosis",
+              "system": "Healthy adult volunteers",
+              "measure": "Repeated dark-adapted pupillometry during the observation period.",
+              "result": "Hydromorphone produced measurable pupil constriction.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "op-hydromorphone-mor",
+          "from": "hydromorphone",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in a membrane signaling assay.",
+          "strength": "Well supported",
+          "rationale": "Efficacy was measured against the reference agonist under a single assay protocol.",
+          "evidence": [
+            {
+              "source": "op-olson",
+              "locator": "Table 5, MOR column",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors (membranes)",
+              "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
+              "result": "The compound stimulated G-protein signaling with a near-maximal response relative to the reference agonist.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone",
+                "oxycodone",
+                "buprenorphine",
+                "tramadol",
+                "tapentadol"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oxycodone",
+      "name": "Oxycodone",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare μ-receptor G-protein and arrestin readouts from separate assays.",
+      "claims": [
+        {
+          "id": "op-oxycodone-mor",
+          "from": "oxycodone",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in a membrane signaling assay.",
+          "strength": "Well supported",
+          "rationale": "Efficacy was measured against the reference agonist under a single assay protocol.",
+          "evidence": [
+            {
+              "source": "op-olson",
+              "locator": "Table 5, MOR column",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors (membranes)",
+              "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
+              "result": "The compound stimulated G-protein signaling with a near-maximal response relative to the reference agonist.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone",
+                "oxycodone",
+                "buprenorphine",
+                "tramadol",
+                "tapentadol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "op-oxycodone-arrestin",
+          "from": "oxycodone",
+          "predicate": "promotes",
+          "to": "op-arrestin",
+          "branch": "Receptor pharmacology",
+          "stage": "Signaling",
+          "scope": "Receptor-expressing cells in an arrestin recruitment assay.",
+          "strength": "Limited",
+          "rationale": "This result addresses a cellular signaling endpoint. The paper measured G-protein coupling in a separate assay.",
+          "evidence": [
+            {
+              "source": "op-eff",
+              "locator": "Results, operational efficacy for arrestin-3 recruitment",
+              "system": "Cells expressing μ-opioid receptors",
+              "measure": "Concentration-response for arrestin-3 recruitment.",
+              "result": "Oxycodone produced a measurable recruitment response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-oxycodone-vent",
+          "from": "oxycodone",
+          "predicate": "reduces",
+          "to": "op-vent",
+          "branch": "Respiratory",
+          "stage": "Clinical observation",
+          "scope": "Oral oxycodone in a controlled human respiratory study.",
+          "strength": "Limited",
+          "rationale": "The investigators measured ventilation during a carbon dioxide challenge.",
+          "evidence": [
+            {
+              "source": "op-oxyresp",
+              "locator": "Abstract, results for oxycodone and respiratory drive",
+              "system": "Healthy volunteers with previous nonmedical opioid exposure",
+              "measure": "Maximum change in minute ventilation in response to hypercapnia.",
+              "result": "Respiratory drive fell after oxycodone at the higher exposure studied.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fentanyl",
+      "name": "Fentanyl",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Receptor binding and controlled ventilation studies answer different questions about fentanyl.",
+      "claims": [
+        {
+          "id": "op-fentanyl-arrestin",
+          "from": "fentanyl",
+          "predicate": "promotes",
+          "to": "op-arrestin",
+          "branch": "Receptor pharmacology",
+          "stage": "Signaling",
+          "scope": "Receptor-expressing cells in an arrestin recruitment assay.",
+          "strength": "Limited",
+          "rationale": "This result addresses a cellular signaling endpoint. The paper measured G-protein coupling in a separate assay.",
+          "evidence": [
+            {
+              "source": "op-eff",
+              "locator": "Results, operational efficacy for arrestin-3 recruitment",
+              "system": "Cells expressing μ-opioid receptors",
+              "measure": "Concentration-response for arrestin-3 recruitment.",
+              "result": "Fentanyl produced a measurable recruitment response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-fentanyl-mor",
+          "from": "fentanyl",
+          "predicate": "binds",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Comparative binding data summarized across assay systems.",
+          "strength": "Limited",
+          "rationale": "The cited table compiles affinity results. Functional effects require separate experiments.",
+          "evidence": [
+            {
+              "source": "op-b",
+              "locator": "Table 1, fentanyl row",
+              "system": "Receptor-binding studies summarized in a review",
+              "measure": "Reported μ-receptor binding affinity.",
+              "result": "The table reports measurable μ-receptor affinity for fentanyl.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "op-fentanyl-vent",
+          "from": "fentanyl",
+          "predicate": "reduces",
+          "to": "op-vent",
+          "branch": "Respiratory",
+          "stage": "Clinical observation",
+          "scope": "Awake volunteers at comparable carbon-dioxide stimulation.",
+          "strength": "Limited",
+          "rationale": "The same human experiment compared both substances. The time course and tested exposures define its scope.",
+          "evidence": [
+            {
+              "source": "op-resp",
+              "locator": "Abstract, Results · maximum depression of ventilation",
+              "system": "Twelve healthy volunteers in a controlled rebreathing study",
+              "measure": "Minute ventilation and its maximum decrease during the test.",
+              "result": "Fentanyl reduced ventilation. The tested regimens produced similar maximum decreases.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "fentanyl",
+                "remifentanil"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remifentanil",
+      "name": "Remifentanil",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare cellular μ-receptor signaling with a volunteer study that also tested fentanyl.",
+      "claims": [
+        {
+          "id": "op-remifentanil-mor",
+          "from": "remifentanil",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "μ-receptor-mediated inhibition of cAMP in a cellular assay.",
+          "strength": "Limited",
+          "rationale": "The comparison measured an intracellular signaling response to remifentanil.",
+          "evidence": [
+            {
+              "source": "op-rem",
+              "locator": "Abstract, cAMP response and occupancy comparisons",
+              "system": "μ-opioid receptor-expressing cellular preparation",
+              "measure": "Inhibition of cAMP relative to receptor occupancy.",
+              "result": "Remifentanil produced a quantifiable cAMP response used as a comparator for carfentanil.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-remifentanil-vent",
+          "from": "remifentanil",
+          "predicate": "reduces",
+          "to": "op-vent",
+          "branch": "Respiratory",
+          "stage": "Clinical observation",
+          "scope": "Awake volunteers at comparable carbon-dioxide stimulation.",
+          "strength": "Limited",
+          "rationale": "The same human experiment compared both substances. The time course and tested exposures define its scope.",
+          "evidence": [
+            {
+              "source": "op-resp",
+              "locator": "Abstract, Results · maximum depression of ventilation",
+              "system": "Twelve healthy volunteers in a controlled rebreathing study",
+              "measure": "Minute ventilation and its maximum decrease during the test.",
+              "result": "Remifentanil reduced ventilation. The tested regimens produced similar maximum decreases.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "fentanyl",
+                "remifentanil"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methadone",
+      "name": "Methadone",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A μ agonist used to compare receptor coupling, adaptation, and arrestin recruitment.",
+      "claims": [
+        {
+          "id": "op-methadone-arrestin",
+          "from": "methadone",
+          "predicate": "promotes",
+          "to": "op-arrestin",
+          "branch": "Receptor pharmacology",
+          "stage": "Signaling",
+          "scope": "Receptor-expressing cells in an arrestin recruitment assay.",
+          "strength": "Limited",
+          "rationale": "This result addresses a cellular signaling endpoint. The paper measured G-protein coupling in a separate assay.",
+          "evidence": [
+            {
+              "source": "op-eff",
+              "locator": "Results, operational efficacy for arrestin-3 recruitment",
+              "system": "Cells expressing μ-opioid receptors",
+              "measure": "Concentration-response for arrestin-3 recruitment.",
+              "result": "Methadone produced a measurable recruitment response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-methadone-mor",
+          "from": "methadone",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Cloned μ receptor in a cell-based signaling assay.",
+          "strength": "Limited",
+          "rationale": "Methadone approached the reference agonist in the G-protein assay.",
+          "evidence": [
+            {
+              "source": "op-met",
+              "locator": "Abstract, relative efficacies for G-protein coupling",
+              "system": "Cells expressing μ-opioid receptors",
+              "measure": "G-protein activation relative to DAMGO.",
+              "result": "Relative efficacy was 0.98 with DAMGO defined as 1.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-methadone-qt",
+          "from": "methadone",
+          "predicate": "can prolong",
+          "to": "op-qt",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Serial electrocardiograms during randomized treatment for opioid dependence.",
+          "strength": "Limited",
+          "rationale": "More methadone-treated participants met prespecified QTc thresholds than those receiving buprenorphine.",
+          "evidence": [
+            {
+              "source": "op-qt",
+              "locator": "Abstract, Results · prespecified QTc endpoints",
+              "system": "Participants assigned to methadone, levomethadyl, or buprenorphine",
+              "measure": "Corrected QT interval on serial electrocardiograms.",
+              "result": "During randomized treatment, 23% of the methadone group and 0% of the buprenorphine group crossed the study’s prespecified sex-specific QTc threshold.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "methadone",
+                "buprenorphine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buprenorphine",
+      "name": "Buprenorphine",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Its responses differ by receptor subtype and the functional assay used.",
+      "claims": [
+        {
+          "id": "op-buprenorphine-mor",
+          "from": "buprenorphine",
+          "predicate": "partially activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in a membrane signaling assay.",
+          "strength": "Well supported",
+          "rationale": "Efficacy was measured against the reference agonist under a single assay protocol.",
+          "evidence": [
+            {
+              "source": "op-olson",
+              "locator": "Table 5, MOR column",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors (membranes)",
+              "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
+              "result": "Maximum response was 34.7% of the reference response.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone",
+                "oxycodone",
+                "buprenorphine",
+                "tramadol",
+                "tapentadol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "op-buprenorphine-kor",
+          "from": "buprenorphine",
+          "predicate": "antagonizes",
+          "to": "op-kor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Antagonist-mode assay at the human κ receptor.",
+          "strength": "Limited",
+          "rationale": "A separate functional experiment tested competition with agonist signaling.",
+          "evidence": [
+            {
+              "source": "op-olson",
+              "locator": "Figure 3 and accompanying results",
+              "system": "CHO cells expressing human κ-opioid receptors",
+              "measure": "Inhibition of agonist-stimulated G-protein signaling.",
+              "result": "Buprenorphine inhibited the κ-receptor response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-buprenorphine-vent",
+          "from": "buprenorphine",
+          "predicate": "reduces",
+          "to": "op-vent",
+          "branch": "Respiratory",
+          "stage": "Clinical observation",
+          "scope": "Two study exposures in healthy volunteers.",
+          "strength": "Limited",
+          "rationale": "Both exposures depressed ventilation to similar maxima. The study bounds this observation to its protocol.",
+          "evidence": [
+            {
+              "source": "op-bupr",
+              "locator": "Abstract, ventilation time course",
+              "system": "Healthy volunteers with controlled carbon dioxide stimulation",
+              "measure": "Peak depression of ventilation during the observation period.",
+              "result": "Both study groups had a similar peak decrease in ventilation.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-buprenorphine-qt",
+          "from": "buprenorphine",
+          "predicate": "showed fewer threshold crossings for",
+          "to": "op-qt",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Serial electrocardiograms during randomized treatment for opioid dependence.",
+          "strength": "Limited",
+          "rationale": "The randomized trial measured QTc during treatment. Its comparison applies to the participants, monitoring interval, and thresholds studied.",
+          "evidence": [
+            {
+              "source": "op-qt",
+              "locator": "Abstract, Results · prespecified QTc endpoints",
+              "system": "Participants assigned to methadone, levomethadyl, or buprenorphine",
+              "measure": "Corrected QT interval on serial electrocardiograms.",
+              "result": "During randomized treatment, 23% of the methadone group and 0% of the buprenorphine group crossed the study’s prespecified sex-specific QTc threshold.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "methadone",
+                "buprenorphine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tramadol",
+      "name": "Tramadol",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare weak μ-receptor activation by the parent compound with norepinephrine uptake in rat tissue.",
+      "claims": [
+        {
+          "id": "op-tramadol-mor",
+          "from": "tramadol",
+          "predicate": "partially activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in a membrane signaling assay.",
+          "strength": "Well supported",
+          "rationale": "Efficacy was measured against the reference agonist under a single assay protocol.",
+          "evidence": [
+            {
+              "source": "op-olson",
+              "locator": "Table 5, MOR column",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors (membranes)",
+              "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
+              "result": "Maximum response was 25.5% of the reference response.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone",
+                "oxycodone",
+                "buprenorphine",
+                "tramadol",
+                "tapentadol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "op-tramadol-net",
+          "from": "tramadol",
+          "predicate": "inhibits",
+          "to": "op-net",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Acute exposure of rat cortical synaptosomes.",
+          "strength": "Limited",
+          "rationale": "A radiotracer uptake assay measured transport in isolated nerve terminals.",
+          "evidence": [
+            {
+              "source": "op-tram",
+              "locator": "Abstract, acute incubation results",
+              "system": "Rat cerebral cortex synaptosomes",
+              "measure": "Accumulation of radiolabeled norepinephrine.",
+              "result": "Tramadol inhibited norepinephrine uptake.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tapentadol",
+      "name": "Tapentadol",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Two pharmacological actions can contribute to the current measured in a single neuron.",
+      "claims": [
+        {
+          "id": "op-tapentadol-mor",
+          "from": "tapentadol",
+          "predicate": "partially activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in a membrane signaling assay.",
+          "strength": "Well supported",
+          "rationale": "Efficacy was measured against the reference agonist under a single assay protocol.",
+          "evidence": [
+            {
+              "source": "op-olson",
+              "locator": "Table 5, MOR column",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors (membranes)",
+              "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
+              "result": "Maximum response was 73.0% of the reference response.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "morphine",
+                "hydromorphone",
+                "oxycodone",
+                "buprenorphine",
+                "tramadol",
+                "tapentadol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "op-tapentadol-net",
+          "from": "tapentadol",
+          "predicate": "inhibits",
+          "to": "op-net",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Noradrenaline handling in rat locus coeruleus neurons.",
+          "strength": "Limited",
+          "rationale": "The tissue study pharmacologically separated transport inhibition from μ-receptor activation.",
+          "evidence": [
+            {
+              "source": "op-tap",
+              "locator": "Results, noradrenaline transporter inhibition",
+              "system": "Rat locus coeruleus slice neurons",
+              "measure": "Enhancement of the response to noradrenaline during voltage clamp.",
+              "result": "The response was consistent with inhibition of noradrenaline clearance.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "op-tapentadol-girk",
+          "from": "tapentadol",
+          "predicate": "increases",
+          "to": "op-girk",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Voltage-clamped rat locus coeruleus neurons.",
+          "strength": "Limited",
+          "rationale": "The current was measured directly in slices.",
+          "evidence": [
+            {
+              "source": "op-tap",
+              "locator": "Results, tapentadol-induced GIRK currents",
+              "system": "Rat locus coeruleus slices",
+              "measure": "Outward current measured by whole-cell patch clamp.",
+              "result": "Tapentadol activated an outward current in recorded neurons.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loperamide",
+      "name": "Loperamide",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Gut opioid actions can be studied through segment-specific measurements of intestinal transit.",
+      "claims": [
+        {
+          "id": "op-loperamide-mor",
+          "from": "loperamide",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Gastrointestinal",
+          "stage": "Target",
+          "scope": "Peripheral intestinal opioid action in animal preparations.",
+          "strength": "Limited",
+          "rationale": "Pharmacological antagonism supports this receptor assignment in the intestinal model.",
+          "evidence": [
+            {
+              "source": "op-lop",
+              "locator": "Abstract, intestinal transit and organ bath experiments",
+              "system": "Mouse intestinal transit and isolated intestinal tissue",
+              "measure": "Effect of opioid antagonism on loperamide responses.",
+              "result": "Blocking μ-opioid signaling attenuated the intestinal response.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "op-loperamide-jej",
+          "from": "loperamide",
+          "predicate": "increases",
+          "to": "op-jej",
+          "branch": "Gastrointestinal",
+          "stage": "Clinical observation",
+          "scope": "Transit measured separately in regions of the human intestine.",
+          "strength": "Limited",
+          "rationale": "The effect was region-specific in this study.",
+          "evidence": [
+            {
+              "source": "op-gut",
+              "locator": "Abstract, segmental transit results",
+              "system": "Human intestinal motility and transport study",
+              "measure": "Transit time after loperamide versus placebo.",
+              "result": "Jejunal transit time increased. Ileal and colonic transit times did not show this change.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naloxone",
+      "name": "Naloxone",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "An opioid antagonist with receptor-dependent cell responses and measured peripheral effects.",
+      "claims": [
+        {
+          "id": "op-naloxone-mor",
+          "from": "naloxone",
+          "predicate": "antagonizes",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Agonist-stimulated human μ receptor.",
+          "strength": "Well supported",
+          "rationale": "Antagonist pretreatment removed both agonist responses in this assay.",
+          "evidence": [
+            {
+              "source": "op-imp",
+              "locator": "Figure 1B–C",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors",
+              "measure": "Cell index after DAMGO or morphine stimulation with naloxone pretreatment.",
+              "result": "Both responses seen in control wells were abolished.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "op-block"
+        },
+        {
+          "id": "op-naloxone-impedance",
+          "from": "op-block",
+          "predicate": "suppresses",
+          "to": "op-impedance",
+          "branch": "Receptor pharmacology",
+          "stage": "Signaling",
+          "scope": "CHO cells challenged with morphine or DAMGO.",
+          "strength": "Well supported",
+          "rationale": "The electrical response is a composite cellular readout.",
+          "evidence": [
+            {
+              "source": "op-imp",
+              "locator": "Figure 1B–C",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors",
+              "measure": "Impedance trajectories after antagonist pretreatment.",
+              "result": "Naloxone prevented the characteristic rise in cell index.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-naloxone-oro",
+          "from": "naloxone",
+          "predicate": "attenuates",
+          "to": "op-oro",
+          "branch": "Gastrointestinal",
+          "stage": "Clinical observation",
+          "scope": "Oral naloxone during a controlled loperamide challenge.",
+          "strength": "Limited",
+          "rationale": "The crossover study directly measured transit in nine volunteers.",
+          "evidence": [
+            {
+              "source": "op-nal",
+              "locator": "Abstract, random-order crossover experiments",
+              "system": "Nine healthy volunteers",
+              "measure": "Lactulose hydrogen breath testing for orocecal transit.",
+              "result": "Naloxone counteracted the transit delay at the effective exposure tested.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naltrexone",
+      "name": "Naltrexone",
+      "aliases": [],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare brain receptor occupancy with response to an opioid challenge.",
+      "claims": [
+        {
+          "id": "op-naltrexone-mor",
+          "from": "naltrexone",
+          "predicate": "occupies",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Brain receptor availability in a five-person tracer study.",
+          "strength": "Limited",
+          "rationale": "Tracer displacement provides evidence of occupancy at cerebral μ receptors.",
+          "evidence": [
+            {
+              "source": "op-ntx",
+              "locator": "Abstract, serial tracer measurements",
+              "system": "Five healthy volunteers",
+              "measure": "Cerebral binding of carbon-11 carfentanil before and after naltrexone.",
+              "result": "Naltrexone reduced available tracer-binding sites over the serial measurements.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "op-naltrexone-rating",
+          "from": "naltrexone",
+          "predicate": "attenuates",
+          "to": "op-rating",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Extended-release formulation followed by a supervised agonist challenge.",
+          "strength": "Limited",
+          "rationale": "The rating scale and formulation limit the scope of the result.",
+          "evidence": [
+            {
+              "source": "op-challenge",
+              "locator": "Abstract, visual analog scale results",
+              "system": "Randomized, blinded challenge study in adults",
+              "measure": "Participant rating of any drug effect during hydromorphone challenge.",
+              "result": "Naltrexone blocked the reported drug effect. Pupil responses showed a different degree of blockade.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damgo",
+      "name": "DAMGO",
+      "aliases": [
+        "DAGO"
+      ],
+      "collections": [
+        "Opioids"
+      ],
+      "role": "Research probe",
+      "summary": "An experimental μ agonist used as a reference in functional receptor assays.",
+      "claims": [
+        {
+          "id": "op-damgo-mor",
+          "from": "damgo",
+          "predicate": "activates",
+          "to": "op-mor",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Human μ receptor in cultured CHO cells.",
+          "strength": "Well supported",
+          "rationale": "The agonist-evoked cell response was abolished by naloxone in this receptor-expressing preparation.",
+          "evidence": [
+            {
+              "source": "op-imp",
+              "locator": "Figure 1A–C",
+              "system": "Chinese hamster ovary cells expressing human μ-opioid receptors",
+              "measure": "Cell-index trajectory with agonist and antagonist controls.",
+              "result": "DAMGO elicited an electrical response that naloxone pretreatment prevented.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "op-act"
+        }
+      ],
+      "sharedClaims": [
+        "op-shared-impedance"
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "id": "op-shared-impedance",
+      "from": "op-act",
+      "predicate": "increases",
+      "to": "op-impedance",
+      "branch": "Receptor pharmacology",
+      "stage": "Signaling",
+      "scope": "Time course after adding morphine or DAMGO to human μ-receptor-expressing cells.",
+      "strength": "Well supported",
+      "rationale": "Both agonists produced a rapid rise in impedance. Later phases differed between ligands.",
+      "evidence": [
+        {
+          "source": "op-imp",
+          "locator": "Figure 1A and Results §3.1",
+          "system": "Chinese hamster ovary cells expressing human μ-opioid receptors",
+          "measure": "Normalized electrical impedance over time.",
+          "result": "Both traces rose above baseline and showed a distinct early peak.",
+          "stance": "Supports",
+          "directness": "Direct",
+          "comparedSubstances": [
+            "morphine",
+            "damgo"
+          ]
+        }
+      ]
+    }
+  ]
+}

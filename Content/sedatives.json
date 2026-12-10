@@ -1,0 +1,1192 @@
+{
+  "sources": {
+    "sed-bdz": {
+      "title": "Benzodiazepine modulation across GABA-A receptor subunit combinations",
+      "url": "https://doi.org/10.3390/ijms23010042"
+    },
+    "sed-riker": {
+      "title": "Riker et al. · Dexmedetomidine versus midazolam during mechanical ventilation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19188334/"
+    },
+    "sed-lc": {
+      "title": "Dexmedetomidine effects on noradrenaline release and firing in locus coeruleus slices",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8104450/"
+    },
+    "sed-lc2": {
+      "title": "Intracellular recording of dexmedetomidine responses in locus coeruleus neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8575512/"
+    },
+    "sed-gating": {
+      "title": "Single-channel and synaptic effects of zolpidem and eszopiclone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25817320/"
+    },
+    "sed-spinal": {
+      "title": "Diazepam and phenobarbital in single-channel recordings",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2471436/"
+    },
+    "sed-esz": {
+      "title": "Eszopiclone in pedunculopontine neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19639750/"
+    },
+    "sed-rest": {
+      "title": "FDA · Restoril prescribing information (2023)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf"
+    },
+    "sed-tem": {
+      "title": "Radioligand binding by benzodiazepine hypnotics in cortical membranes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1359574/"
+    },
+    "sed-anest": {
+      "title": "Mutational analysis of intravenous anesthetic action at α1β2γ2 GABA-A receptors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC280653/"
+    },
+    "sed-mutant": {
+      "title": "General anesthesia in mice carrying the GABA-A β3 N265M substitution",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12475885/"
+    },
+    "sed-ghb": {
+      "title": "Gamma-hydroxybutyrate at recombinant GABA-B receptors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10587082/"
+    },
+    "sed-xy": {
+      "title": "FDA · Xyrem prescribing information (2020)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/021196s032lbl.pdf"
+    },
+    "sed-suv": {
+      "title": "Belsomra prescribing information · Pharmacology and clinical trials",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951"
+    },
+    "sed-ram": {
+      "title": "Rozerem prescribing information · Pharmacology and clinical trials",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9de82310-70e8-47b9-b1fc-6c6848b99455"
+    },
+    "sed-lor": {
+      "title": "Flumazenil and lorazepam effects on psychomotor performance in volunteers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8510001/"
+    },
+    "sed-flum": {
+      "title": "Flumazenil and midazolam effects on psychomotor and sedation indices",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1676530/"
+    }
+  },
+  "nodes": {
+    "sed-gabaa": {
+      "name": "GABA-A receptor",
+      "kind": "Target",
+      "definition": "A ligand-gated anion channel activated by GABA. Its subunits affect how modulators alter the current."
+    },
+    "sed-bzsite": {
+      "name": "Benzodiazepine recognition site",
+      "kind": "Target",
+      "definition": "A modulatory binding site on particular GABA-A receptor assemblies."
+    },
+    "sed-facil": {
+      "name": "Positive modulation of α1β2γ2 GABA-A receptors",
+      "kind": "Event",
+      "definition": "An increased response to applied GABA in a receptor with the specified subunits."
+    },
+    "sed-gcurrent": {
+      "name": "GABA-evoked membrane current",
+      "kind": "Endpoint",
+      "definition": "The current recorded after GABA opens responsive channels under voltage clamp."
+    },
+    "sed-opentime": {
+      "name": "Mean channel open time",
+      "kind": "Endpoint",
+      "definition": "Average duration of recorded channel openings in a single-channel experiment."
+    },
+    "sed-gabab": {
+      "name": "GABA-B receptor",
+      "kind": "Target",
+      "definition": "A receptor that couples to G proteins to regulate channel activity and neurotransmission."
+    },
+    "sed-a2": {
+      "name": "α₂-adrenoceptor",
+      "kind": "Target",
+      "definition": "An adrenergic receptor coupled to inhibitory G proteins in several cell types."
+    },
+    "sed-a2lc": {
+      "name": "α₂-receptor activation in locus coeruleus",
+      "kind": "Event",
+      "definition": "Activation of an inhibitory adrenergic receptor in brainstem noradrenergic neurons."
+    },
+    "sed-spikes": {
+      "name": "Locus coeruleus firing rate",
+      "kind": "Endpoint",
+      "definition": "Frequency of action potentials in a brainstem region involved in arousal."
+    },
+    "sed-rass": {
+      "name": "Time in target sedation range",
+      "kind": "Endpoint",
+      "definition": "The proportion of assessed time in the prespecified Richmond Agitation-Sedation Scale range."
+    },
+    "sed-psych": {
+      "name": "Psychomotor performance",
+      "kind": "Endpoint",
+      "definition": "Performance on timed behavioral tasks assessing response speed or coordination."
+    },
+    "sed-sleep": {
+      "name": "Time to sleep onset",
+      "kind": "Endpoint",
+      "definition": "Latency between the start of a sleep opportunity and measured sleep onset."
+    },
+    "sed-sedation": {
+      "name": "Midazolam-induced sedation",
+      "kind": "Endpoint",
+      "definition": "Changes in alertness or task performance following midazolam exposure."
+    },
+    "sed-sustain": {
+      "name": "Duration of inhibitory synaptic responses",
+      "kind": "Endpoint",
+      "definition": "Time over which a GABA-mediated postsynaptic current persists."
+    },
+    "sed-immobile": {
+      "name": "Suppression of withdrawal reflexes",
+      "kind": "Endpoint",
+      "definition": "Loss of a movement normally evoked by a standardized stimulus in an animal experiment."
+    },
+    "sed-ox1": {
+      "name": "Orexin 1 receptor",
+      "kind": "Target",
+      "definition": "One of the receptors through which orexin participates in wake regulation."
+    },
+    "sed-ox2": {
+      "name": "Orexin 2 receptor",
+      "kind": "Target",
+      "definition": "An orexin-responsive receptor involved in regulation of arousal."
+    },
+    "sed-waso": {
+      "name": "Wake after sleep onset",
+      "kind": "Endpoint",
+      "definition": "Total time awake after initial sleep onset during a sleep recording."
+    },
+    "sed-mt1": {
+      "name": "MT₁ melatonin receptor",
+      "kind": "Target",
+      "definition": "A melatonin-responsive G-protein-coupled receptor involved in circadian signaling."
+    },
+    "sed-mt2": {
+      "name": "MT₂ melatonin receptor",
+      "kind": "Target",
+      "definition": "A melatonin-responsive receptor through which circadian timing can be influenced."
+    },
+    "sed-cat": {
+      "name": "Frequency of cataplexy attacks",
+      "kind": "Endpoint",
+      "definition": "The frequency of sudden loss of muscle tone recorded in a narcolepsy trial."
+    },
+    "sed-gbaction": {
+      "name": "GABA-B signaling during oxybate treatment",
+      "kind": "Event",
+      "definition": "A proposed mediator of clinical response to sodium oxybate in narcolepsy."
+    }
+  },
+  "drugs": [
+    {
+      "id": "diazepam",
+      "name": "Diazepam",
+      "aliases": [
+        "Valium"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare GABA-dependent responses in recombinant receptors and single channels from spinal neurons.",
+      "claims": [
+        {
+          "id": "sed-diazepam-gabaa",
+          "from": "diazepam",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "α1β2γ2 subunit combination in the presence of GABA.",
+          "strength": "Well supported",
+          "rationale": "Functional recordings directly measured the increase in agonist-evoked current in this preparation.",
+          "evidence": [
+            {
+              "source": "sed-bdz",
+              "locator": "Figure 1A",
+              "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+              "measure": "Amplitude of GABA-elicited current with and without the modulator.",
+              "result": "Diazepam enhanced the α1β2γ2 receptor response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "sed-facil"
+        },
+        {
+          "id": "sed-diazepam-opentime",
+          "from": "diazepam",
+          "predicate": "increases",
+          "to": "sed-opentime",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Outside-out patches excised from cultured mouse spinal cord neurons.",
+          "strength": "Limited",
+          "rationale": "Single-channel recordings resolve opening duration in the tested preparation.",
+          "evidence": [
+            {
+              "source": "sed-spinal",
+              "locator": "Abstract, single-channel results",
+              "system": "Cultured mouse spinal neurons",
+              "measure": "Mean channel open time during GABA exposure.",
+              "result": "Diazepam increased the mean open time observed in this experiment.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diazepam",
+                "phenobarbital"
+              ]
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "sed-shared-gcurrent"
+      ]
+    },
+    {
+      "id": "midazolam",
+      "name": "Midazolam",
+      "aliases": [
+        "Versed"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Follow GABA-A modulation to a separate comparison of observed sedation in an ICU trial.",
+      "claims": [
+        {
+          "id": "sed-midazolam-gabaa",
+          "from": "midazolam",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "α1β2γ2 subunit combination in the presence of GABA.",
+          "strength": "Well supported",
+          "rationale": "Functional recordings directly measured the increase in agonist-evoked current in this preparation.",
+          "evidence": [
+            {
+              "source": "sed-bdz",
+              "locator": "Figure 2A",
+              "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+              "measure": "Amplitude of GABA-elicited current with and without the modulator.",
+              "result": "Midazolam enhanced the α1β2γ2 receptor response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "sed-facil"
+        },
+        {
+          "id": "sed-midazolam-rass",
+          "from": "midazolam",
+          "predicate": "was evaluated by",
+          "to": "sed-rass",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adults undergoing mechanical ventilation in the SEDCOM randomized trial.",
+          "strength": "Well supported",
+          "rationale": "Both treatments were studied in the same trial. The difference on the primary endpoint was statistically inconclusive.",
+          "evidence": [
+            {
+              "source": "sed-riker",
+              "locator": "Abstract, Results · primary endpoint",
+              "system": "Randomized, double-blind ICU sedation trial",
+              "measure": "Percentage of assessed time in the prespecified RASS range.",
+              "result": "Midazolam averaged 75.1% in range. Between-group difference was 2.2 percentage points (95% CI −3.2 to 7.5).",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "midazolam",
+                "dexmedetomidine"
+              ]
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "sed-shared-gcurrent"
+      ]
+    },
+    {
+      "id": "lorazepam",
+      "name": "Lorazepam",
+      "aliases": [
+        "Ativan"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Functional studies of GABA-A receptors can be compared with psychomotor testing in volunteers.",
+      "claims": [
+        {
+          "id": "sed-lorazepam-gabaa",
+          "from": "lorazepam",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "α1β2γ2 subunit combination in the presence of GABA.",
+          "strength": "Well supported",
+          "rationale": "Functional recordings directly measured the increase in agonist-evoked current in this preparation.",
+          "evidence": [
+            {
+              "source": "sed-bdz",
+              "locator": "Figure 2A",
+              "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+              "measure": "Amplitude of GABA-elicited current with and without the modulator.",
+              "result": "Lorazepam enhanced the α1β2γ2 receptor response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "sed-facil"
+        },
+        {
+          "id": "sed-lorazepam-psych",
+          "from": "lorazepam",
+          "predicate": "impairs",
+          "to": "sed-psych",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Acute exposure in healthy volunteers.",
+          "strength": "Limited",
+          "rationale": "Standardized tasks, observer ratings and participant ratings were obtained in the same experiment.",
+          "evidence": [
+            {
+              "source": "sed-lor",
+              "locator": "Abstract, initial lorazepam treatment",
+              "system": "Healthy volunteers in a controlled study",
+              "measure": "Psychomotor and behavioral performance.",
+              "result": "Initial lorazepam exposure impaired performance and produced observer-rated sedation.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "sed-shared-gcurrent"
+      ]
+    },
+    {
+      "id": "temazepam",
+      "name": "Temazepam",
+      "aliases": [
+        "Restoril"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Cortical-membrane binding and human sleep latency provide different kinds of evidence.",
+      "claims": [
+        {
+          "id": "sed-temazepam-bzsite",
+          "from": "temazepam",
+          "predicate": "binds",
+          "to": "sed-bzsite",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Benzodiazepine-site radioligands in cerebral cortical membranes.",
+          "strength": "Limited",
+          "rationale": "The apparent affinity depended on the labeling ligand.",
+          "evidence": [
+            {
+              "source": "sed-tem",
+              "locator": "Abstract, ligand-specific binding results",
+              "system": "Cortical membrane preparation",
+              "measure": "Competition with agonist- and antagonist-site tracers.",
+              "result": "Temazepam showed measurable binding with differing apparent affinities across tracers.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "sed-temazepam-sleep",
+          "from": "temazepam",
+          "predicate": "reduces",
+          "to": "sed-sleep",
+          "branch": "Sleep",
+          "stage": "Clinical observation",
+          "scope": "Adults with insomnia in the label’s sleep-laboratory studies.",
+          "strength": "Limited",
+          "rationale": "The sleep latency result depended on the treatment condition in these short trials.",
+          "evidence": [
+            {
+              "source": "sed-rest",
+              "locator": "Clinical Pharmacology · Sleep laboratory studies",
+              "system": "Controlled insomnia studies",
+              "measure": "Sleep latency versus placebo.",
+              "result": "A significant reduction in latency was observed at the higher studied exposure.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zolpidem",
+      "name": "Zolpidem",
+      "aliases": [
+        "Ambien"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "This hypnotic shows subtype-dependent effects on GABA-A currents.",
+      "claims": [
+        {
+          "id": "sed-zolpidem-gabaa",
+          "from": "zolpidem",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "α1β2γ2 subunit combination in the presence of GABA.",
+          "strength": "Well supported",
+          "rationale": "Functional recordings directly measured the increase in agonist-evoked current in this preparation.",
+          "evidence": [
+            {
+              "source": "sed-bdz",
+              "locator": "Figure 2A",
+              "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+              "measure": "Amplitude of GABA-elicited current with and without the modulator.",
+              "result": "Zolpidem enhanced the α1β2γ2 receptor response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ],
+          "event": "sed-facil"
+        },
+        {
+          "id": "sed-zolpidem-sustain",
+          "from": "zolpidem",
+          "predicate": "prolongs",
+          "to": "sed-sustain",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "GABA-A receptor currents in electrophysiological experiments.",
+          "strength": "Limited",
+          "rationale": "Recordings investigated synaptic responses and receptor gating separately.",
+          "evidence": [
+            {
+              "source": "sed-gating",
+              "locator": "Abstract, synaptic recordings and active periods",
+              "system": "Neuronal cultures and heterosynapses with α1β2γ2-expressing cells",
+              "measure": "Time course of GABA-A channel activity.",
+              "result": "Zolpidem prolonged activity evoked by GABA.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "zolpidem",
+                "eszopiclone"
+              ]
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "sed-shared-gcurrent"
+      ]
+    },
+    {
+      "id": "eszopiclone",
+      "name": "Eszopiclone",
+      "aliases": [
+        "Lunesta"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A nonbenzodiazepine hypnotic studied in recombinant receptors and brainstem neurons.",
+      "claims": [
+        {
+          "id": "sed-eszopiclone-sustain",
+          "from": "eszopiclone",
+          "predicate": "prolongs",
+          "to": "sed-sustain",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "GABA-A receptor currents in electrophysiological experiments.",
+          "strength": "Limited",
+          "rationale": "Recordings investigated synaptic responses and receptor gating separately.",
+          "evidence": [
+            {
+              "source": "sed-gating",
+              "locator": "Abstract, synaptic recordings and active periods",
+              "system": "Neuronal cultures and heterosynapses with α1β2γ2-expressing cells",
+              "measure": "Time course of GABA-A channel activity.",
+              "result": "Eszopiclone prolonged activity evoked by GABA.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "zolpidem",
+                "eszopiclone"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sed-eszopiclone-gabaa",
+          "from": "eszopiclone",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "GABA-A receptor responses in pedunculopontine neurons.",
+          "strength": "Limited",
+          "rationale": "Recordings examined an applied GABA-A agonist and inhibitory synaptic responses.",
+          "evidence": [
+            {
+              "source": "sed-esz",
+              "locator": "Abstract, Results · postsynaptic response",
+              "system": "Pedunculopontine nucleus neurons in brain slices",
+              "measure": "Response to the GABA-A agonist isoguvacine.",
+              "result": "Eszopiclone enhanced the postsynaptic GABA-A response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phenobarbital",
+      "name": "Phenobarbital",
+      "aliases": [
+        "Phenobarbitone"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Single-channel recordings show how a barbiturate modifies GABA responses.",
+      "claims": [
+        {
+          "id": "sed-phenobarbital-opentime",
+          "from": "phenobarbital",
+          "predicate": "increases",
+          "to": "sed-opentime",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Outside-out patches excised from cultured mouse spinal cord neurons.",
+          "strength": "Limited",
+          "rationale": "Single-channel recordings resolve opening duration in the tested preparation.",
+          "evidence": [
+            {
+              "source": "sed-spinal",
+              "locator": "Abstract, single-channel results",
+              "system": "Cultured mouse spinal neurons",
+              "measure": "Mean channel open time during GABA exposure.",
+              "result": "Phenobarbital increased the mean open time observed in this experiment.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diazepam",
+                "phenobarbital"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sed-phenobarbital-gabaa",
+          "from": "phenobarbital",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "GABA responses recorded from cultured spinal neurons.",
+          "strength": "Well supported",
+          "rationale": "GABA currents were measured with and without phenobarbital.",
+          "evidence": [
+            {
+              "source": "sed-spinal",
+              "locator": "Abstract, outside-out patch recordings",
+              "system": "Mouse spinal neuron membrane patches",
+              "measure": "GABA receptor current during phenobarbital exposure.",
+              "result": "Current increased in the presence of phenobarbital.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "diazepam",
+                "phenobarbital"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "propofol",
+      "name": "Propofol",
+      "aliases": [
+        "Diprivan"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Compare anesthetic modulation of GABA-A receptors with a genetic test of its contribution to immobility.",
+      "claims": [
+        {
+          "id": "sed-propofol-gabaa",
+          "from": "propofol",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Recombinant α1β2γ2 GABA-A receptors.",
+          "strength": "Limited",
+          "rationale": "The authors measured potentiation of GABA responses and tested receptor mutations.",
+          "evidence": [
+            {
+              "source": "sed-anest",
+              "locator": "Results, modulation by intravenous general anesthetics",
+              "system": "Recombinant α1β2γ2 receptor preparation",
+              "measure": "GABA-evoked current before and during exposure.",
+              "result": "Propofol potentiated the current in the wild-type receptor.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "propofol",
+                "etomidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sed-propofol-immobile",
+          "from": "propofol",
+          "predicate": "produces",
+          "to": "sed-immobile",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Noxious stimulation in wild-type and GABA-A β3(N265M) knock-in mice.",
+          "strength": "Limited",
+          "rationale": "A receptor mutation attenuated this behavioral response. Its scope is this genetically modified mouse model.",
+          "evidence": [
+            {
+              "source": "sed-mutant",
+              "locator": "Abstract, hindlimb withdrawal reflex",
+              "system": "Wild-type and β3(N265M) knock-in mice",
+              "measure": "Suppression of a withdrawal reflex after anesthetic exposure.",
+              "result": "The immobilizing effect of propofol in wild-type animals was lost or markedly attenuated in the mutant.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "propofol",
+                "etomidate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etomidate",
+      "name": "Etomidate",
+      "aliases": [
+        "Amidate"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A β-subunit mutation changes a measured response to etomidate in mice.",
+      "claims": [
+        {
+          "id": "sed-etomidate-gabaa",
+          "from": "etomidate",
+          "predicate": "positively modulates",
+          "to": "sed-gabaa",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Recombinant α1β2γ2 GABA-A receptors.",
+          "strength": "Limited",
+          "rationale": "The authors measured potentiation of GABA responses and tested receptor mutations.",
+          "evidence": [
+            {
+              "source": "sed-anest",
+              "locator": "Results, modulation by intravenous general anesthetics",
+              "system": "Recombinant α1β2γ2 receptor preparation",
+              "measure": "GABA-evoked current before and during exposure.",
+              "result": "Etomidate potentiated the current in the wild-type receptor.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "propofol",
+                "etomidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sed-etomidate-immobile",
+          "from": "etomidate",
+          "predicate": "produces",
+          "to": "sed-immobile",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Noxious stimulation in wild-type and GABA-A β3(N265M) knock-in mice.",
+          "strength": "Limited",
+          "rationale": "A receptor mutation attenuated this behavioral response. Its scope is this genetically modified mouse model.",
+          "evidence": [
+            {
+              "source": "sed-mutant",
+              "locator": "Abstract, hindlimb withdrawal reflex",
+              "system": "Wild-type and β3(N265M) knock-in mice",
+              "measure": "Suppression of a withdrawal reflex after anesthetic exposure.",
+              "result": "The immobilizing effect of etomidate in wild-type animals was lost or markedly attenuated in the mutant.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "propofol",
+                "etomidate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dexmedetomidine",
+      "name": "Dexmedetomidine",
+      "aliases": [
+        "Precedex"
+      ],
+      "collections": [
+        "Sedatives",
+        "Autonomic Drugs"
+      ],
+      "role": "Clinical medicine",
+      "summary": "An α₂ agonist with measurable effects on brainstem firing and ICU sedation.",
+      "claims": [
+        {
+          "id": "sed-dexmedetomidine-a2",
+          "from": "dexmedetomidine",
+          "predicate": "activates",
+          "to": "sed-a2",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Adrenergic responses in rat locus coeruleus neurons.",
+          "strength": "Limited",
+          "rationale": "The slice experiment measured membrane voltage and firing. The authors inferred α₂-receptor activation from the pharmacological response pattern.",
+          "evidence": [
+            {
+              "source": "sed-lc2",
+              "locator": "Abstract, intracellular recordings and pharmacological interpretation",
+              "system": "Rat locus coeruleus slices",
+              "measure": "Membrane potential and spontaneous firing in identified neurons.",
+              "result": "Dexmedetomidine hyperpolarized neurons and suppressed spontaneous firing.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ],
+          "event": "sed-a2lc"
+        },
+        {
+          "id": "sed-dexmedetomidine-spikes",
+          "from": "sed-a2lc",
+          "predicate": "reduces",
+          "to": "sed-spikes",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Isolated rat locus coeruleus slices during dexmedetomidine exposure.",
+          "strength": "Well supported",
+          "rationale": "Two slice studies observed inhibition of firing in this cell population.",
+          "evidence": [
+            {
+              "source": "sed-lc",
+              "locator": "Abstract, unit activity",
+              "system": "Superfused rat locus coeruleus slices",
+              "measure": "Unit firing rate.",
+              "result": "Firing frequency declined as exposure increased.",
+              "stance": "Supports",
+              "directness": "Direct"
+            },
+            {
+              "source": "sed-lc2",
+              "locator": "Abstract, intracellular recordings",
+              "system": "Rat locus coeruleus slices",
+              "measure": "Membrane potential and action-potential firing.",
+              "result": "Firing stopped in all 21 neurons tested under one experimental condition.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "sed-dexmedetomidine-rass",
+          "from": "dexmedetomidine",
+          "predicate": "was evaluated by",
+          "to": "sed-rass",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adults undergoing mechanical ventilation in the SEDCOM randomized trial.",
+          "strength": "Well supported",
+          "rationale": "Both treatments were studied in the same trial. The difference on the primary endpoint was statistically inconclusive.",
+          "evidence": [
+            {
+              "source": "sed-riker",
+              "locator": "Abstract, Results · primary endpoint",
+              "system": "Randomized, double-blind ICU sedation trial",
+              "measure": "Percentage of assessed time in the prespecified RASS range.",
+              "result": "Dexmedetomidine averaged 77.3% in range. Between-group difference was 2.2 percentage points (95% CI −3.2 to 7.5).",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "midazolam",
+                "dexmedetomidine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sodium-oxybate",
+      "name": "Sodium oxybate",
+      "aliases": [
+        "Oxybate",
+        "GHB",
+        "Gamma-hydroxybutyrate"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The clinical cataplexy endpoint and its proposed receptor mechanism have different levels of support.",
+      "claims": [
+        {
+          "id": "sed-sodium-oxybate-gabab",
+          "from": "sodium-oxybate",
+          "predicate": "weakly activates",
+          "to": "sed-gabab",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "GHB, the active moiety of sodium oxybate, at recombinant GABA-B receptors.",
+          "strength": "Limited",
+          "rationale": "The receptor assay detected agonism at relatively high concentrations.",
+          "evidence": [
+            {
+              "source": "sed-ghb",
+              "locator": "Abstract, functional assay at recombinant receptors",
+              "system": "Recombinant GABA-B receptor and potassium-channel assay",
+              "measure": "Receptor-dependent potassium current after application of GHB.",
+              "result": "GHB behaved as a weak agonist.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "sed-sodium-oxybate-cat",
+          "from": "sodium-oxybate",
+          "predicate": "reduces",
+          "to": "sed-cat",
+          "branch": "Sleep",
+          "stage": "Clinical observation",
+          "scope": "Participants with narcolepsy in the placebo-controlled cataplexy studies.",
+          "strength": "Well supported",
+          "rationale": "The prescribing information reports a controlled clinical endpoint specific to this indication.",
+          "evidence": [
+            {
+              "source": "sed-xy",
+              "locator": "Section 14.1, cataplexy studies",
+              "system": "Patients with narcolepsy and cataplexy",
+              "measure": "Weekly frequency of cataplexy attacks.",
+              "result": "Participants in effective treatment groups reported fewer attacks than the placebo group.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "sed-sodium-oxybate-proposed-cataplexy-mediation",
+          "from": "sed-gbaction",
+          "predicate": "may reduce",
+          "to": "sed-cat",
+          "branch": "Sleep",
+          "stage": "Signaling",
+          "scope": "Proposed mechanism for the clinical cataplexy response.",
+          "strength": "Uncertain",
+          "rationale": "Trials measured symptoms, while the label identifies the mediating receptor pathway as a hypothesis.",
+          "evidence": [
+            {
+              "source": "sed-xy",
+              "locator": "Section 12.1, Mechanism of Action",
+              "system": "Regulatory assessment of the clinical mechanism",
+              "measure": "Evidence considered for the link between GABA-B signaling and clinical improvement.",
+              "result": "A GABA-B pathway is proposed. The clinical mechanism remains unresolved.",
+              "stance": "Qualifies",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suvorexant",
+      "name": "Suvorexant",
+      "aliases": [
+        "Belsomra"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Follow the two orexin targets associated with wake regulation.",
+      "claims": [
+        {
+          "id": "sed-suvorexant-ox1",
+          "from": "suvorexant",
+          "predicate": "antagonizes",
+          "to": "sed-ox1",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Orexin receptor pharmacology in the prescribing information.",
+          "strength": "Limited",
+          "rationale": "The label identifies receptor antagonism and reports the measured binding affinity.",
+          "evidence": [
+            {
+              "source": "sed-suv",
+              "locator": "Sections 12.1–12.2, receptor binding",
+              "system": "Orexin receptor binding studies summarized in the label",
+              "measure": "Binding affinity for Orexin 1 receptor.",
+              "result": "The reported Ki was 0.55 nM.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "sed-suvorexant-ox2",
+          "from": "suvorexant",
+          "predicate": "antagonizes",
+          "to": "sed-ox2",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Orexin receptor pharmacology in the prescribing information.",
+          "strength": "Limited",
+          "rationale": "The label identifies receptor antagonism and reports the measured binding affinity.",
+          "evidence": [
+            {
+              "source": "sed-suv",
+              "locator": "Sections 12.1–12.2, receptor binding",
+              "system": "Orexin receptor binding studies summarized in the label",
+              "measure": "Binding affinity for Orexin 2 receptor.",
+              "result": "The reported Ki was 0.35 nM.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "sed-suvorexant-waso",
+          "from": "suvorexant",
+          "predicate": "reduces",
+          "to": "sed-waso",
+          "branch": "Sleep",
+          "stage": "Clinical observation",
+          "scope": "Polysomnography during placebo-controlled studies in insomnia.",
+          "strength": "Limited",
+          "rationale": "The endpoint measures sleep maintenance.",
+          "evidence": [
+            {
+              "source": "sed-suv",
+              "locator": "Section 14, clinical studies · objective sleep maintenance",
+              "system": "Adults with insomnia",
+              "measure": "Wake time after sleep onset measured by polysomnography.",
+              "result": "Suvorexant reduced wake after sleep onset versus placebo in the pivotal trials.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ramelteon",
+      "name": "Ramelteon",
+      "aliases": [
+        "Rozerem"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Melatonin-receptor pharmacology and sleep-onset measurements are documented separately.",
+      "claims": [
+        {
+          "id": "sed-ramelteon-mt1",
+          "from": "ramelteon",
+          "predicate": "activates",
+          "to": "sed-mt1",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Melatonin receptor pharmacology reviewed in the prescribing information.",
+          "strength": "Limited",
+          "rationale": "The label attributes agonist activity to both receptor subtypes.",
+          "evidence": [
+            {
+              "source": "sed-ram",
+              "locator": "Section 12.1, Mechanism of Action",
+              "system": "Receptor studies summarized in the prescribing information",
+              "measure": "Receptor affinity and agonist pharmacology.",
+              "result": "Ramelteon is characterized as an agonist with high affinity at this receptor.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "sed-ramelteon-mt2",
+          "from": "ramelteon",
+          "predicate": "activates",
+          "to": "sed-mt2",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Melatonin receptor pharmacology reviewed in the prescribing information.",
+          "strength": "Limited",
+          "rationale": "The label attributes agonist activity to both receptor subtypes.",
+          "evidence": [
+            {
+              "source": "sed-ram",
+              "locator": "Section 12.1, Mechanism of Action",
+              "system": "Receptor studies summarized in the prescribing information",
+              "measure": "Receptor affinity and agonist pharmacology.",
+              "result": "Ramelteon is characterized as an agonist with high affinity at this receptor.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "sed-ramelteon-sleep",
+          "from": "ramelteon",
+          "predicate": "reduces",
+          "to": "sed-sleep",
+          "branch": "Sleep",
+          "stage": "Clinical observation",
+          "scope": "Sleep-onset insomnia studies with laboratory sleep measurements.",
+          "strength": "Limited",
+          "rationale": "Sleep onset was measured directly in controlled trials.",
+          "evidence": [
+            {
+              "source": "sed-ram",
+              "locator": "Section 14, sleep laboratory studies",
+              "system": "Participants with chronic insomnia",
+              "measure": "Latency to persistent sleep by polysomnography.",
+              "result": "Latency was shorter with ramelteon than with placebo in the studies described.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flumazenil",
+      "name": "Flumazenil",
+      "aliases": [
+        "Romazicon"
+      ],
+      "collections": [
+        "Sedatives"
+      ],
+      "role": "Antagonist comparator",
+      "summary": "A benzodiazepine-site antagonist used as a mechanistic comparator in the sedative collection.",
+      "claims": [
+        {
+          "id": "sed-flumazenil-bzsite",
+          "from": "flumazenil",
+          "predicate": "antagonizes",
+          "to": "sed-bzsite",
+          "branch": "Receptor pharmacology",
+          "stage": "Target",
+          "scope": "Classical benzodiazepine modulation of α1β2γ2 GABA-A receptors.",
+          "strength": "Well supported",
+          "rationale": "Concentration and receptor subunit combination affect how fully flumazenil reverses modulation.",
+          "evidence": [
+            {
+              "source": "sed-bdz",
+              "locator": "Figure 2A, midazolam and lorazepam conditions",
+              "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+              "measure": "GABA-evoked current with benzodiazepine and flumazenil.",
+              "result": "Flumazenil suppressed potentiation in the lower tested benzodiazepine condition.",
+              "stance": "Supports",
+              "directness": "Direct"
+            },
+            {
+              "source": "sed-bdz",
+              "locator": "Figure 1A, high-concentration diazepam",
+              "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+              "measure": "Residual potentiation after antagonist.",
+              "result": "A component of the diazepam response persisted at higher concentrations.",
+              "stance": "Qualifies",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "sed-flumazenil-sedation",
+          "from": "flumazenil",
+          "predicate": "reverses",
+          "to": "sed-sedation",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Human experimental sedation produced with midazolam.",
+          "strength": "Limited",
+          "rationale": "Several measures captured recovery. Their time courses were assessed separately.",
+          "evidence": [
+            {
+              "source": "sed-flum",
+              "locator": "Abstract, sedation outcomes",
+              "system": "Controlled human psychopharmacology experiment",
+              "measure": "Subjective, psychophysiological and motor indices of sedation.",
+              "result": "Flumazenil reversed measured sedation on these indices.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "id": "sed-shared-gcurrent",
+      "from": "sed-facil",
+      "predicate": "increases",
+      "to": "sed-gcurrent",
+      "branch": "Receptor pharmacology",
+      "stage": "Signaling",
+      "scope": "An α1β2γ2 receptor stimulated by GABA in voltage-clamp recordings.",
+      "strength": "Well supported",
+      "rationale": "This readout is receptor current. The experimental series measured several ligands under comparable conditions.",
+      "evidence": [
+        {
+          "source": "sed-bdz",
+          "locator": "Figures 1A and 2A",
+          "system": "Recombinant α1β2γ2 GABA-A receptors tested under voltage clamp",
+          "measure": "Current recorded after GABA stimulation.",
+          "result": "Positive modulators increased the GABA-evoked response above the GABA-only control.",
+          "stance": "Supports",
+          "directness": "Direct"
+        }
+      ]
+    }
+  ]
+}

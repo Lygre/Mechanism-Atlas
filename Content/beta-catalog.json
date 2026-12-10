@@ -1,0 +1,1032 @@
+{
+  "edition": "2026.1",
+  "reviewedOn": "2026-12-10",
+  "scope": "Beta blockers with documented human therapeutic use worldwide, including historical agents, eye drops, mixed-action medicines and separately used enantiomers.",
+  "method": "Reconcile the 2026 WHO C07AA, C07AB, C07AG and S01ED single-ingredient lists with the EPHMRA 2026 C7A examples, regional drug records and historical human-use reports. Deduplicate ingredients across routes and brands. Record the known jurisdiction where documented. Candidates with only animal or volunteer research records fall outside the documented therapeutic-use criterion for this edition. Market availability changes over time.",
+  "sources": {
+    "Baker-probes": {
+      "title": "Baker · receptor-selective experimental ligands",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15655528/"
+    },
+    "Butidrine-product": {
+      "title": "PubChem · butidrine, Betabloc and hydrobutamine identity record",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/15177"
+    },
+    "C07AA": {
+      "title": "WHO ATC/DDD 2026 · C07AA",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C07AA"
+    },
+    "C07AB": {
+      "title": "WHO ATC/DDD 2026 · C07AB",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C07AB"
+    },
+    "C07AG": {
+      "title": "WHO ATC/DDD 2026 · C07AG",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C07AG"
+    },
+    "EPHMRA-C7A": {
+      "title": "EPHMRA Anatomical Classification Guidelines 2026 · C7A, printed page 45",
+      "url": "https://www.ephmra.org/sites/default/files/2026-01/2026%20ATC%20Guidlines%20Final.pdf#page=51"
+    },
+    "Exaprolol-experimental": {
+      "title": "Comparative beta-blocker pharmacology using isolated rat mast cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2473626/"
+    },
+    "FDA-Betaxon": {
+      "title": "US FDA · Betaxon ophthalmic suspension",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/021114s003lbl.pdf"
+    },
+    "FDA-Penbutolol": {
+      "title": "FDA · Levatol description identifies the single levorotatory isomer",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/018976s012lbl.pdf"
+    },
+    "Falintolol-eye": {
+      "title": "Falintolol in experimental ocular hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2903204/"
+    },
+    "GInAS-Tiprenolol": {
+      "title": "FDA substance registration · tiprenolol (R86K1U4O7J)",
+      "url": "https://precision.fda.gov/ginas/app/ui/substances/R86K1U4O7J"
+    },
+    "HPRA-Angiam": {
+      "title": "Irish HPRA · Angiam capsules, licence withdrawn in 1985",
+      "url": "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/-3159"
+    },
+    "IT-Butidrine": {
+      "title": "Italian clinical report · single-agent butidrine in the treatment of angina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5614306/"
+    },
+    "IUPHAR-Bunolol": {
+      "title": "IUPHAR/BPS Guide to Pharmacology · racemic bunolol, clinical use",
+      "url": "https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=570&tab=clinical"
+    },
+    "India-S-metoprolol": {
+      "title": "Indian Department of Pharmaceuticals · S-metoprolol combination product price review",
+      "url": "https://pharmaceuticals.gov.in/sites/default/files/Speaking%20order%20revised%20Lupin%20Ltd.%203947-4.pdf"
+    },
+    "JECFA-Carazolol": {
+      "title": "WHO/JECFA · carazolol monograph §2.1, effects in humans",
+      "url": "https://inchem.org/documents/jecfa/jecmono/v34je02.htm"
+    },
+    "Japan-Survey": {
+      "title": "National Museum of Nature and Science, Japan · drug-development history, chronology of antihypertensives",
+      "url": "https://sts.kahaku.go.jp/diversity/document/system/pdf/089_e.pdf#page=132"
+    },
+    "Koe-Angina": {
+      "title": "Historical German clinical comparison of Kö 592 in angina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4398040/"
+    },
+    "Moprolol-enantiomers": {
+      "title": "Human pharmacokinetics of racemic and L-moprolol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6120901/"
+    },
+    "NHLBI-BEST": {
+      "title": "NHLBI · Beta-Blocker Evaluation of Survival Trial",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/best/"
+    },
+    "NLM-Bunolol": {
+      "title": "US National Library of Medicine · Bunolol, MeSH D064805",
+      "url": "https://meshb.nlm.nih.gov/record/ui?ui=D064805"
+    },
+    "Nifenalol-History": {
+      "title": "Survey of adrenergic blockers · early clinical derivatives",
+      "url": "https://doi.org/10.3390/app9040625"
+    },
+    "PMDA-Nipradilol": {
+      "title": "Japan PMDA · nipradilol ophthalmic product information",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480018_1319740Q1110_1_03"
+    },
+    "RU-Proxodolol": {
+      "title": "Russian Ministry of Health · proxodolol ophthalmic product, price register record 1000010701",
+      "url": "https://pots.minzdrav.gov.ru/public_price_limits?page=301&per_page=30"
+    },
+    "RU-Proxodolol-history": {
+      "title": "Historical manufacture and clinical application of proxodolol eye drops in Russia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9889703/"
+    },
+    "S01ED": {
+      "title": "WHO ATC/DDD 2026 · S01ED",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=S01ED"
+    },
+    "Sapienza-levomoprolol": {
+      "title": "Sapienza University of Rome · use of levomoprolol eye drops in 44 people with open-angle glaucoma",
+      "url": "https://iris.uniroma1.it/handle/11573/542324"
+    },
+    "Tolamolol-trial": {
+      "title": "Report of withdrawal of tolamolol during clinical trials",
+      "url": "https://doi.org/10.1111/j.1365-2125.1977.tb00685.x"
+    },
+    "UK-Practolol": {
+      "title": "UK Yellow Card retrospective · practolol withdrawal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17853493/"
+    },
+    "UK-history": {
+      "title": "Historical advertisements for Alderlin in UK medical journals",
+      "url": "https://doi.org/10.1111/bcp.13549"
+    },
+    "WHO-Dilevalol": {
+      "title": "UN consolidated list · Japan and Portugal, withdrawal history of dilevalol",
+      "url": "https://www.un.org/esa/coordination/CL12.pdf#page=111"
+    },
+    "WHO-Xamoterol": {
+      "title": "WHO ATC · C01CX07",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C01CX07"
+    },
+    "aut-betaxon": {
+      "title": "FDA · Betaxon ophthalmic suspension, Clinical Pharmacology",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2000/021114_S000_BETAXON%200.5%25_PRNTLBL.PDF"
+    },
+    "aut-bucu": {
+      "title": "Kishida et al. · Phase I study of bucumolol",
+      "url": "https://www.jstage.jst.go.jp/article/jscpt1970/11/1/11_1_99/_article"
+    },
+    "aut-bufe": {
+      "title": "Bufetolol and catecholamine-sensitive adenylyl cyclase",
+      "url": "https://www.jstage.jst.go.jp/article/yakushi1947/96/5/96_5_614/_article"
+    },
+    "aut-bunolol-racemate": {
+      "title": "Kaplan et al. · oral bunolol and its isomers in a cardiac challenge",
+      "url": "https://doi.org/10.1016/0014-2999(71)90019-7"
+    },
+    "aut-myocardium": {
+      "title": "Functional activity of beta blockers in human myocardium",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621140/"
+    },
+    "aut-nif": {
+      "title": "Hermansen · experimental properties of beta-receptor blocking agents",
+      "url": "https://doi.org/10.1111/j.1476-5381.1969.tb08289.x"
+    },
+    "aut-pm10684841": {
+      "title": "Ocular pressure and aqueous dynamics with topical nipradilol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10684841/"
+    },
+    "aut-pm12644943": {
+      "title": "Betaxolol versus placebo in ocular hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12644943/"
+    },
+    "aut-pm1363082": {
+      "title": "Befunolol and long-term intraocular pressure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1363082/"
+    },
+    "aut-pm1381611": {
+      "title": "Arotinolol and exercise physiology in healthy adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1381611/"
+    },
+    "aut-pm1383633": {
+      "title": "Amosulalol and haemodynamics in essential hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1383633/"
+    },
+    "aut-pm1679299": {
+      "title": "Ophthalmic metipranolol in ocular hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1679299/"
+    },
+    "aut-pm1683411": {
+      "title": "Tertatolol and haemodynamic responses to adrenergic stress in hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1683411/"
+    },
+    "aut-pm18260975": {
+      "title": "Ambulatory heart-rate changes during beta blockade in hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18260975/"
+    },
+    "aut-pm2196371": {
+      "title": "Dilevalol dose-response study in healthy adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2196371/"
+    },
+    "aut-pm2447403": {
+      "title": "Pindolol and epanolol in hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2447403/"
+    },
+    "aut-pm2700113": {
+      "title": "Mepindolol and metoprolol in essential hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2700113/"
+    },
+    "aut-pm2865710": {
+      "title": "Levobunolol Study Group · Two-year comparison of levobunolol and timolol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2865710/"
+    },
+    "aut-pm2906248": {
+      "title": "Forearm haemodynamics during tilisolol treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2906248/"
+    },
+    "aut-pm34655181": {
+      "title": "Dobutamine antagonism by landiolol and esmolol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34655181/"
+    },
+    "aut-pm3530572": {
+      "title": "Bevantolol in stable angina in a controlled study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3530572/"
+    },
+    "aut-pm3560618": {
+      "title": "Chloranolol treatment and haemodynamics in essential hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3560618/"
+    },
+    "aut-pm39800840": {
+      "title": "Landiolol and esmolol in critically ill patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39800840/"
+    },
+    "aut-pm3993154": {
+      "title": "Comparison of L- and D-penbutolol by echocardiography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3993154/"
+    },
+    "aut-pm3995529": {
+      "title": "Cardiodynamic evaluation during indenolol therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3995529/"
+    },
+    "aut-pm436923": {
+      "title": "Exercise responses during practolol exposure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/436923/"
+    },
+    "aut-pm4403935": {
+      "title": "Mechanism of coronary blood-flow changes during butidrine exposure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4403935/"
+    },
+    "aut-pm6127218": {
+      "title": "Effects of bopindolol in arterial hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6127218/"
+    },
+    "aut-pm6137366": {
+      "title": "Central haemodynamic effects of seven beta blockers in hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6137366/"
+    },
+    "aut-pm6148036": {
+      "title": "Acute haemodynamics of butofilolol in hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6148036/"
+    },
+    "aut-pm6148959": {
+      "title": "Tattersfield et al. (1984) · Cardiac and bronchial blockade in healthy participants",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6148959/"
+    },
+    "aut-pm6202966": {
+      "title": "Acute haemodynamic effects of bufuralol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6202966/"
+    },
+    "aut-pm6791883": {
+      "title": "Exercise responses to nadolol in stable angina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6791883/"
+    },
+    "aut-pm7253504": {
+      "title": "Bupranolol eye drops in open-angle glaucoma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7253504/"
+    },
+    "aut-pm729611": {
+      "title": "Exercise heart-rate responses to pindolol and slow-release oxprenolol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/729611/"
+    },
+    "aut-pm7645180": {
+      "title": "Clinical ocular response to proxodolol in primary open-angle glaucoma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7645180/"
+    },
+    "aut-pm7858847": {
+      "title": "Functional and binding effects of celiprolol, bisoprolol and propranolol in human tissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7858847/"
+    },
+    "aut-pm7962669": {
+      "title": "Pharmacodynamics of racemic and S-atenolol in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7962669/"
+    },
+    "aut-pm887047": {
+      "title": "Carazolol and resting tachycardia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/887047/"
+    },
+    "aut-pm9323940": {
+      "title": "Carteolol and timolol in patients with increased intraocular pressure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9323940/"
+    },
+    "aut-prone": {
+      "title": "Effect of pronethalol in angina pectoris",
+      "url": "https://doi.org/10.1136/bmj.2.5367.1226"
+    },
+    "aut-rome-levomoprolol": {
+      "title": "Pecori Giraldi et al. · levomoprolol in 44 patients with open-angle glaucoma",
+      "url": "https://iris.uniroma1.it/handle/11573/542324"
+    },
+    "aut-s-met-study": {
+      "title": "β-receptor affinity and functional β₁ blockade by S- and R-metoprolol",
+      "url": "https://doi.org/10.1111/j.1476-5381.1990.tb12974.x"
+    },
+    "aut-toliprolol-tissue": {
+      "title": "Zaagsma (1979) · Toliprolol activity in atrial and tracheal tissue",
+      "url": "https://doi.org/10.1021/jm00190a017"
+    }
+  },
+  "candidates": [
+    {
+      "id": "acebutolol",
+      "name": "Acebutolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm18260975"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "alprenolol",
+      "name": "Alprenolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm6137366"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "amosulalol",
+      "name": "Amosulalol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "aut-pm1383633"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "arotinolol",
+      "name": "Arotinolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "Japan-Survey",
+        "aut-pm1381611"
+      ],
+      "jurisdiction": "Japan",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "atenolol",
+      "name": "Atenolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm18260975"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "befunolol",
+      "name": "Befunolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "S01ED",
+        "EPHMRA-C7A",
+        "aut-pm1363082"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "betaxolol",
+      "name": "Betaxolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "S01ED",
+        "EPHMRA-C7A",
+        "aut-pm12644943"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bevantolol",
+      "name": "Bevantolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm3530572"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bisoprolol",
+      "name": "Bisoprolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm6148959"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bopindolol",
+      "name": "Bopindolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm6127218"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bucindolol",
+      "name": "Bucindolol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "NHLBI-BEST"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "Clinical investigation is documented. A marketed clinical use was not established for this edition."
+    },
+    {
+      "id": "bucumolol",
+      "name": "Bucumolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "aut-bucu"
+      ],
+      "jurisdiction": "Japan",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bufetolol",
+      "name": "Bufetolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "Japan-Survey",
+        "aut-bufe"
+      ],
+      "jurisdiction": "Japan",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bufuralol",
+      "name": "Bufuralol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "HPRA-Angiam",
+        "aut-pm6202966"
+      ],
+      "jurisdiction": "Ireland",
+      "note": "The Irish regulator records a withdrawn licence for Angiam capsules."
+    },
+    {
+      "id": "bunitrolol",
+      "name": "Bunitrolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "aut-pm6137366"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "bunolol",
+      "name": "Bunolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "IUPHAR-Bunolol",
+        "NLM-Bunolol",
+        "aut-bunolol-racemate"
+      ],
+      "jurisdiction": "International clinical pharmacology references",
+      "note": "IUPHAR identifies the racemate separately and reports glaucoma use. The precise jurisdiction and authorization of a racemate product remain unverified. Levobunolol has its own entry."
+    },
+    {
+      "id": "bupranolol",
+      "name": "Bupranolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm7253504"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "butidrine",
+      "name": "Butidrine",
+      "disposition": "Included",
+      "sourceIDs": [
+        "IT-Butidrine",
+        "Butidrine-product",
+        "aut-pm4403935"
+      ],
+      "jurisdiction": "Italy (historical clinical report)",
+      "note": "Single-agent antianginal treatment appears in Italian clinical publications. Betabloc and hydrobutamine are names associated with the same ingredient."
+    },
+    {
+      "id": "butofilolol",
+      "name": "Butofilolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "aut-pm6148036"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "carazolol",
+      "name": "Carazolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "JECFA-Carazolol",
+        "aut-pm887047"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "carteolol",
+      "name": "Carteolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "S01ED",
+        "EPHMRA-C7A",
+        "aut-pm9323940"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "carvedilol",
+      "name": "Carvedilol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AG",
+        "EPHMRA-C7A",
+        "aut-myocardium"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "celiprolol",
+      "name": "Celiprolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm7858847"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "cloranolol",
+      "name": "Cloranolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm3560618"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "dilevalol",
+      "name": "Dilevalol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "WHO-Dilevalol",
+        "aut-pm2196371"
+      ],
+      "jurisdiction": "Japan and Portugal (historical)",
+      "note": "Distinct labetalol stereoisomer historically marketed in Japan and Portugal and subsequently withdrawn there."
+    },
+    {
+      "id": "epanolol",
+      "name": "Epanolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "aut-pm2447403"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "esmolol",
+      "name": "Esmolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm34655181"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "exaprolol",
+      "name": "Exaprolol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "Exaprolol-experimental"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "Experimental activity is documented. A distinct human clinical product could not be verified in the reviewed sources."
+    },
+    {
+      "id": "falintolol",
+      "name": "Falintolol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "Falintolol-eye"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "The reviewed ophthalmology experiment studied rabbits. Human therapeutic use requires additional documentation."
+    },
+    {
+      "id": "ici-118551",
+      "name": "ICI 118,551",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "Baker-probes"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "Included separately in the atlas as a research comparator. Its use in experimental assays does not establish clinical marketing."
+    },
+    {
+      "id": "indenolol",
+      "name": "Indenolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "aut-pm3995529"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "labetalol",
+      "name": "Labetalol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AG",
+        "EPHMRA-C7A"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "landiolol",
+      "name": "Landiolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "aut-pm39800840"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "levobetaxolol",
+      "name": "Levobetaxolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "FDA-Betaxon",
+        "aut-betaxon"
+      ],
+      "jurisdiction": "United States",
+      "note": "FDA product record names the separately used enantiomer."
+    },
+    {
+      "id": "levobunolol",
+      "name": "Levobunolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "S01ED",
+        "EPHMRA-C7A",
+        "aut-pm2865710"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "levomoprolol",
+      "name": "Levomoprolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "Sapienza-levomoprolol",
+        "aut-rome-levomoprolol"
+      ],
+      "jurisdiction": "Italy",
+      "note": "Clinical use documented in a historical ophthalmology series. Country-specific marketing authorization was not established in this review."
+    },
+    {
+      "id": "mepindolol",
+      "name": "Mepindolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm2700113"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "metipranolol",
+      "name": "Metipranolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "S01ED",
+        "EPHMRA-C7A",
+        "aut-pm1679299"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "metoprolol",
+      "name": "Metoprolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "aut-pm6148959"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "moprolol",
+      "name": "Moprolol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "Moprolol-enantiomers"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "Volunteer exposure to the racemate is documented. Separate therapeutic use of the racemate requires confirmation. The L-enantiomer has a clinical ophthalmic record."
+    },
+    {
+      "id": "nadolol",
+      "name": "Nadolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm6791883"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "nebivolol",
+      "name": "Nebivolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "aut-myocardium"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "nifenalol",
+      "name": "Nifenalol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "Nifenalol-History",
+        "aut-nif"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "nipradilol",
+      "name": "Nipradilol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "Japan-Survey",
+        "PMDA-Nipradilol",
+        "aut-pm10684841"
+      ],
+      "jurisdiction": "Japan",
+      "note": "Japanese regulator documents ophthalmic use. Systemic use is also reported in clinical literature."
+    },
+    {
+      "id": "oxprenolol",
+      "name": "Oxprenolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm729611"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "penbutolol",
+      "name": "Penbutolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "FDA-Penbutolol",
+        "aut-pm3993154"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "pindolol",
+      "name": "Pindolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "Japan-Survey",
+        "aut-pm729611"
+      ],
+      "jurisdiction": "Japan (documented introduction)",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "practolol",
+      "name": "Practolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "EPHMRA-C7A",
+        "UK-Practolol",
+        "aut-pm436923"
+      ],
+      "jurisdiction": "United Kingdom (historical)",
+      "note": "Historical clinical agent withdrawn in the UK in 1975."
+    },
+    {
+      "id": "pronethalol",
+      "name": "Pronethalol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "UK-history",
+        "aut-prone"
+      ],
+      "jurisdiction": "United Kingdom",
+      "note": "Alderlin was marketed historically in the United Kingdom."
+    },
+    {
+      "id": "propranolol",
+      "name": "Propranolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm6148959"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "proxodolol",
+      "name": "Proxodolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "RU-Proxodolol",
+        "RU-Proxodolol-history",
+        "aut-pm7645180"
+      ],
+      "jurisdiction": "Russia",
+      "note": "Russia documents the ophthalmic product in its national register. Clinical publications report use in primary open-angle glaucoma."
+    },
+    {
+      "id": "s-atenolol",
+      "name": "S-atenolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "aut-pm7962669"
+      ],
+      "jurisdiction": "International classification",
+      "note": "The WHO index distinguishes the S-enantiomer from racemic atenolol."
+    },
+    {
+      "id": "s-metoprolol",
+      "name": "S-metoprolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "India-S-metoprolol",
+        "aut-s-met-study"
+      ],
+      "jurisdiction": "India",
+      "note": "Indian pricing record identifies the S-enantiomer as a separate product ingredient."
+    },
+    {
+      "id": "sotalol",
+      "name": "Sotalol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "talinolol",
+      "name": "Talinolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AB",
+        "aut-pm18260975"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "tertatolol",
+      "name": "Tertatolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "EPHMRA-C7A",
+        "aut-pm1683411"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "tilisolol",
+      "name": "Tilisolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "Japan-Survey",
+        "aut-pm2906248"
+      ],
+      "jurisdiction": "Japan",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "timolol",
+      "name": "Timolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "C07AA",
+        "S01ED",
+        "EPHMRA-C7A",
+        "aut-pm2865710"
+      ],
+      "jurisdiction": "International classification",
+      "note": "Included from the international clinical drug classifications and supporting records listed here. Current local availability can vary."
+    },
+    {
+      "id": "tiprenolol",
+      "name": "Tiprenolol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "GInAS-Tiprenolol"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "A named beta antagonist in the substance registry. A distinct marketed or therapeutically used product was not established from the reviewed records."
+    },
+    {
+      "id": "tolamolol",
+      "name": "Tolamolol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "Tolamolol-trial"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "Withdrawn during clinical development. This is a different substance from toliprolol."
+    },
+    {
+      "id": "toliprolol",
+      "name": "Toliprolol",
+      "disposition": "Included",
+      "sourceIDs": [
+        "EPHMRA-C7A",
+        "Koe-Angina",
+        "aut-toliprolol-tissue"
+      ],
+      "jurisdiction": "Germany (historical report)",
+      "note": "Named Kö 592 in a German clinical report and included in EPHMRA C7A. Present marketing status is unverified."
+    },
+    {
+      "id": "xamoterol",
+      "name": "Xamoterol",
+      "disposition": "Excluded",
+      "sourceIDs": [
+        "WHO-Xamoterol"
+      ],
+      "jurisdiction": "Reviewed literature",
+      "note": "A clinical partial β₁ agonist classified as a cardiac stimulant. The beta-blocker catalog follows therapeutic beta-blocker use."
+    }
+  ]
+}

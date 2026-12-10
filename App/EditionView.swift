@@ -1,0 +1,124 @@
+import AtlasCore
+import SwiftUI
+
+/// Read the same bundled decision manifest used by the release checker. Opening
+/// an external reference is optional; the inventory and rationale stay offline.
+struct EditionView: View {
+    let atlas: Atlas
+    private let audit: Result<CatalogAudit, Error>
+    @Environment(\.dismiss) private var dismiss
+
+    init(atlas: Atlas) {
+        self.atlas = atlas
+        audit = Result {
+            guard let directory = Bundle.main.url(forResource: "Content", withExtension: nil) else {
+                throw AtlasError("The bundled content directory is missing.")
+            }
+            return try CatalogAudit.load(directory: directory, atlas: atlas)
+        }
+    }
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section("Atlas edition") {
+                    LabeledContent("Version", value: atlas.edition.version)
+                    LabeledContent("Edition date", value: atlas.edition.date)
+                    LabeledContent("Substances", value: atlas.drugs.count.formatted())
+                    LabeledContent("Sourced claims", value: atlas.claims.count.formatted())
+                }
+                Section("Editorial review") {
+                    Text("This edition was curated from published sources using AI assistance. Independent clinical review is pending.")
+                    Text("Each connection links to its own observations and sources. Strength labels express an editorial judgment within the stated experimental setting.")
+                }
+                if let references = atlas.edition.references {
+                    Section("Edition references") {
+                        ForEach(references, id: \.url) { source in Link(source.title, destination: source.url) }
+                    }
+                }
+                switch audit {
+                case .success(let record):
+                    Section("Clinical beta-blocker catalog") {
+                        LabeledContent("Catalog edition", value: record.edition)
+                        LabeledContent("Reviewed on", value: record.reviewedOn)
+                        Text(record.scope)
+                        Text(record.method)
+                        NavigationLink {
+                            CatalogList(audit: record)
+                        } label: {
+                            Label("Inspect inclusion decisions", systemImage: "list.bullet")
+                        }
+                        .accessibilityIdentifier("edition-open-decisions")
+                    }
+                case .failure(let error):
+                    Section("Clinical beta-blocker catalog") {
+                        Label("Catalog unavailable", systemImage: "exclamationmark.circle")
+                        Text(error.localizedDescription).foregroundStyle(.secondary)
+                    }
+                }
+            }
+            .navigationTitle("About this edition")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Close") { dismiss() } }
+            }
+        }
+        #if os(macOS)
+        .frame(minWidth: 460, minHeight: 440)
+        #endif
+    }
+}
+
+private struct CatalogList: View {
+    let audit: CatalogAudit
+    @State private var search = ""
+
+    var body: some View {
+        let matches = audit.candidates.filter {
+            search.isEmpty || $0.name.localizedStandardContains(search)
+                || $0.jurisdiction.localizedStandardContains(search)
+        }.sorted { $0.name.localizedCaseInsensitiveCompare($1.name) == .orderedAscending }
+        List {
+            if matches.isEmpty {
+                ContentUnavailableView.search(text: search)
+            } else {
+                section("Included in the clinical catalog", entries: matches.filter { $0.disposition == .included })
+                section("Excluded from the clinical catalog", entries: matches.filter { $0.disposition == .excluded })
+            }
+        }
+        .searchable(text: $search, prompt: "Substance or jurisdiction")
+        .navigationTitle("Catalog decisions")
+    }
+
+    @ViewBuilder
+    private func section(_ title: String, entries: [CatalogAudit.Candidate]) -> some View {
+        if !entries.isEmpty {
+            Section("\(title) · \(entries.count)") {
+                ForEach(entries) { entry in
+                    NavigationLink {
+                        List {
+                            Section("Decision") {
+                                LabeledContent("Status", value: entry.disposition.rawValue)
+                                LabeledContent("Jurisdiction", value: entry.jurisdiction)
+                                Text(entry.note)
+                            }
+                            Section("Sources for this decision") {
+                                ForEach(entry.sourceIDs, id: \.self) { id in
+                                    if let source = audit.sources[id] {
+                                        Link(destination: source.url) {
+                                            Label(source.title, systemImage: "arrow.up.right.square")
+                                        }
+                                    }
+                                }
+                            }
+                        }.navigationTitle(entry.name)
+                    } label: {
+                        VStack(alignment: .leading, spacing: 3) {
+                            Text(entry.name).font(.headline)
+                            Text(entry.jurisdiction).font(.subheadline).foregroundStyle(.secondary)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,9 +1,15 @@
+#if canImport(AtlasCore)
 import AtlasCore
+#endif
 import Foundation
 
 do {
     let path = CommandLine.arguments.dropFirst().first ?? "Content"
-    let atlas = try Atlas.load(directory: URL(fileURLWithPath: path))
+    let directory = URL(fileURLWithPath: path)
+    let atlas = try Atlas.load(directory: directory)
+    let audit = try CatalogAudit.load(directory: directory, atlas: atlas)
+    try ReleaseRoster.verify(atlas: atlas, audit: audit)
+    print("Reconciled \(audit.candidates.count) clinical beta-blocker candidates.")
     let ids = atlas.sortedDrugs.map(\.id)
     var pairs = 0
     for (index, left) in ids.enumerated() {

@@ -95,7 +95,17 @@ public struct Atlas {
             guard filled([claim.id, claim.predicate, claim.scope, claim.branch, claim.rationale]), !claim.evidence.isEmpty else {
                 throw AtlasError("Missing evidence or assessment: \(claim.id)")
             }
+            if claim.strength == .wellSupported && !claim.evidence.contains(where: {
+                $0.stance == .supports && $0.directness == .direct
+            }) {
+                throw AtlasError("Well-supported claim needs direct supporting evidence: \(claim.id)")
+            }
             for observation in claim.evidence {
+                if let compared = observation.comparedSubstances {
+                    guard Set(compared).count >= 2, compared.allSatisfy({ allDrugs[$0] != nil }) else {
+                        throw AtlasError("Invalid direct comparison on \(claim.id)")
+                    }
+                }
                 guard allSources[observation.source] != nil,
                       filled([observation.locator, observation.system, observation.measure, observation.result]) else {
                     throw AtlasError("Incomplete observation or unknown source on \(claim.id)")
@@ -133,7 +143,7 @@ public struct Atlas {
     public func search(_ query: String, in collection: String? = nil) -> [Drug] {
         let needle = query.trimmingCharacters(in: .whitespacesAndNewlines)
         return sortedDrugs.filter { drug in
-            (collection == nil || drug.collections.contains(collection!)) &&
+            (collection.map(drug.collections.contains) ?? true) &&
             (needle.isEmpty || ([drug.name] + drug.aliases).contains { $0.localizedStandardContains(needle) })
         }
     }
@@ -143,8 +153,8 @@ public struct Atlas {
     public func compare(_ leftID: String, _ rightID: String) -> [ComparisonGroup] {
         let left = trace(leftID), right = trace(rightID)
         let branches = Set((left + right).map(\.branch)).sorted()
-        return branches.flatMap { branch in
-            Stage.allCases.compactMap { stage in
+        return Stage.allCases.flatMap { stage in
+            branches.compactMap { branch in
                 let lhs = left.filter { $0.stage == stage && $0.branch == branch }
                 let rhs = right.filter { $0.stage == stage && $0.branch == branch }
                 guard !lhs.isEmpty || !rhs.isEmpty else { return nil }

@@ -164,5 +164,19 @@
         "ici-118551"
       ]
     }
+  ],
+  "references": [
+    {
+      "title": "IUPHAR/BPS Guide to Pharmacology \u00b7 v2026.3 reference edition",
+      "url": "https://journals.ed.ac.uk/gtopdb-cite/issue/view/788"
+    },
+    {
+      "title": "WHO ATC/DDD Index \u00b7 2026",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/"
+    },
+    {
+      "title": "EPHMRA anatomical classification guidelines \u00b7 2026",
+      "url": "https://www.ephmra.org/sites/default/files/2026-01/2026%20ATC%20Guidlines%20Final.pdf"
+    }
   ]
 }

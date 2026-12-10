@@ -1,0 +1,1528 @@
+{
+  "sources": {
+    "st-easton": {
+      "title": "Easton et al. (2007) · Catecholamine accumulation and release in rat brain preparations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17020775/"
+    },
+    "st-simmler": {
+      "title": "Simmler et al. (2013) · Monoamine transporter binding, uptake, and release in cultured cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22897747/"
+    },
+    "st-bymaster": {
+      "title": "Bymaster et al. (2002) · Catecholamines in rat prefrontal cortex and striatum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12431845/"
+    },
+    "st-d-isomer": {
+      "title": "Ding et al. (1997) · Brain uptake of the two methylphenidate enantiomers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9181638/"
+    },
+    "st-rbc": {
+      "title": "Sharman and Pennick (2014) · Lisdexamfetamine activation in red blood cell cytosol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25489246/"
+    },
+    "st-ldx-label": {
+      "title": "Lisdexamfetamine dimesylate · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d918b40d-a461-41bc-b6c0-83dc76c28e32"
+    },
+    "st-rac-label": {
+      "title": "Evekeo ODT · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=1e25f905-6c0b-4b19-a3b6-b2a386afa1c3"
+    },
+    "st-cocaine-label": {
+      "title": "FDA · Goprelto prescribing information (2023)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/209963s005lbl.pdf"
+    },
+    "st-mod-pet": {
+      "title": "Volkow et al. (2009) · Modafinil and striatal dopamine in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19293415/"
+    },
+    "st-arm-pet": {
+      "title": "Spencer et al. (2010) · Armodafinil target occupancy and dopamine-sensitive PET",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21035624/"
+    },
+    "st-nuvigil": {
+      "title": "FDA · Nuvigil prescribing information (2017)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021875s023lbl.pdf"
+    },
+    "st-sol-study": {
+      "title": "Preclinical characterization of solriamfetol at monoamine transporters (2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29891587/"
+    },
+    "st-sol-label": {
+      "title": "Sunosi · Prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab"
+    },
+    "st-caf-a1": {
+      "title": "Elmenhorst et al. (2012) · Human adenosine A₁ receptor occupancy by caffeine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22966134/"
+    },
+    "st-caf-flow": {
+      "title": "Cameron et al. (1990) · Caffeine and human cerebral blood flow",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2122148/"
+    },
+    "st-nic-pet": {
+      "title": "Brody et al. (2008) · Brain nicotinic receptor occupancy after cigarette exposure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18706128/"
+    },
+    "st-nic-hr": {
+      "title": "Acute oral nicotine and heart-rate variability in healthy nonsmokers (2011)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21350044/"
+    },
+    "st-nic-current": {
+      "title": "Jia et al. (2003) · Nicotine exposure and α4β2 receptor responsiveness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12562520/"
+    },
+    "st-cat-hr": {
+      "title": "Brenneisen et al. (1990) · A placebo-controlled study of cathinone in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2288828/"
+    },
+    "st-nic-activation": {
+      "title": "Human α4β2 nicotinic receptors in HEK293 cells: a patch-clamp study (1997)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8987816/"
+    },
+    "st-classroom-pair": {
+      "title": "Efron et al. (1997) · Methylphenidate versus dexamphetamine in children with ADHD",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9382907/"
+    },
+    "st-mph-human": {
+      "title": "Volkow et al. (1998) · Human DAT occupancy after oral methylphenidate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9766762/"
+    },
+    "st-methc-motor": {
+      "title": "Gatch et al. (2015) · Locomotor measurements of synthetic cathinones in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25281225/"
+    }
+  },
+  "nodes": {
+    "st-dat": {
+      "name": "Dopamine transporter (DAT)",
+      "kind": "Target",
+      "definition": "A membrane carrier that normally moves extracellular dopamine into a cell. Binding, uptake inhibition, and outward movement of dopamine are distinct measurements."
+    },
+    "st-net": {
+      "name": "Norepinephrine transporter (NET)",
+      "kind": "Target",
+      "definition": "A membrane carrier that clears norepinephrine. Its contribution to dopamine clearance varies across brain regions."
+    },
+    "st-da-uptake": {
+      "name": "Dopamine accumulation in nerve terminals",
+      "kind": "Event",
+      "definition": "Dopamine taken up by isolated nerve endings, or synaptosomes, during an accumulation assay."
+    },
+    "st-vesicle-uptake": {
+      "name": "Vesicular dopamine accumulation",
+      "kind": "Event",
+      "definition": "Dopamine stored inside isolated synaptic vesicles. This assay samples a different membrane from the nerve-terminal uptake assay."
+    },
+    "st-outflow": {
+      "name": "Dopamine release from striatal tissue",
+      "kind": "Endpoint",
+      "definition": "Dopamine leaving a striatal slice, measured at rest or after electrical stimulation."
+    },
+    "st-dat-efflux": {
+      "name": "DAT-mediated dopamine efflux",
+      "kind": "Event",
+      "definition": "Outward movement of preloaded dopamine through a transporter-expressing cell preparation."
+    },
+    "st-extrada": {
+      "name": "Extracellular striatal dopamine",
+      "kind": "Endpoint",
+      "definition": "Dopamine available outside cells in the striatum. Microdialysis samples it chemically; dopamine-sensitive PET estimates changes indirectly."
+    },
+    "st-skamp": {
+      "name": "Classroom ADHD symptom score",
+      "kind": "Endpoint",
+      "definition": "The SKAMP scale records classroom observations of attention and behavior. A lower score indicates fewer observed difficulties."
+    },
+    "st-symptoms": {
+      "name": "ADHD rating-scale score",
+      "kind": "Endpoint",
+      "definition": "A symptom score used to compare change during controlled ADHD studies."
+    },
+    "st-nasodium": {
+      "name": "Voltage-gated sodium channel",
+      "kind": "Target",
+      "definition": "A membrane protein that permits the rapid sodium current that initiates a nerve action potential."
+    },
+    "st-nasal": {
+      "name": "Nasal mucosal anesthesia",
+      "kind": "Endpoint",
+      "definition": "Loss of sensation at the treated nasal site, assessed before a diagnostic procedure."
+    },
+    "st-wake": {
+      "name": "Maintenance of Wakefulness Test latency",
+      "kind": "Endpoint",
+      "definition": "Time to sleep onset while a participant attempts to remain awake under standardized conditions."
+    },
+    "st-a1": {
+      "name": "Adenosine A₁ receptor",
+      "kind": "Target",
+      "definition": "A receptor for extracellular adenosine. A PET tracer can quantify the sites available to bind after caffeine exposure."
+    },
+    "st-cbf": {
+      "name": "Cerebral blood flow",
+      "kind": "Endpoint",
+      "definition": "Blood delivered to brain tissue per unit time, measurable with perfusion imaging."
+    },
+    "st-nach": {
+      "name": "α4β2-containing nicotinic receptor",
+      "kind": "Target",
+      "definition": "An acetylcholine-gated ion channel containing α4 and β2 subunits. Occupancy and the current produced by stimulation are measured separately."
+    },
+    "st-ach-current": {
+      "name": "Acetylcholine-evoked ion current",
+      "kind": "Endpoint",
+      "definition": "Charge flow measured under voltage clamp when acetylcholine is applied to cells expressing a nicotinic receptor."
+    },
+    "st-motor": {
+      "name": "Locomotor activity in mice",
+      "kind": "Endpoint",
+      "definition": "Horizontal movement recorded in an activity chamber during an observation period."
+    },
+    "st-global": {
+      "name": "Parent-rated global ADHD improvement",
+      "kind": "Endpoint",
+      "definition": "A caregiver’s assessment of overall change compared with the child’s baseline during a clinical trial."
+    },
+    "st-sodium-block": {
+      "name": "Sodium-channel blockade by cocaine",
+      "kind": "Event",
+      "definition": "Reversible suppression of voltage-gated sodium conductance during cocaine exposure."
+    },
+    "st-conduction": {
+      "name": "Peripheral nerve impulse conduction",
+      "kind": "Endpoint",
+      "definition": "Propagation of an action potential along a peripheral nerve fiber."
+    }
+  },
+  "drugs": [
+    {
+      "id": "amphetamine",
+      "name": "Amphetamine",
+      "aliases": [
+        "Amfetamine",
+        "Racemic amphetamine",
+        "Evekeo"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The racemic medicine contains equal amounts of two enantiomers. Human classroom trials evaluate the mixture, while laboratory studies can test each form separately.",
+      "claims": [
+        {
+          "id": "st-amphetamine-uptake",
+          "from": "amphetamine",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Amphetamine pharmacology summarized in the racemic product label",
+          "strength": "Limited",
+          "rationale": "The label identifies dopamine reuptake inhibition as an amphetamine action. The cited section summarizes the mechanism across preparations.",
+          "evidence": [
+            {
+              "source": "st-rac-label",
+              "locator": "§12.1, Mechanism of Action; §12.2, racemate",
+              "system": "Regulatory pharmacology summary for oral racemic amphetamine",
+              "measure": "Presynaptic dopamine reuptake",
+              "result": "Amphetamines inhibit dopamine reuptake; the product contains both optical isomers.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "st-amphetamine-classroom",
+          "from": "amphetamine",
+          "predicate": "reduces",
+          "to": "st-skamp",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Children with ADHD in a placebo-controlled laboratory-classroom study",
+          "strength": "Well supported",
+          "rationale": "Teachers scored the same clinical endpoint after active treatment and placebo. This directly assesses classroom behavior.",
+          "evidence": [
+            {
+              "source": "st-rac-label",
+              "locator": "§14, Study 1 (NCT01986062), Table 3",
+              "system": "Children aged 6–12 years with ADHD; randomized crossover",
+              "measure": "SKAMP combined score at the prespecified assessment",
+              "result": "The immediate-release racemate produced a lower combined score than placebo.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dextroamphetamine",
+      "name": "Dextroamphetamine",
+      "aliases": [
+        "Dexamfetamine",
+        "Dexamphetamine",
+        "D-amphetamine",
+        "Dexedrine"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The dextrorotatory isomer alters both catecholamine accumulation in nerve endings and transmitter release in brain slices.",
+      "claims": [
+        {
+          "id": "st-dextroamphetamine-dat",
+          "from": "dextroamphetamine",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Dopamine transport by human DAT during D-amphetamine exposure",
+          "strength": "Well supported",
+          "rationale": "The assay measures dopamine entry into cells expressing human DAT, separately from release by preloaded cells.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Methods, Drugs; Table 2, amphetamine row",
+              "system": "Human DAT expressed in HEK293 cells; D-amphetamine tested",
+              "measure": "Dopamine tracer uptake",
+              "result": "The D-isomer inhibited inward dopamine transport.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-dextroamphetamine-uptake",
+          "from": "dextroamphetamine",
+          "predicate": "reduces",
+          "to": "st-da-uptake",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Dopamine accumulation in isolated rat striatal nerve endings",
+          "strength": "Well supported",
+          "rationale": "The experiment compared both isomers in the same preparation and measured recovered dopamine.",
+          "evidence": [
+            {
+              "source": "st-easton",
+              "locator": "Abstract, synaptosomal accumulation comparison",
+              "system": "Isolated rat striatal synaptosomes",
+              "measure": "Dopamine accumulated in the preparation",
+              "result": "The D-isomer inhibited accumulation more potently than the L-isomer.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methylphenidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-dextroamphetamine-vesicles",
+          "from": "dextroamphetamine",
+          "predicate": "reduces",
+          "to": "st-vesicle-uptake",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Isolated rat-brain synaptic vesicles",
+          "strength": "Well supported",
+          "rationale": "The vesicle assay isolates a storage step that can be measured separately from uptake into an intact terminal.",
+          "evidence": [
+            {
+              "source": "st-easton",
+              "locator": "Abstract, vesicular accumulation comparison",
+              "system": "Rat striatal vesicle fraction",
+              "measure": "Vesicular dopamine accumulation",
+              "result": "Dextroamphetamine reduced accumulation and was more potent than its L-isomer.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methylphenidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-dextroamphetamine-release",
+          "from": "dextroamphetamine",
+          "predicate": "increases",
+          "to": "st-outflow",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Rat striatal slices studied at rest and during electrical stimulation",
+          "strength": "Well supported",
+          "rationale": "The release assay collects neurotransmitter leaving intact slices. The isomer comparison applies to the striatal preparation.",
+          "evidence": [
+            {
+              "source": "st-easton",
+              "locator": "Abstract, basal and electrically stimulated release",
+              "system": "Rat striatal slices; D-isomer compared with L-isomer",
+              "measure": "Dopamine outflow in basal and electrically stimulated conditions",
+              "result": "The D-isomer was more potent than the L-isomer in both release measurements.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-dextroamphetamine-global-response",
+          "from": "dextroamphetamine",
+          "predicate": "is associated with",
+          "to": "st-global",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Two-period crossover in children with ADHD",
+          "strength": "Limited",
+          "rationale": "The two active agents were compared in the same children. Improvement was judged against baseline in this active-comparator study.",
+          "evidence": [
+            {
+              "source": "st-classroom-pair",
+              "locator": "Abstract, parental global-improvement ratings",
+              "system": "125 children with ADHD; double-blind active-treatment crossover",
+              "measure": "Proportion rated globally improved by parents relative to baseline",
+              "result": "Parents rated 69% globally improved during the dextroamphetamine phase.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methylphenidate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lisdexamfetamine",
+      "name": "Lisdexamfetamine",
+      "aliases": [
+        "Lisdexamphetamine",
+        "Vyvanse",
+        "Elvanse"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A prodrug converted in blood to dextroamphetamine. The active product has its own record and experimentally measured target effects.",
+      "claims": [
+        {
+          "id": "st-lisdexamfetamine-conversion",
+          "from": "lisdexamfetamine",
+          "predicate": "is converted to",
+          "to": "dextroamphetamine",
+          "branch": "Metabolism",
+          "stage": "Signaling",
+          "scope": "Human red blood cell fractions exposed to lisdexamfetamine",
+          "strength": "Well supported",
+          "rationale": "Fractionation locates the conversion in the red blood cell cytosol, separating the prodrug from its active product.",
+          "evidence": [
+            {
+              "source": "st-rbc",
+              "locator": "Results, red blood cell cytosol and membrane fractions",
+              "system": "Human red blood cell fractions studied outside the body",
+              "measure": "Formation of dextroamphetamine after addition of lisdexamfetamine",
+              "result": "Dextroamphetamine appeared in the cytosolic preparation.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-lisdexamfetamine-parent",
+          "from": "lisdexamfetamine",
+          "predicate": "shows no detectable binding at",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Parent compound in the uptake-site binding assay summarized in the label",
+          "strength": "Limited",
+          "rationale": "The label reports a negative in vitro result for the parent. Its scope is limited to the tested assay.",
+          "evidence": [
+            {
+              "source": "st-ldx-label",
+              "locator": "§12.1, Mechanism of Action",
+              "system": "In vitro uptake-site binding studies summarized in the label",
+              "measure": "Binding at dopamine reuptake sites",
+              "result": "The parent compound showed no detectable binding to these sites.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "st-lisdexamfetamine-adhd",
+          "from": "lisdexamfetamine",
+          "predicate": "reduces",
+          "to": "st-symptoms",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Controlled studies in patients with ADHD",
+          "strength": "Well supported",
+          "rationale": "The label reports placebo-controlled changes on the ADHD rating scale after oral prodrug treatment.",
+          "evidence": [
+            {
+              "source": "st-ldx-label",
+              "locator": "§14.1, ADHD studies; pediatric parallel-group trial",
+              "system": "Children with ADHD randomized to lisdexamfetamine or placebo",
+              "measure": "ADHD Rating Scale total score",
+              "result": "Symptom-score improvement was greater with lisdexamfetamine.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methamphetamine",
+      "name": "Methamphetamine",
+      "aliases": [
+        "Metamfetamine",
+        "Desoxyn"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Monoamine uptake and outward transporter flux can both be measured in cells exposed to methamphetamine.",
+      "claims": [
+        {
+          "id": "st-methamphetamine-st-dat",
+          "from": "methamphetamine",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Uptake of tracer into cells expressing one human monoamine transporter",
+          "strength": "Well supported",
+          "rationale": "Uptake was measured with the individual human transporter in a common cell background.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 2 and Table 2, Methamphetamine uptake measurements",
+              "system": "HEK293 cells expressing human DAT; D-methamphetamine tested",
+              "measure": "Accumulation of labeled dopamine",
+              "result": "Methamphetamine inhibited tracer uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methamphetamine-st-net",
+          "from": "methamphetamine",
+          "predicate": "inhibits uptake through",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Uptake of tracer into cells expressing one human monoamine transporter",
+          "strength": "Well supported",
+          "rationale": "Uptake was measured with the individual human transporter in a common cell background.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 2 and Table 2, Methamphetamine uptake measurements",
+              "system": "HEK293 cells expressing human NET; D-methamphetamine tested",
+              "measure": "Accumulation of labeled norepinephrine",
+              "result": "Methamphetamine inhibited tracer uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methamphetamine-efflux",
+          "from": "methamphetamine",
+          "predicate": "promotes",
+          "to": "st-dat-efflux",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Dopamine-loaded cells expressing human DAT",
+          "strength": "Well supported",
+          "rationale": "Investigators tested release separately from uptake and compared it with a transporter-blocker control.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 3 and Table 3, dopamine release",
+              "system": "HEK293 cells expressing DAT; preloaded dopamine; D-methamphetamine tested",
+              "measure": "Loss of preloaded intracellular dopamine",
+              "result": "Methamphetamine produced dopamine efflux in the release experiment.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methylphenidate",
+      "name": "Methylphenidate",
+      "aliases": [
+        "Ritalin",
+        "Concerta",
+        "MPH"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The racemate inhibits dopamine accumulation in nerve terminals. Its effect on storage vesicles is much weaker in the same study.",
+      "claims": [
+        {
+          "id": "st-methylphenidate-uptake",
+          "from": "methylphenidate",
+          "predicate": "reduces",
+          "to": "st-da-uptake",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Dopamine accumulation in isolated rat striatal nerve endings",
+          "strength": "Well supported",
+          "rationale": "The same experiment assayed terminal and vesicle fractions, providing a direct comparison of the two sites.",
+          "evidence": [
+            {
+              "source": "st-easton",
+              "locator": "Abstract, methylphenidate synaptosomal-versus-vesicular result",
+              "system": "Rat striatal synaptosomes",
+              "measure": "Dopamine accumulation during methylphenidate exposure",
+              "result": "Methylphenidate potently inhibited accumulation in the terminal preparation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methylphenidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methylphenidate-vesicles",
+          "from": "methylphenidate",
+          "predicate": "weakly inhibits",
+          "to": "st-vesicle-uptake",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Isolated rat-brain vesicles compared with nerve terminals",
+          "strength": "Well supported",
+          "rationale": "A side-by-side experiment found a weaker effect in the vesicle assay.",
+          "evidence": [
+            {
+              "source": "st-easton",
+              "locator": "Abstract, methylphenidate synaptosomal-versus-vesicular result",
+              "system": "Rat synaptic vesicles and synaptosomes",
+              "measure": "Relative sensitivity of dopamine accumulation to methylphenidate",
+              "result": "Vesicular accumulation was less sensitive than terminal uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methylphenidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methylphenidate-striatum",
+          "from": "methylphenidate",
+          "predicate": "increases",
+          "to": "st-extrada",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Extracellular dopamine sampled in the rat striatum",
+          "strength": "Well supported",
+          "rationale": "Microdialysis measured dopamine outside cells. This endpoint reflects the balance of release and clearance.",
+          "evidence": [
+            {
+              "source": "st-bymaster",
+              "locator": "Abstract, microdialysis results for methylphenidate",
+              "system": "Rat striatum in vivo",
+              "measure": "Dopamine concentration in striatal dialysate",
+              "result": "Extracellular striatal dopamine increased following methylphenidate.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-methylphenidate-human-dat",
+          "from": "methylphenidate",
+          "predicate": "occupies",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Striatal dopamine-transporter occupancy in adult volunteers",
+          "strength": "Well supported",
+          "rationale": "PET quantified transporter availability during several exposures in the same experimental design.",
+          "evidence": [
+            {
+              "source": "st-mph-human",
+              "locator": "Abstract, PET occupancy results",
+              "system": "Seven healthy adults after oral racemic methylphenidate",
+              "measure": "Striatal [¹¹C]cocaine binding",
+              "result": "Estimated DAT occupancy increased across the exposures tested.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-methylphenidate-global-response",
+          "from": "methylphenidate",
+          "predicate": "is associated with",
+          "to": "st-global",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Two-period crossover in children with ADHD",
+          "strength": "Limited",
+          "rationale": "The two active agents were compared in the same children. Improvement was judged against baseline in this active-comparator study.",
+          "evidence": [
+            {
+              "source": "st-classroom-pair",
+              "locator": "Abstract, parental global-improvement ratings",
+              "system": "125 children with ADHD; double-blind active-treatment crossover",
+              "measure": "Proportion rated globally improved by parents relative to baseline",
+              "result": "Parents rated 73% globally improved during the methylphenidate phase.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methylphenidate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dexmethylphenidate",
+      "name": "Dexmethylphenidate",
+      "aliases": [
+        "D-threo-methylphenidate",
+        "Focalin"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The D-threo enantiomer produces regionally specific tracer binding in primate brain and increased extracellular dopamine in rats.",
+      "claims": [
+        {
+          "id": "st-dexmethylphenidate-dat",
+          "from": "dexmethylphenidate",
+          "predicate": "binds",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "D-threo tracer in dopamine-transporter-rich basal ganglia",
+          "strength": "Well supported",
+          "rationale": "PET compared the radiolabeled enantiomers and found specific accumulation for the D form.",
+          "evidence": [
+            {
+              "source": "st-d-isomer",
+              "locator": "Abstract, human and baboon PET experiments",
+              "system": "Human and baboon brain; D-threo and L-threo radiotracers",
+              "measure": "Regional tracer retention",
+              "result": "D-threo tracer accumulated preferentially in basal ganglia; the L form had mainly nonspecific binding.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-dexmethylphenidate-dopamine",
+          "from": "dexmethylphenidate",
+          "predicate": "increases",
+          "to": "st-extrada",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "D-threo and L-threo enantiomers compared in rat brain",
+          "strength": "Well supported",
+          "rationale": "The investigators sampled extracellular dopamine in a separate animal experiment.",
+          "evidence": [
+            {
+              "source": "st-d-isomer",
+              "locator": "Abstract, rat microdialysis experiment",
+              "system": "Rat striatal microdialysis",
+              "measure": "Extracellular dopamine concentration",
+              "result": "The D form increased extracellular dopamine; the L form produced no detectable increase under the tested conditions.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocaine",
+      "name": "Cocaine",
+      "aliases": [
+        "Cocaine hydrochloride",
+        "Goprelto"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The monoamine transporter and the voltage-gated sodium channel support two distinct branches of cocaine pharmacology.",
+      "claims": [
+        {
+          "id": "st-cocaine-dat",
+          "from": "cocaine",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Cultured cells expressing human DAT",
+          "strength": "Well supported",
+          "rationale": "The assay tested dopamine uptake separately from dopamine release.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Table 2, cocaine row; Figure 3 release control",
+              "system": "HEK293 cells expressing human DAT",
+              "measure": "Dopamine uptake",
+              "result": "Cocaine inhibited uptake and served as a blocker control in the efflux assay.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-cocaine-sodium",
+          "from": "cocaine",
+          "predicate": "blocks",
+          "to": "st-nasodium",
+          "branch": "Peripheral nerves",
+          "stage": "Target",
+          "scope": "Local anesthetic action in conducting nerve fibers",
+          "strength": "Limited",
+          "rationale": "The FDA label identifies a reversible sodium-channel block in peripheral nerve fibers.",
+          "evidence": [
+            {
+              "source": "st-cocaine-label",
+              "locator": "§12.1, Mechanism of Action",
+              "system": "Regulatory summary of local anesthetic pharmacology",
+              "measure": "Voltage-dependent sodium conductance",
+              "result": "Reversible sodium-channel blockade impairs action-potential propagation.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ],
+          "event": "st-sodium-block"
+        },
+        {
+          "id": "st-cocaine-anesthesia",
+          "from": "cocaine",
+          "predicate": "produces",
+          "to": "st-nasal",
+          "branch": "Peripheral nerves",
+          "stage": "Clinical observation",
+          "scope": "Adults undergoing nasal diagnostic procedures",
+          "strength": "Well supported",
+          "rationale": "The randomized clinical study measured pain at the locally treated site.",
+          "evidence": [
+            {
+              "source": "st-cocaine-label",
+              "locator": "§14, Clinical Studies; analgesic success",
+              "system": "Topical nasal treatment compared with placebo",
+              "measure": "Anesthesia by monofilament pain testing and need for additional anesthesia",
+              "result": "More treated participants met the prespecified analgesic-success criteria than participants receiving placebo.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-cocaine-conduction",
+          "from": "st-sodium-block",
+          "predicate": "reduces",
+          "to": "st-conduction",
+          "branch": "Peripheral nerves",
+          "stage": "Signaling",
+          "scope": "Nerve fibers exposed to a local anesthetic",
+          "strength": "Limited",
+          "rationale": "The published pharmacology summary identifies this action. The evidence comes from its account of earlier measurements.",
+          "evidence": [
+            {
+              "source": "st-cocaine-label",
+              "locator": "§12.1, sodium conductance and impulse propagation",
+              "system": "Regulatory pharmacology summary of nerve-fiber conduction",
+              "measure": "Transient rise in sodium conductance during action potentials",
+              "result": "Cocaine interrupts impulse conduction by blocking voltage-gated sodium channels.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modafinil",
+      "name": "Modafinil",
+      "aliases": [
+        "Provigil"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A wake-promoting racemate with measurable dopamine-transporter engagement in humans.",
+      "claims": [
+        {
+          "id": "st-modafinil-dat",
+          "from": "modafinil",
+          "predicate": "occupies",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Transporter PET in the human striatum",
+          "strength": "Well supported",
+          "rationale": "Tracer displacement measures target engagement in the human brain under study conditions.",
+          "evidence": [
+            {
+              "source": "st-mod-pet",
+              "locator": "Results, dopamine transporter PET",
+              "system": "10 healthy men",
+              "measure": "Striatal binding of [¹¹C]cocaine",
+              "result": "Specific tracer binding fell after modafinil, indicating transporter occupancy.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-modafinil-dopamine",
+          "from": "modafinil",
+          "predicate": "is associated with increased",
+          "to": "st-extrada",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Human striatal dopamine inferred from raclopride PET",
+          "strength": "Limited",
+          "rationale": "Endogenous dopamine competes with raclopride. The scan supports an extracellular dopamine change indirectly.",
+          "evidence": [
+            {
+              "source": "st-mod-pet",
+              "locator": "Results, [¹¹C]raclopride PET",
+              "system": "10 healthy men",
+              "measure": "D₂/D₃ tracer availability",
+              "result": "Raclopride displacement was consistent with increased extracellular dopamine.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armodafinil",
+      "name": "Armodafinil",
+      "aliases": [
+        "R-modafinil",
+        "Nuvigil"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "The R-enantiomer of modafinil. PET separates its transporter occupancy from changes in dopamine-sensitive receptor tracer binding.",
+      "claims": [
+        {
+          "id": "st-armodafinil-dat",
+          "from": "armodafinil",
+          "predicate": "occupies",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Transporter PET in the human striatum",
+          "strength": "Well supported",
+          "rationale": "Tracer displacement measures target engagement in the human brain under study conditions.",
+          "evidence": [
+            {
+              "source": "st-arm-pet",
+              "locator": "Results, dopamine transporter PET",
+              "system": "Adults studied after oral armodafinil",
+              "measure": "Striatal binding of [¹¹C]altropane",
+              "result": "Specific tracer binding fell after armodafinil, indicating transporter occupancy.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-armodafinil-dopamine",
+          "from": "armodafinil",
+          "predicate": "is associated with increased",
+          "to": "st-extrada",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Human striatal dopamine inferred from raclopride PET",
+          "strength": "Limited",
+          "rationale": "Endogenous dopamine competes with raclopride. The scan supports an extracellular dopamine change indirectly.",
+          "evidence": [
+            {
+              "source": "st-arm-pet",
+              "locator": "Results, [¹¹C]raclopride PET",
+              "system": "Adults studied after oral armodafinil",
+              "measure": "D₂/D₃ tracer availability",
+              "result": "Raclopride displacement was consistent with increased extracellular dopamine.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "st-armodafinil-wake",
+          "from": "armodafinil",
+          "predicate": "increases",
+          "to": "st-wake",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Adults with narcolepsy in a controlled trial",
+          "strength": "Well supported",
+          "rationale": "The study timed sleep onset under a standardized wakefulness challenge.",
+          "evidence": [
+            {
+              "source": "st-nuvigil",
+              "locator": "§14.2, Narcolepsy; MWT result",
+              "system": "Adults with narcolepsy randomized to armodafinil or placebo",
+              "measure": "Mean latency to sleep onset during daytime testing",
+              "result": "The armodafinil group maintained wakefulness longer than the placebo group.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solriamfetol",
+      "name": "Solriamfetol",
+      "aliases": [
+        "JZP-110",
+        "Sunosi"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Dopamine and norepinephrine uptake assays identify two transporter actions. A clinical wakefulness test measures a separate outcome.",
+      "claims": [
+        {
+          "id": "st-solriamfetol-st-dat",
+          "from": "solriamfetol",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "In vitro monoamine uptake assay",
+          "strength": "Well supported",
+          "rationale": "A concentration-response experiment measured inhibition for this transporter.",
+          "evidence": [
+            {
+              "source": "st-sol-study",
+              "locator": "Abstract, transporter uptake potencies",
+              "system": "In vitro monoamine uptake preparations",
+              "measure": "Dopamine uptake IC₅₀",
+              "result": "Half-maximal inhibition occurred at 2.9 µM under the assay conditions.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-solriamfetol-st-net",
+          "from": "solriamfetol",
+          "predicate": "inhibits uptake through",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "In vitro monoamine uptake assay",
+          "strength": "Well supported",
+          "rationale": "A concentration-response experiment measured inhibition for this transporter.",
+          "evidence": [
+            {
+              "source": "st-sol-study",
+              "locator": "Abstract, transporter uptake potencies",
+              "system": "In vitro monoamine uptake preparations",
+              "measure": "Norepinephrine uptake IC₅₀",
+              "result": "Half-maximal inhibition occurred at 4.4 µM under the assay conditions.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-solriamfetol-wake",
+          "from": "solriamfetol",
+          "predicate": "increases",
+          "to": "st-wake",
+          "branch": "Neural",
+          "stage": "Clinical observation",
+          "scope": "Narcolepsy trial at week 12",
+          "strength": "Well supported",
+          "rationale": "A placebo-controlled trial timed sleep onset and found a longer latency with active treatment.",
+          "evidence": [
+            {
+              "source": "st-sol-label",
+              "locator": "§14, Study 1, Figure 2",
+              "system": "Adults with narcolepsy; randomized placebo-controlled comparison",
+              "measure": "Maintenance of Wakefulness Test sleep latency",
+              "result": "The higher studied treatment group maintained wakefulness longer than placebo throughout the test sessions.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "aliases": [
+        "1,3,7-trimethylxanthine"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Clinical medicine",
+      "summary": "Receptor PET measures competition at cerebral adenosine sites. Perfusion PET can independently measure the blood-flow response.",
+      "claims": [
+        {
+          "id": "st-caffeine-a1",
+          "from": "caffeine",
+          "predicate": "occupies",
+          "to": "st-a1",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Human cerebral A₁ receptor PET during caffeine exposure",
+          "strength": "Well supported",
+          "rationale": "Tracer displacement was quantified in relation to measured caffeine exposure.",
+          "evidence": [
+            {
+              "source": "st-caf-a1",
+              "locator": "Abstract, results of [¹⁸F]CPFPX PET",
+              "system": "Human cerebral PET",
+              "measure": "Availability of A₁ sites for [¹⁸F]CPFPX",
+              "result": "Availability decreased as caffeine exposure increased.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-caffeine-cbf",
+          "from": "caffeine",
+          "predicate": "reduces",
+          "to": "st-cbf",
+          "branch": "Vascular",
+          "stage": "Tissue response",
+          "scope": "Acute human cerebral perfusion experiment",
+          "strength": "Limited",
+          "rationale": "Perfusion was directly measured. Concurrent changes in carbon dioxide complicate attribution to one mechanism.",
+          "evidence": [
+            {
+              "source": "st-caf-flow",
+              "locator": "Abstract, perfusion and arterial gas measurements",
+              "system": "Human PET, before and after caffeine",
+              "measure": "Whole-brain perfusion",
+              "result": "Mean perfusion declined by approximately 30% in this experiment.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nicotine",
+      "name": "Nicotine",
+      "aliases": [
+        "Nicotinum",
+        "Nicotine replacement"
+      ],
+      "collections": [
+        "Stimulants",
+        "Autonomic Drugs"
+      ],
+      "role": "Clinical medicine",
+      "summary": "A nicotinic cholinergic ligand with central and peripheral actions. Brain receptor availability and heart rate can be measured in separate studies.",
+      "claims": [
+        {
+          "id": "st-nicotine-activation",
+          "from": "nicotine",
+          "predicate": "agonizes",
+          "to": "st-nach",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Human α4β2 receptor expressed in HEK293 cells",
+          "strength": "Well supported",
+          "rationale": "Patch-clamp recording measured a current evoked by nicotine through a defined receptor.",
+          "evidence": [
+            {
+              "source": "st-nic-activation",
+              "locator": "Abstract, agonist potency comparison",
+              "system": "Cells expressing the human α4β2 nicotinic acetylcholine receptor",
+              "measure": "Current evoked by nicotine under voltage clamp",
+              "result": "Nicotine activated a receptor-mediated current.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-nicotine-occupancy",
+          "from": "nicotine",
+          "predicate": "occupies",
+          "to": "st-nach",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Nicotine-containing cigarette exposure in human smokers",
+          "strength": "Limited",
+          "rationale": "PET supports receptor occupancy following smoking. The intervention included the other constituents of smoke.",
+          "evidence": [
+            {
+              "source": "st-nic-pet",
+              "locator": "Abstract, results for denicotinized and low-nicotine cigarettes",
+              "system": "Human smokers undergoing PET",
+              "measure": "α4β2-containing receptor occupancy",
+              "result": "The low-nicotine cigarette produced greater occupancy than the denicotinized cigarette.",
+              "stance": "Supports",
+              "directness": "Indirect"
+            }
+          ]
+        },
+        {
+          "id": "st-nicotine-current",
+          "from": "nicotine",
+          "predicate": "reduces subsequent",
+          "to": "st-ach-current",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Rat α4β2 receptors expressed in frog oocytes after prolonged nicotine exposure",
+          "strength": "Limited",
+          "rationale": "Voltage clamp directly measured the later acetylcholine response. Persistent nicotine retained by oocytes affects interpretation.",
+          "evidence": [
+            {
+              "source": "st-nic-current",
+              "locator": "Abstract, voltage-clamp and co-incubation experiments",
+              "system": "Xenopus oocytes expressing rat α4β2 nicotinic receptors",
+              "measure": "Acetylcholine-evoked currents following nicotine incubation",
+              "result": "Prior nicotine exposure depressed the subsequent current; the co-incubation experiment implicated nicotine released from oocytes.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "st-nicotine-heart",
+          "from": "nicotine",
+          "predicate": "increases",
+          "to": "aut-hr",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Short-term oral nicotine exposure in healthy nonsmokers",
+          "strength": "Well supported",
+          "rationale": "The study tested nicotine and placebo and recorded heart rate during exposure.",
+          "evidence": [
+            {
+              "source": "st-nic-hr",
+              "locator": "Abstract, Results",
+              "system": "Forty healthy nicotine-naive adults studied with a lozenge or placebo",
+              "measure": "Heart rate during and after the study exposure",
+              "result": "Heart rate rose from a mean of 75 to 78 beats per minute after nicotine; the placebo group showed no significant change.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cathinone",
+      "name": "Cathinone",
+      "aliases": [
+        "Khat alkaloid",
+        "Cathinone (parent compound)"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Nonmedical substance",
+      "summary": "This naturally occurring stimulant has transporter evidence in isolated cells and cardiovascular measurements in a small placebo-controlled human study.",
+      "claims": [
+        {
+          "id": "st-cathinone-st-dat",
+          "from": "cathinone",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Uptake of tracer into cells expressing one human monoamine transporter",
+          "strength": "Well supported",
+          "rationale": "Uptake was measured with the individual human transporter in a common cell background.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 2 and Table 2, Cathinone uptake measurements",
+              "system": "HEK293 cells expressing human DAT; racemic test compound",
+              "measure": "Accumulation of labeled dopamine",
+              "result": "Cathinone inhibited tracer uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-cathinone-st-net",
+          "from": "cathinone",
+          "predicate": "inhibits uptake through",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Uptake of tracer into cells expressing one human monoamine transporter",
+          "strength": "Well supported",
+          "rationale": "Uptake was measured with the individual human transporter in a common cell background.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 2 and Table 2, Cathinone uptake measurements",
+              "system": "HEK293 cells expressing human NET; racemic test compound",
+              "measure": "Accumulation of labeled norepinephrine",
+              "result": "Cathinone inhibited tracer uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-cathinone-efflux",
+          "from": "cathinone",
+          "predicate": "promotes",
+          "to": "st-dat-efflux",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Dopamine-loaded cells expressing human DAT",
+          "strength": "Well supported",
+          "rationale": "Investigators tested release separately from uptake and compared it with a transporter-blocker control.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 3 and Table 3, dopamine release",
+              "system": "HEK293 cells expressing DAT; preloaded dopamine; racemic test compound",
+              "measure": "Loss of preloaded intracellular dopamine",
+              "result": "Cathinone produced dopamine efflux in the release experiment.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-cathinone-heart",
+          "from": "cathinone",
+          "predicate": "increases",
+          "to": "aut-hr",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Six healthy men in an oral crossover study",
+          "strength": "Limited",
+          "rationale": "Each participant received cathinone and placebo, but the sample was small.",
+          "evidence": [
+            {
+              "source": "st-cat-hr",
+              "locator": "Abstract, cardiovascular results",
+              "system": "Double-blind crossover in six volunteers",
+              "measure": "Heart rate during cathinone and placebo sessions",
+              "result": "Heart rate increased after cathinone.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methcathinone",
+      "name": "Methcathinone",
+      "aliases": [
+        "Ephedrone"
+      ],
+      "collections": [
+        "Stimulants"
+      ],
+      "role": "Nonmedical substance",
+      "summary": "Human-transporter cell assays directly compare uptake with outward dopamine flux for this synthetic cathinone.",
+      "claims": [
+        {
+          "id": "st-methcathinone-st-dat",
+          "from": "methcathinone",
+          "predicate": "inhibits uptake through",
+          "to": "st-dat",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Uptake of tracer into cells expressing one human monoamine transporter",
+          "strength": "Well supported",
+          "rationale": "Uptake was measured with the individual human transporter in a common cell background.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 2 and Table 2, Methcathinone uptake measurements",
+              "system": "HEK293 cells expressing human DAT; racemic test compound",
+              "measure": "Accumulation of labeled dopamine",
+              "result": "Methcathinone inhibited tracer uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methcathinone-st-net",
+          "from": "methcathinone",
+          "predicate": "inhibits uptake through",
+          "to": "st-net",
+          "branch": "Neural",
+          "stage": "Target",
+          "scope": "Uptake of tracer into cells expressing one human monoamine transporter",
+          "strength": "Well supported",
+          "rationale": "Uptake was measured with the individual human transporter in a common cell background.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 2 and Table 2, Methcathinone uptake measurements",
+              "system": "HEK293 cells expressing human NET; racemic test compound",
+              "measure": "Accumulation of labeled norepinephrine",
+              "result": "Methcathinone inhibited tracer uptake.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methcathinone-efflux",
+          "from": "methcathinone",
+          "predicate": "promotes",
+          "to": "st-dat-efflux",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Dopamine-loaded cells expressing human DAT",
+          "strength": "Well supported",
+          "rationale": "Investigators tested release separately from uptake and compared it with a transporter-blocker control.",
+          "evidence": [
+            {
+              "source": "st-simmler",
+              "locator": "Figure 3 and Table 3, dopamine release",
+              "system": "HEK293 cells expressing DAT; preloaded dopamine; racemic test compound",
+              "measure": "Loss of preloaded intracellular dopamine",
+              "result": "Methcathinone produced dopamine efflux in the release experiment.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "dextroamphetamine",
+                "methamphetamine",
+                "cathinone",
+                "methcathinone",
+                "cocaine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-methcathinone-locomotion",
+          "from": "methcathinone",
+          "predicate": "increases",
+          "to": "st-motor",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Motor behavior in mice during acute exposure",
+          "strength": "Well supported",
+          "rationale": "Investigators compared movement with the vehicle condition. The behavioral findings apply to mice.",
+          "evidence": [
+            {
+              "source": "st-methc-motor",
+              "locator": "Results, Locomotor Activity; methcathinone time course",
+              "system": "Mice in activity chambers",
+              "measure": "Horizontal movement over time",
+              "result": "Methcathinone produced a time-dependent increase in locomotor activity.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": []
+}

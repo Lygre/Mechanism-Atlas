@@ -37,7 +37,7 @@
 		73AE50BC372C44A213B6A303 /* Content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Content; sourceTree = SOURCE_ROOT; };
 		790C2574FEF7C4213CF8E17D /* EditionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditionView.swift; sourceTree = "<group>"; };
 		8D110AAC115C6224543D601C /* AtlasJourneyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasJourneyTests.swift; sourceTree = "<group>"; };
-		97201E18C24DC83782272B4E /* MechanismAtlas.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MechanismAtlas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97201E18C24DC83782272B4E /* Mechanism Atlas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mechanism Atlas.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F8F8F3753EE42E8947D874A /* ComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonView.swift; sourceTree = "<group>"; };
 		AB3DC9FED9A6F83DCF159054 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
 		C39225F566BEC11E04F2F3FB /* AtlasStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasStyle.swift; sourceTree = "<group>"; };
@@ -101,7 +101,7 @@
 			isa = PBXGroup;
 			children = (
 				3CC2C598A8509D72325FE4B2 /* AtlasUITests.xctest */,
-				97201E18C24DC83782272B4E /* MechanismAtlas.app */,
+				97201E18C24DC83782272B4E /* Mechanism Atlas.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -127,7 +127,7 @@
 				0ED3FD49BA8880586CDF0F09 /* AtlasCore */,
 			);
 			productName = MechanismAtlas;
-			productReference = 97201E18C24DC83782272B4E /* MechanismAtlas.app */;
+			productReference = 97201E18C24DC83782272B4E /* Mechanism Atlas.app */;
 			productType = "com.apple.product-type.application";
 		};
 		918C98652DEC71B4075D78A9 /* AtlasUITests */ = {
@@ -323,6 +323,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = F54NBB76Q7;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -395,6 +396,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = F54NBB76Q7;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -499,7 +501,7 @@
 				54A24C8237C2D9F6F47DA0AD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
+			defaultConfigurationName = Release;
 		};
 		6D051418BA6D228175E46B29 /* Build configuration list for PBXProject "MechanismAtlas" */ = {
 			isa = XCConfigurationList;
@@ -508,7 +510,7 @@
 				1CB675B6EA0A4A4DE10824CD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
+			defaultConfigurationName = Release;
 		};
 		8686EB0FD4B040820487F95C /* Build configuration list for PBXNativeTarget "MechanismAtlas" */ = {
 			isa = XCConfigurationList;
@@ -517,7 +519,7 @@
 				B6B94B8871B8ECD0C9B038A5 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 

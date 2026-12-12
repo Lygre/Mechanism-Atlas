@@ -752,25 +752,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.46.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -792,25 +774,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.08.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -832,24 +796,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -4.41.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -871,12 +818,7 @@
               "measure": "Maximum heart rate on 24-hour ECG",
               "result": "Maximum heart rate decreased in this treatment group.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "acebutolol",
-                "talinolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -898,16 +840,7 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -1044,25 +977,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.83.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1084,25 +999,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.04.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1124,24 +1021,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.93.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1323,15 +1203,7 @@
               "measure": "Relative β₁-blocking potency",
               "result": "Arotinolol and pindolol showed similar cardiac antagonist activity and both exceeded propranolol in the atrial preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "arotinolol",
-                "pindolol",
-                "propranolol",
-                "oxprenolol",
-                "alprenolol",
-                "labetalol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -1366,25 +1238,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.66.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1406,25 +1260,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.99.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1446,24 +1282,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -4.11.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1485,12 +1304,7 @@
               "measure": "Maximum heart rate on 24-hour ECG",
               "result": "Maximum heart rate decreased in this treatment group.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "acebutolol",
-                "talinolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1512,16 +1326,7 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -1675,25 +1480,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.21.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1715,25 +1502,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.38.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1755,24 +1524,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.97.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1911,11 +1663,7 @@
               "measure": "Heart rate after oral treatment",
               "result": "Heart rate decreased after bevantolol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "bevantolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1937,11 +1685,7 @@
               "measure": "Radioligand displacement at adrenergic receptor subtypes",
               "result": "Bevantolol showed preferential binding to β₁ sites among the β subtypes examined.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "bevantolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1955,7 +1699,7 @@
         "Autonomic Drugs"
       ],
       "role": "Clinical medicine",
-      "summary": "A β₁-preferring blocker with direct comparisons against metoprolol and propranolol.",
+      "summary": "A β₁-preferring blocker studied for its receptor affinity and physiological effects.",
       "claims": [
         {
           "id": "aut-bisoprolol-binds-b1",
@@ -1975,25 +1719,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.83.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2015,25 +1741,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.70.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2055,24 +1763,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.67.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2094,12 +1785,7 @@
               "measure": "Heart rate in minute five at 70% of maximum work rate",
               "result": "Exercise heart rate fell by 24% and 25% under the tested exposure.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "propranolol",
-                "bisoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2121,12 +1807,7 @@
               "measure": "Specific airway conductance during inhaled isoprenaline challenge",
               "result": "The agonist dose ratio relative to placebo was 1.04 and 3.4.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "propranolol",
-                "bisoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2148,12 +1829,7 @@
               "measure": "Tissue cyclic AMP after agonist stimulation",
               "result": "The cAMP rise declined with increasing bisoprolol concentration.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propranolol",
-                "bisoprolol",
-                "ici-118551"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -2475,16 +2151,7 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -2600,11 +2267,7 @@
               "measure": "Antagonism of the chronotropic response over time",
               "result": "The racemate blocked isoprenaline-induced tachycardia. Its blockade persisted longer than that of an equieffective dose of the L-isomer.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "bunolol",
-                "levobunolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -2627,11 +2290,7 @@
               "measure": "Agonist-induced tachycardia",
               "result": "The rise in heart rate during the challenge was blunted following racemic bunolol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "bunolol",
-                "levobunolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -2665,25 +2324,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.51.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2705,25 +2346,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.85.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -2745,24 +2368,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.04.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3015,11 +2621,7 @@
               "measure": "Intraocular pressure in the two treatment arms",
               "result": "Carteolol and timolol both lowered intraocular pressure.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "carteolol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3076,25 +2678,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.75.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3116,25 +2700,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.40.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3156,24 +2722,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.30.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3195,12 +2744,7 @@
               "measure": "Force following isoprenaline stimulation and beta-blocker exposure",
               "result": "Force fell in the agonist-stimulated preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "nebivolol",
-                "carvedilol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3513,11 +3057,7 @@
               "measure": "pA₂ for surmountable antagonism at cardiac β₁ receptors",
               "result": "The pA₂ was 8.98 for dilevalol and 8.60 for labetalol in rat atria.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dilevalol",
-                "labetalol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -3734,11 +3274,7 @@
               "measure": "Relative affinity for the two receptor subtypes",
               "result": "The β₁/β₂ selectivity ratio was 30-fold under these matched assay conditions.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "landiolol",
-                "esmolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -3775,25 +3311,7 @@
               "measure": "Competition binding of radiolabeled CGP 12177",
               "result": "The β₂ log₁₀(KD in mol/L) was −9.26, compared with −6.52 at β₁.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -3815,12 +3333,7 @@
               "measure": "Agonist concentration–response curves in the presence of antagonists",
               "result": "In isolated human bronchi challenged with isoprenaline, pA₂ was 9.1 for ICI 118,551, 9.3 for propranolol and 5.3 for atenolol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ici-118551",
-                "propranolol",
-                "atenolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-bronchial-b2-blockade"
@@ -3843,12 +3356,7 @@
               "measure": "Isoprenaline-induced relaxation",
               "result": "In isolated human bronchi challenged with isoprenaline, pA₂ was 9.1 for ICI 118,551, 9.3 for propranolol and 5.3 for atenolol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ici-118551",
-                "propranolol",
-                "atenolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -4075,25 +3583,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.63.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4115,25 +3605,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.03.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4155,24 +3627,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.18.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4250,11 +3705,7 @@
               "measure": "Change in heart rate during 72 hours of infusion",
               "result": "Heart rate decreased more with landiolol than with esmolol. The estimated between-group difference was 4.7 beats/min.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "esmolol",
-                "landiolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4276,11 +3727,7 @@
               "measure": "Relative affinity for the two receptor subtypes",
               "result": "The β₁/β₂ selectivity ratio was 216-fold under these matched assay conditions.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "landiolol",
-                "esmolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -4382,14 +3829,7 @@
               "measure": "Concentration displacing half of bound tritiated CGP 12177",
               "result": "The cardiac binding IC₅₀ was 24.9 nM. In lung membranes, the β₂ binding IC₅₀ was 4810 nM.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "levobunolol",
-                "levobetaxolol",
-                "timolol",
-                "betaxolol",
-                "ici-118551"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -4425,11 +3865,7 @@
               "measure": "Serial intraocular pressure",
               "result": "Mean intraocular pressure fell by approximately 27% in the levobunolol groups.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "timolol",
-                "levobunolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4451,14 +3887,7 @@
               "measure": "Concentration displacing half of bound tritiated CGP 12177",
               "result": "The cardiac binding IC₅₀ was 42 nM. In lung membranes, the β₂ binding IC₅₀ was 0.3 nM.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "levobunolol",
-                "levobetaxolol",
-                "timolol",
-                "betaxolol",
-                "ici-118551"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4617,11 +4046,7 @@
               "measure": "Antagonist potency against atrial rate and force responses",
               "result": "Mepindolol pA₂ was 9.96 for rate and 9.52 for force. Pindolol values were 9.20 and 8.85 in the same assay.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "mepindolol",
-                "pindolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -4740,7 +4165,7 @@
         "Autonomic Drugs"
       ],
       "role": "Clinical medicine",
-      "summary": "A beta blocker with relative β₁ selectivity. Compare its affinity, cardiac effects and airway findings at documented exposures.",
+      "summary": "A beta blocker with relative β₁ selectivity. Study its affinity, cardiac effects and airway findings at documented exposures.",
       "claims": [
         {
           "id": "aut-metoprolol-binds-b1",
@@ -4760,25 +4185,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.26.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4800,25 +4207,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.89.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4840,24 +4229,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.16.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4879,12 +4251,7 @@
               "measure": "Heart rate in minute five at 70% of maximum work rate",
               "result": "Exercise heart rate fell by 26% under the tested exposure.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "propranolol",
-                "bisoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4906,12 +4273,7 @@
               "measure": "Specific airway conductance during inhaled isoprenaline challenge",
               "result": "The agonist dose ratio relative to placebo was 1.4.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "propranolol",
-                "bisoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4933,12 +4295,7 @@
               "measure": "Force following isoprenaline stimulation and beta-blocker exposure",
               "result": "Force fell in the agonist-stimulated preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "nebivolol",
-                "carvedilol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -4983,16 +4340,7 @@
               "measure": "Antagonist potency against isoproterenol-evoked tissue responses",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -5031,25 +4379,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.23.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5071,25 +4401,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.60.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5111,24 +4423,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.18.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5184,12 +4479,7 @@
               "measure": "Force following isoprenaline stimulation and beta-blocker exposure",
               "result": "Force fell in the agonist-stimulated preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "nebivolol",
-                "carvedilol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5428,11 +4718,7 @@
               "measure": "Intraocular pressure after a single instillation",
               "result": "The pressure reduction was similar to that measured after timolol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "nipradilol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5591,11 +4877,7 @@
               "measure": "Heart rate during exercise",
               "result": "The reported decrease was 36.3 beats/min.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "pindolol",
-                "oxprenolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5617,15 +4899,7 @@
               "measure": "Relative β₁-blocking potency",
               "result": "Oxprenolol and propranolol showed similar cardiac antagonist activity.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "arotinolol",
-                "pindolol",
-                "propranolol",
-                "oxprenolol",
-                "alprenolol",
-                "labetalol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -5889,11 +5163,7 @@
               "measure": "Heart rate during exercise",
               "result": "The reported decrease was 36.1 beats/min.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "pindolol",
-                "oxprenolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -5915,16 +5185,7 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -5962,25 +5223,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.14.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6002,25 +5245,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -4.99.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6064,16 +5289,7 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -6167,25 +5383,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.44.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6207,25 +5405,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.36.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6247,24 +5427,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.89.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6344,25 +5507,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.16.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6384,25 +5529,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.08.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6424,24 +5551,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.93.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6463,12 +5573,7 @@
               "measure": "Heart rate in minute five at 70% of maximum work rate",
               "result": "Exercise heart rate fell by 20% under the tested exposure.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "propranolol",
-                "bisoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6490,12 +5595,7 @@
               "measure": "Specific airway conductance during inhaled isoprenaline challenge",
               "result": "The agonist dose ratio relative to placebo was 30.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "metoprolol",
-                "propranolol",
-                "bisoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6517,12 +5617,7 @@
               "measure": "Tissue cyclic AMP after agonist stimulation",
               "result": "Propranolol suppressed the agonist-evoked cAMP rise.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propranolol",
-                "bisoprolol",
-                "ici-118551"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6588,16 +5683,7 @@
               "measure": "Antagonist potency against isoproterenol-evoked tissue responses",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "pindolol",
-                "practolol",
-                "acebutolol",
-                "bufuralol",
-                "metoprolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -6638,11 +5724,7 @@
               "measure": "β-adrenoceptor blocking activity",
               "result": "Proxodolol showed greater beta-blocking activity than labetalol in the reported experimental comparison.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "proxodolol",
-                "labetalol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -6665,11 +5747,7 @@
               "measure": "α-adrenoceptor blocking activity",
               "result": "The authors found similar alpha-blocking activity for proxodolol and labetalol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "proxodolol",
-                "labetalol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6749,11 +5827,7 @@
               "measure": "Exercise heart-rate change versus plasma S-atenolol",
               "result": "S-atenolol reduced the exercise response. Similar concentration–effect fits were obtained following either preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "s-atenolol",
-                "atenolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6878,11 +5952,7 @@
               "measure": "Number of angina attacks",
               "result": "In the S-metoprolol group the mean fell from 6.3 to 0.7. Both groups improved, and the investigators detected no between-group difference.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "s-metoprolol",
-                "metoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6904,11 +5974,7 @@
               "measure": "Heart rate",
               "result": "Heart rate fell from baseline in the hypertensive participants in both treatment groups. The change in normotensive participants did not reach statistical significance.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "s-metoprolol",
-                "metoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -6930,11 +5996,7 @@
               "measure": "Systolic and diastolic pressures",
               "result": "Both pressure measurements fell from baseline in the hypertensive participants in each group. The normotensive subgroup showed no statistically significant change.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "s-metoprolol",
-                "metoprolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -6968,25 +6030,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.77.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7008,25 +6052,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.85.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7048,24 +6074,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.05.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7143,12 +6152,7 @@
               "measure": "Maximum heart rate on 24-hour ECG",
               "result": "Maximum heart rate decreased in this treatment group.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "atenolol",
-                "acebutolol",
-                "talinolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7226,11 +6230,7 @@
               "measure": "Antagonism of agonist concentration–response curves",
               "result": "Tertatolol inhibited the tissue responses in a concentration-dependent manner.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "tertatolol",
-                "propranolol"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "aut-beta-blockade"
@@ -7289,12 +6289,7 @@
               "measure": "Radioligand competition measured as Ki",
               "result": "Tilisolol (N-696) displaced the beta-receptor radioligand under the same conditions used for arotinolol and nipradilol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "tilisolol",
-                "arotinolol",
-                "nipradilol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -7330,25 +6325,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.27.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7370,25 +6347,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.68.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "practolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7410,24 +6369,7 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.80.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "acebutolol",
-                "alprenolol",
-                "atenolol",
-                "betaxolol",
-                "bisoprolol",
-                "bupranolol",
-                "carvedilol",
-                "ici-118551",
-                "labetalol",
-                "metoprolol",
-                "nadolol",
-                "pronethalol",
-                "propranolol",
-                "sotalol",
-                "timolol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -7449,11 +6391,7 @@
               "measure": "Serial intraocular pressure",
               "result": "Timolol produced a sustained pressure reduction similar to levobunolol.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "timolol",
-                "levobunolol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -7586,11 +6524,7 @@
           "measure": "Plasma renin activity",
           "result": "The increase observed with isoprenaline was prevented by pretreatment with either antagonist.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "metoprolol",
-            "betaxolol"
-          ]
+          "directness": "Direct"
         }
       ]
     },
@@ -7612,15 +6546,7 @@
           "measure": "Adenylyl cyclase activity after stimulation with isoproterenol and graded antagonist exposure.",
           "result": "Each of the listed study drugs inhibited the stimulated enzyme response as concentration increased.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "propranolol",
-            "pindolol",
-            "timolol",
-            "alprenolol",
-            "metoprolol",
-            "atenolol"
-          ]
+          "directness": "Direct"
         }
       ]
     }

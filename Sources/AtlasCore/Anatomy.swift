@@ -70,7 +70,11 @@ public struct OrganSurvey: Identifiable {
 }
 
 public struct DrugAnatomy {
-    public let comparisonOnly: Bool
+    public let targets: [TargetLink]
+    public var hasHumanFindings: Bool { sites.contains { $0.layer == .humanEffect } }
+    public var initialLayer: AnatomyLayer {
+        hasHumanFindings || targets.isEmpty ? .humanEffect : .targetDistribution
+    }
     public let sites: [AnatomySite]
     public let survey: [OrganSurvey]
     /// These are the sources used for this edition's maps. A gap states the limits of
@@ -90,7 +94,6 @@ private struct TargetContext: Decodable {
     }
 
     func drugEvidence(claim: Claim, conversion: Claim?, atlas: Atlas) -> String {
-        if role == "Comparison only" { return claim.scope }
         var parts = [String]()
         if let conversion {
             parts.append("\(atlas.label(conversion.from)) \(conversion.predicate) \(atlas.label(conversion.to)).")
@@ -110,7 +113,6 @@ private struct MetaboliteTarget: Decodable {
 }
 
 private struct ReviewedDrug: Decodable {
-    let comparisonOnly: Bool?
     let metaboliteTarget: MetaboliteTarget?
     let targetClaims: [String]
     let effectClaims: [String: BodyRegion]
@@ -178,6 +180,7 @@ private struct TissueSample: Decodable {
 
 public struct AnatomyLibrary {
     private let entries: [String: DrugAnatomy]
+    let index: DiscoveryIndex
 
     /// Drug-to-claim memberships are pinned by the reviewed edition. A shared target's
     /// human tissue distribution can be reused; a human observation cannot be transferred
@@ -222,7 +225,11 @@ public struct AnatomyLibrary {
                       action.from == conversion.to else { throw AtlasError("Invalid active metabolite link for \(drugID)") }
                 targetClaims.append((action, conversion))
             }
+            guard targetClaims.isEmpty == (drug.targetGap != nil) else {
+                throw AtlasError("Inconsistent target survey for \(drugID)")
+            }
             var mappedGenes = Set<String>()
+            var links = [TargetLink]()
             // Prefer subtype-specific claims over family examples when both describe a gene.
             targetClaims.sort {
                 (edition.targets[$0.claim.to]?.genes.count ?? 0) < (edition.targets[$1.claim.to]?.genes.count ?? 0)
@@ -231,9 +238,11 @@ public struct AnatomyLibrary {
                 guard claim.stage == .target, let target = edition.targets[claim.to], !target.genes.isEmpty else {
                     throw AtlasError("Unresolved target anatomy: \(drugID)/\(claim.id)")
                 }
-                let context = review.comparisonOnly == true
-                    ? TargetContext(genes: target.genes, note: target.note, role: "Comparison only")
-                    : target
+                let context = target
+                if !links.contains(where: { $0.id == claim.to }) {
+                    links.append(TargetLink(id: claim.to, claimID: conversion?.id ?? claim.id,
+                        via: claim.from == drugID ? nil : claim.from, action: claim.predicate))
+                }
                 for gene in context.genes where mappedGenes.insert(gene).inserted {
                     guard let rows = tissues[gene], !rows.isEmpty else { throw AtlasError("Missing tissue survey: \(gene)") }
                     for (index, study) in (targetStudies[gene] ?? []).enumerated() {
@@ -281,13 +290,18 @@ public struct AnatomyLibrary {
                                          detail: report.detail, locator: report.locator, source: report.source, claimID: nil))
             }
             let scopedSources = trace.values.flatMap(\.evidence).compactMap { atlas.sources[$0.source] }
-            let allSources = Self.attribution + sites.map(\.source) + scopedSources
+            let listingSources = (drug.listing?.sources ?? []).compactMap { atlas.sources[$0] }
+            let allSources = (links.isEmpty ? [] : Self.attribution) + sites.map(\.source) + scopedSources + listingSources
             let uniqueSources = Dictionary(grouping: allSources, by: \.url).compactMap { $0.value.first }
-            built[drugID] = DrugAnatomy(comparisonOnly: review.comparisonOnly == true, sites: sites,
+            built[drugID] = DrugAnatomy(targets: links, sites: sites,
                 survey: BodyRegion.allCases.map { region in OrganSurvey(region: region, sites: sites.filter { $0.region == region }) },
                 reviewSources: uniqueSources.sorted { $0.title < $1.title })
         }
         entries = built
+        let targets = edition.targets.map { id, target in
+            StudyTarget(id: id, name: atlas.label(id), note: target.note, genes: target.genes, role: target.role)
+        }
+        index = DiscoveryIndex(targets: targets, entries: built)
         try validate(drugIDs: Set(atlas.drugs.keys))
     }
 
@@ -307,7 +321,8 @@ public struct AnatomyLibrary {
     public func validate(drugIDs: Set<String>) throws {
         guard Set(entries.keys) == drugIDs else { throw AtlasError("Anatomy survey does not match the drug roster.") }
         for (id, entry) in entries {
-            guard entry.sites.contains(where: { $0.layer == .targetDistribution }),
+            guard entry.targets.isEmpty == !entry.sites.contains(where: { $0.layer == .targetDistribution }),
+                  !entry.reviewSources.isEmpty,
                   Set(entry.sites.map(\.id)).count == entry.sites.count,
                   entry.survey.map(\.region) == BodyRegion.allCases,
                   entry.sites.allSatisfy({ !$0.title.isEmpty && !$0.detail.isEmpty && !$0.locator.isEmpty }) else {

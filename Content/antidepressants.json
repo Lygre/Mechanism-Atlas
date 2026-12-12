@@ -1167,11 +1167,7 @@
               "measure": "Serotonin uptake",
               "result": "Amitriptyline inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "amitriptyline",
-                "nortriptyline"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1193,11 +1189,7 @@
               "measure": "Norepinephrine uptake",
               "result": "Amitriptyline inhibited norepinephrine uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "amitriptyline",
-                "nortriptyline"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1278,11 +1270,7 @@
               "measure": "Norepinephrine uptake",
               "result": "Nortriptyline inhibited norepinephrine uptake; its potency exceeded its effect in the serotonin uptake preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "amitriptyline",
-                "nortriptyline"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1385,11 +1373,7 @@
               "measure": "At least a 50% reduction in Hamilton depression score",
               "result": "18 of 38 patients receiving phenelzine met the response criterion.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "phenelzine",
-                "tranylcypromine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1447,11 +1431,7 @@
               "measure": "At least a 50% reduction in Hamilton depression score",
               "result": "17 of 39 patients receiving tranylcypromine met the response criterion.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "phenelzine",
-                "tranylcypromine"
-              ]
+              "directness": "Direct"
             }
           ]
         }

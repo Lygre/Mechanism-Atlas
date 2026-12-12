@@ -31,7 +31,7 @@ public struct CatalogAudit: Decodable {
     }
 
     /// The release checker and edition reader use exactly the same validation.
-    /// A research comparator can appear in the app even when excluded from the
+    /// A research probe can appear in the app even when excluded from the
     /// clinical beta-blocker inventory; the membership check applies to inclusions.
     static func decode(_ data: Data, autonomicIDs: Set<String>, atlasDate: String) throws -> CatalogAudit {
         let audit = try JSONDecoder().decode(Self.self, from: data)

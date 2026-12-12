@@ -12,7 +12,6 @@ public struct Atlas {
     public let nodes: [String: AtlasNode]
     public let sources: [String: Source]
     public let claims: [String: Claim]
-    private let adjacency: [String: [Claim]]
     private let traces: [String: [Claim]]
     public let sortedDrugs: [Drug]
 
@@ -85,10 +84,7 @@ public struct Atlas {
         }
         guard collections.count == edition.collections.count else { throw AtlasError("Duplicate collection.") }
         for group in edition.collections {
-            guard group.featured.count == 2, Set(group.featured).count == 2 else {
-                throw AtlasError("\(group.name) needs two different featured substances.")
-            }
-            for id in group.required + group.featured where allDrugs[id]?.collections.contains(group.name) != true {
+            for id in group.required where allDrugs[id]?.collections.contains(group.name) != true {
                 throw AtlasError("\(group.name) is missing the reviewed entry \(id).")
             }
         }
@@ -104,7 +100,6 @@ public struct Atlas {
                 throw AtlasError("Invalid source: \(id)")
             }
         }
-        var edges = [String: [Claim]]()
         for claim in allClaims.values {
             let entities = [claim.from, claim.to] + [claim.event].compactMap { $0 }
             guard entities.allSatisfy(entityIDs.contains), claim.event.map({ allNodes[$0] != nil }) ?? true else {
@@ -119,17 +114,11 @@ public struct Atlas {
                 throw AtlasError("Well-supported claim needs direct supporting evidence: \(claim.id)")
             }
             for observation in claim.evidence {
-                if let compared = observation.comparedSubstances {
-                    guard Set(compared).count >= 2, compared.allSatisfy({ allDrugs[$0] != nil }) else {
-                        throw AtlasError("Invalid direct comparison on \(claim.id)")
-                    }
-                }
                 guard allSources[observation.source] != nil,
                       filled([observation.locator, observation.system, observation.measure, observation.result]) else {
                     throw AtlasError("Incomplete observation or unknown source on \(claim.id)")
                 }
             }
-            for id in Set(entities) { edges[id, default: []].append(claim) }
         }
         var routes = [String: [Claim]]()
         for drug in allDrugs.values {
@@ -140,8 +129,14 @@ public struct Atlas {
                 throw AtlasError("Invalid substance record or shared claim on \(drug.id)")
             }
             let route = drug.claims + refs.compactMap { allClaims[$0] }
-            guard !route.isEmpty, route.contains(where: { $0.from == drug.id || $0.to == drug.id }) else {
-                throw AtlasError("No evidence trace for \(drug.id)")
+            if let gap = drug.targetGap {
+                guard filled([gap]), drug.listing != nil, refs.isEmpty,
+                      route.allSatisfy({ $0.stage == .clinical && $0.from == drug.id }) else {
+                    throw AtlasError("Inconsistent target gap for \(drug.id)")
+                }
+            } else if !drug.claims.contains(where: { $0.from == drug.id }) ||
+                        !route.contains(where: { $0.stage == .target }) {
+                throw AtlasError("Missing target evidence or reviewed gap for \(drug.id)")
             }
             routes[drug.id] = route
         }
@@ -150,13 +145,16 @@ public struct Atlas {
         sources = allSources
         claims = allClaims
         traces = routes
-        adjacency = edges.mapValues { $0.sorted { $0.id < $1.id } }
         sortedDrugs = allDrugs.values.sorted { $0.name.localizedCaseInsensitiveCompare($1.name) == .orderedAscending }
     }
 
     public func label(_ id: String) -> String { drugs[id]?.name ?? nodes[id]?.name ?? id }
     public func trace(_ drugID: String) -> [Claim] { traces[drugID] ?? [] }
-    public func related(to nodeID: String) -> [Claim] { adjacency[nodeID] ?? [] }
+
+    /// A shared node is a definition, never a license to borrow another drug's endpoints.
+    public func related(to nodeID: String, for drugID: String) -> [Claim] {
+        trace(drugID).filter { $0.from == nodeID || $0.to == nodeID || $0.event == nodeID }
+    }
 
     public func search(_ query: String, in collection: String? = nil) -> [Drug] {
         let needle = query.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -177,27 +175,5 @@ public struct Atlas {
             }
         }
         return exact + prefixes + other
-    }
-
-    /// Align by authored biological branch and stage. Within a group the UI displays
-    /// individual claims and their exact endpoints; it does not rank cross-study values.
-    public func compare(_ leftID: String, _ rightID: String) -> [ComparisonGroup] {
-        pathway(for: leftID, alongside: rightID)
-    }
-
-    /// Group only by authored branch, stage and endpoint. Two successive stages may
-    /// summarize different experiments; their order alone does not imply causality.
-    public func pathway(for drugID: String, alongside otherID: String? = nil) -> [ComparisonGroup] {
-        let left = trace(drugID)
-        let right = otherID.map(trace) ?? []
-        let branches = Set((left + right).map(\.branch)).sorted()
-        return Stage.allCases.flatMap { stage in
-            branches.compactMap { branch in
-                let lhs = left.filter { $0.stage == stage && $0.branch == branch }
-                let rhs = right.filter { $0.stage == stage && $0.branch == branch }
-                guard !lhs.isEmpty || !rhs.isEmpty else { return nil }
-                return ComparisonGroup(branch: branch, stage: stage, left: lhs, right: rhs)
-            }
-        }
     }
 }

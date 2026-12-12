@@ -90,23 +90,6 @@ family("KCNK3 KCNK9", "30284397", "Background potassium current", "TASK channels
 family("DRD1", "24004608", "D1-like receptor signaling", "D1-like receptors can recruit Gs and increase cAMP.",
        "Smooth muscle response", "D1 stimulation facilitated relaxation of airway smooth muscle in the experimental preparation.")
 
-# For a subset of older ingredients no compound-specific mechanism was available
-# in the indexed sources. This selection is a teaching comparison, never an
-# inferred binding observation. It is labeled independently in the trace and map.
-EXAMPLES = {
-    "Opioids": "OPRM1", "Dissociatives": "GRIN1", "Antidepressants": "SLC6A4",
-    "Autonomic Drugs": "CHRM3", "Stimulants": "SLC6A3", "Sedatives": "GABRA1",
-    "Alpha adrenoceptor antagonist": "ADRA1A", "Central anticholinergic": "CHRM1",
-    "Nasal or ocular sympathomimetic": "ADRA1A", "Central or peripheral sympatholytic": "ADRA2A",
-    "Sympathetic agonist or related cardiovascular agent": "ADRA1A",
-    "Bronchodilator or uterine relaxant": "ADRB2", "Neuromuscular blocker": "CHRNA1",
-    "Respiratory stimulant": "KCNK3", "Centrally acting appetite suppressant": "SLC6A2",
-    "Cholinesterase modulation": "ACHE", "MAO inhibitor": "MAOA", "Ocular cholinergic agent": "ACHE",
-    "Choline precursor": "ACHE", "Xanthine comparator": "ADORA1", "Xanthine": "ADORA1",
-    "Sedating H1 antihistamine": "HRH1", "Orexin pathway": "HCRTR1",
-    "Melatonin pathway": "MTNR1A", "NMDA receptor comparator": "GRIN1"
-}
-
 family("SLC29A1", "27995448", "Equilibrative transport",
        "Human ENT1 carries adenosine across cell membranes.",
        "Nucleoside uptake", "Inhibition of ENT1 can reduce uptake of adenosine from the fluid around cells.")

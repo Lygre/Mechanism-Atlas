@@ -12,7 +12,7 @@ import hashlib
 import re
 
 from combine import CONTENT, WORK, original, read, save
-from pathways import EXAMPLES, PHYSIOLOGY
+from pathways import PHYSIOLOGY
 from studies import STUDIES
 from additional_studies import STUDIES as ADDITIONAL
 from label_studies import STUDIES as LABEL_STUDIES
@@ -22,8 +22,7 @@ from supplement import STUDIES as SUPPLEMENT
 
 COMPOUND_STUDIES = (STUDIES, LABEL_STUDIES, ADDITIONAL, SUPPLEMENT, SEDATIVES, AUTONOMIC)
 
-# Share the established endpoints so drugs from different editions compare in
-# the same row. A generic receptor family cannot stand for an assayed subtype.
+# Share biological identities across editions. Keep receptor families and assayed subtypes distinct.
 ENDPOINT = dict(OPRM1="op-mor", OPRK1="op-kor", GRIN1="dis-nmda", SLC6A3="st-dat",
                 SLC6A2="st-net", SLC6A4="ad-sert", HRH1="ad-h1", HTR1A="ad-1a", HTR2A="ad-2a",
                 ADRA1A="aut-alpha1", ADRB1="aut-beta1", ADRB2="aut-beta2", ADRB3="aut-beta3",
@@ -255,31 +254,24 @@ def compile_entry(drug, existing):
         else:
             distinct[key_action] = (gene, action, observations, summary)
     claims = list(distinct.values())
-    context = not claims
-    if context:
-        # Never infer a target from an ATC code. Carry a visibly qualified reference
-        # in the same inspector and identify every mapped site as a comparison.
-        gene = EXAMPLES.get(drug["subclass"], EXAMPLES[drug["collections"][0]])
-        detail = f"{name} · {drug['subclass'].lower()}. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition."
-        if key == "methocarbamol":
-            detail = "The product label describes possible central depression. The human mechanism remains unresolved. GABA-A physiology is a comparison only."
-        if key == "zolazepam":
-            detail = "The veterinary label describes zolazepam in combination with tiletamine. GABA-A signaling illustrates the benzodiazepine class."
-        locator = ", ".join(codes) or drug["subclass"]
-        obs = evidence(sources[-1] if "reading" in drug else sources[0], locator, "Ingredient index or product label", "Classification", detail)
-        claims = [(gene, "is compared with the physiology of", [obs], detail)]
-    role = drug["subclass"] if not context else "Class comparison"
-    record = dict(id=key, name=name, role=role, aliases=[], collections=drug["collections"],
-                  summary=claims[0][-1], claims=[], sharedClaims=[])
+    # A reviewed listing establishes identity and classification. Do not invent
+    # a molecular target, a tissue location or downstream steps to fill a gap.
+    gap = f"The catalog identifies {name} as an ingredient. Its molecular target remains unresolved in this edition."
+    if key == "methocarbamol":
+        gap = "The product label describes possible central depression. The mechanism in humans remains unresolved."
+    if key == "zolazepam":
+        gap = "The veterinary label describes zolazepam together with tiletamine. The individual target remains unresolved in this edition."
+    record = dict(id=key, name=name, role=drug["subclass"], aliases=[], collections=drug["collections"],
+                  summary=claims[0][-1] if claims else gap, claims=[], sharedClaims=[])
     review = dict(targetClaims=[], effectClaims={})
-    if context:
-        review["comparisonOnly"] = True
+    if not claims:
+        record["targetGap"] = gap
     for i, (gene, action, observations, summary) in enumerate(claims):
         uid = "ext-" + key + "-target-" + str(i)
         node = target(gene, next((s["target"] for s in studies if s["gene"] == gene), None))
-        branch = "Class comparison" if context else "Neural" if gene.startswith("SLC6") else "Receptor pharmacology"
-        explanation = ("The map shows a comparison target only. Class membership cannot establish a binding site."
-                       if context else "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.")
+        branch = "Neural" if gene.startswith("SLC6") else "Receptor pharmacology"
+        explanation = ("The observation applies to the named target and preparation. "
+                       "It does not establish an effect in every tissue expressing the gene.")
         record["claims"].append(edge(uid, key, node, action, "Target", branch, summary, explanation, observations))
         review["targetClaims"].append(uid)
         for shared_id in shared_path(gene, node):
@@ -313,7 +305,7 @@ def build():
     save(CONTENT / "expanded.json", pack)
     save(CONTENT / "anatomy.json", anatomy)
     edition = read(CONTENT / "edition.json")
-    edition.update(version="1.2", date="2026-12-11")
+    edition.update(version="2.0", date="2026-12-12")
     if "expanded.json" not in edition["packs"]:
         edition["packs"].append("expanded.json")
     for group in edition["collections"]:
@@ -322,8 +314,8 @@ def build():
         group["required"] = sorted(ids)
         print(group["name"], len(ids))
     save(CONTENT / "edition.json", edition)
-    gaps = [r["id"] for r in pack["drugs"] if r["role"] == "Class comparison"]
-    print("Comparison-only", len(gaps), " ".join(gaps))
+    gaps = [r["id"] for r in pack["drugs"] if "targetGap" in r]
+    print("Unresolved targets", len(gaps), " ".join(gaps))
 
 
 if __name__ == "__main__":

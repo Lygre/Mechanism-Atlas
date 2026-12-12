@@ -12,7 +12,7 @@ final class CatalogAuditTests: XCTestCase {
         XCTAssertTrue(Set(["nipradilol", "levobetaxolol", "practolol", "atenolol", "s-atenolol"])
             .isSubset(of: included))
         XCTAssertFalse(included.contains("ici-118551"))
-        XCTAssertNotNil(atlas.drugs["ici-118551"], "The research comparator remains a selectable substance.")
+        XCTAssertNotNil(atlas.drugs["ici-118551"], "The research probe remains a selectable substance.")
     }
 
     private func row(_ id: String = "one", disposition: String = "Included",

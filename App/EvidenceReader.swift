@@ -1,10 +1,16 @@
 import AtlasCore
 import SwiftUI
 
+enum ReaderRoute: Hashable, Identifiable {
+    case claim(String)
+    case node(String)
+    var id: Self { self }
+}
+
 struct EvidenceReader: View {
     let atlas: Atlas
     let initial: ReaderRoute
-    let pair: Set<String>
+    let drugID: String
     @State private var path: [ReaderRoute] = []
     @Environment(\.dismiss) private var dismiss
 
@@ -23,7 +29,7 @@ struct EvidenceReader: View {
             VStack(alignment: .leading, spacing: 16) {
                 switch route {
                 case .claim(let id):
-                    if let claim = atlas.claims[id] { claimDetails(claim) }
+                    if let claim = atlas.trace(drugID).first(where: { $0.id == id }) { claimDetails(claim) }
                 case .node(let id): nodeDetails(id)
                 }
             }.padding(22).frame(maxWidth: 760, alignment: .leading).frame(maxWidth: .infinity)
@@ -71,10 +77,6 @@ struct EvidenceReader: View {
     private func evidenceCard(_ evidence: Evidence, source: Source) -> some View {
         VStack(alignment: .leading, spacing: 10) {
             BookLabel(text: evidence.stance.rawValue + " · " + evidence.directness.rawValue).foregroundStyle(Color.atlasGreen)
-            if let measured = evidence.comparedSubstances, pair.count == 2, pair.isSubset(of: Set(measured)) {
-                Label("Head-to-head measurement of this pair", systemImage: "arrow.left.arrow.right")
-                    .font(.subheadline.weight(.semibold)).foregroundStyle(Color.atlasGreen)
-            }
             info("What was measured", evidence.measure)
             info("Study setting", evidence.system)
             info("Result", evidence.result)
@@ -100,7 +102,7 @@ struct EvidenceReader: View {
         Text(atlas.label(id)).font(.system(.largeTitle, design: .serif))
         Text(atlas.drugs[id]?.summary ?? atlas.nodes[id]?.definition ?? "")
         Text("Documented connections").font(.headline)
-        ForEach(atlas.related(to: id)) { claim in
+        ForEach(atlas.related(to: id, for: drugID)) { claim in
             navigationButton("\(atlas.label(claim.from)) \(claim.predicate) \(atlas.label(claim.to))",
                              route: .claim(claim.id), detail: claim.scope)
         }
@@ -121,5 +123,21 @@ struct EvidenceReader: View {
                 Image(systemName: "chevron.right").font(.caption)
             }.padding(.vertical, 5).contentShape(Rectangle())
         }.buttonStyle(.plain)
+    }
+}
+
+struct AssessmentLabel: View {
+    let claim: Claim
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: claim.strength == .wellSupported ? "checkmark.seal" :
+                    claim.strength == .limited ? "circle.lefthalf.filled" : "questionmark.circle")
+            Text(claim.strength.rawValue)
+            if claim.hasChallenge { Image(systemName: "arrow.triangle.branch").accessibilityLabel("Conflicting evidence") }
+            Image(systemName: "chevron.right").font(.caption2).accessibilityHidden(true)
+        }
+        .font(.caption.weight(.medium)).foregroundStyle(Color.atlasGreen)
+        .padding(.horizontal, 8).padding(.vertical, 5)
+        .background(Color.atlasGreen.opacity(0.08), in: Capsule())
     }
 }

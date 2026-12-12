@@ -32,7 +32,7 @@ struct EditionView: View {
                         LabeledContent(group.name, value: group.required.count.formatted())
                     }
                     Text("One ingredient may belong to several collections. The atlas covers international and historical medicines, investigational substances and research probes identified in the sources below. These sources do not constitute an exhaustive register.")
-                    Text("A class comparison illustrates a reference pathway when a specific mechanism remains unconfirmed. A research finding alone does not establish approval or clinical benefit.")
+                    Text("A catalog classification establishes membership. We leave unresolved molecular targets unassigned. An experimental finding alone cannot establish approval or clinical benefit.")
                 }
                 Section("Editorial review") {
                     Text("This edition was curated from published sources using AI assistance. Independent clinical review is pending.")

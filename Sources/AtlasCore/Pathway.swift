@@ -1,7 +1,7 @@
 import Foundation
 
-/// One comparison stop contains claims sharing stage, branch, and measured endpoint.
-/// A stage without a documented claim gets an explicit gap, which remains selectable.
+/// Each stop groups findings by the authored stage, branch and endpoint of one
+/// substance. A missing stage stays selectable so gaps remain visible to students.
 public struct PathwayStep: Identifiable {
     public struct ID: Hashable {
         public let stage: Stage
@@ -10,31 +10,32 @@ public struct PathwayStep: Identifiable {
     }
 
     public let id: ID
-    public let left, right: [Claim]
+    public let claims: [Claim]
 }
 
 extension Atlas {
-    public func pathwaySteps(for drugID: String, alongside peerID: String? = nil,
-                             branch: String? = nil) -> [PathwayStep] {
-        let groups = pathway(for: drugID, alongside: peerID)
+    public func pathwaySteps(for drugID: String, branch: String? = nil) -> [PathwayStep] {
+        let claims = trace(drugID).filter { branch == nil || $0.branch == branch }
         return Stage.allCases.flatMap { stage -> [PathwayStep] in
-            let scoped = groups.filter { $0.stage == stage && (branch == nil || $0.branch == branch) }
-            if scoped.isEmpty {
-                return [PathwayStep(id: .init(stage: stage, branch: branch, endpoint: nil), left: [], right: [])]
+            let stageClaims = claims.filter { $0.stage == stage }
+            if stageClaims.isEmpty {
+                return [PathwayStep(id: .init(stage: stage, branch: branch, endpoint: nil), claims: [])]
             }
-            return scoped.flatMap { group in
-                group.endpoints.map { endpoint in
-                    PathwayStep(id: .init(stage: stage, branch: group.branch, endpoint: endpoint.id),
-                                left: endpoint.left, right: endpoint.right)
-                }
+            let grouped = Dictionary(grouping: stageClaims) {
+                PathwayStep.ID(stage: stage, branch: $0.branch, endpoint: $0.to)
             }
+            return grouped.keys.sorted {
+                ($0.branch ?? "", $0.endpoint ?? "") < ($1.branch ?? "", $1.endpoint ?? "")
+            }.map { PathwayStep(id: $0, claims: grouped[$0] ?? []) }
         }
     }
 
-    /// Use the named action or resulting node to find measured continuations within
-    /// this drug's trace. Sharing a receptor, a display stage or a drug ID is insufficient.
+    /// Only an explicitly connected action or resulting node can lead to another
+    /// finding. A stage sequence by itself has no causal meaning.
     public func continuations(of claim: Claim, for drugID: String) -> [Claim] {
-        let origins = Set([claim.event, claim.to].compactMap { $0 }).subtracting(drugs.keys)
-        return trace(drugID).filter { $0.id != claim.id && origins.contains($0.from) }
+        let route = trace(drugID)
+        guard route.contains(where: { $0.id == claim.id }) else { return [] }
+        let origins = [claim.event, claim.to].compactMap { $0 }.filter { drugs[$0] == nil }
+        return route.filter { $0.id != claim.id && origins.contains($0.from) }
     }
 }

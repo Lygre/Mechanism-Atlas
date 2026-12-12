@@ -5,7 +5,7 @@ stereoisomers distinct. Merge aliases only after reviewing identity collisions.
 """
 import json
 from pathlib import Path
-from comparators import ROWS
+from supplementary_listings import ROWS
 
 WORK = Path(".build-artifacts/v1.2")
 CONTENT = Path("Content")
@@ -27,9 +27,9 @@ def original():
 def merge():
     existing = original()
     joined = {}
-    for filename in ["atc", "dc-extra", "research", "comparators"]:
+    for filename in ["atc", "dc-extra", "research", "supplementary_listings"]:
         path = WORK / (filename + ".json")
-        rows = ROWS if filename == "comparators" else read(path)
+        rows = ROWS if filename == "supplementary_listings" else read(path)
         for entry in rows:
             key = entry["id"]
             record = joined.setdefault(key, {"id": key, "name": entry["name"], "collections": [],
@@ -41,7 +41,7 @@ def merge():
                     record[field] = entry[field]
             if filename == "research":
                 record.setdefault("studies", []).append(entry)
-            if filename == "comparators" and key in existing:
+            if filename == "supplementary_listings" and key in existing:
                 record["name"] = existing[key]["name"]
             if entry["name"].casefold() != record["name"].casefold() and entry["name"] not in record["aliases"]:
                 record["aliases"].append(entry["name"])

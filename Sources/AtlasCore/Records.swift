@@ -7,6 +7,9 @@ public struct Drug: Decodable, Identifiable {
     public private(set) var aliases, collections: [String]
     public let claims: [Claim]
     public let sharedClaims: [String]?
+    /// A reviewed ingredient may have clinical observations without a resolved target.
+    /// In that case only its actual observations belong to the trace.
+    public var targetGap: String? = nil
     public private(set) var listing: CatalogListing? = nil
 
     /// An ingredient can have several route-specific codes and several study
@@ -65,8 +68,6 @@ public struct Evidence: Decodable {
     public let source, locator, system, measure, result: String
     public let stance: Stance
     public let directness: Directness
-    /// Set only when these substances were compared for this specific measured endpoint.
-    public var comparedSubstances: [String]? = nil
 }
 
 /// An optional event names the action established by this edge (for example β₁ blockade).
@@ -77,13 +78,6 @@ public struct Claim: Decodable, Identifiable {
     public let stage: Stage
     public let strength: Strength
     public let evidence: [Evidence]
-    public func directlyCompares(_ first: String, _ second: String) -> Bool {
-        first != second && evidence.contains { observation in
-            guard let drugs = observation.comparedSubstances else { return false }
-            return drugs.contains(first) && drugs.contains(second)
-        }
-    }
-
     public var hasChallenge: Bool { evidence.contains { $0.stance == .challenges } }
 }
 
@@ -98,7 +92,6 @@ public struct ContentPack: Decodable {
 public struct CollectionGuide: Decodable, Identifiable {
     public var id: String { name }
     public let name, symbol, question: String
-    public let featured: [String]
     public let required: [String]
 }
 
@@ -107,30 +100,4 @@ public struct Edition: Decodable {
     public let packs: [String]
     public let collections: [CollectionGuide]
     public var references: [Source]? = nil
-}
-
-/// A reading group aligns two sets of separately scoped claims by branch and stage.
-/// It never assigns the result, strength or scope of one drug to the other.
-public struct ComparisonGroup: Identifiable {
-    public var id: String { branch + "/" + stage.rawValue }
-    public let branch: String
-    public let stage: Stage
-    public let left, right: [Claim]
-}
-
-
-extension ComparisonGroup {
-    /// Claims with a common endpoint and setting sit together. Remaining branches stay
-    /// visible on their own side, including endpoints with no counterpart in this edition.
-    public var endpoints: [EndpointComparison] {
-        let ids = Set((left + right).map(\.to)).sorted()
-        return ids.map { id in
-            EndpointComparison(id: id, left: left.filter { $0.to == id }, right: right.filter { $0.to == id })
-        }
-    }
-}
-
-public struct EndpointComparison: Identifiable {
-    public let id: String
-    public let left, right: [Claim]
 }

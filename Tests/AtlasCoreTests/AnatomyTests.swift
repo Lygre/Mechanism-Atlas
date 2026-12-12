@@ -28,7 +28,7 @@ final class AnatomyTests: XCTestCase {
         let library = try AnatomyLibrary(directory: content, atlas: atlas)
         let probe = try XCTUnwrap(library.entry(for: "damgo"))
         // A shared human receptor and CHO-cell experiment establish no human
-        // miosis for the probe. The comparator's independent observation is valid.
+        // miosis for the probe.
         XCTAssertFalse(probe.sites.contains { $0.claimID == "op-morphine-pupil" })
         XCTAssertTrue(probe.sites.contains { $0.evidenceKind == .transcript && $0.detail.contains("messenger RNA") })
         XCTAssertTrue(library.entry(for: "morphine")!.sites.contains {
@@ -62,7 +62,7 @@ final class AnatomyTests: XCTestCase {
         let familySites = historical.sites.filter { $0.layer == .targetDistribution }
         XCTAssertTrue(familySites.allSatisfy { $0.title.hasPrefix("Family example") })
         let measured = try XCTUnwrap(atlas.claims["aut-proxodolol-measured-target"]?.evidence.first)
-        XCTAssertEqual(measured.comparedSubstances, ["proxodolol", "labetalol"])
+        XCTAssertFalse(measured.result.isEmpty)
         XCTAssertEqual(atlas.sources[measured.source]?.url.lastPathComponent, "7914115")
     }
 

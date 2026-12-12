@@ -15,7 +15,7 @@ from atc import ANTIDEPRESSANTS, AUTONOMIC, OPIOIDS, SEDATIVES, STIMULANTS
 
 
 # Reconciliation after matching the six collections by ATC, names and
-# aliases. Pharmacologically related comparators are identified explicitly.
+# aliases. Pharmacologically related ingredients retain their clinical classification.
 ADDITIONS = {
     OPIOIDS: {
         'Opioid agonist or modulator': ['acetylmethadol', 'ciramadol', 'levorphanol', 'nalfurafine', 'propiram'],
@@ -23,7 +23,7 @@ ADDITIONS = {
     },
     SEDATIVES: {
         'Barbiturate': ['butalbital', 'secbutabarbital', 'thiamylal'],
-        'Anxiolytic comparator': ['alpidem'],
+        'Anxiolytic': ['alpidem'],
         'Anesthetic prodrug': ['fospropofol'],
         'Orexin receptor antagonist': ['vornorexant'],
     },
@@ -41,7 +41,7 @@ ADDITIONS = {
         'Cholinesterase inhibitor': ['edrophonium'],
         'Sympathetic neuron modulation': ['bretylium', 'guanabenz', 'guanadrel', 'methyldopate', 'pargyline'],
         'Indirect sympathomimetic': ['hydroxyamfetamine', 'levmetamfetamine', 'tyramine'],
-        'Antiarrhythmic comparator with beta receptor activity': ['propafenone'],
+        'Antiarrhythmic with beta receptor activity': ['propafenone'],
     },
     STIMULANTS: {
         'Sympathomimetic appetite suppressant': ['benzphetamine', 'phendimetrazine', 'phenmetrazine'],

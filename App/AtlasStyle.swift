@@ -33,7 +33,7 @@ struct BookLabel: View {
 }
 
 /// The cover echoes a branching, directed graph. The markings are decorative;
-/// actual claim relationships are drawn from the edition on the comparison screen.
+/// actual claim relationships are drawn from the edition on the mechanism page.
 struct CoverDiagram: View {
     var body: some View {
         Canvas { context, size in
@@ -60,5 +60,20 @@ struct CoverDiagram: View {
                 }
             }
         }.accessibilityHidden(true)
+    }
+}
+
+extension View {
+    func studyCard() -> some View {
+        background(Color.atlasCard, in: RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Color.atlasRule))
+    }
+
+    @ViewBuilder func studySearch(_ query: Binding<String>, prompt: String) -> some View {
+        #if os(iOS)
+        searchable(text: query, placement: .navigationBarDrawer(displayMode: .always), prompt: Text(prompt))
+        #else
+        searchable(text: query, prompt: Text(prompt))
+        #endif
     }
 }

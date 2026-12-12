@@ -1844,10 +1844,6 @@
       "title": "WHO ATC/DDD Index · R07AB08",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R07AB08"
     },
-    "ext-90b544165d3097c8": {
-      "title": "Background potassium current · 30284397",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30284397/"
-    },
     "ext-2b9a5d13de5cc4f3": {
       "title": "WHO ATC/DDD Index · N06AA18",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA18"
@@ -2011,6 +2007,10 @@
     "ext-3c2df2b12591cc39": {
       "title": "CHEMBL · doxapram",
       "url": "https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL1754"
+    },
+    "ext-90b544165d3097c8": {
+      "title": "Background potassium current · 30284397",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30284397/"
     },
     "ext-ecb348413ea5de99": {
       "title": "WHO ATC/DDD Index · C02CA04",
@@ -5721,21 +5721,6 @@
       "kind": "Clinical observation",
       "definition": "Finding recorded in product information."
     },
-    "ext-target-kcnk3": {
-      "name": "TASK-1 potassium channel",
-      "kind": "Molecular target",
-      "definition": "Human tissue measurements are indexed by KCNK3."
-    },
-    "ext-kcnk3-signaling-node": {
-      "name": "Background potassium current",
-      "kind": "Signaling",
-      "definition": "TASK channels provide a background potassium conductance in carotid body cells."
-    },
-    "ext-kcnk3-tissue-node": {
-      "name": "Chemoreceptor excitation",
-      "kind": "Tissue response",
-      "definition": "In the experimental preparation, inhibition of TASK current was associated with increased calcium signaling."
-    },
     "ext-target-adra2c": {
       "name": "α2C adrenoceptor",
       "kind": "Molecular target",
@@ -5770,6 +5755,21 @@
       "name": "Smooth muscle response",
       "kind": "Tissue response",
       "definition": "D1 stimulation facilitated relaxation of airway smooth muscle in the experimental preparation."
+    },
+    "ext-target-kcnk3": {
+      "name": "TASK-1 potassium channel",
+      "kind": "Molecular target",
+      "definition": "Human tissue measurements are indexed by KCNK3."
+    },
+    "ext-kcnk3-signaling-node": {
+      "name": "Background potassium current",
+      "kind": "Signaling",
+      "definition": "TASK channels provide a background potassium conductance in carotid body cells."
+    },
+    "ext-kcnk3-tissue-node": {
+      "name": "Chemoreceptor excitation",
+      "kind": "Tissue response",
+      "definition": "In the experimental preparation, inhibition of TASK current was associated with increased calcium signaling."
     },
     "ext-target-kcnk9": {
       "name": "TASK-3 potassium channel",
@@ -6539,7 +6539,7 @@
       ]
     },
     "dextromethorphan": {
-      "subclass": "NMDA receptor comparator",
+      "subclass": "NMDA receptor pharmacology",
       "atc": [
         "R05DA09"
       ],
@@ -8790,7 +8790,7 @@
       ]
     },
     "alpidem": {
-      "subclass": "Anxiolytic comparator",
+      "subclass": "Anxiolytic",
       "atc": [],
       "aliases": [],
       "collections": [
@@ -8829,7 +8829,7 @@
       ]
     },
     "amantadine": {
-      "subclass": "NMDA receptor comparator",
+      "subclass": "NMDA receptor pharmacology",
       "atc": [
         "N04BB01"
       ],
@@ -9078,7 +9078,7 @@
       ]
     },
     "atomoxetine": {
-      "subclass": "Nonstimulant ADHD comparator",
+      "subclass": "Nonstimulant ADHD medicine",
       "atc": [
         "N06BA09"
       ],
@@ -9119,7 +9119,7 @@
       ]
     },
     "baclofen": {
-      "subclass": "Centrally acting muscle relaxant comparator",
+      "subclass": "Centrally acting muscle relaxant",
       "atc": [
         "M03BX01"
       ],
@@ -9642,7 +9642,7 @@
       ]
     },
     "buspirone": {
-      "subclass": "Anxiolytic comparator",
+      "subclass": "Anxiolytic",
       "atc": [
         "N05BE01"
       ],
@@ -9878,7 +9878,7 @@
       ]
     },
     "carisoprodol": {
-      "subclass": "Centrally acting muscle relaxant comparator",
+      "subclass": "Centrally acting muscle relaxant",
       "atc": [
         "M03BA02"
       ],
@@ -11875,7 +11875,7 @@
       ]
     },
     "fabomotizole": {
-      "subclass": "Anxiolytic comparator",
+      "subclass": "Anxiolytic",
       "atc": [
         "N05BX04"
       ],
@@ -11927,7 +11927,7 @@
       ]
     },
     "fenoldopam": {
-      "subclass": "Dopamine receptor agonist comparator",
+      "subclass": "Dopamine receptor agonist",
       "atc": [
         "C01CA19"
       ],
@@ -12037,7 +12037,7 @@
       ]
     },
     "flavoxate": {
-      "subclass": "Bladder antispasmodic comparator",
+      "subclass": "Bladder antispasmodic",
       "atc": [
         "G04BD02"
       ],
@@ -12283,7 +12283,7 @@
       ]
     },
     "gabapentin": {
-      "subclass": "Gabapentinoid comparator",
+      "subclass": "Gabapentinoid",
       "atc": [
         "N02BF01"
       ],
@@ -12720,7 +12720,7 @@
       ]
     },
     "ibogaine": {
-      "subclass": "NMDA receptor comparator",
+      "subclass": "NMDA receptor pharmacology",
       "atc": [],
       "aliases": [],
       "collections": [
@@ -12768,7 +12768,7 @@
       ]
     },
     "ifenprodil": {
-      "subclass": "NMDA receptor comparator",
+      "subclass": "NMDA receptor pharmacology",
       "atc": [
         "C04AX28"
       ],
@@ -13640,7 +13640,7 @@
       ]
     },
     "mebeverine": {
-      "subclass": "Gastrointestinal antispasmodic comparator",
+      "subclass": "Gastrointestinal antispasmodic",
       "atc": [
         "A03AA04"
       ],
@@ -13740,7 +13740,7 @@
       ]
     },
     "meladrazine": {
-      "subclass": "Bladder antispasmodic comparator",
+      "subclass": "Bladder antispasmodic",
       "atc": [
         "G04BD03"
       ],
@@ -13779,7 +13779,7 @@
       ]
     },
     "memantine": {
-      "subclass": "NMDA receptor comparator",
+      "subclass": "NMDA receptor pharmacology",
       "atc": [
         "N06DX01"
       ],
@@ -13997,7 +13997,7 @@
       ]
     },
     "methocarbamol": {
-      "subclass": "Centrally acting muscle relaxant comparator",
+      "subclass": "Centrally acting muscle relaxant",
       "atc": [
         "M03BA03"
       ],
@@ -15018,7 +15018,7 @@
       ]
     },
     "nicofetamide": {
-      "subclass": "Gastrointestinal antispasmodic comparator",
+      "subclass": "Gastrointestinal antispasmodic",
       "atc": [
         "A03AC04"
       ],
@@ -16282,7 +16282,7 @@
       ]
     },
     "pregabalin": {
-      "subclass": "Gabapentinoid comparator",
+      "subclass": "Gabapentinoid",
       "atc": [
         "N02BF02"
       ],
@@ -16418,7 +16418,7 @@
       ]
     },
     "propafenone": {
-      "subclass": "Antiarrhythmic comparator with beta receptor activity",
+      "subclass": "Antiarrhythmic with beta receptor activity",
       "atc": [],
       "aliases": [],
       "collections": [
@@ -16455,7 +16455,7 @@
       ]
     },
     "propentofylline": {
-      "subclass": "Xanthine comparator",
+      "subclass": "Xanthine",
       "atc": [
         "N06BC02"
       ],
@@ -17148,7 +17148,7 @@
       ]
     },
     "sibutramine": {
-      "subclass": "Monoamine reuptake inhibitor comparator",
+      "subclass": "Monoamine reuptake inhibitor",
       "atc": [
         "A08AA10"
       ],
@@ -17494,7 +17494,7 @@
       ]
     },
     "theobromine": {
-      "subclass": "Xanthine comparator",
+      "subclass": "Xanthine",
       "atc": [
         "R03DA07"
       ],
@@ -17656,7 +17656,7 @@
       ]
     },
     "tiropramide": {
-      "subclass": "Gastrointestinal antispasmodic comparator",
+      "subclass": "Gastrointestinal antispasmodic",
       "atc": [
         "A03AC05"
       ],
@@ -17683,7 +17683,7 @@
       ]
     },
     "tofisopam": {
-      "subclass": "Atypical anxiolytic comparator",
+      "subclass": "Atypical anxiolytic",
       "atc": [
         "N05BA23"
       ],
@@ -18239,7 +18239,7 @@
       ]
     },
     "viminol": {
-      "subclass": "Opioid-active analgesic comparator",
+      "subclass": "Opioid-active analgesic",
       "atc": [
         "N02BG05"
       ],
@@ -18349,7 +18349,7 @@
       ]
     },
     "xenon": {
-      "subclass": "Inhaled anesthetic and NMDA receptor comparator",
+      "subclass": "Inhaled anesthetic and NMDA receptor pharmacology",
       "atc": [
         "N01AX15"
       ],
@@ -21159,40 +21159,15 @@
     {
       "id": "acetylglycinamide-chloral-hydrate",
       "name": "Acetylglycinamide chloral hydrate",
-      "role": "Class comparison",
+      "role": "Chloral derivative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Acetylglycinamide chloral hydrate · chloral derivative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-acetylglycinamide-chloral-hydrate-target-0",
-          "from": "acetylglycinamide-chloral-hydrate",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Acetylglycinamide chloral hydrate · chloral derivative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-5eaa8e45a523c71c",
-              "locator": "N05CC03",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Acetylglycinamide chloral hydrate · chloral derivative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Acetylglycinamide chloral hydrate as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Acetylglycinamide chloral hydrate as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "acetylmethadol",
@@ -22148,40 +22123,15 @@
     {
       "id": "allobarbital",
       "name": "Allobarbital",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Allobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-allobarbital-target-0",
-          "from": "allobarbital",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Allobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-bc3b377934f285e9",
-              "locator": "N05CA21",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Allobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Allobarbital as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Allobarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "allyphenyline",
@@ -22490,7 +22440,7 @@
     {
       "id": "alpidem",
       "name": "Alpidem",
-      "role": "Anxiolytic comparator",
+      "role": "Anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -22657,7 +22607,7 @@
     {
       "id": "amantadine",
       "name": "Amantadine",
-      "role": "NMDA receptor comparator",
+      "role": "NMDA receptor pharmacology",
       "aliases": [],
       "collections": [
         "Dissociatives"
@@ -23218,40 +23168,15 @@
     {
       "id": "apronal",
       "name": "Apronal",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Apronal · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-apronal-target-0",
-          "from": "apronal",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Apronal · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-ced2a0c373b30368",
-              "locator": "N05CM12",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Apronal · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Apronal as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Apronal as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "arbutamine",
@@ -23630,12 +23555,12 @@
     {
       "id": "atomoxetine",
       "name": "Atomoxetine",
-      "role": "Nonstimulant ADHD comparator",
+      "role": "Nonstimulant ADHD medicine",
       "aliases": [],
       "collections": [
         "Stimulants"
       ],
-      "summary": "Atomoxetine is a nonstimulant comparator. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.",
+      "summary": "Atomoxetine is a nonstimulant. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.",
       "claims": [
         {
           "id": "ext-atomoxetine-target-0",
@@ -23644,7 +23569,7 @@
           "predicate": "inhibits",
           "stage": "Target",
           "branch": "Neural",
-          "scope": "Atomoxetine is a nonstimulant comparator. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.",
+          "scope": "Atomoxetine is a nonstimulant. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.",
           "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
           "strength": "Limited",
           "evidence": [
@@ -23653,7 +23578,7 @@
               "locator": "Atomoxetine · norepinephrine transporter selectivity · pharmacology",
               "system": "Published study or monograph",
               "measure": "inhibits",
-              "result": "Atomoxetine is a nonstimulant comparator. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.",
+              "result": "Atomoxetine is a nonstimulant. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.",
               "stance": "Supports",
               "directness": "Indirect"
             }
@@ -23775,7 +23700,7 @@
     {
       "id": "baclofen",
       "name": "Baclofen",
-      "role": "Centrally acting muscle relaxant comparator",
+      "role": "Centrally acting muscle relaxant",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -25560,7 +25485,7 @@
     {
       "id": "buspirone",
       "name": "Buspirone",
-      "role": "Anxiolytic comparator",
+      "role": "Anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -26326,40 +26251,15 @@
     {
       "id": "carbromal",
       "name": "Carbromal",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Carbromal · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-carbromal-target-0",
-          "from": "carbromal",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Carbromal · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-c18b6b0e5000fdee",
-              "locator": "N05CM04",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Carbromal · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Carbromal as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Carbromal as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "carbuterol",
@@ -26440,7 +26340,7 @@
     {
       "id": "carisoprodol",
       "name": "Carisoprodol",
-      "role": "Centrally acting muscle relaxant comparator",
+      "role": "Centrally acting muscle relaxant",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -26854,40 +26754,15 @@
     {
       "id": "chloralodol",
       "name": "Chloralodol",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Chloralodol · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-chloralodol-target-0",
-          "from": "chloralodol",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Chloralodol · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-42d67ea31d277291",
-              "locator": "N05CC02",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Chloralodol · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Chloralodol as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Chloralodol as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "chlordiazepoxide",
@@ -28485,40 +28360,15 @@
     {
       "id": "cyclobarbital",
       "name": "Cyclobarbital",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Cyclobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-cyclobarbital-target-0",
-          "from": "cyclobarbital",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Cyclobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-52a9476aa2ed33f0",
-              "locator": "N05CA10",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Cyclobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Cyclobarbital as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Cyclobarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "cyclobutyl-fentanyl",
@@ -31044,116 +30894,41 @@
     {
       "id": "dimefline",
       "name": "Dimefline",
-      "role": "Class comparison",
+      "role": "Respiratory stimulant",
       "aliases": [],
       "collections": [
         "Stimulants"
       ],
-      "summary": "Dimefline · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-dimefline-target-0",
-          "from": "dimefline",
-          "to": "ext-target-kcnk3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Dimefline · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-5dc7c592eb59994c",
-              "locator": "R07AB08",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Dimefline · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-kcnk3-signaling",
-        "ext-kcnk3-tissue"
-      ]
+      "summary": "The catalog identifies Dimefline as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Dimefline as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "dimetacrine",
       "name": "Dimetacrine",
-      "role": "Class comparison",
+      "role": "Tricyclic or related antidepressant",
       "aliases": [],
       "collections": [
         "Antidepressants"
       ],
-      "summary": "Dimetacrine · tricyclic or related antidepressant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-dimetacrine-target-0",
-          "from": "dimetacrine",
-          "to": "ad-sert",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Dimetacrine · tricyclic or related antidepressant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-2b9a5d13de5cc4f3",
-              "locator": "N06AA18",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Dimetacrine · tricyclic or related antidepressant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-slc6a4-signaling",
-        "ext-slc6a4-tissue"
-      ]
+      "summary": "The catalog identifies Dimetacrine as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Dimetacrine as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "dimethylaminopropionylphenothiazine",
       "name": "Dimethylaminopropionylphenothiazine",
-      "role": "Class comparison",
+      "role": "Antimuscarinic or related antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Dimethylaminopropionylphenothiazine · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-dimethylaminopropionylphenothiazine-target-0",
-          "from": "dimethylaminopropionylphenothiazine",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Dimethylaminopropionylphenothiazine · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-0603eafead28f9d7",
-              "locator": "A03AC02",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Dimethylaminopropionylphenothiazine · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Dimethylaminopropionylphenothiazine as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Dimethylaminopropionylphenothiazine as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "dimethylamylamine",
@@ -32288,40 +32063,15 @@
     {
       "id": "doxefazepam",
       "name": "Doxefazepam",
-      "role": "Class comparison",
+      "role": "Benzodiazepine or related hypnotic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Doxefazepam · benzodiazepine or related hypnotic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-doxefazepam-target-0",
-          "from": "doxefazepam",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Doxefazepam · benzodiazepine or related hypnotic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-6d46389de6312f05",
-              "locator": "N05CD12",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Doxefazepam · benzodiazepine or related hypnotic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Doxefazepam as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Doxefazepam as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "doxepin",
@@ -32934,40 +32684,15 @@
     {
       "id": "emylcamate",
       "name": "Emylcamate",
-      "role": "Class comparison",
+      "role": "Other anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Emylcamate · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-emylcamate-target-0",
-          "from": "emylcamate",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Emylcamate · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-4dcd6471ee24c780",
-              "locator": "N05BC03",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Emylcamate · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Emylcamate as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Emylcamate as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "enadoline",
@@ -33286,116 +33011,41 @@
     {
       "id": "etallobarbital",
       "name": "Etallobarbital",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Etallobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-etallobarbital-target-0",
-          "from": "etallobarbital",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Etallobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-f4e876da4cdc975e",
-              "locator": "N05CA20",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Etallobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Etallobarbital as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Etallobarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "etamivan",
       "name": "Etamivan",
-      "role": "Class comparison",
+      "role": "Respiratory stimulant",
       "aliases": [],
       "collections": [
         "Stimulants"
       ],
-      "summary": "Etamivan · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-etamivan-target-0",
-          "from": "etamivan",
-          "to": "ext-target-kcnk3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Etamivan · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-8c2a16c0423ba27e",
-              "locator": "R07AB04",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Etamivan · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-kcnk3-signaling",
-        "ext-kcnk3-tissue"
-      ]
+      "summary": "The catalog identifies Etamivan as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Etamivan as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "etanautine",
       "name": "Etanautine",
-      "role": "Class comparison",
+      "role": "Central anticholinergic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Etanautine · central anticholinergic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-etanautine-target-0",
-          "from": "etanautine",
-          "to": "ext-target-chrm1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Etanautine · central anticholinergic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-4de55d6854b6dc28",
-              "locator": "N04AB01",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Etanautine · central anticholinergic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm1-signaling",
-        "ext-chrm1-tissue"
-      ]
+      "summary": "The catalog identifies Etanautine as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Etanautine as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "ethanol",
@@ -34197,45 +33847,20 @@
     {
       "id": "etybenzatropine",
       "name": "Etybenzatropine",
-      "role": "Class comparison",
+      "role": "Central anticholinergic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Etybenzatropine · central anticholinergic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-etybenzatropine-target-0",
-          "from": "etybenzatropine",
-          "to": "ext-target-chrm1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Etybenzatropine · central anticholinergic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-a5e22aef908bbd28",
-              "locator": "N04AC30",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Etybenzatropine · central anticholinergic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm1-signaling",
-        "ext-chrm1-tissue"
-      ]
+      "summary": "The catalog identifies Etybenzatropine as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Etybenzatropine as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "fabomotizole",
       "name": "Fabomotizole",
-      "role": "Anxiolytic comparator",
+      "role": "Anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -34396,7 +34021,7 @@
     {
       "id": "fenoldopam",
       "name": "Fenoldopam",
-      "role": "Dopamine receptor agonist comparator",
+      "role": "Dopamine receptor agonist",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
@@ -34820,7 +34445,7 @@
     {
       "id": "flavoxate",
       "name": "Flavoxate",
-      "role": "Bladder antispasmodic comparator",
+      "role": "Bladder antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
@@ -35748,12 +35373,12 @@
     {
       "id": "gabapentin",
       "name": "Gabapentin",
-      "role": "Gabapentinoid comparator",
+      "role": "Gabapentinoid",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1. This is a gabapentinoid comparator.",
+      "summary": "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1.",
       "claims": [
         {
           "id": "ext-gabapentin-target-0",
@@ -35762,7 +35387,7 @@
           "predicate": "binds the subunit family illustrated by",
           "stage": "Target",
           "branch": "Receptor pharmacology",
-          "scope": "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1. This is a gabapentinoid comparator.",
+          "scope": "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1.",
           "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
           "strength": "Limited",
           "evidence": [
@@ -35771,7 +35396,7 @@
               "locator": "Gabapentin · calcium channel subunit binding · pharmacology",
               "system": "Published study or monograph",
               "measure": "binds the subunit family illustrated by",
-              "result": "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1. This is a gabapentinoid comparator.",
+              "result": "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1.",
               "stance": "Supports",
               "directness": "Indirect"
             }
@@ -35940,40 +35565,15 @@
     {
       "id": "gedocarnil",
       "name": "Gedocarnil",
-      "role": "Class comparison",
+      "role": "Other anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Gedocarnil · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-gedocarnil-target-0",
-          "from": "gedocarnil",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Gedocarnil · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-f1aa1caee8772bc6",
-              "locator": "N05BX02",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Gedocarnil · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Gedocarnil as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Gedocarnil as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "gepefrine",
@@ -36843,40 +36443,15 @@
     {
       "id": "hexapropymate",
       "name": "Hexapropymate",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Hexapropymate · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-hexapropymate-target-0",
-          "from": "hexapropymate",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Hexapropymate · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-13fe83e970d28eb0",
-              "locator": "N05CM10",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Hexapropymate · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Hexapropymate as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Hexapropymate as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "hexobarbital",
@@ -37483,12 +37058,12 @@
     {
       "id": "ibogaine",
       "name": "Ibogaine",
-      "role": "NMDA receptor comparator",
+      "role": "NMDA receptor pharmacology",
       "aliases": [],
       "collections": [
         "Dissociatives"
       ],
-      "summary": "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This comparison covers one of its actions.",
+      "summary": "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This is one of its reported actions.",
       "claims": [
         {
           "id": "ext-ibogaine-target-0",
@@ -37497,7 +37072,7 @@
           "predicate": "blocks channels of",
           "stage": "Target",
           "branch": "Receptor pharmacology",
-          "scope": "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This comparison covers one of its actions.",
+          "scope": "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This is one of its reported actions.",
           "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
           "strength": "Limited",
           "evidence": [
@@ -37506,7 +37081,7 @@
               "locator": "Ibogaine · hippocampal neurons · pharmacology",
               "system": "Published study or monograph",
               "measure": "blocks channels of",
-              "result": "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This comparison covers one of its actions.",
+              "result": "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This is one of its reported actions.",
               "stance": "Supports",
               "directness": "Indirect"
             }
@@ -37635,7 +37210,7 @@
     {
       "id": "ifenprodil",
       "name": "Ifenprodil",
-      "role": "NMDA receptor comparator",
+      "role": "NMDA receptor pharmacology",
       "aliases": [],
       "collections": [
         "Dissociatives"
@@ -41031,7 +40606,7 @@
     {
       "id": "mebeverine",
       "name": "Mebeverine",
-      "role": "Gastrointestinal antispasmodic comparator",
+      "role": "Gastrointestinal antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
@@ -41091,40 +40666,15 @@
     {
       "id": "mebutamate",
       "name": "Mebutamate",
-      "role": "Class comparison",
+      "role": "Other anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Mebutamate · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-mebutamate-target-0",
-          "from": "mebutamate",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Mebutamate · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-b59dfc3e3cc6d557",
-              "locator": "N05BC04",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Mebutamate · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Mebutamate as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Mebutamate as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "mecamylamine",
@@ -41397,40 +40947,15 @@
     {
       "id": "meladrazine",
       "name": "Meladrazine",
-      "role": "Class comparison",
+      "role": "Bladder antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Meladrazine · bladder antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-meladrazine-target-0",
-          "from": "meladrazine",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Meladrazine · bladder antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-071e24c5af634e13",
-              "locator": "G04BD03",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Meladrazine · bladder antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Meladrazine as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Meladrazine as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "melatonin",
@@ -41581,7 +41106,7 @@
     {
       "id": "memantine",
       "name": "Memantine",
-      "role": "NMDA receptor comparator",
+      "role": "NMDA receptor pharmacology",
       "aliases": [],
       "collections": [
         "Dissociatives"
@@ -41841,40 +41366,15 @@
     {
       "id": "mephenoxalone",
       "name": "Mephenoxalone",
-      "role": "Class comparison",
+      "role": "Other anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Mephenoxalone · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-mephenoxalone-target-0",
-          "from": "mephenoxalone",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Mephenoxalone · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-08a5a7df3d35fa0a",
-              "locator": "N05BX01",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Mephenoxalone · other anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Mephenoxalone as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Mephenoxalone as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "mephentermine",
@@ -41964,40 +41464,15 @@
     {
       "id": "mepixanox",
       "name": "Mepixanox",
-      "role": "Class comparison",
+      "role": "Respiratory stimulant",
       "aliases": [],
       "collections": [
         "Stimulants"
       ],
-      "summary": "Mepixanox · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-mepixanox-target-0",
-          "from": "mepixanox",
-          "to": "ext-target-kcnk3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Mepixanox · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-ad071b533e49605a",
-              "locator": "R07AB09",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Mepixanox · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-kcnk3-signaling",
-        "ext-kcnk3-tissue"
-      ]
+      "summary": "The catalog identifies Mepixanox as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Mepixanox as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "meprobamate",
@@ -42377,40 +41852,15 @@
     {
       "id": "methocarbamol",
       "name": "Methocarbamol",
-      "role": "Class comparison",
+      "role": "Centrally acting muscle relaxant",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "The product label describes possible central depression. The human mechanism remains unresolved. GABA-A physiology is a comparison only.",
-      "claims": [
-        {
-          "id": "ext-methocarbamol-target-0",
-          "from": "methocarbamol",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "The product label describes possible central depression. The human mechanism remains unresolved. GABA-A physiology is a comparison only.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-f70bf8b416882184",
-              "locator": "M03BA03",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "The product label describes possible central depression. The human mechanism remains unresolved. GABA-A physiology is a comparison only.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The product label describes possible central depression. The mechanism in humans remains unresolved.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The product label describes possible central depression. The mechanism in humans remains unresolved."
     },
     {
       "id": "methohexital",
@@ -43158,40 +42608,15 @@
     {
       "id": "methylpentynol",
       "name": "Methylpentynol",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Methylpentynol · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-methylpentynol-target-0",
-          "from": "methylpentynol",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Methylpentynol · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-5a30d7616842c365",
-              "locator": "N05CM15",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Methylpentynol · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Methylpentynol as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Methylpentynol as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "methylscopolamine",
@@ -45776,40 +45201,15 @@
     {
       "id": "narcobarbital",
       "name": "Narcobarbital",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Narcobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-narcobarbital-target-0",
-          "from": "narcobarbital",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Narcobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-a9513c02f27539e4",
-              "locator": "N01AG01",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Narcobarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Narcobarbital as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Narcobarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "navacaprant",
@@ -46102,40 +45502,15 @@
     {
       "id": "nicofetamide",
       "name": "Nicofetamide",
-      "role": "Class comparison",
+      "role": "Gastrointestinal antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Nicofetamide · gastrointestinal antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-nicofetamide-target-0",
-          "from": "nicofetamide",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Nicofetamide · gastrointestinal antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-0a0419c555b16689",
-              "locator": "A03AC04",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Nicofetamide · gastrointestinal antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Nicofetamide as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Nicofetamide as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "nicomorphine",
@@ -46263,40 +45638,15 @@
     {
       "id": "nikethamide",
       "name": "Nikethamide",
-      "role": "Class comparison",
+      "role": "Respiratory stimulant",
       "aliases": [],
       "collections": [
         "Stimulants"
       ],
-      "summary": "Nikethamide · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-nikethamide-target-0",
-          "from": "nikethamide",
-          "to": "ext-target-kcnk3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Nikethamide · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-b10efca19cd6e027",
-              "locator": "R07AB02",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Nikethamide · respiratory stimulant. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-kcnk3-signaling",
-        "ext-kcnk3-tissue"
-      ]
+      "summary": "The catalog identifies Nikethamide as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Nikethamide as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "nimetazepam",
@@ -48636,35 +47986,13 @@
     {
       "id": "paraldehyde",
       "name": "Paraldehyde",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Paraldehyde · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
+      "summary": "The catalog identifies Paraldehyde as an ingredient. Its molecular target remains unresolved in this edition.",
       "claims": [
-        {
-          "id": "ext-paraldehyde-target-0",
-          "from": "paraldehyde",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Paraldehyde · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-301fcdcb5ea51b9f",
-              "locator": "N05CC05",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Paraldehyde · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        },
         {
           "id": "ext-paraldehyde-label",
           "from": "paraldehyde",
@@ -48688,10 +48016,8 @@
           ]
         }
       ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Paraldehyde as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "paraoxon",
@@ -49150,40 +48476,15 @@
     {
       "id": "penthienate",
       "name": "Penthienate",
-      "role": "Class comparison",
+      "role": "Antimuscarinic or related antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Penthienate · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-penthienate-target-0",
-          "from": "penthienate",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Penthienate · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-346d209501598637",
-              "locator": "A03AB04",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Penthienate · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Penthienate as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Penthienate as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "pentobarbital",
@@ -50163,40 +49464,15 @@
     {
       "id": "pinazepam",
       "name": "Pinazepam",
-      "role": "Class comparison",
+      "role": "Benzodiazepine or related anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Pinazepam · benzodiazepine or related anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-pinazepam-target-0",
-          "from": "pinazepam",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Pinazepam · benzodiazepine or related anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-e46af4babcc9f059",
-              "locator": "N05BA14",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Pinazepam · benzodiazepine or related anxiolytic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Pinazepam as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Pinazepam as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "pipecuronium-bromide",
@@ -50286,40 +49562,15 @@
     {
       "id": "piperidolate",
       "name": "Piperidolate",
-      "role": "Class comparison",
+      "role": "Antimuscarinic or related antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Piperidolate · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-piperidolate-target-0",
-          "from": "piperidolate",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Piperidolate · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-382bc553429126df",
-              "locator": "A03AA30",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Piperidolate · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Piperidolate as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Piperidolate as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "pipradrol",
@@ -50790,40 +50041,15 @@
     {
       "id": "poldine",
       "name": "Poldine",
-      "role": "Class comparison",
+      "role": "Antimuscarinic or related antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Poldine · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-poldine-target-0",
-          "from": "poldine",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Poldine · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-1d64e8be76fe6118",
-              "locator": "A03AB11",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Poldine · antimuscarinic or related antispasmodic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Poldine as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Poldine as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "pralidoxime",
@@ -50944,7 +50170,7 @@
     {
       "id": "pregabalin",
       "name": "Pregabalin",
-      "role": "Gabapentinoid comparator",
+      "role": "Gabapentinoid",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -51452,7 +50678,7 @@
     {
       "id": "propafenone",
       "name": "Propafenone",
-      "role": "Antiarrhythmic comparator with beta receptor activity",
+      "role": "Antiarrhythmic with beta receptor activity",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
@@ -51694,7 +50920,7 @@
     {
       "id": "propentofylline",
       "name": "Propentofylline",
-      "role": "Xanthine comparator",
+      "role": "Xanthine",
       "aliases": [],
       "collections": [
         "Stimulants"
@@ -52127,40 +51353,15 @@
     {
       "id": "proxibarbal",
       "name": "Proxibarbal",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Proxibarbal · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-proxibarbal-target-0",
-          "from": "proxibarbal",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Proxibarbal · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-83f0cdea4a18c23e",
-              "locator": "N05CA22",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Proxibarbal · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Proxibarbal as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Proxibarbal as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "pseudoephedrine",
@@ -52455,40 +51656,15 @@
     {
       "id": "pyrithyldione",
       "name": "Pyrithyldione",
-      "role": "Class comparison",
+      "role": "Other hypnotic or sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Pyrithyldione · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-pyrithyldione-target-0",
-          "from": "pyrithyldione",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Pyrithyldione · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-83ec830563fd99a8",
-              "locator": "N05CE03",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Pyrithyldione · other hypnotic or sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Pyrithyldione as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Pyrithyldione as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "pyrovalerone",
@@ -52881,40 +52057,15 @@
     {
       "id": "reposal",
       "name": "Reposal",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Reposal · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-reposal-target-0",
-          "from": "reposal",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Reposal · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-76eaaeeb24b22168",
-              "locator": "N05CA12",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Reposal · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Reposal as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Reposal as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "reproterol",
@@ -54388,7 +53539,7 @@
     {
       "id": "sibutramine",
       "name": "Sibutramine",
-      "role": "Monoamine reuptake inhibitor comparator",
+      "role": "Monoamine reuptake inhibitor",
       "aliases": [],
       "collections": [
         "Stimulants"
@@ -55813,45 +54964,20 @@
     {
       "id": "thebacon",
       "name": "Thebacon",
-      "role": "Class comparison",
+      "role": "Cough suppressant with opioid activity",
       "aliases": [],
       "collections": [
         "Opioids"
       ],
-      "summary": "Thebacon · cough suppressant with opioid activity. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-thebacon-target-0",
-          "from": "thebacon",
-          "to": "op-mor",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Thebacon · cough suppressant with opioid activity. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-4ee288c5705c084e",
-              "locator": "R05DA10",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Thebacon · cough suppressant with opioid activity. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-oprm1-signaling",
-        "ext-oprm1-tissue"
-      ]
+      "summary": "The catalog identifies Thebacon as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Thebacon as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "theobromine",
       "name": "Theobromine",
-      "role": "Xanthine comparator",
+      "role": "Xanthine",
       "aliases": [],
       "collections": [
         "Stimulants"
@@ -56430,40 +55556,15 @@
     {
       "id": "tiropramide",
       "name": "Tiropramide",
-      "role": "Class comparison",
+      "role": "Gastrointestinal antispasmodic",
       "aliases": [],
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "Tiropramide · gastrointestinal antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-tiropramide-target-0",
-          "from": "tiropramide",
-          "to": "ext-target-chrm3",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Tiropramide · gastrointestinal antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-1581e75411ccc108",
-              "locator": "A03AC05",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Tiropramide · gastrointestinal antispasmodic comparator. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-chrm3-signaling",
-        "ext-chrm3-tissue"
-      ]
+      "summary": "The catalog identifies Tiropramide as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Tiropramide as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "tizanidine",
@@ -56528,7 +55629,7 @@
     {
       "id": "tofisopam",
       "name": "Tofisopam",
-      "role": "Atypical anxiolytic comparator",
+      "role": "Atypical anxiolytic",
       "aliases": [],
       "collections": [
         "Sedatives"
@@ -58866,7 +57967,7 @@
     {
       "id": "viminol",
       "name": "Viminol",
-      "role": "Opioid-active analgesic comparator",
+      "role": "Opioid-active analgesic",
       "aliases": [],
       "collections": [
         "Opioids"
@@ -58904,116 +58005,41 @@
     {
       "id": "vinbarbital",
       "name": "Vinbarbital",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Vinbarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-vinbarbital-target-0",
-          "from": "vinbarbital",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Vinbarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-3e78743ef8b1929a",
-              "locator": "N05CA09",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Vinbarbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Vinbarbital as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Vinbarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "vinyl-ether",
       "name": "Vinyl ether",
-      "role": "Class comparison",
+      "role": "General anesthetic",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Vinyl ether · general anesthetic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-vinyl-ether-target-0",
-          "from": "vinyl-ether",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Vinyl ether · general anesthetic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-39ab5cf32d585a93",
-              "locator": "N01AA02",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Vinyl ether · general anesthetic. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Vinyl ether as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Vinyl ether as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "vinylbital",
       "name": "Vinylbital",
-      "role": "Class comparison",
+      "role": "Barbiturate and related sedative",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "Vinylbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-      "claims": [
-        {
-          "id": "ext-vinylbital-target-0",
-          "from": "vinylbital",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "Vinylbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-e60528f84f753ccc",
-              "locator": "N05CA08",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "Vinylbital · barbiturate and related sedative. The source establishes catalog membership. The illustrated pathway is a teaching comparison. A target assignment for this ingredient remains open in this edition.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The catalog identifies Vinylbital as an ingredient. Its molecular target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The catalog identifies Vinylbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
     {
       "id": "vornorexant",
@@ -59250,7 +58276,7 @@
     {
       "id": "xenon",
       "name": "Xenon",
-      "role": "Inhaled anesthetic and NMDA receptor comparator",
+      "role": "Inhaled anesthetic and NMDA receptor pharmacology",
       "aliases": [],
       "collections": [
         "Sedatives",
@@ -59573,40 +58599,15 @@
     {
       "id": "zolazepam",
       "name": "Zolazepam",
-      "role": "Class comparison",
+      "role": "Veterinary benzodiazepine",
       "aliases": [],
       "collections": [
         "Sedatives"
       ],
-      "summary": "The veterinary label describes zolazepam in combination with tiletamine. GABA-A signaling illustrates the benzodiazepine class.",
-      "claims": [
-        {
-          "id": "ext-zolazepam-target-0",
-          "from": "zolazepam",
-          "to": "ext-target-gabra1",
-          "predicate": "is compared with the physiology of",
-          "stage": "Target",
-          "branch": "Class comparison",
-          "scope": "The veterinary label describes zolazepam in combination with tiletamine. GABA-A signaling illustrates the benzodiazepine class.",
-          "rationale": "The map shows a comparison target only. Class membership cannot establish a binding site.",
-          "strength": "Limited",
-          "evidence": [
-            {
-              "source": "ext-b617e737a2e0b3e5",
-              "locator": "Veterinary benzodiazepine",
-              "system": "Ingredient index or product label",
-              "measure": "Classification",
-              "result": "The veterinary label describes zolazepam in combination with tiletamine. GABA-A signaling illustrates the benzodiazepine class.",
-              "stance": "Supports",
-              "directness": "Indirect"
-            }
-          ]
-        }
-      ],
-      "sharedClaims": [
-        "ext-gabra1-signaling",
-        "ext-gabra1-tissue"
-      ]
+      "summary": "The veterinary label describes zolazepam together with tiletamine. The individual target remains unresolved in this edition.",
+      "claims": [],
+      "sharedClaims": [],
+      "targetGap": "The veterinary label describes zolazepam together with tiletamine. The individual target remains unresolved in this edition."
     },
     {
       "id": "zopiclone",
@@ -61427,50 +60428,6 @@
       ]
     },
     {
-      "id": "ext-kcnk3-signaling",
-      "from": "ext-target-kcnk3",
-      "to": "ext-kcnk3-signaling-node",
-      "predicate": "participates in",
-      "stage": "Signaling",
-      "branch": "Target physiology",
-      "scope": "Reference physiology · TASK channels provide a background potassium conductance in carotid body cells.",
-      "rationale": "This connection describes the biological system. The response to a given drug depends on the type of interaction and exposure.",
-      "strength": "Limited",
-      "evidence": [
-        {
-          "source": "ext-90b544165d3097c8",
-          "locator": "30284397 · Background potassium current",
-          "system": "Target physiology",
-          "measure": "Background potassium current",
-          "result": "TASK channels provide a background potassium conductance in carotid body cells.",
-          "stance": "Supports",
-          "directness": "Indirect"
-        }
-      ]
-    },
-    {
-      "id": "ext-kcnk3-tissue",
-      "from": "ext-kcnk3-signaling-node",
-      "to": "ext-kcnk3-tissue-node",
-      "predicate": "participates in",
-      "stage": "Tissue response",
-      "branch": "Target physiology",
-      "scope": "Reference physiology · In the experimental preparation, inhibition of TASK current was associated with increased calcium signaling.",
-      "rationale": "This connection describes the biological system. The response to a given drug depends on the type of interaction and exposure.",
-      "strength": "Limited",
-      "evidence": [
-        {
-          "source": "ext-90b544165d3097c8",
-          "locator": "30284397 · Background potassium current",
-          "system": "Target physiology",
-          "measure": "Chemoreceptor excitation",
-          "result": "In the experimental preparation, inhibition of TASK current was associated with increased calcium signaling.",
-          "stance": "Supports",
-          "directness": "Indirect"
-        }
-      ]
-    },
-    {
       "id": "ext-adra2c-signaling",
       "from": "ext-target-adra2c",
       "to": "ext-adra2c-signaling-node",
@@ -61553,6 +60510,50 @@
           "system": "Target physiology",
           "measure": "Smooth muscle response",
           "result": "D1 stimulation facilitated relaxation of airway smooth muscle in the experimental preparation.",
+          "stance": "Supports",
+          "directness": "Indirect"
+        }
+      ]
+    },
+    {
+      "id": "ext-kcnk3-signaling",
+      "from": "ext-target-kcnk3",
+      "to": "ext-kcnk3-signaling-node",
+      "predicate": "participates in",
+      "stage": "Signaling",
+      "branch": "Target physiology",
+      "scope": "Reference physiology · TASK channels provide a background potassium conductance in carotid body cells.",
+      "rationale": "This connection describes the biological system. The response to a given drug depends on the type of interaction and exposure.",
+      "strength": "Limited",
+      "evidence": [
+        {
+          "source": "ext-90b544165d3097c8",
+          "locator": "30284397 · Background potassium current",
+          "system": "Target physiology",
+          "measure": "Background potassium current",
+          "result": "TASK channels provide a background potassium conductance in carotid body cells.",
+          "stance": "Supports",
+          "directness": "Indirect"
+        }
+      ]
+    },
+    {
+      "id": "ext-kcnk3-tissue",
+      "from": "ext-kcnk3-signaling-node",
+      "to": "ext-kcnk3-tissue-node",
+      "predicate": "participates in",
+      "stage": "Tissue response",
+      "branch": "Target physiology",
+      "scope": "Reference physiology · In the experimental preparation, inhibition of TASK current was associated with increased calcium signaling.",
+      "rationale": "This connection describes the biological system. The response to a given drug depends on the type of interaction and exposure.",
+      "strength": "Limited",
+      "evidence": [
+        {
+          "source": "ext-90b544165d3097c8",
+          "locator": "30284397 · Background potassium current",
+          "system": "Target physiology",
+          "measure": "Chemoreceptor excitation",
+          "result": "In the experimental preparation, inhibition of TASK current was associated with increased calcium signaling.",
           "stance": "Supports",
           "directness": "Indirect"
         }

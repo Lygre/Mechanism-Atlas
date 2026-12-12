@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "date": "2026-12-11",
+  "version": "2.0",
+  "date": "2026-12-12",
   "packs": [
     "opioids.json",
     "sedatives.json",
@@ -14,11 +14,7 @@
     {
       "name": "Opioids",
       "symbol": "waveform.path.ecg",
-      "question": "How can two drugs act differently at the same opioid receptor?",
-      "featured": [
-        "morphine",
-        "naloxone"
-      ],
+      "question": "How does opioid receptor signaling relate to breathing, pain and pupil size?",
       "required": [
         "5-aminoisotonitazene",
         "5-methyl-etodesnitazene",
@@ -199,10 +195,6 @@
       "name": "Sedatives",
       "symbol": "moon.stars",
       "question": "Which molecular actions lead to a measurable change in arousal?",
-      "featured": [
-        "midazolam",
-        "dexmedetomidine"
-      ],
       "required": [
         "2-bromodiazepam",
         "2-bromonordazepam",
@@ -398,10 +390,6 @@
       "name": "Stimulants",
       "symbol": "bolt.horizontal",
       "question": "Which experiments distinguish transmitter uptake from release?",
-      "featured": [
-        "dextroamphetamine",
-        "methylphenidate"
-      ],
       "required": [
         "1-naphyrone",
         "2-mapb",
@@ -526,10 +514,6 @@
       "name": "Antidepressants",
       "symbol": "point.3.connected.trianglepath.dotted",
       "question": "How far can a target measurement explain a change in symptoms?",
-      "featured": [
-        "escitalopram",
-        "esketamine"
-      ],
       "required": [
         "5-hydroxytryptophan",
         "5-meo-dmt",
@@ -621,10 +605,6 @@
       "name": "Dissociatives",
       "symbol": "wave.3.forward",
       "question": "What does a channel recording tell us about a whole-organism effect?",
-      "featured": [
-        "ketamine",
-        "dizocilpine"
-      ],
       "required": [
         "1-1-phenylcyclohexyl-azepane",
         "1-phenylcyclohexylamine",
@@ -690,10 +670,6 @@
       "name": "Autonomic Drugs",
       "symbol": "heart",
       "question": "How do receptor measurements carry through to heart and airway responses?",
-      "featured": [
-        "metoprolol",
-        "propranolol"
-      ],
       "required": [
         "2-benzhydryloxyethyl-diethyl-methylammonium-iodide",
         "2-mpmdq",

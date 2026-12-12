@@ -15,36 +15,14 @@ do {
     try MoleculeLibrary(directory: directory).validate(drugIDs: drugIDs)
     try AnatomyLibrary(directory: directory, atlas: atlas).validate(drugIDs: drugIDs)
     for id in ids {
-        let stages = atlas.pathway(for: id)
-        guard stages.contains(where: { $0.stage == .target }),
-              Set(stages.flatMap(\.left).map(\.id)) == Set(atlas.trace(id).map(\.id)) else {
-            throw AtlasError("Missing pathway or incorrect evidence for " + id)
+        let steps = atlas.pathwaySteps(for: id)
+        guard Set(steps.map(\.id.stage)) == Set(Stage.allCases),
+              steps.flatMap(\.claims).map(\.id).sorted() == atlas.trace(id).map(\.id).sorted() else {
+            throw AtlasError("Missing pathway step or incorrect evidence for " + id)
         }
     }
-    print("Verified molecular assets, organ surveys and pathway references for \(ids.count) substances.")
-    var pairs = 0
-    for (index, left) in ids.enumerated() {
-        for right in ids.dropFirst(index + 1) {
-            let forward = atlas.compare(left, right)
-            let reversed = atlas.compare(right, left)
-            let steps = atlas.pathwaySteps(for: left, alongside: right)
-            let swappedSteps = atlas.pathwaySteps(for: right, alongside: left)
-            guard steps.map(\.id) == swappedSteps.map(\.id),
-                  steps.flatMap(\.left).map(\.id) == swappedSteps.flatMap(\.right).map(\.id),
-                  steps.flatMap(\.right).map(\.id) == swappedSteps.flatMap(\.left).map(\.id),
-                  Set(steps.flatMap(\.left).map(\.id)) == Set(atlas.trace(left).map(\.id)),
-                  Set(steps.flatMap(\.right).map(\.id)) == Set(atlas.trace(right).map(\.id)),
-                  !forward.isEmpty, forward.map(\.id) == reversed.map(\.id),
-                  forward.flatMap(\.left).map(\.id) == reversed.flatMap(\.right).map(\.id),
-                  forward.flatMap(\.right).map(\.id) == reversed.flatMap(\.left).map(\.id),
-                  Set(forward.flatMap(\.left).map(\.id)) == Set(atlas.trace(left).map(\.id)),
-                  Set(forward.flatMap(\.right).map(\.id)) == Set(atlas.trace(right).map(\.id)) else {
-                throw AtlasError("Pair comparison lost claim identity: \(left), \(right)")
-            }
-            pairs += 1
-        }
-    }
-    print("Edition \(atlas.edition.version): \(ids.count) substances, \(atlas.claims.count) claims, \(atlas.sources.count) sources; verified \(pairs) pairs and reverse order.")
+    print("Verified molecular assets, organ surveys and independent pathways for \(ids.count) substances.")
+    print("Edition \(atlas.edition.version) · \(atlas.claims.count) claims · \(atlas.sources.count) sources")
 } catch {
     FileHandle.standardError.write(Data("\(error.localizedDescription)\n".utf8))
     exit(1)

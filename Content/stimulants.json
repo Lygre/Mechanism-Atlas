@@ -307,14 +307,7 @@
               "measure": "Dopamine tracer uptake",
               "result": "The D-isomer inhibited inward dopamine transport.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -336,11 +329,7 @@
               "measure": "Dopamine accumulated in the preparation",
               "result": "The D-isomer inhibited accumulation more potently than the L-isomer.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methylphenidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -362,11 +351,7 @@
               "measure": "Vesicular dopamine accumulation",
               "result": "Dextroamphetamine reduced accumulation and was more potent than its L-isomer.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methylphenidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -410,11 +395,7 @@
               "measure": "Proportion rated globally improved by parents relative to baseline",
               "result": "Parents rated 69% globally improved during the dextroamphetamine phase.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methylphenidate"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -533,14 +514,7 @@
               "measure": "Accumulation of labeled dopamine",
               "result": "Methamphetamine inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -562,14 +536,7 @@
               "measure": "Accumulation of labeled norepinephrine",
               "result": "Methamphetamine inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -591,14 +558,7 @@
               "measure": "Loss of preloaded intracellular dopamine",
               "result": "Methamphetamine produced dopamine efflux in the release experiment.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -636,11 +596,7 @@
               "measure": "Dopamine accumulation during methylphenidate exposure",
               "result": "Methylphenidate potently inhibited accumulation in the terminal preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methylphenidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -662,11 +618,7 @@
               "measure": "Relative sensitivity of dopamine accumulation to methylphenidate",
               "result": "Vesicular accumulation was less sensitive than terminal uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methylphenidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -732,11 +684,7 @@
               "measure": "Proportion rated globally improved by parents relative to baseline",
               "result": "Parents rated 73% globally improved during the methylphenidate phase.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methylphenidate"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -832,14 +780,7 @@
               "measure": "Dopamine uptake",
               "result": "Cocaine inhibited uptake and served as a blocker control in the efflux assay.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1008,11 +949,7 @@
               "measure": "Wake time scored from EEG and EMG after drug administration.",
               "result": "Modafinil increased wake time in controls and in mice lacking A₂A receptors in the nucleus accumbens.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "caffeine",
-                "modafinil"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1254,11 +1191,7 @@
               "measure": "Wake time scored from EEG and EMG after drug administration.",
               "result": "Caffeine increased wake time in control mice. The response disappeared after local A₂A receptor deletion.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "caffeine",
-                "modafinil"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1399,14 +1332,7 @@
               "measure": "Accumulation of labeled dopamine",
               "result": "Cathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1428,14 +1354,7 @@
               "measure": "Accumulation of labeled norepinephrine",
               "result": "Cathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1457,14 +1376,7 @@
               "measure": "Loss of preloaded intracellular dopamine",
               "result": "Cathinone produced dopamine efflux in the release experiment.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1544,14 +1456,7 @@
               "measure": "Accumulation of labeled dopamine",
               "result": "Methcathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1573,14 +1478,7 @@
               "measure": "Accumulation of labeled norepinephrine",
               "result": "Methcathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1602,14 +1500,7 @@
               "measure": "Loss of preloaded intracellular dopamine",
               "result": "Methcathinone produced dopamine efflux in the release experiment.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "dextroamphetamine",
-                "methamphetamine",
-                "cathinone",
-                "methcathinone",
-                "cocaine"
-              ]
+              "directness": "Direct"
             }
           ]
         },

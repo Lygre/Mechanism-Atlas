@@ -17,7 +17,7 @@ final class ExpandedCatalogTests: XCTestCase {
         for drug in atlas.sortedDrugs {
             let model = try molecules.molecule(for: drug.id)
             XCTAssertTrue(keys.insert(model.inchiKey).inserted, drug.id)
-            if drug.claims.first?.id.hasPrefix("ext-") == true {
+            if drug.targetGap == nil, drug.claims.first?.id.hasPrefix("ext-") == true {
                 let stages = Set(atlas.trace(drug.id).map(\.stage))
                 XCTAssertTrue(stages.isSuperset(of: [.target, .signaling, .tissue]), drug.id)
                 XCTAssertNotNil(drug.listing, drug.id)
@@ -41,21 +41,18 @@ final class ExpandedCatalogTests: XCTestCase {
         }
     }
 
-    func testDistinguishesClassExamplesFromLabelReports() throws {
+    func testUnresolvedTargetsRetainIndependentLabelReports() throws {
         let atlas = try Atlas.load(directory: content)
         let library = try AnatomyLibrary(directory: content, atlas: atlas)
         let indexed = try XCTUnwrap(library.entry(for: "acetylcholine"))
         XCTAssertTrue(indexed.sites.contains { $0.evidenceKind == .indexedLabel && $0.region == .heart })
-        for drug in atlas.sortedDrugs {
+        for drug in atlas.sortedDrugs where drug.targetGap != nil {
             let entry = try XCTUnwrap(library.entry(for: drug.id))
-            XCTAssertEqual(entry.comparisonOnly, drug.role == "Class comparison", drug.id)
-            if entry.comparisonOnly {
-                XCTAssertTrue(entry.sites.filter { $0.layer == .targetDistribution }.allSatisfy {
-                    $0.title.hasPrefix("Comparison only")
-                })
-                XCTAssertTrue(drug.claims.filter { $0.stage == .target }.flatMap(\.evidence)
-                    .allSatisfy { $0.directness == .indirect })
-            }
+            XCTAssertTrue(entry.targets.isEmpty)
+            XCTAssertTrue(entry.sites.allSatisfy { $0.layer == .humanEffect })
+            XCTAssertFalse(drug.summary.isEmpty)
         }
+        let paraldehyde = try XCTUnwrap(library.entry(for: "paraldehyde"))
+        XCTAssertTrue(paraldehyde.hasHumanFindings)
     }
 }

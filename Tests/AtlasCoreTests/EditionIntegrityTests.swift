@@ -6,17 +6,18 @@ final class EditionIntegrityTests: XCTestCase {
     private let content = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
         .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Content")
 
-    func testDifferentReadoutsInTheSameStudyKeepSeparateHeadToHeadStatus() throws {
+    func testDifferentReadoutsInTheSameStudyRetainSeparateEndpointsAndLocators() throws {
         let atlas = try Atlas.load(directory: content)
         let ocular = atlas.trace("nipradilol")
         let flow = try XCTUnwrap(ocular.first { $0.id == "aut-nipradilol-aqueous-flow" })
         let pressure = try XCTUnwrap(ocular.first { $0.id == "aut-nipradilol-observation-iop" })
-        XCTAssertFalse(flow.directlyCompares("nipradilol", "timolol"))
-        XCTAssertTrue(pressure.directlyCompares("nipradilol", "timolol"))
-        let distinct = atlas.compare("nipradilol", "timolol").flatMap(\.endpoints)
-        for pair in distinct {
-            XCTAssertTrue((pair.left + pair.right).allSatisfy { $0.to == pair.id })
-        }
+        XCTAssertNotEqual(flow.to, pressure.to)
+        XCTAssertFalse(flow.evidence.isEmpty)
+        XCTAssertFalse(pressure.evidence.isEmpty)
+        XCTAssertNotEqual(flow.evidence.first?.measure, pressure.evidence.first?.measure)
+        let steps = atlas.pathwaySteps(for: "nipradilol")
+        XCTAssertTrue(steps.contains { $0.id.endpoint == pressure.to })
+        XCTAssertTrue(steps.contains { $0.id.endpoint == flow.to })
     }
 
     func testRemovingAReviewedBetaBlockerDecisionFailsPublication() throws {

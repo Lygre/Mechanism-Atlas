@@ -12,12 +12,11 @@ private extension Stage {
     }
 }
 
-/// Stage selection synchronizes the two sides. Each drawn arrow represents one
-/// documented claim. Unconnected endpoints never acquire an inferred causal edge.
+/// An arrow represents one documented claim. Stage order alone never connects endpoints.
 struct PathwayStudy: View {
     let atlas: Atlas
-    let drugIDs: [String]
-    let wide: Bool
+    let drugID: String
+    var initialClaim: String?
     var obscured = false
     let read: (ReaderRoute) -> Void
     @State private var selected: PathwayStep.ID?
@@ -27,18 +26,16 @@ struct PathwayStudy: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var typeSize
 
-    private var groups: [ComparisonGroup] {
-        guard let first = drugIDs.first else { return [] }
-        return atlas.pathway(for: first, alongside: drugIDs.dropFirst().first)
-    }
-
     private var steps: [PathwayStep] {
-        guard let first = drugIDs.first else { return [] }
-        return atlas.pathwaySteps(for: first, alongside: drugIDs.dropFirst().first, branch: branch)
+        atlas.pathwaySteps(for: drugID, branch: branch)
     }
 
     private var stepIndex: Int {
-        steps.firstIndex { $0.id == selected } ?? 0
+        if let selected, let index = steps.firstIndex(where: { $0.id == selected }) { return index }
+        if let initialClaim, let index = steps.firstIndex(where: { step in
+            step.claims.contains { $0.id == initialClaim }
+        }) { return index }
+        return 0
     }
 
     private var stage: Stage {
@@ -47,7 +44,7 @@ struct PathwayStudy: View {
     }
 
     var body: some View {
-        let branches = Array(Set(groups.map(\.branch))).sorted()
+        let branches = Array(Set(atlas.trace(drugID).map(\.branch))).sorted()
         VStack(alignment: .leading, spacing: 14) {
             HStack {
                 Text("Mechanism pathway").font(.system(.title2, design: .serif, weight: .semibold))
@@ -79,21 +76,18 @@ struct PathwayStudy: View {
                                 .font(.subheadline).multilineTextAlignment(.trailing)
                         }
                     }
-                    let layout = wide ? AnyLayout(HStackLayout(alignment: .top, spacing: 12)) : AnyLayout(VStackLayout(alignment: .leading, spacing: 10))
-                    layout {
-                        if let first = drugIDs.first { column(step.left, peer: step.right, drugID: first, color: .atlasGreen) }
-                        if let second = drugIDs.dropFirst().first { column(step.right, peer: step.left, drugID: second, color: Color("Copper")) }
-                    }
+                    finding(step.claims, color: .atlasGreen)
                 } else {
                     Label("This edition has no documented \(stage.rawValue.lowercased()) step for this selection.", systemImage: "ellipsis.circle")
                         .font(.callout).foregroundStyle(Color.atlasMuted).padding(.vertical, 12)
                 }
             }
         }
+        .accessibilityElement(children: .contain)
         .onChange(of: branches) { _, current in
             if let branch, !current.contains(branch) { self.branch = nil }
         }
-        .onChange(of: drugIDs) { playing = false }
+        .onChange(of: drugID) { playing = false }
         .onChange(of: branch) { playing = false }
         .onChange(of: obscured) { if obscured { playing = false } }
         .onChange(of: scenePhase) { if scenePhase != .active { playing = false } }
@@ -162,16 +156,8 @@ struct PathwayStudy: View {
         read(route)
     }
 
-    private func column(_ claims: [Claim], peer: [Claim], drugID: String, color: Color) -> some View {
+    private func finding(_ claims: [Claim], color: Color) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            BookLabel(text: atlas.label(drugID)).foregroundStyle(color)
-            if claims.isEmpty {
-                if drugIDs.count == 2, let paired = peer.first(where: { $0.directlyCompares(drugIDs[0], drugIDs[1]) }) {
-                    Button("Read paired finding") { open(.claim(paired.id)) }
-                } else {
-                    Text("No matching finding in this edition.").font(.callout).foregroundStyle(Color.atlasMuted)
-                }
-            }
             ForEach(claims) { claim in
                 if claim.id != claims.first?.id { Divider() }
                 VStack(alignment: .leading, spacing: 0) {
@@ -200,8 +186,8 @@ struct PathwayStudy: View {
                         Button {
                             playing = false
                             branch = nil
-                            selected = atlas.pathwaySteps(for: drugIDs[0], alongside: drugIDs.dropFirst().first)
-                                .first { ($0.left + $0.right).contains { $0.id == edge.id } }?.id
+                            selected = atlas.pathwaySteps(for: drugID)
+                                .first { $0.claims.contains { $0.id == edge.id } }?.id
                         } label: {
                             Label(atlas.label(edge.from) + " " + edge.predicate + " " + atlas.label(edge.to),
                                   systemImage: "arrow.turn.down.right")

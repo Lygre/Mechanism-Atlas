@@ -86,13 +86,13 @@ add("ethanol", "GRIN1", "inhibits currents through", "2467382", "Ethanol · hipp
 add("baclofen", "GABBR1", "activates", "9744963", "Baclofen · presynaptic calcium current",
     "The GABA-B agonist baclofen reduced presynaptic calcium current and synaptic transmission in a central synapse preparation.")
 add("gabapentin", "CACNA2D1", "binds the subunit family illustrated by", "8621444", "Gabapentin · calcium channel subunit binding",
-    "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1. This is a gabapentinoid comparator.")
+    "Radiolabeled gabapentin bound to the calcium channel α2δ subunit. The map illustrates α2δ-1.")
 add("pregabalin", "CACNA2D1", "modifies trafficking of", "19339603", "Pregabalin · calcium channel trafficking",
     "The gabapentinoid pregabalin reduced injury-associated trafficking of α2δ-1 to presynaptic terminals in an experimental model.")
 add("gaboxadol", "GABRA4", "activates receptors containing", "17005728", "Gaboxadol · tonic inhibition",
     "Mouse experiments implicated receptors containing the α4 subunit in gaboxadol responses and tonic inhibition.")
 add("atomoxetine", "SLC6A2", "inhibits", "12431845", "Atomoxetine · norepinephrine transporter selectivity",
-    "Atomoxetine is a nonstimulant comparator. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.")
+    "Atomoxetine is a nonstimulant. The study examined norepinephrine transporter inhibition and changes in extracellular catecholamines in rat prefrontal cortex.")
 add("chlorpheniramine", "HRH1", "antagonizes", "1967498", "Chlorpheniramine · stereoisomers",
     "The two enantiomers differ in H1 antagonist potency. The dextrorotatory form is more potent at this receptor.")
 add("dexchlorpheniramine", "HRH1", "occupies", "8564232", "Dexchlorpheniramine · PET receptor occupancy",
@@ -104,7 +104,7 @@ add("3-ho-pcp", "GRIN1", "binds a site associated with", "7620917", "3-OH-PCP ·
 add("norketamine", "GRIN1", "has an enantiomer that inhibits", "29945718", "Norketamine · enantiomer studies",
     "In an electrophysiology experiment, (S)-norketamine inhibited NMDA-mediated responses. This finding is specific to the studied enantiomer.")
 add("ibogaine", "GRIN1", "blocks channels of", "8793904", "Ibogaine · hippocampal neurons",
-    "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This comparison covers one of its actions.")
+    "Ibogaine blocked NMDA-evoked currents in cultured rat hippocampal neurons. This is one of its reported actions.")
 add("xylazine", "ADRA2A", "activates the receptor family illustrated by", "41846959", "Xylazine · adrenergic activity",
     "Xylazine is a veterinary sedative with α2 agonist activity. The map illustrates the α2A subtype.")
 add("theodrenaline", "ADRB1", "was studied in a mixture at", "28588484", "Cafedrine and theodrenaline · isolated human atrium",

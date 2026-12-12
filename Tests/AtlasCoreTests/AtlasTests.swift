@@ -11,7 +11,7 @@ final class AtlasTests: XCTestCase {
         }
         let drugIDs = ["first", "second"]
         let edition = Edition(version: "test", date: "2026-12-10", packs: ["test"], collections: [
-            CollectionGuide(name: "Autonomic Drugs", symbol: "heart", question: "What changes?", featured: drugIDs, required: drugIDs)])
+            CollectionGuide(name: "Autonomic Drugs", symbol: "heart", question: "What changes?", required: drugIDs)])
         let nodes = Dictionary(uniqueKeysWithValues: ["target", "blockade", "signal", "airway"].map {
             ($0, AtlasNode(name: $0, kind: "Event", definition: "Example entity."))
         })
@@ -28,41 +28,31 @@ final class AtlasTests: XCTestCase {
 
     func testSharedStepHasOneIdentityAndBindingKeepsItsOwnEvidence() throws {
         let atlas = try fixture()
-        let shared = atlas.compare("first", "second").first { $0.branch == "Cardiac" }
-        XCTAssertEqual(shared?.left.map(\.id), ["shared-step"])
-        XCTAssertEqual(shared?.right.map(\.id), ["shared-step"])
+        XCTAssertTrue(atlas.trace("first").contains { $0.id == "shared-step" })
+        XCTAssertTrue(atlas.trace("second").contains { $0.id == "shared-step" })
         XCTAssertEqual(atlas.claims.count, 4)
-        XCTAssertEqual(atlas.related(to: "blockade").map(\.id), ["first-binding","second-binding","shared-step"])
+        XCTAssertEqual(atlas.related(to: "blockade", for: "first").map(\.id), ["first-binding", "shared-step"])
         XCTAssertEqual(atlas.claims["first-binding"]?.event, "blockade")
         XCTAssertEqual(atlas.claims["shared-step"]?.from, "blockade")
     }
 
     func testSingleDrugPathwayKeepsItsAuthoredEdgesAndGaps() throws {
         let atlas = try fixture()
-        let groups = atlas.pathway(for: "second")
-        XCTAssertEqual(Set(groups.flatMap(\.left).map(\.id)), ["second-binding", "shared-step"])
-        XCTAssertTrue(groups.allSatisfy { $0.right.isEmpty })
-        XCTAssertFalse(groups.contains { $0.stage == .clinical })
-        XCTAssertFalse(groups.contains { $0.stage == .tissue })
-
         let steps = atlas.pathwaySteps(for: "second")
+        XCTAssertEqual(Set(steps.flatMap(\.claims).map(\.id)), ["second-binding", "shared-step"])
         XCTAssertEqual(steps.map(\.id.stage), Stage.allCases)
         let missing = try XCTUnwrap(steps.first { $0.id.stage == .clinical })
         XCTAssertNil(missing.id.endpoint)
-        XCTAssertTrue(missing.left.isEmpty)
+        XCTAssertTrue(missing.claims.isEmpty)
         let receptor = try XCTUnwrap(atlas.claims["second-binding"])
         XCTAssertEqual(atlas.continuations(of: receptor, for: "second").map(\.id), ["shared-step"])
-        let pair = atlas.pathwaySteps(for: "first", alongside: "second", branch: "Airway")
-        let tissue = try XCTUnwrap(pair.first { $0.id.stage == .tissue })
-        XCTAssertEqual(tissue.left.map(\.id), ["airway-step"])
-        XCTAssertTrue(tissue.right.isEmpty)
+        let airway = atlas.pathwaySteps(for: "first", branch: "Airway")
+        XCTAssertEqual(airway.flatMap(\.claims).map(\.id), ["airway-step"])
+        XCTAssertTrue(atlas.pathwaySteps(for: "second", branch: "Airway").flatMap(\.claims).isEmpty)
     }
 
-    func testUnmatchedBranchSurvivesSwapAndAliasSearch() throws {
+    func testSearchIsCaseInsensitiveAndScoped() throws {
         let atlas = try fixture()
-        let group = try XCTUnwrap(atlas.compare("first", "second").first { $0.branch == "Airway" })
-        XCTAssertTrue(group.right.isEmpty)
-        XCTAssertEqual(atlas.compare("second", "first").first { $0.branch == "Airway" }?.right.map(\.id), ["airway-step"])
         XCTAssertEqual(atlas.search("SeCoNd AliAs", in: "Autonomic Drugs").map(\.id), ["second"])
     }
 

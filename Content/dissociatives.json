@@ -235,11 +235,7 @@
               "measure": "NMDA-evoked current during antagonist exposure and washout.",
               "result": "The current was inhibited in a voltage-dependent fashion and recovered during washout.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ketamine",
-                "dizocilpine"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "dis-channelblock"
@@ -315,13 +311,7 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "Ketamine competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ketamine",
-                "phencyclidine",
-                "methoxetamine",
-                "3-meo-pcp"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -365,7 +355,7 @@
         "Antidepressants"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare the S-enantiomer’s channel activity with controlled studies of intranasal treatment.",
+      "summary": "Explore the S-enantiomer’s channel activity and controlled studies of intranasal treatment.",
       "claims": [
         {
           "id": "dis-esketamine-nmda",
@@ -385,11 +375,7 @@
               "measure": "NMDA-evoked cation currents.",
               "result": "Both enantiomers inhibited current. The S-enantiomer was more potent in this preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "esketamine",
-                "arketamine"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "dis-channelblock"
@@ -470,11 +456,7 @@
               "measure": "NMDA-evoked cation currents.",
               "result": "Both enantiomers inhibited current. The S-enantiomer was more potent in this preparation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "esketamine",
-                "arketamine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -534,7 +516,7 @@
         "Dissociatives"
       ],
       "role": "Historical medicine",
-      "summary": "An early dissociative anesthetic and comparator in binding and neuronal assays.",
+      "summary": "An early dissociative anesthetic studied in binding and neuronal assays.",
       "claims": [
         {
           "id": "dis-phencyclidine-binding",
@@ -554,13 +536,7 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "Phencyclidine competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ketamine",
-                "phencyclidine",
-                "methoxetamine",
-                "3-meo-pcp"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -582,11 +558,7 @@
               "measure": "Density of drebrin clusters along dendrites after glutamate.",
               "result": "Phencyclidine opposed the loss of drebrin clusters with an IC₅₀ of 2.02 µM.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "phencyclidine",
-                "3-meo-pcp"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -608,11 +580,7 @@
               "measure": "Percentage inhibition of the startle response after a prepulse.",
               "result": "Phencyclidine disrupted prepulse inhibition.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "methoxetamine",
-                "phencyclidine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -855,7 +823,7 @@
         "Dissociatives"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare ligand-gated channel effects, amygdala recordings, and a clinical endpoint.",
+      "summary": "Study ligand-gated channels, amygdala recordings and a clinical endpoint.",
       "claims": [
         {
           "id": "dis-nitrous-oxide-nmda",
@@ -955,13 +923,7 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "Methoxetamine competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ketamine",
-                "phencyclidine",
-                "methoxetamine",
-                "3-meo-pcp"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -983,11 +945,7 @@
               "measure": "Percentage inhibition of the startle response after a prepulse.",
               "result": "Methoxetamine disrupted prepulse inhibition.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "methoxetamine",
-                "phencyclidine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1003,7 +961,7 @@
         "Dissociatives"
       ],
       "role": "Nonmedical substance",
-      "summary": "Compare binding, hippocampal synaptic responses, and startle tests in rats.",
+      "summary": "Explore binding, hippocampal synaptic responses and startle tests in rats.",
       "claims": [
         {
           "id": "dis-diphenidine-nmda",
@@ -1023,11 +981,7 @@
               "measure": "Displacement of radiolabeled MK-801.",
               "result": "Diphenidine competed with the radioligand.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diphenidine",
-                "methoxphenidine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1049,11 +1003,7 @@
               "measure": "Field EPSP during Schaffer collateral stimulation.",
               "result": "Diphenidine reduced the NMDA-mediated response during superfusion.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diphenidine",
-                "methoxphenidine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1112,11 +1062,7 @@
               "measure": "Displacement of radiolabeled MK-801.",
               "result": "Methoxphenidine competed with the radioligand.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diphenidine",
-                "methoxphenidine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1138,11 +1084,7 @@
               "measure": "Field EPSP during Schaffer collateral stimulation.",
               "result": "Methoxphenidine reduced the NMDA-mediated response during superfusion.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diphenidine",
-                "methoxphenidine"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1200,13 +1142,7 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "3-MeO-PCP competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ketamine",
-                "phencyclidine",
-                "methoxetamine",
-                "3-meo-pcp"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1228,11 +1164,7 @@
               "measure": "Density of drebrin clusters along dendrites after glutamate.",
               "result": "3-MeO-PCP opposed the loss of drebrin clusters with an IC₅₀ of 1.51 µM.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "phencyclidine",
-                "3-meo-pcp"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1269,11 +1201,7 @@
               "measure": "NMDA-evoked current during antagonist exposure and washout.",
               "result": "Block developed with receptor use and reversed slowly under the stated voltage-clamp conditions.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "ketamine",
-                "dizocilpine"
-              ]
+              "directness": "Direct"
             }
           ],
           "event": "dis-channelblock"
@@ -1348,11 +1276,7 @@
           "measure": "Electrical current evoked by NMDA.",
           "result": "Ketamine and MK-801 each reduced current under the tested conditions.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "ketamine",
-            "dizocilpine"
-          ]
+          "directness": "Direct"
         }
       ]
     },
@@ -1374,11 +1298,7 @@
           "measure": "BDNF immunoblot signal normalized to GAPDH at 30 minutes and 24 hours.",
           "result": "BDNF increased after each antagonist at 30 minutes. At 24 hours the study detected no significant group difference.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "ketamine",
-            "dizocilpine"
-          ]
+          "directness": "Direct"
         }
       ]
     }

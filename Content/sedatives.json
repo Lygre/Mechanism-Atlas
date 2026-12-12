@@ -205,7 +205,7 @@
         "Sedatives"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare GABA-dependent responses in recombinant receptors and single channels from spinal neurons.",
+      "summary": "Study GABA-dependent responses in recombinant receptors and single channels from spinal neurons.",
       "claims": [
         {
           "id": "sed-diazepam-gabaa",
@@ -248,11 +248,7 @@
               "measure": "Mean channel open time during GABA exposure.",
               "result": "Diazepam increased the mean open time observed in this experiment.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diazepam",
-                "phenobarbital"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -271,7 +267,7 @@
         "Sedatives"
       ],
       "role": "Clinical medicine",
-      "summary": "Follow GABA-A modulation to a separate comparison of observed sedation in an ICU trial.",
+      "summary": "Explore GABA-A modulation and the assessment of sedation in intensive care.",
       "claims": [
         {
           "id": "sed-midazolam-gabaa",
@@ -314,11 +310,7 @@
               "measure": "Percentage of assessed time in the prespecified RASS range.",
               "result": "Midazolam averaged 75.1% in range. Between-group difference was 2.2 percentage points (95% CI −3.2 to 7.5).",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "midazolam",
-                "dexmedetomidine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -337,7 +329,7 @@
         "Sedatives"
       ],
       "role": "Clinical medicine",
-      "summary": "Functional studies of GABA-A receptors can be compared with psychomotor testing in volunteers.",
+      "summary": "Explore GABA-A receptor function and psychomotor testing in volunteers.",
       "claims": [
         {
           "id": "sed-lorazepam-gabaa",
@@ -500,11 +492,7 @@
               "measure": "Time course of GABA-A channel activity.",
               "result": "Zolpidem prolonged activity evoked by GABA.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "zolpidem",
-                "eszopiclone"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -543,11 +531,7 @@
               "measure": "Time course of GABA-A channel activity.",
               "result": "Eszopiclone prolonged activity evoked by GABA.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "zolpidem",
-                "eszopiclone"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -605,11 +589,7 @@
               "measure": "Mean channel open time during GABA exposure.",
               "result": "Phenobarbital increased the mean open time observed in this experiment.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diazepam",
-                "phenobarbital"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -631,11 +611,7 @@
               "measure": "GABA receptor current during phenobarbital exposure.",
               "result": "Current increased in the presence of phenobarbital.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "diazepam",
-                "phenobarbital"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -651,7 +627,7 @@
         "Sedatives"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare anesthetic modulation of GABA-A receptors with a genetic test of its contribution to immobility.",
+      "summary": "Study anesthetic modulation of GABA-A receptors and a genetic test of its contribution to immobility.",
       "claims": [
         {
           "id": "sed-propofol-gabaa",
@@ -671,11 +647,7 @@
               "measure": "GABA-evoked current before and during exposure.",
               "result": "Propofol potentiated the current in the wild-type receptor.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propofol",
-                "etomidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -697,11 +669,7 @@
               "measure": "Suppression of a withdrawal reflex after anesthetic exposure.",
               "result": "The immobilizing effect of propofol in wild-type animals was lost or markedly attenuated in the mutant.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propofol",
-                "etomidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -723,11 +691,7 @@
               "measure": "Duration of spontaneously occurring action-potential bursts.",
               "result": "Bursts became longer in wild-type cultures. The direction reversed in cultures carrying the β3(N265M) mutation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propofol",
-                "etomidate"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -763,11 +727,7 @@
               "measure": "GABA-evoked current before and during exposure.",
               "result": "Etomidate potentiated the current in the wild-type receptor.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propofol",
-                "etomidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -789,11 +749,7 @@
               "measure": "Suppression of a withdrawal reflex after anesthetic exposure.",
               "result": "The immobilizing effect of etomidate in wild-type animals was lost or markedly attenuated in the mutant.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propofol",
-                "etomidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -815,11 +771,7 @@
               "measure": "Duration of spontaneously occurring action-potential bursts.",
               "result": "Bursts became shorter in wild-type cultures. The effect disappeared in cultures carrying the β3(N265M) mutation.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "propofol",
-                "etomidate"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -932,11 +884,7 @@
               "measure": "Percentage of assessed time in the prespecified RASS range.",
               "result": "Dexmedetomidine averaged 77.3% in range. Between-group difference was 2.2 percentage points (95% CI −3.2 to 7.5).",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "midazolam",
-                "dexmedetomidine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -1193,8 +1141,8 @@
       "collections": [
         "Sedatives"
       ],
-      "role": "Antagonist comparator",
-      "summary": "A benzodiazepine-site antagonist used as a mechanistic comparator in the sedative collection.",
+      "role": "Benzodiazepine-site antagonist",
+      "summary": "An antagonist at the benzodiazepine recognition site on GABA-A receptors.",
       "claims": [
         {
           "id": "sed-flumazenil-bzsite",

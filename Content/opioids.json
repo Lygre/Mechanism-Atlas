@@ -189,7 +189,7 @@
         "Opioids"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare μ-receptor signaling in cells with pupil responses measured in volunteers.",
+      "summary": "Trace μ-receptor signaling in cells and pupil responses measured in volunteers.",
       "claims": [
         {
           "id": "op-morphine-mor",
@@ -232,11 +232,7 @@
               "measure": "Repeated dark-adapted pupillometry during the observation period.",
               "result": "Morphine produced measurable pupil constriction.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -433,11 +429,7 @@
               "measure": "Repeated dark-adapted pupillometry during the observation period.",
               "result": "Hydromorphone produced measurable pupil constriction.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -459,15 +451,7 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "The compound stimulated G-protein signaling with a near-maximal response relative to the reference agonist.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone",
-                "oxycodone",
-                "buprenorphine",
-                "tramadol",
-                "tapentadol"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -484,7 +468,7 @@
         "Opioids"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare μ-receptor G-protein and arrestin readouts from separate assays.",
+      "summary": "Explore G-protein activation and arrestin recruitment at the μ-opioid receptor.",
       "claims": [
         {
           "id": "op-oxycodone-mor",
@@ -504,15 +488,7 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "The compound stimulated G-protein signaling with a near-maximal response relative to the reference agonist.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone",
-                "oxycodone",
-                "buprenorphine",
-                "tramadol",
-                "tapentadol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -637,11 +613,7 @@
               "measure": "Minute ventilation and its maximum decrease during the test.",
               "result": "Fentanyl reduced ventilation. The tested regimens produced similar maximum decreases.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "fentanyl",
-                "remifentanil"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -655,7 +627,7 @@
         "Opioids"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare cellular μ-receptor signaling with a volunteer study that also tested fentanyl.",
+      "summary": "Study cellular μ-receptor signaling and observations in volunteers.",
       "claims": [
         {
           "id": "op-remifentanil-mor",
@@ -697,11 +669,7 @@
               "measure": "Minute ventilation and its maximum decrease during the test.",
               "result": "Remifentanil reduced ventilation. The tested regimens produced similar maximum decreases.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "fentanyl",
-                "remifentanil"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -715,7 +683,7 @@
         "Opioids"
       ],
       "role": "Clinical medicine",
-      "summary": "A μ agonist used to compare receptor coupling, adaptation, and arrestin recruitment.",
+      "summary": "A μ agonist studied for receptor coupling, adaptation and arrestin recruitment.",
       "claims": [
         {
           "id": "op-methadone-arrestin",
@@ -779,11 +747,7 @@
               "measure": "Corrected QT interval on serial electrocardiograms.",
               "result": "During randomized treatment, 23% of the methadone group and 0% of the buprenorphine group crossed the study’s prespecified sex-specific QTc threshold.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "methadone",
-                "buprenorphine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -817,15 +781,7 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "Maximum response was 34.7% of the reference response.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone",
-                "oxycodone",
-                "buprenorphine",
-                "tramadol",
-                "tapentadol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -891,11 +847,7 @@
               "measure": "Corrected QT interval on serial electrocardiograms.",
               "result": "During randomized treatment, 23% of the methadone group and 0% of the buprenorphine group crossed the study’s prespecified sex-specific QTc threshold.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "methadone",
-                "buprenorphine"
-              ]
+              "directness": "Direct"
             }
           ]
         }
@@ -912,7 +864,7 @@
         "Opioids"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare weak μ-receptor activation by the parent compound with norepinephrine uptake in rat tissue.",
+      "summary": "The parent compound weakly activates μ receptors. A separate assay studied norepinephrine uptake in rat tissue.",
       "claims": [
         {
           "id": "op-tramadol-mor",
@@ -932,15 +884,7 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "Maximum response was 25.5% of the reference response.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone",
-                "oxycodone",
-                "buprenorphine",
-                "tramadol",
-                "tapentadol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -999,15 +943,7 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "Maximum response was 73.0% of the reference response.",
               "stance": "Supports",
-              "directness": "Direct",
-              "comparedSubstances": [
-                "morphine",
-                "hydromorphone",
-                "oxycodone",
-                "buprenorphine",
-                "tramadol",
-                "tapentadol"
-              ]
+              "directness": "Direct"
             }
           ]
         },
@@ -1225,7 +1161,7 @@
         "Opioids"
       ],
       "role": "Clinical medicine",
-      "summary": "Compare brain receptor occupancy with response to an opioid challenge.",
+      "summary": "Explore brain receptor occupancy and responses to an opioid challenge.",
       "claims": [
         {
           "id": "op-naltrexone-mor",
@@ -1333,11 +1269,7 @@
           "measure": "Normalized electrical impedance over time.",
           "result": "Both traces rose above baseline and showed a distinct early peak.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "morphine",
-            "damgo"
-          ]
+          "directness": "Direct"
         }
       ]
     },
@@ -1359,15 +1291,7 @@
           "measure": "Radiolabeled GTP analogue binding across agonist concentrations.",
           "result": "Maximal responses relative to endomorphin-2 were 35% for buprenorphine, 73% for tapentadol and 26% for tramadol.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "buprenorphine",
-            "tapentadol",
-            "tramadol",
-            "morphine",
-            "hydromorphone",
-            "oxycodone"
-          ]
+          "directness": "Direct"
         }
       ]
     },
@@ -1389,15 +1313,7 @@
           "measure": "Radiolabeled GTP analogue binding across agonist concentrations.",
           "result": "Morphine, hydromorphone and oxycodone each reached at least 87% of the endomorphin-2 maximum.",
           "stance": "Supports",
-          "directness": "Direct",
-          "comparedSubstances": [
-            "buprenorphine",
-            "tapentadol",
-            "tramadol",
-            "morphine",
-            "hydromorphone",
-            "oxycodone"
-          ]
+          "directness": "Direct"
         }
       ]
     }

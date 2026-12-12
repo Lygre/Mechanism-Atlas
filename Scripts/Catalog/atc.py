@@ -81,7 +81,7 @@ AUTONOMIC = 'Autonomic Drugs'
 GROUPS = {
     OPIOIDS: {
         'Opioid analgesic': 'N02A',
-        'Opioid-active analgesic comparator': 'N02BG05',
+        'Opioid-active analgesic': 'N02BG05',
         'Opioid anesthetic': 'N01AH',
         'Intestinal opioid modulation': 'A07DA A06AH',
         'Cough suppressant with opioid activity': 'R05DA01 R05DA03 R05DA04 R05DA06 R05DA08 R05DA10 R05DA12',
@@ -99,7 +99,7 @@ GROUPS = {
         'Other hypnotic or sedative': 'N05CC N05CE N05CM N06BX22',
         'General anesthetic': 'N01AA N01AB N01AX N02BG09',
         'Sedating H1 antihistamine': 'R06AA02 R06AA09 R06AD01 R06AD02',
-        'Centrally acting muscle relaxant comparator': 'M03BA02',
+        'Centrally acting muscle relaxant': 'M03BA02',
         'Other sedative': 'N07XX04',
         'Benzodiazepine reversal': 'V03AB25',
     },
@@ -118,7 +118,7 @@ GROUPS = {
     },
     DISSOCIATIVES: {
         'Dissociative anesthetic': 'N01AX03 N01AX14 N06AX27',
-        'NMDA receptor comparator': 'N01AX13 N01AX15 R05DA09 N04BB01 N06DX01 C04AX28',
+        'NMDA receptor pharmacology': 'N01AX13 N01AX15 R05DA09 N04BB01 N06DX01 C04AX28',
     },
     AUTONOMIC: {
         'Antimuscarinic or related antispasmodic': 'A02BX03 A03AA A03AB A03AC A03BA A03BB A03AX14',
@@ -210,25 +210,25 @@ ALIASES = {
 
 # ATC classification is organized by therapeutic use and does not prove that
 # two substances share the same mechanism or the same effect in people.
-COMPARATORS = {
-    'tofisopam': 'Atypical anxiolytic comparator',
-    'buspirone': 'Anxiolytic comparator',
-    'fabomotizole': 'Anxiolytic comparator',
-    'mebeverine': 'Gastrointestinal antispasmodic comparator',
-    'tiropramide': 'Gastrointestinal antispasmodic comparator',
-    'nicofetamide': 'Gastrointestinal antispasmodic comparator',
-    'flavoxate': 'Bladder antispasmodic comparator',
-    'meladrazine': 'Bladder antispasmodic comparator',
-    'fenoldopam': 'Dopamine receptor agonist comparator',
+SUBCLASSES = {
+    'tofisopam': 'Atypical anxiolytic',
+    'buspirone': 'Anxiolytic',
+    'fabomotizole': 'Anxiolytic',
+    'mebeverine': 'Gastrointestinal antispasmodic',
+    'tiropramide': 'Gastrointestinal antispasmodic',
+    'nicofetamide': 'Gastrointestinal antispasmodic',
+    'flavoxate': 'Bladder antispasmodic',
+    'meladrazine': 'Bladder antispasmodic',
+    'fenoldopam': 'Dopamine receptor agonist',
     'etoperidone': 'Serotonergic antidepressant',
-    'xenon': 'Inhaled anesthetic and NMDA receptor comparator',
-    'ifenprodil': 'NMDA receptor comparator',
-    'propentofylline': 'Xanthine comparator',
-    'theobromine': 'Xanthine comparator',
+    'xenon': 'Inhaled anesthetic and NMDA receptor pharmacology',
+    'ifenprodil': 'NMDA receptor pharmacology',
+    'propentofylline': 'Xanthine',
+    'theobromine': 'Xanthine',
     'tryptophan': 'Serotonin precursor',
     '5-hydroxytryptophan': 'Serotonin precursor',
     'choline-alfoscerate': 'Choline precursor',
-    'sibutramine': 'Monoamine reuptake inhibitor comparator',
+    'sibutramine': 'Monoamine reuptake inhibitor',
     'acetylglycinamide-chloral-hydrate': 'Chloral derivative',
 }
 
@@ -257,7 +257,7 @@ def compile_roster(rows):
                 'aliases': ALIASES.get(name, []).copy(),
                 'collections': [],
                 'atc': [],
-                'subclass': COMPARATORS.get(identifier, next(iter(groups.values()))),
+                'subclass': SUBCLASSES.get(identifier, next(iter(groups.values()))),
             }
         item = selected[identifier]
         if item['name'].lower() != name.lower():

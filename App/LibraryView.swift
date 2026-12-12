@@ -1,35 +1,35 @@
 import AtlasCore
 import SwiftUI
 
-/// Every study starts with one substance. The origin stays on the back stack
-/// with its search term and carries the chosen organ, layer or target forward.
-enum StudyOrigin: Hashable {
-    case library
-    case region(BodyRegion, AnatomyLayer)
-    case target(String)
-    case guide(String)
-}
-
-private enum LibraryRoute: Hashable {
-    case systems, targets
-    case drugs(collection: String? = nil, origin: StudyOrigin = .library)
-    case study(String, StudyOrigin)
-}
-
+/// Each scene owns the back stack, including the exact scoped result list.
 struct LibraryView: View {
     let libraries: StudyLibraries
+    let link: IncomingLink?
     private var atlas: Atlas { libraries.atlas }
-    @State private var path = NavigationPath()
-    @State private var showingEdition = false
+    @State private var navigation: StudyNavigation
+    @Environment(UserLibrary.self) private var library
     @Environment(\.dynamicTypeSize) private var typeSize
 
+    init(libraries: StudyLibraries, link: IncomingLink?) {
+        self.libraries = libraries
+        self.link = link
+        _navigation = State(initialValue: StudyNavigation(resolver: libraries.resolver))
+    }
+
     var body: some View {
-        NavigationStack(path: $path) {
+        @Bindable var navigation = navigation
+        NavigationStack(path: $navigation.path) {
             GeometryReader { geometry in
                 let wide = geometry.size.width >= 680 && !typeSize.isAccessibilitySize
                 ScrollView {
                     VStack(alignment: .leading, spacing: wide ? 24 : 18) {
                         cover(wide: wide)
+                        VStack(spacing: 8) {
+                            entry("Search Atlas", "Find a drug, target, finding or source", "magnifyingglass",
+                                  .search, "atlas-search")
+                                .keyboardShortcut("f", modifiers: .command)
+                            savedStudies
+                        }
                         let layout = wide ? AnyLayout(HStackLayout(spacing: 12)) :
                             AnyLayout(VStackLayout(spacing: 8))
                         layout {
@@ -66,31 +66,70 @@ struct LibraryView: View {
             .navigationBarTitleDisplayMode(.inline)
             #endif
             .toolbar {
-                Button { showingEdition = true } label: { Label("About this edition", systemImage: "info.circle") }
+                Button { navigation.showingEdition = true } label: { Label("About this edition", systemImage: "info.circle") }
                     .accessibilityIdentifier("edition-info")
             }
             .navigationDestination(for: LibraryRoute.self) { route in
                 switch route {
-                case .systems: RegionDirectory(anatomy: libraries.anatomy) { path.append($0) }
-                case .targets: TargetDirectory(anatomy: libraries.anatomy, guide: libraries.guide) { path.append($0) }
+                case .systems: RegionDirectory(anatomy: libraries.anatomy) { navigation.path.append($0) }
+                case .targets: TargetDirectory(anatomy: libraries.anatomy, guide: libraries.guide) { navigation.path.append($0) }
+                case .search: AtlasSearchView(libraries: libraries)
+                case .favorites: DrugDirectory(libraries: libraries, favoritesOnly: true)
+                case .recent: RecentStudies(atlas: atlas)
                 case .drugs(let collection, let origin):
-                    DrugDirectory(libraries: libraries, collection: collection, origin: origin) { path.append($0) }
-                case .study(let id, let origin):
-                    DrugInspector(libraries: libraries, drugID: id, origin: origin)
+                    DrugDirectory(libraries: libraries, collection: collection, origin: origin)
+                case .matches(let hit):
+                    DrugDirectory(libraries: libraries, hit: hit)
+                case .study(let study):
+                    DrugInspector(libraries: libraries, initial: study)
                 }
             }
-            .sheet(isPresented: $showingEdition) { EditionView(atlas: atlas) }
+            .sheet(isPresented: $navigation.showingEdition) { EditionView(atlas: atlas).linkAlerts() }
         }
+        .id(navigation.stackID)
+        .linkAlerts()
+        .environment(navigation)
+        .onChange(of: link, initial: true) { if let link { navigation.receive(link) } }
         .tint(.atlasGreen)
         #if os(macOS)
         .frame(minWidth: 540, minHeight: 480)
         #endif
     }
 
+    private var savedStudies: some View {
+        VStack(spacing: 8) {
+            if let study = library.recents.first {
+                Button { navigation.resume(study) } label: {
+                    HStack(spacing: 12) {
+                        Image(systemName: "book.pages").font(.title2).frame(width: 32)
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("Continue Studying").font(.headline)
+                            Text(atlas.label(study.drugID) + " · " + study.subtitle)
+                                .font(.subheadline).foregroundStyle(Color.atlasMuted)
+                        }
+                        Spacer()
+                        Text("Resume").font(.subheadline.bold()).foregroundStyle(Color.atlasGreen)
+                    }.padding(14).frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle()).studyCard()
+                }.buttonStyle(.plain).accessibilityIdentifier("resume-study")
+            }
+            let layout = typeSize.isAccessibilitySize ? AnyLayout(VStackLayout()) : AnyLayout(HStackLayout())
+            layout {
+                Button { navigation.path.append(.favorites) } label: {
+                    Label("Favorites", systemImage: "star")
+                        .frame(maxWidth: .infinity, minHeight: 44).contentShape(Rectangle())
+                }.accessibilityIdentifier("library-favorites")
+                Button { navigation.path.append(.recent) } label: {
+                    Label("Recent Studies", systemImage: "clock.arrow.circlepath")
+                        .frame(maxWidth: .infinity, minHeight: 44).contentShape(Rectangle())
+                }.accessibilityIdentifier("library-history")
+            }.buttonStyle(.plain).font(.subheadline.weight(.semibold)).foregroundStyle(Color.atlasGreen)
+        }
+    }
+
     private func cover(wide: Bool) -> some View {
         HStack(spacing: 12) {
             VStack(alignment: .leading, spacing: 8) {
-                BookLabel(text: "Pharmacology  /  \(atlas.edition.version)")
+                BookLabel(text: "Scientific edition  /  \(atlas.edition.version)")
                     .foregroundStyle(Color(red: 0.79, green: 0.87, blue: 0.72))
                 Text("Mechanism Atlas").font(.system(wide ? .largeTitle : .title, design: .serif, weight: .medium))
                 Text("Explore how a drug acts, where its targets occur and what studies found in people.")
@@ -107,7 +146,7 @@ struct LibraryView: View {
 
     private func entry(_ title: String, _ detail: String, _ symbol: String, _ route: LibraryRoute,
                        _ identifier: String) -> some View {
-        Button { path.append(route) } label: {
+        Button { navigation.path.append(route) } label: {
             HStack(spacing: 12) {
                 Image(systemName: symbol).font(.title2).frame(width: 32).foregroundStyle(Color.atlasGreen)
                 VStack(alignment: .leading, spacing: 4) {
@@ -122,7 +161,7 @@ struct LibraryView: View {
     }
 
     private func collection(_ section: CollectionGuide) -> some View {
-        Button { path.append(LibraryRoute.drugs(collection: section.name)) } label: {
+        Button { navigation.path.append(LibraryRoute.drugs(collection: section.name)) } label: {
             VStack(alignment: .leading, spacing: 10) {
                 HStack {
                     Image(systemName: section.symbol).font(.title3)
@@ -168,7 +207,7 @@ private struct RegionDirectory: View {
                         ForEach(regions) { region in
                             let total = anatomy.drugIDs(region: region, layer: layer).count
                             DirectoryButton(title: region.title, detail: nil, count: total) {
-                                show(.drugs(origin: .region(region, layer)))
+                                show(.drugs(origin: .organ(region, layer)))
                             }.accessibilityIdentifier("region-" + region.rawValue)
                         }
                     }
@@ -204,7 +243,7 @@ private struct TargetDirectory: View {
                     ForEach(assays) { target in
                         DirectoryButton(title: target.name, detail: target.genes.joined(separator: " · "),
                                         count: guide.drugIDs(for: target.id).count) {
-                            show(.drugs(origin: .guide(target.id)))
+                            show(.drugs(origin: .guide(target: target.id)))
                         }.accessibilityIdentifier("guide-" + target.id)
                     }
                 }
@@ -215,7 +254,7 @@ private struct TargetDirectory: View {
     }
 }
 
-private struct DirectoryButton: View {
+struct DirectoryButton: View {
     let title: String
     let detail: String?
     var count: Int?
@@ -239,50 +278,52 @@ private struct DirectoryButton: View {
     }
 }
 
-private struct DrugDirectory: View {
-    let libraries: StudyLibraries
-    let collection: String?
-    let origin: StudyOrigin
-    let show: (LibraryRoute) -> Void
-    @State private var query = ""
-
-    private var scope: (title: String, ids: Set<String>?, note: String?) {
-        switch origin {
-        case .library: (collection ?? "Drugs", nil, nil)
-        case .guide(let id):
-            (libraries.guide.targets().first { $0.id == id }?.name ?? "Guide interactions",
-             libraries.guide.drugIDs(for: id), "Open Mechanism to see the selected interaction. An assay alone cannot establish a clinical effect.")
-        case .region(let region, let layer):
-            (region.title, libraries.anatomy.drugIDs(region: region, layer: layer), layer.title)
-        case .target(let id):
-            (libraries.atlas.label(id), libraries.anatomy.drugIDs(target: id),
-             libraries.anatomy.targets().first { $0.id == id }?.note)
+private extension StudySnapshot {
+    var subtitle: String {
+        if reading { return "Evidence" }
+        switch topic {
+        case .anatomy: return region?.title ?? topic.title
+        case .pathway: return isGuide ? "Guide interactions" : topic.title
+        case .kinetics:
+            if let minutes { return "Pharmacokinetics · " + minutes.formatted() + " min" }
+            return topic.title
+        default: return topic.title
         }
     }
+}
+
+private struct RecentStudies: View {
+    let atlas: Atlas
+    @Environment(UserLibrary.self) private var library
+    @Environment(StudyNavigation.self) private var navigation
+    @State private var confirming = false
 
     var body: some View {
-        let filter = scope
-        let results = libraries.atlas.search(query, in: collection).filter { filter.ids?.contains($0.id) ?? true }
         List {
-            if let note = filter.note, !note.isEmpty { Text(note).font(.callout).foregroundStyle(.secondary) }
-            ForEach(results) { drug in
-                DirectoryButton(title: drug.name, detail: subtitle(drug)) {
-                    show(.study(drug.id, origin))
-                }.accessibilityIdentifier("choose-" + drug.id)
+            ForEach(library.recents, id: \.drugID) { study in
+                let name = atlas.label(study.drugID)
+                HStack {
+                    DirectoryButton(title: name, detail: study.subtitle) { navigation.resume(study) }
+                        .accessibilityIdentifier("resume-" + study.drugID)
+                    Button { library.removeRecent(study.drugID) } label: {
+                        Label("Remove " + name + " from history", systemImage: "minus.circle")
+                            .labelStyle(.iconOnly).frame(minWidth: 44, minHeight: 44)
+                    }.buttonStyle(.borderless).accessibilityIdentifier("forget-" + study.drugID)
+                }
             }
-            if results.isEmpty {
-                if query.isEmpty {
-                    ContentUnavailableView("No records in this layer", systemImage: "text.magnifyingglass")
-                } else { ContentUnavailableView.search(text: query) }
-            }
-        }.navigationTitle(filter.title).studySearch($query, prompt: "Name, alias, subclass or ATC code")
-    }
-
-    private func subtitle(_ drug: Drug) -> String {
-        if case .target(let id) = origin, let link = libraries.anatomy.entry(for: drug.id)?.targets.first(where: { $0.id == id }) {
-            let subject = link.via.map { "Via \(libraries.atlas.label($0)) · " } ?? ""
-            return subject + link.action + " " + libraries.atlas.label(id)
         }
-        return ([drug.listing?.subclass ?? drug.role] + (drug.listing?.atc ?? [])).joined(separator: " · ")
+        .overlay {
+            if library.recents.isEmpty {
+                ContentUnavailableView("No recent studies", systemImage: "clock",
+                                       description: Text("Open a substance to pick up where you left off."))
+            }
+        }
+        .navigationTitle("Recent Studies")
+        .toolbar {
+            Button("Clear History") { confirming = true }.disabled(library.recents.isEmpty)
+                .confirmationDialog("Clear recent studies?", isPresented: $confirming) {
+                    Button("Clear History", role: .destructive) { library.clearHistory() }
+                } message: { Text("Your favorites will stay saved.") }
+        }
     }
 }

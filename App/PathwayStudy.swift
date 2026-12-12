@@ -16,6 +16,8 @@ private extension Stage {
 struct PathwayStudy: View {
     let atlas: Atlas
     let drugID: String
+    let anatomy: DrugAnatomy
+    let openRegion: (BodyRegion) -> Void
     var initialClaim: String?
     var obscured = false
     let read: (ReaderRoute) -> Void
@@ -77,10 +79,11 @@ struct PathwayStudy: View {
                         }
                     }
                     finding(step.claims, color: .atlasGreen)
-                } else {
+                } else if stage != .clinical || !anatomy.hasHumanFindings {
                     Label("This edition has no documented \(stage.rawValue.lowercased()) step for this selection.", systemImage: "ellipsis.circle")
                         .font(.callout).foregroundStyle(Color.atlasMuted).padding(.vertical, 12)
                 }
+                if stage == .clinical && anatomy.hasHumanFindings { humanFindings }
             }
         }
         .accessibilityElement(children: .contain)
@@ -98,6 +101,28 @@ struct PathwayStudy: View {
                 do { try await Task.sleep(for: .seconds(4)) } catch { return }
                 guard stepIndex < steps.count - 1 else { playing = false; return }
                 advance(by: 1)
+            }
+        }
+    }
+
+    private var humanFindings: some View {
+        let mapped = anatomy.sites.filter { $0.layer == .humanEffect }
+        return VStack(alignment: .leading, spacing: 10) {
+            Text("On the body map").font(.headline)
+            Text("These observations concern the drug as a whole. A particular target or pathway may not explain them.")
+                .font(.callout).foregroundStyle(Color.atlasMuted)
+            ForEach(BodyRegion.allCases) { region in
+                let records = mapped.filter { $0.region == region }
+                if let first = records.first {
+                    Button { openRegion(region) } label: {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Label(region.title, systemImage: "arrow.up.forward.circle")
+                                .font(.subheadline.bold()).foregroundStyle(Color.atlasGreen)
+                            Text(first.title).font(.body)
+                            Text(first.evidenceKind.title).font(.caption).foregroundStyle(Color.atlasMuted)
+                        }.frame(maxWidth: .infinity, alignment: .leading).padding(12).studyCard()
+                    }.buttonStyle(.plain).accessibilityIdentifier("pathway-organ-" + region.rawValue)
+                }
             }
         }
     }

@@ -27,6 +27,7 @@
 		EA4C1013490B5982250816CB /* AtlasStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = C39225F566BEC11E04F2F3FB /* AtlasStyle.swift */; };
 		F2A8FA0D42F574D60BEA7C6B /* Content in Resources */ = {isa = PBXBuildFile; fileRef = 73AE50BC372C44A213B6A303 /* Content */; };
 		FB0E088E0326D6767E2B874C /* MechanismAtlasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70145863941EB0FAA72F53B0 /* MechanismAtlasApp.swift */; };
+		FF762557339DCC7C2A0E8817 /* ResearchDisclosure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F047172EC207A8CAFB5E071 /* ResearchDisclosure.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +46,7 @@
 		26B1985B2A7F7E4C7F5BDFEB /* MoleculeInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleculeInspector.swift; sourceTree = "<group>"; };
 		2E634DE424D260959AA19C07 /* GuideStudy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideStudy.swift; sourceTree = "<group>"; };
 		3CC2C598A8509D72325FE4B2 /* AtlasUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AtlasUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F047172EC207A8CAFB5E071 /* ResearchDisclosure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResearchDisclosure.swift; sourceTree = "<group>"; };
 		526BC3D0BB053649DD7622FF /* DrugInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrugInspector.swift; sourceTree = "<group>"; };
 		59AAA913E9DD3A0C3878FAD8 /* EvidenceReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvidenceReader.swift; sourceTree = "<group>"; };
 		6CCBA4E9C5A9668F3C3618ED /* Mechanism Atlas.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Mechanism Atlas.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -123,6 +125,7 @@
 				AAB4312CBE8F3F0F3A702E7D /* MoleculeScene.swift */,
 				73283D2443D3EF743F65DB50 /* PathwayStudy.swift */,
 				DE24D0538D69B99EE54F123E /* PharmacokineticsStudy.swift */,
+				4F047172EC207A8CAFB5E071 /* ResearchDisclosure.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -276,6 +279,7 @@
 				17473FD22C49097A8B373202 /* MoleculeScene.swift in Sources */,
 				C1F904C11F93F83C9905D84F /* PathwayStudy.swift in Sources */,
 				70782B0EB5E3AD9C8420CD56 /* PharmacokineticsStudy.swift in Sources */,
+				FF762557339DCC7C2A0E8817 /* ResearchDisclosure.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

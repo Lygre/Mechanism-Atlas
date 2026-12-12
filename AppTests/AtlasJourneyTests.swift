@@ -168,6 +168,21 @@ final class AtlasJourneyTests: XCTestCase {
     }
 
     @MainActor
+    func testEvidenceGapAndMeasuredLocations() throws {
+        let app = XCUIApplication()
+        launch(app)
+        openLibrarySearch(app)
+        search("DAMGO", choose: "choose-damgo", app: app)
+        XCTAssertTrue(app.descendants(matching: .any)["human-gap"].firstMatch.waitForExistence(timeout: 8))
+        XCTAssertTrue(app.descendants(matching: .any)["target-focus"].firstMatch.waitForExistence(timeout: 8))
+        capture("Measured target locations", app: app)
+        app.buttons["topic-evidence"].clickOrTap()
+        XCTAssertTrue(app.descendants(matching: .any)["research-coverage"].firstMatch.waitForExistence(timeout: 8))
+        app.buttons["topic-kinetics"].clickOrTap()
+        XCTAssertTrue(app.descendants(matching: .any)["kinetics-gap"].firstMatch.waitForExistence(timeout: 8))
+    }
+
+    @MainActor
     func testOpenGuideTarget() throws {
         let app = XCUIApplication()
         launch(app)
@@ -225,7 +240,10 @@ final class AtlasJourneyTests: XCTestCase {
         XCTAssertTrue(app.buttons["stage-Signaling"].isSelected)
         #endif
         capture("Mechanism pathway", app: app)
-        app.buttons["topic-anatomy"].clickOrTap()
+        app.buttons["stage-Clinical observation"].clickOrTap()
+        let cardiac = app.buttons["pathway-organ-heart"]
+        XCTAssertTrue(cardiac.waitForExistence(timeout: 8))
+        cardiac.clickOrTap()
         XCTAssertTrue(app.buttons["map-heart"].waitForExistence(timeout: 8))
         capture("Heart findings", app: app)
         app.buttons["organ-focus"].clickOrTap()

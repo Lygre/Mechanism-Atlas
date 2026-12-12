@@ -35,6 +35,7 @@ private struct TopicStyle: LabelStyle {
 struct TopicPicker: View {
     @Binding var selection: StudyTopic
     let wide: Bool
+    let fullTitle: Bool
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
@@ -53,11 +54,12 @@ struct TopicPicker: View {
     private func topicButton(_ topic: StudyTopic) -> some View {
         let selected = selection == topic
         return Button { selection = topic } label: {
-            Label(!wide && !typeSize.isAccessibilitySize && topic == .kinetics ? "Kinetics" : topic.title, systemImage: topic.symbol)
+            Label(!fullTitle && !typeSize.isAccessibilitySize && topic == .kinetics ? "Kinetics" : topic.title, systemImage: topic.symbol)
                 .labelStyle(TopicStyle(compact: !wide && !typeSize.isAccessibilitySize))
                 .accessibilityLabel(topic.title)
                 .font(.subheadline.weight(.semibold)).multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 5)
                 .frame(maxWidth: .infinity, minHeight: 44)
                 .foregroundStyle(selected ? Color.white : Color.atlasInk)
                 .background(selected ? Color.atlasCover : Color.clear, in: RoundedRectangle(cornerRadius: 9))
@@ -114,7 +116,8 @@ struct DrugInspector: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
                         if let drug = atlas.drugs[drugID], let anatomy = libraries.anatomy.entry(for: drugID) {
-                            TopicPicker(selection: $topic, wide: wide).id("study-start")
+                            TopicPicker(selection: $topic, wide: wide, fullTitle: geometry.size.width >= 960)
+                                .id("study-start")
                             switch topic {
                             case .anatomy:
                                 AnatomyStudy(libraries: libraries, drug: drug, anatomy: anatomy, wide: wide,
@@ -124,7 +127,14 @@ struct DrugInspector: View {
                                 Text(drug.summary).font(.body).fixedSize(horizontal: false, vertical: true)
                                 if guideID != nil { guideStudy }
                                 let initial = anatomy.targets.first { $0.id == focusedTarget }?.claimID
-                                PathwayStudy(atlas: atlas, drugID: drugID, initialClaim: initial, obscured: reading != nil) {
+                                PathwayStudy(atlas: atlas, drugID: drugID, anatomy: anatomy, openRegion: { organ in
+                                    region = organ
+                                    layer = .humanEffect
+                                    closeUp = false
+                                    system = nil
+                                    topic = .anatomy
+                                    scroll.scrollTo("study-start", anchor: .top)
+                                }, initialClaim: initial, obscured: reading != nil) {
                                     reading = $0
                                 }
                                 if guideID == nil { guideStudy }
@@ -133,7 +143,7 @@ struct DrugInspector: View {
                             case .molecule:
                                 MoleculePanel(drugID: drugID, library: libraries.molecules)
                             case .evidence:
-                                EvidenceIndex(atlas: atlas, drug: drug, anatomy: anatomy) { reading = $0 }
+                                EvidenceIndex(libraries: libraries, drug: drug, anatomy: anatomy) { reading = $0 }
                             }
                         }
                     }.frame(maxWidth: 1100, alignment: .leading).padding(wide ? 24 : 14).frame(maxWidth: .infinity)
@@ -150,7 +160,8 @@ struct DrugInspector: View {
 }
 
 private struct EvidenceIndex: View {
-    let atlas: Atlas
+    let libraries: StudyLibraries
+    private var atlas: Atlas { libraries.atlas }
     let drug: Drug
     let anatomy: DrugAnatomy
     let read: (ReaderRoute) -> Void
@@ -160,6 +171,9 @@ private struct EvidenceIndex: View {
             BookLabel(text: drug.collections.joined(separator: " · ")).foregroundStyle(Color.atlasGreen)
             Text(drug.name).font(.system(.title, design: .serif, weight: .medium))
             Text(drug.summary)
+            if let record = libraries.research.entry(for: drug.id) {
+                ResearchDisclosure(record: record, anatomy: anatomy, guide: libraries.guide, drugID: drug.id)
+            }
             DisclosureGroup("Classification and names") {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(drug.listing?.subclass ?? drug.role).font(.headline)

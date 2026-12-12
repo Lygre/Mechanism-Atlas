@@ -3,7 +3,7 @@ import Foundation
 /// Each stop groups findings by the authored stage, branch and endpoint of one
 /// substance. A missing stage stays selectable so gaps remain visible to students.
 public struct PathwayStep: Identifiable {
-    public struct ID: Hashable {
+    public struct ID: Hashable, Codable {
         public let stage: Stage
         public let branch: String?
         public let endpoint: String?

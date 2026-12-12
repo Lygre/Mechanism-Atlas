@@ -44,7 +44,7 @@ public enum Strength: String, Decodable {
     case uncertain = "Uncertain"
 }
 
-public enum Stage: String, Decodable, CaseIterable {
+public enum Stage: String, Codable, CaseIterable {
     case target = "Target"
     case signaling = "Signaling"
     case tissue = "Tissue response"

@@ -25,6 +25,8 @@ public struct Molecule: Decodable {
     public let bonds: [MoleculeBond]
     public fileprivate(set) var positions = [MoleculePosition]()
     public fileprivate(set) var features = [MolecularFeature]()
+    /// Digest of the validated model, including the chemical identity and atom order.
+    public fileprivate(set) var fingerprint = ""
     public fileprivate(set) var depictionURL = URL(fileURLWithPath: "/")
 
     private enum CodingKeys: String, CodingKey {
@@ -42,8 +44,12 @@ public struct MoleculeLibrary {
     public init(directory: URL) throws {
         folder = directory.appendingPathComponent("Molecules", isDirectory: true)
         let models = folder.appendingPathComponent("Models", isDirectory: true)
-        let resources = try FileManager.default.contentsOfDirectory(
-            at: models, includingPropertiesForKeys: nil, options: [.skipsHiddenFiles])
+        // Geometry is optional for reading the rest of the atlas. A missing
+        // folder still fails the roster comparison in validate(drugIDs:).
+        let resources = FileManager.default.fileExists(atPath: models.path)
+            ? try FileManager.default.contentsOfDirectory(
+                at: models, includingPropertiesForKeys: nil, options: [.skipsHiddenFiles])
+            : []
         var indexed = [String: URL]()
         for file in resources where file.pathExtension == "json" {
             let id = file.deletingPathExtension().lastPathComponent
@@ -60,6 +66,30 @@ public struct MoleculeLibrary {
             from: Data(contentsOf: folder.appendingPathComponent("Glossary.json")))) ?? [:]
     }
 
+    /// Read only annotation metadata on the index builder's background task.
+    /// The resolver validates the pinned model, depiction and full annotation
+    /// against one another before opening any occurrence.
+    struct FeatureIndex: Decodable {
+        let drugID, inchiKey, modelSHA256: String
+        let groups: [MoleculeAnnotations.Match]
+        let notes: [MolecularRelevance]
+    }
+
+    func searchFeatures(for drugID: String, identity: String) -> FeatureIndex? {
+        guard files[drugID] != nil, !glossary.isEmpty else { return nil }
+        let file = folder.appendingPathComponent("Annotations/\(drugID).json")
+        guard let data = try? Data(contentsOf: file),
+              let index = try? JSONDecoder().decode(FeatureIndex.self, from: data),
+              index.drugID == drugID, index.inchiKey == identity, index.modelSHA256.count == 64,
+              Set(index.groups).count == index.groups.count,
+              index.groups.allSatisfy({ glossary[$0.key] != nil && !$0.atoms.isEmpty &&
+                  $0.atoms.allSatisfy { (0..<Int.max).contains($0) } })
+        else { return nil }
+        return index
+    }
+
+    func definition(for key: String) -> FeatureDefinition? { glossary[key] }
+
     public func molecule(for drugID: String) throws -> Molecule {
         guard let file = files[drugID] else { throw AtlasError("Missing molecular structure for \(drugID).") }
         let data = try Data(contentsOf: file)
@@ -72,6 +102,7 @@ public struct MoleculeLibrary {
             .appendingPathComponent(drugID + ".json")
         let study = try JSONDecoder().decode(MoleculeAnnotations.self, from: Data(contentsOf: annotations))
         row.features = try study.validatedFeatures(for: row, modelData: data, glossary: glossary)
+        row.fingerprint = study.modelSHA256
         row.positions = study.positions
         return row
     }

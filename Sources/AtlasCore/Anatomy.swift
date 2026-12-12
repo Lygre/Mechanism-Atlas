@@ -3,7 +3,7 @@ import Foundation
 /// Broad regions are navigation coordinates. Systemic outcomes such as a symptom score
 /// have no anatomical pinpoint. A ventilation measurement belongs to respiratory function
 /// even when the drug's molecular site of action is in the central nervous system.
-public enum BodyRegion: String, CaseIterable, Decodable, Identifiable {
+public enum BodyRegion: String, CaseIterable, Codable, Identifiable {
     case brain, eye, ear, heart, vessels, lung, gut, liver, kidney, bladder
     case muscle, skin, endocrine, blood, reproductive, peripheralNerves, systemic
 
@@ -31,7 +31,7 @@ public enum BodyRegion: String, CaseIterable, Decodable, Identifiable {
     }
 }
 
-public enum AnatomyLayer: String, CaseIterable, Identifiable {
+public enum AnatomyLayer: String, CaseIterable, Codable, Identifiable {
     case targetDistribution, humanEffect
     public var id: String { rawValue }
     public var title: String { self == .targetDistribution ? "Target locations" : "Human findings" }

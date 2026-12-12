@@ -2,7 +2,7 @@ import Foundation
 
 /// The same systems drive library search, the anatomy filters and the accessible
 /// region list. Whole-person findings have no specific anatomical coordinate.
-public enum BodySystem: String, CaseIterable, Identifiable {
+public enum BodySystem: String, CaseIterable, Codable, Identifiable {
     case nervous = "Nervous system"
     case senses = "Special senses"
     case cardiovascular = "Cardiovascular"
@@ -38,7 +38,7 @@ extension BodyRegion {
         }
     }
 
-    private var keywords: String {
+    var keywords: String {
         switch self {
         case .brain: "CNS central nervous system cerebral sleep"
         case .eye: "ocular vision pupil intraocular pressure retina"
@@ -77,7 +77,7 @@ public struct StudyTarget: Identifiable {
     public let genes: [String]
     public let role: String?
 
-    private var synonyms: [String] {
+    var synonyms: [String] {
         switch id {
         case "op-mor": ["MOR", "mu opioid receptor", "MOP"]
         case "op-kor": ["KOR", "kappa opioid receptor", "KOP"]

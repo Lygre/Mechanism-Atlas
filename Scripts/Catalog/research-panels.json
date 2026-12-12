@@ -1,0 +1,4970 @@
+[
+  [
+    "13068902",
+    {
+      "name": "2'-bromodiazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.67 nM (95% CI 2.33–5.72 nM).",
+      "locator": "Table 2, compound 1, standard assay",
+      "smiles": "CN1C(=O)CN=C(c2ccccc2Br)c2cc(Cl)ccc21"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "2'-bromonordazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.862 nM (95% CI 0.435–1.54 nM).",
+      "locator": "Table 2, compound 2, standard assay",
+      "smiles": "O=C1CN=C(c2ccccc2Br)c2cc(Cl)ccc2N1"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "3-hydroxyphenazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.79 nM (95% CI 1.24–10.4 nM).",
+      "locator": "Table 2, compound 4, standard assay",
+      "smiles": "O=C1C(O)N=C(c2ccccc2Cl)c2cc(Br)ccc2N1"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Cinazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 148 nM (95% CI 83.9–253 nM).",
+      "locator": "Table 2, compound 7, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Clonazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 2.95 nM (95% CI 1.64–5.17 nM).",
+      "locator": "Table 2, compound 8, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Cloniprazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 26.3 nM (95% CI 7.21–74.9 nM).",
+      "locator": "Table 2, compound 9, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Delorazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.724 nM (95% CI 0.338–1.34 nM).",
+      "locator": "Table 2, compound 10, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Desalkylgidazepam",
+      "aliases": [
+        "Bromonordiazepam"
+      ],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 13.9 nM (95% CI 4.94–35.1 nM).",
+      "locator": "Table 2, compound 11, standard assay",
+      "smiles": "O=C1CN=C(c2ccccc2)c2cc(Br)ccc2N1"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Desmethylflunitrazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.51 nM (95% CI 2.15–13.2 nM).",
+      "locator": "Table 2, compound 12, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Diclazepam",
+      "aliases": [
+        "2'-Chlorodiazepam"
+      ],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.48 nM (95% CI 0.775–2.62 nM).",
+      "locator": "Table 2, compound 14, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Difludiazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.50 nM (95% CI 0.370–4.21 nM).",
+      "locator": "Table 2, compound 15, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Flubromazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.24 nM (95% CI 3.39–7.93 nM).",
+      "locator": "Table 2, compound 16, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Fludiazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 7.04 nM (95% CI 4.14–11.9 nM).",
+      "locator": "Table 2, compound 17, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Gidazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 13.2 nM (95% CI 1.69–48.1 nM).",
+      "locator": "Table 2, compound 18, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Meclonazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.11 nM (95% CI 1.21–19.6 nM).",
+      "locator": "Table 2, compound 20, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Methylclonazepam",
+      "aliases": [
+        "N-methylclonazepam"
+      ],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.51 nM (95% CI 2.36–5.15 nM).",
+      "locator": "Table 2, compound 21, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Nifoxipam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 93.1 nM (95% CI 22.2–372 nM).",
+      "locator": "Table 2, compound 22, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Nitrazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 51.9 nM (95% CI 19.9–137 nM).",
+      "locator": "Table 2, compound 23, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Nordazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 23.1 nM (95% CI 7.55–59.4 nM).",
+      "locator": "Table 2, compound 24, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Norfludiazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 4.33 nM (95% CI 1.84–9.75 nM).",
+      "locator": "Table 2, compound 25, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Phenazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.890 nM (95% CI 0.35–2.12 nM).",
+      "locator": "Table 2, compound 26, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Alprazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 14.7 nM (95% CI 8.41–24.8 nM).",
+      "locator": "Table 2, compound 30, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Bromazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 15.1 nM (95% CI 6.33–34.1 nM).",
+      "locator": "Table 2, compound 31, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Clobromazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.50 nM (95% CI 1.61–7.03 nM).",
+      "locator": "Table 2, compound 32, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Clonazolam",
+      "aliases": [
+        "Clonitrazolam"
+      ],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.363 nM (95% CI 0.082–1.24 nM).",
+      "locator": "Table 2, compound 33, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Flualprazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 4.61 nM (95% CI 3.08–6.75 nM).",
+      "locator": "Table 2, compound 34, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Flubromazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.55 nM (95% CI 0.657–3.29 nM).",
+      "locator": "Table 2, compound 35, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Flunitrazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 8.40 nM (95% CI 3.01–21.9 nM).",
+      "locator": "Table 2, compound 36, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Nitrazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 6.25 nM (95% CI 5.34–42.7 nM).",
+      "locator": "Table 2, compound 37, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Pyrazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 13.3 nM (95% CI 5.00–33.0 nM).",
+      "locator": "Table 2, compound 38, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Rilmazolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 12.4 nM (95% CI 4.88–38.4 nM).",
+      "locator": "Table 2, compound 39, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Brotizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.87 nM (95% CI 0.92–3.62 nM).",
+      "locator": "Table 2, compound 40, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Clotizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 6.47 nM (95% CI 3.50–11.8 nM).",
+      "locator": "Table 2, compound 41, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Deschloroclotizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 65.1 nM (95% CI 37.4–111 nM).",
+      "locator": "Table 2, compound 42, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Deschloroetizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 54.6 nM (95% CI 17.8–148 nM).",
+      "locator": "Table 2, compound 43, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Etizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 12.0 nM (95% CI 5.09–26.7 nM).",
+      "locator": "Table 2, compound 44, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Flubrotizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.34 nM (95% CI 1.59–6.51 nM).",
+      "locator": "Table 2, compound 45, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Fluclotizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.87 nM (95% CI 3.28–10.2 nM).",
+      "locator": "Table 2, compound 46, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Fluetizolam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 150 nM (95% CI 72.9–296 nM).",
+      "locator": "Table 2, compound 47, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Metizolam",
+      "aliases": [
+        "Desmethyletizolam"
+      ],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 49.9 nM (95% CI 19.1–130 nM).",
+      "locator": "Table 2, compound 48, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Thionordiazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 51.4 nM (95% CI 18.5–136 nM).",
+      "locator": "Table 2, compound 49, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Bretazenil",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 2.38 nM (95% CI 0.955–5.44 nM).",
+      "locator": "Table 2, compound 51, standard assay"
+    }
+  ],
+  [
+    "13068902",
+    {
+      "name": "Bentazepam",
+      "aliases": [],
+      "result": "GABA-evoked current increased. The estimated EC₅₀ was 92.7 nM (95% CI 39.8–216 nM).",
+      "locator": "Table 2, compound 52, standard assay"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "1-Phenylcyclohexylamine",
+      "aliases": [
+        "PCA"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 205.5 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 1",
+      "smiles": "C1(c2ccccc2)(N)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Eticyclidine",
+      "aliases": [
+        "PCE"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 745.6 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 2",
+      "smiles": "C1(c2ccccc2)(NCC)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Rolicyclidine",
+      "aliases": [
+        "PCPy"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 175.4 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 3",
+      "smiles": "C1(c2ccccc2)(N2CCCC2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "1-(1-Phenylcyclohexyl)azepane",
+      "aliases": [
+        "PCAz"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 13.9 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 4",
+      "smiles": "C1(c2ccccc2)(N2CCCCCC2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "PCBn",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 84.5 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 5",
+      "smiles": "C1(c2ccccc2)(NCc2ccccc2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "3-HO-PCE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 29.3 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 6",
+      "smiles": "C1(c2cc(O)ccc2)(NCC)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "3-MeO-PCE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 56.4 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 7",
+      "smiles": "C1(c2cc(OC)ccc2)(NCC)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "4-F-PCPy",
+      "aliases": [
+        "4’-F-PCPy"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 151.8 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 8",
+      "smiles": "C1(c2ccc(F)cc2)(N2CCCC2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "4-F-PCP",
+      "aliases": [
+        "4’-F-PCP"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 127.7 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 9",
+      "smiles": "C1(c2ccc(F)cc2)(N2CCCCC2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "4-MeO-PCP",
+      "aliases": [
+        "4’-MeO-PCP"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 190.1 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 10",
+      "smiles": "C1(c2ccc(OC)cc2)(N2CCCCC2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "3-MeO-PCMo",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 81.4 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 12",
+      "smiles": "C1(c2cc(OC)ccc2)(N2CCOCC2)CCCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "4-Keto-PCP",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 2,100 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 13",
+      "smiles": "C1(c2ccccc2)(N2CCCCC2)CCC(=O)CC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "4-Keto-4’-MeO-PCP",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 29.9 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 1, compound 14",
+      "smiles": "C1(c2ccc(OC)cc2)(N2CCCCC2)CCC(=O)CC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Deschloroketamine",
+      "aliases": [
+        "DCK"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 23.6 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 15",
+      "smiles": "O=C1C(c2ccccc2)(NC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "2-Oxo-PCE",
+      "aliases": [
+        "O-PCE",
+        "Deschloro-N-ethylketamine"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 1,690 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 16",
+      "smiles": "O=C1C(c2ccccc2)(NCC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Nor-2-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 1,820 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 17",
+      "smiles": "O=C1C(c2ccccc2OC)(N)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Nor-MXE",
+      "aliases": [
+        "Normethoxetamine"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 674 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 18",
+      "smiles": "O=C1C(c2cc(OC)ccc2)(N)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Nor-4-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 30.5 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 19",
+      "smiles": "O=C1C(c2ccc(OC)cc2)(N)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Desmethyl-nor-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 5.1 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 20",
+      "smiles": "O=C1C(c2cc(O)ccc2)(N)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Desmethyl-nor-4-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 5.0 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 21",
+      "smiles": "O=C1C(c2ccc(O)cc2)(N)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Hydroxetamine",
+      "aliases": [
+        "Desmethyl-MXE",
+        "HXE"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 205.5 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 22",
+      "smiles": "O=C1C(c2cc(O)ccc2)(NCC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "Desmethyl-4-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 219.5 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 23",
+      "smiles": "O=C1C(c2ccc(O)cc2)(NCC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "2-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 4,390 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 24",
+      "smiles": "O=C1C(c2ccccc2OC)(NCC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "4-MXE",
+      "aliases": [],
+      "result": "The reported NMDA receptor binding Kᵢ was 2,020 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 26",
+      "smiles": "O=C1C(c2ccc(OC)cc2)(NCC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "N-ethyl-norketamine",
+      "aliases": [
+        "N-Ethylketamine",
+        "NEK"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 343.5 nM. ERK activation was detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 28",
+      "smiles": "O=C1C(c2ccccc2Cl)(NCC)CCCC1"
+    }
+  ],
+  [
+    "11893489",
+    {
+      "name": "2-Fluorodeschloroketamine",
+      "aliases": [
+        "2-FDCK"
+      ],
+      "result": "The reported NMDA receptor binding Kᵢ was 2,540 nM. ERK activation was not detected in the accompanying cell assay.",
+      "locator": "Table 2, compound 29",
+      "smiles": "O=C1C(c2ccccc2F)(NC)CCCC1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-Cl-α-PPP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.73 µM.",
+      "locator": "Table 1, 4-Cl-α-PPP, dopamine uptake column",
+      "smiles": "CC(N1CCCC1)C(=O)c1ccc(Cl)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-F-α-PVP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.119 µM.",
+      "locator": "Table 1, 4-F-α-PVP, dopamine uptake column",
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccc(F)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-Cl-α-PVP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0248 µM.",
+      "locator": "Table 1, 4-Cl-α-PVP, dopamine uptake column",
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccc(Cl)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-F-α-PHP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0382 µM.",
+      "locator": "Table 1, 4-F-α-PHP, dopamine uptake column",
+      "smiles": "CCCCC(N1CCCC1)C(=O)c1ccc(F)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "PV9",
+      "aliases": [
+        "1-Phenyl-2-(pyrrolidin-1-yl)octan-1-one"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0502 µM.",
+      "locator": "Table 1, PV9, dopamine uptake column",
+      "smiles": "CCCCCCC(N1CCCC1)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "TH-PVP",
+      "aliases": [
+        "Tetramethylene-α-PVP"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.40 µM.",
+      "locator": "Table 1, TH-PVP, dopamine uptake column",
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccc2c(c1)CCCC2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Pentedrone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.1762 µM.",
+      "locator": "Table 1, Pentedrone, dopamine uptake column",
+      "smiles": "CCCC(NC)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-MPD",
+      "aliases": [
+        "4-Methylpentedrone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.188 µM.",
+      "locator": "Table 1, 4-MPD, dopamine uptake column",
+      "smiles": "CCCC(NC)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-CPD",
+      "aliases": [
+        "4-Chloropentedrone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.486 µM.",
+      "locator": "Table 1, 4-CPD, dopamine uptake column",
+      "smiles": "CCCC(NC)C(=O)c1ccc(Cl)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "N-Ethylpentedrone",
+      "aliases": [
+        "α-EPP"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.165 µM.",
+      "locator": "Table 1, α-EPP, dopamine uptake column",
+      "smiles": "CCCC(NCC)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "N-propyl pentedrone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.127 µM.",
+      "locator": "Table 1, N-propyl pentedrone, dopamine uptake column",
+      "smiles": "CCCC(NCCC)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-MEAP",
+      "aliases": [
+        "4-Methyl-N-ethylpentedrone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.179 µM.",
+      "locator": "Table 1, 4-MEAP, dopamine uptake column",
+      "smiles": "CCCC(NCC)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Pentylone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.167 µM.",
+      "locator": "Table 1, Pentylone, dopamine uptake column",
+      "smiles": "CCCC(NC)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "N-Ethylpentylone",
+      "aliases": [
+        "Ephylone",
+        "N-Et pentylone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0549 µM.",
+      "locator": "Table 1, N-Et pentylone, dopamine uptake column",
+      "smiles": "CCCC(NCC)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "bk-DMBDP",
+      "aliases": [
+        "N,N-Dimethylpentylone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.233 µM.",
+      "locator": "Table 1, bk-DMBDP, dopamine uptake column",
+      "smiles": "CCCC(N(C)C)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Dibutylone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.302 µM.",
+      "locator": "Table 1, Dibutylone, dopamine uptake column",
+      "smiles": "CCC(N(C)C)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Dimethylone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.22 µM.",
+      "locator": "Table 1, Dimethylone, dopamine uptake column",
+      "smiles": "CC(N(C)C)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Propylone",
+      "aliases": [
+        "PRONE",
+        "3,4-Methylenedioxy-N-propylcathinone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.38 µM.",
+      "locator": "Table 1, PRONE, dopamine uptake column",
+      "smiles": "CC(NCCC)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "3-MMC",
+      "aliases": [
+        "3-Methylmethcathinone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.433 µM.",
+      "locator": "Table 1, 3-MMC, dopamine uptake column",
+      "smiles": "CC(NC)C(=O)c1cc(C)ccc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "4-CEC",
+      "aliases": [
+        "4-Chloroethcathinone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.931 µM.",
+      "locator": "Table 1, 4-CEC, dopamine uptake column",
+      "smiles": "CC(NCC)C(=O)c1ccc(Cl)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Mexedrone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.75 µM.",
+      "locator": "Table 1, Mexedrone, dopamine uptake column",
+      "smiles": "COCC(NC)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "2-MAPB",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.233 µM.",
+      "locator": "Table 1, 2-MAPB, dopamine uptake column",
+      "smiles": "CNC(C)Cc1oc2ccccc2c1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "5-MAPB",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.099 µM.",
+      "locator": "Table 1, 5-MAPB, dopamine uptake column",
+      "smiles": "CNC(C)Cc1ccc2occc2c1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "6-MAPB",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.052 µM.",
+      "locator": "Table 1, 6-MAPB, dopamine uptake column",
+      "smiles": "CNC(C)Cc1ccc2ccoc2c1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "6-APB",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.121 µM.",
+      "locator": "Table 1, 6-APB, dopamine uptake column",
+      "smiles": "CC(N)Cc1ccc2ccoc2c1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "6-EAPB",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.051 µM.",
+      "locator": "Table 1, 6-EAPB, dopamine uptake column",
+      "smiles": "CCNC(C)Cc1ccc2ccoc2c1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "5-MAPDB",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.79 µM.",
+      "locator": "Table 1, 5-MAPDB, dopamine uptake column",
+      "smiles": "CNC(C)Cc1ccc2OCCc2c1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "Prolintane",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.100 µM.",
+      "locator": "Table 1, Prolintane, dopamine uptake column",
+      "smiles": "CCCC(Cc1ccccc1)N1CCCC1"
+    }
+  ],
+  [
+    "6500773",
+    {
+      "name": "MDMA",
+      "aliases": [
+        "3,4-methylenedioxymethamphetamine",
+        "Midomafetamine"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.479 µM.",
+      "locator": "Table 1, MDMA, dopamine uptake column",
+      "smiles": "CNC(C)Cc1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "α-PPP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.56 µM.",
+      "locator": "Table 1, α-PPP, dopamine uptake column",
+      "smiles": "CC(N1CCCC1)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "α-PVP",
+      "aliases": [
+        "Alpha-PVP",
+        "Alpha-pyrrolidinopentiophenone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.03 µM.",
+      "locator": "Table 1, α-PVP, dopamine uptake column",
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "α-PHP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.06 µM.",
+      "locator": "Table 1, α-PHP, dopamine uptake column",
+      "smiles": "CCCCC(N1CCCC1)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "4-MePPP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.75 µM.",
+      "locator": "Table 1, 4-MePPP, dopamine uptake column",
+      "smiles": "CC(N1CCCC1)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "Pyrovalerone",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.05 µM.",
+      "locator": "Table 1, Pyrovalerone, dopamine uptake column",
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "MPHP",
+      "aliases": [
+        "4-Me-α-PHP"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.06 µM.",
+      "locator": "Table 1, MPHP, dopamine uptake column",
+      "smiles": "CCCCC(N1CCCC1)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "MDPPP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.54 µM.",
+      "locator": "Table 1, MDPPP, dopamine uptake column",
+      "smiles": "CC(N1CCCC1)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "MDPBP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.07 µM.",
+      "locator": "Table 1, MDPBP, dopamine uptake column",
+      "smiles": "CCC(N1CCCC1)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "MDPV",
+      "aliases": [
+        "Methylenedioxypyrovalerone"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.03 µM.",
+      "locator": "Table 1, MDPV, dopamine uptake column",
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "MDPHP",
+      "aliases": [
+        "3,4-MDPHP"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.05 µM.",
+      "locator": "Table 1, MDPHP, dopamine uptake column",
+      "smiles": "CCCCC(N1CCCC1)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "MOPPP",
+      "aliases": [],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 4.6 µM.",
+      "locator": "Table 1, MOPPP, dopamine uptake column",
+      "smiles": "CC(N1CCCC1)C(=O)c1ccc(OC)cc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "4-F-α-PBP",
+      "aliases": [
+        "4F-PBP"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.50 µM.",
+      "locator": "Table 1, 4F-PBP, dopamine uptake column",
+      "smiles": "CCC(N1CCCC1)C(=O)c1ccc(F)cc1"
+    }
+  ],
+  [
+    "8348686",
+    {
+      "name": "N-Ethylhexedrone",
+      "aliases": [
+        "NEH",
+        "Hexen"
+      ],
+      "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.18 µM.",
+      "locator": "Table 1, NEH, dopamine uptake column",
+      "smiles": "CCCCC(NCC)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Butonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.47 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, BTZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OCCCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Clonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 3.9 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, CTZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(Cl)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Desethyl isotonitazene",
+      "aliases": [
+        "Nor-isotonitazene",
+        "Noriso"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.252 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, DEI, MOR columns",
+      "smiles": "CCNCCn1c(Cc2ccc(OC(C)C)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Etodesnitazene",
+      "aliases": [
+        "Etazene"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.024 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, ETD, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OCC)cc2)nc2ccccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Etonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.206 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, ETZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Flunitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 12.49 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, FTZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(F)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Isotonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.219 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, ITZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OC(C)C)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Isotodesnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.85 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, IDZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OC(C)C)cc2)nc2ccccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "5-Methyl etodesnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.69 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, 5METD, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OCC)cc2)nc2cc(C)ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Metodesnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 19.3 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, MTD, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OC)cc2)nc2ccccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Metonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.49 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, MTZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Piperidinyl etonitazene",
+      "aliases": [
+        "Etonitazepipne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.51 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PIPETZ, MOR columns",
+      "smiles": "C1CCN(CC1)CCn1c(Cc2ccc(OCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Piperidinyl isotonitazene",
+      "aliases": [
+        "Isotonitazepipne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.266 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PIPITZ, MOR columns",
+      "smiles": "C1CCN(CC1)CCn1c(Cc2ccc(OC(C)C)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Propylnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.92 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PPZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(CCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "Protonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.295 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PTZ, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OCCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Pyrrolidino etonitazene",
+      "aliases": [
+        "Etonitazepyne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.240 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PYRETZ, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Pyrrolidino isotonitazene",
+      "aliases": [
+        "Isotonitazepyne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.260 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PYRITZ, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OC(C)C)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Pyrrolidino metonitazene",
+      "aliases": [
+        "Metonitazepyne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.929 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PYRMTZ, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "11026150",
+    {
+      "name": "N-Pyrrolidino protonitazene",
+      "aliases": [
+        "Protonitazepyne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.74 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, PYRPTZ, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OCCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "5-aminoisotonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 4.98 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, 5-aminoisotonitazene, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OC(C)C)cc2)nc2cc(N)ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Desethyl etonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.317 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-desethyl etonitazene, MOR columns",
+      "smiles": "CCNCCn1c(Cc2ccc(OCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Desethyl protonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.80 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-desethyl protonitazene, MOR columns",
+      "smiles": "CCNCCn1c(Cc2ccc(OCCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "Ethylene etonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.03 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, ethylene etonitazene, MOR columns",
+      "smiles": "CCN(CC)CCn1c(CCc2ccc(OCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "Ethyleneoxynitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 3.93 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, ethyleneoxynitazene, MOR columns",
+      "cid": 168310596
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "Fluetonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.354 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, fluetonitazene, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(OCCF)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "Methylnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 2.80 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, methylnitazene, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc(C)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "Methylenedioxynitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 28.8 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, methylenedioxynitazene, MOR columns",
+      "smiles": "CCN(CC)CCn1c(Cc2ccc3c(c2)OCO3)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Piperidinyl metonitazene",
+      "aliases": [
+        "Metonitazepipne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 24.0 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-piperidinyl metonitazene, MOR columns",
+      "smiles": "C1CCN(CC1)CCn1c(Cc2ccc(OC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Piperidinyl protonitazene",
+      "aliases": [
+        "Protonitazepipne"
+      ],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.29 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-piperidinyl protonitazene, MOR columns",
+      "smiles": "C1CCN(CC1)CCn1c(Cc2ccc(OCCC)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Pyrrolidino etodesnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 3.36 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-pyrrolidino etodesnitazene, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OCC)cc2)nc2ccccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Pyrrolidino fluetonitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.342 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-pyrrolidino fluetonitazene, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OCCF)cc2)nc2cc([N+](=O)[O-])ccc21"
+    }
+  ],
+  [
+    "12147671",
+    {
+      "name": "N-Pyrrolidino metodesnitazene",
+      "aliases": [],
+      "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 87 nM. A separate G-protein assay measured receptor activation.",
+      "locator": "Tables 1 and 2, N-pyrrolidino metodesnitazene, MOR columns",
+      "smiles": "C1CCN(C1)CCn1c(Cc2ccc(OC)cc2)nc2ccccc21"
+    }
+  ],
+  [
+    "10680598",
+    {
+      "name": "Cyclopropylfentanyl",
+      "aliases": [
+        "Cyclopropyl fentanyl"
+      ],
+      "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
+      "locator": "Tables 1 and 2, cyclopropylfentanyl"
+    }
+  ],
+  [
+    "10680598",
+    {
+      "name": "Valerylfentanyl",
+      "aliases": [
+        "Valeryl fentanyl"
+      ],
+      "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
+      "locator": "Tables 1 and 2, valerylfentanyl"
+    }
+  ],
+  [
+    "10680598",
+    {
+      "name": "Acetylfentanyl",
+      "aliases": [
+        "Acetyl fentanyl"
+      ],
+      "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
+      "locator": "Tables 1 and 2, acetylfentanyl"
+    }
+  ],
+  [
+    "10680598",
+    {
+      "name": "Butyrylfentanyl",
+      "aliases": [
+        "Butyryl fentanyl"
+      ],
+      "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
+      "locator": "Tables 1 and 2, butyrylfentanyl"
+    }
+  ],
+  [
+    "10680598",
+    {
+      "name": "Furanylfentanyl",
+      "aliases": [
+        "Furanyl fentanyl"
+      ],
+      "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
+      "locator": "Tables 1 and 2, furanylfentanyl"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Methyl cyclopropyl fentanyl",
+      "locator": "Tables 1 and 2, compound 3",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 7.2 nM.",
+      "aliases": [
+        "p-Methyl cyclopropylfentanyl"
+      ],
+      "smiles": "C1CC1C(=O)N(c1ccc(C)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Cyclobutyl fentanyl",
+      "locator": "Tables 1 and 2, compound 4",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 5 nM.",
+      "aliases": [
+        "Cyclobutylfentanyl"
+      ],
+      "smiles": "C1CCC1C(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Cyclopentyl fentanyl",
+      "locator": "Tables 1 and 2, compound 5",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 6.6 nM.",
+      "aliases": [
+        "Cyclopentylfentanyl"
+      ],
+      "smiles": "C1CCCC1C(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Tetrahydrofuran fentanyl",
+      "locator": "Tables 1 and 2, compound 7",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 31 nM.",
+      "aliases": [
+        "Tetrahydrofuranfentanyl"
+      ],
+      "smiles": "O1CCCC1C(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "o-Methyl acetyl fentanyl",
+      "locator": "Tables 1 and 2, compound 9",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 43 nM.",
+      "aliases": [
+        "o-Methyl acetylfentanyl"
+      ],
+      "smiles": "CC(=O)N(c1ccccc1C)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "α-Methyl acetyl fentanyl",
+      "locator": "Tables 1 and 2, compound 10",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 19 nM.",
+      "aliases": [
+        "α-Methyl acetylfentanyl"
+      ],
+      "smiles": "CC(=O)N(c1ccccc1)C1CCN(C(C)Cc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Acryl fentanyl",
+      "locator": "Tables 1 and 2, compound 11",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 2.1 nM.",
+      "aliases": [
+        "Acrylfentanyl"
+      ],
+      "smiles": "C=CC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "o-Fluoro acryl fentanyl",
+      "locator": "Tables 1 and 2, compound 12",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 1.1 nM.",
+      "aliases": [
+        "o-Fluoro acrylfentanyl"
+      ],
+      "smiles": "C=CC(=O)N(c1ccccc1F)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Fluoro acryl fentanyl",
+      "locator": "Tables 1 and 2, compound 13",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.3 nM.",
+      "aliases": [
+        "p-Fluoro acrylfentanyl"
+      ],
+      "smiles": "C=CC(=O)N(c1ccc(F)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Isobutyryl fentanyl",
+      "locator": "Tables 1 and 2, compound 14",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 6.6 nM.",
+      "aliases": [
+        "Isobutyrylfentanyl"
+      ],
+      "smiles": "CC(C)C(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "o-Fluoro isobutyryl fentanyl",
+      "locator": "Tables 1 and 2, compound 15",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 1.3 nM.",
+      "aliases": [
+        "o-Fluoro isobutyrylfentanyl"
+      ],
+      "smiles": "CC(C)C(=O)N(c1ccccc1F)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "m-Fluoro isobutyryl fentanyl",
+      "locator": "Tables 1 and 2, compound 16",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.5 nM.",
+      "aliases": [
+        "m-Fluoro isobutyrylfentanyl"
+      ],
+      "smiles": "CC(C)C(=O)N(c1cc(F)ccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Fluoro isobutyryl fentanyl",
+      "locator": "Tables 1 and 2, compound 17",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 24 nM.",
+      "aliases": [
+        "p-Fluoro isobutyrylfentanyl"
+      ],
+      "smiles": "CC(C)C(=O)N(c1ccc(F)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Chloro isobutyryl fentanyl",
+      "locator": "Tables 1 and 2, compound 18",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 82 nM.",
+      "aliases": [
+        "p-Chloro isobutyrylfentanyl"
+      ],
+      "smiles": "CC(C)C(=O)N(c1ccc(Cl)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Pivaloyl fentanyl",
+      "locator": "Tables 1 and 2, compound 19",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.5 nM.",
+      "aliases": [
+        "Pivaloylfentanyl"
+      ],
+      "smiles": "CC(C)(C)C(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "o-Fluoro butyryl fentanyl",
+      "locator": "Tables 1 and 2, compound 21",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 0.7 nM.",
+      "aliases": [
+        "o-Fluoro butyrylfentanyl"
+      ],
+      "smiles": "CCCC(=O)N(c1ccccc1F)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "Methoxyacetyl fentanyl",
+      "locator": "Tables 1 and 2, compound 22",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 17 nM.",
+      "aliases": [
+        "Methoxyacetylfentanyl"
+      ],
+      "smiles": "COCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "o-Fluoro fentanyl",
+      "locator": "Tables 1 and 2, compound 23",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 0.4 nM.",
+      "aliases": [
+        "o-Fluorofentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccccc1F)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "m-Fluoro fentanyl",
+      "locator": "Tables 1 and 2, compound 24",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 10.0 nM.",
+      "aliases": [
+        "m-Fluorofentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1cc(F)ccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Fluoro fentanyl",
+      "locator": "Tables 1 and 2, compound 25",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.2 nM.",
+      "aliases": [
+        "p-Fluorofentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccc(F)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "o-Methyl fentanyl",
+      "locator": "Tables 1 and 2, compound 26",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 3.4 nM.",
+      "aliases": [
+        "o-Methylfentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccccc1C)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "m-Methyl fentanyl",
+      "locator": "Tables 1 and 2, compound 27",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 5.5 nM.",
+      "aliases": [
+        "m-Methylfentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1cc(C)ccc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Methyl fentanyl",
+      "locator": "Tables 1 and 2, compound 28",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.2 nM.",
+      "aliases": [
+        "p-Methylfentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccc(C)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "p-Chloro fentanyl",
+      "locator": "Tables 1 and 2, compound 29",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 45 nM.",
+      "aliases": [
+        "p-Chlorofentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccc(Cl)cc1)C1CCN(CCc2ccccc2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "β-Hydroxy thiofentanyl",
+      "locator": "Tables 1 and 2, compound 33",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 6.2 nM.",
+      "aliases": [
+        "β-Hydroxythiofentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccccc1)C1CCN(CC(O)c2cccs2)CC1"
+    }
+  ],
+  [
+    "8034271",
+    {
+      "name": "β-Methyl fentanyl",
+      "locator": "Tables 1 and 2, compound 34",
+      "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 14 nM.",
+      "aliases": [
+        "β-Methylfentanyl"
+      ],
+      "smiles": "CCC(=O)N(c1ccccc1)C1CCN(CC(C)c2ccccc2)CC1"
+    }
+  ],
+  [
+    "5809328",
+    {
+      "name": "U-47700",
+      "locator": "Tables 1 and 2, U-47700",
+      "result": "Binding to mouse MOR-1 gave a Kᵢ of 57 nM. The compound also activated G-protein signaling.",
+      "aliases": []
+    }
+  ],
+  [
+    "5809328",
+    {
+      "name": "MT-45",
+      "locator": "Tables 1 and 2, MT-45",
+      "result": "Binding to mouse MOR-1 gave a Kᵢ of 44 nM. The compound also activated G-protein signaling.",
+      "aliases": []
+    }
+  ],
+  [
+    "4912077",
+    {
+      "name": "Memantine",
+      "locator": "Table 1, Memantine",
+      "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 378.4 nM.",
+      "aliases": []
+    }
+  ],
+  [
+    "4912077",
+    {
+      "name": "3-Methoxydiphenidine",
+      "locator": "Table 1, 3-MXP",
+      "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 19.3 nM.",
+      "aliases": [
+        "3-MXP"
+      ],
+      "smiles": "COc1cccc(C(Cc2ccccc2)N2CCCCC2)c1"
+    }
+  ],
+  [
+    "4912077",
+    {
+      "name": "4-Methoxydiphenidine",
+      "locator": "Table 1, 4-MXP",
+      "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 461.0 nM.",
+      "aliases": [
+        "4-MXP"
+      ],
+      "smiles": "COc1ccc(C(Cc2ccccc2)N2CCCCC2)cc1"
+    }
+  ],
+  [
+    "4912077",
+    {
+      "name": "2-Chlorodiphenidine",
+      "locator": "Table 1, 2-Cl-DPH",
+      "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 9.3 nM.",
+      "aliases": [
+        "2-Cl-DPH"
+      ],
+      "smiles": "Clc1ccccc1C(Cc2ccccc2)N2CCCCC2"
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "DPPy",
+      "locator": "Table 1, DPPy",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 280 nM.",
+      "aliases": [],
+      "smiles": "c1ccccc1C(Cc2ccccc2)N2CCCC2"
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "Fluorolintane",
+      "locator": "Table 1, Fluorolintane (2-F-DPPy)",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 87.92 nM.",
+      "aliases": [
+        "2-F-DPPy",
+        "2F-DPPy"
+      ],
+      "smiles": "Fc1ccccc1C(Cc2ccccc2)N2CCCC2"
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "3-F-DPPy",
+      "locator": "Table 1, 3-F-DPPy",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 632.64 nM.",
+      "aliases": [],
+      "smiles": "Fc1cccc(C(Cc2ccccc2)N2CCCC2)c1"
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "4-F-DPPy",
+      "locator": "Table 1, 4-F-DPPy",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 953.37 nM.",
+      "aliases": [],
+      "smiles": "Fc1ccc(C(Cc2ccccc2)N2CCCC2)cc1"
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "2″-F-DPPy",
+      "locator": "Table 1, 2″-F-DPPy",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 609.74 nM.",
+      "aliases": [
+        "2-distal-F-DPPy"
+      ],
+      "smiles": "Fc1ccccc1CC(c2ccccc2)N2CCCC2",
+      "id": "2-distal-f-dppy"
+    }
+  ],
+  [
+    "5084681",
+    {
+      "name": "Ephenidine",
+      "locator": "Abstract and NMDA receptor binding assay",
+      "result": "Ephenidine displaced labeled MK-801 with a reported Kᵢ of 66 nM. The investigators also observed inhibition of NMDA-dependent responses in brain slices.",
+      "aliases": [
+        "N-Ethyl-1,2-diphenylethylamine"
+      ]
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "α-PBP",
+      "locator": "Table 1, α-PBP, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.078 µM.",
+      "aliases": [],
+      "smiles": "CCC(N1CCCC1)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "PV-8",
+      "locator": "Table 1, PV-8, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.0145 µM.",
+      "aliases": [
+        "α-PHPP"
+      ],
+      "smiles": "CCCCCC(N1CCCC1)C(=O)c1ccccc1"
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "4-MeO-α-PVP",
+      "locator": "Table 1, 4-MeO-α-PVP, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.1126 µM.",
+      "aliases": [],
+      "smiles": "CCCC(N1CCCC1)C(=O)c1ccc(OC)cc1"
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "α-PVT",
+      "locator": "Table 1, α-PVT, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.3428 µM.",
+      "aliases": [],
+      "smiles": "CCCC(N1CCCC1)C(=O)c1cccs1"
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "3-Fluoromethcathinone",
+      "locator": "Table 1, 3-F-MCAT, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.214 µM.",
+      "aliases": [
+        "3-FMC",
+        "3-F-MCAT"
+      ]
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "4-Chloromethcathinone",
+      "locator": "Table 1, 4-Cl-MCAT, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.208 µM.",
+      "aliases": [
+        "4-CMC",
+        "Clephedrone",
+        "4-Cl-MCAT"
+      ]
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "4-Bromomethcathinone",
+      "locator": "Table 1, 4-Br-MCAT, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.471 µM.",
+      "aliases": [
+        "4-BMC",
+        "Brephedrone",
+        "4-Br-MCAT"
+      ]
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "4-Methylethcathinone",
+      "locator": "Table 1, 4-MEC, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.96 µM.",
+      "aliases": [
+        "4-MEC"
+      ]
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "Ethylone",
+      "locator": "Table 1, Ethylone, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 1.72 µM.",
+      "aliases": []
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "MDAI",
+      "locator": "Table 1, MDAI, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 3.48 µM.",
+      "aliases": [
+        "5,6-Methylenedioxy-2-aminoindane"
+      ],
+      "smiles": "NC1Cc2cc3c(cc2C1)OCO3"
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "4-Fluoroamphetamine",
+      "locator": "Table 1, 4-FA, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.091 µM.",
+      "aliases": [
+        "4-FA"
+      ]
+    }
+  ],
+  [
+    "5193076",
+    {
+      "name": "Mazindol",
+      "locator": "Table 1, Mazindol, hDAT uptake",
+      "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.0146 µM.",
+      "aliases": []
+    }
+  ],
+  [
+    "8269116",
+    {
+      "name": "MDA",
+      "locator": "Table 1, MDA",
+      "result": "The IC₅₀ for inhibition of dopamine uptake was 17 µM. Norepinephrine uptake was also inhibited (IC₅₀ 0.38 µM).",
+      "aliases": [
+        "3,4-Methylenedioxyamphetamine",
+        "Tenamfetamine"
+      ],
+      "smiles": "CC(N)Cc1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "8269116",
+    {
+      "name": "Methylone",
+      "locator": "Table 1, Methylone",
+      "result": "The IC₅₀ for inhibition of dopamine uptake was 6.6 µM. Norepinephrine uptake was also inhibited (IC₅₀ 0.56 µM).",
+      "aliases": [
+        "βk-MDMA",
+        "bk-MDMA"
+      ],
+      "smiles": "CNC(C)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "SNAP5089",
+      "locator": "Table 1, SNAP5089, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.89.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Silodosin",
+      "locator": "Table 1, Silodosin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.61.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "RS100329",
+      "locator": "Table 1, RS100329, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.60.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Niguldipine",
+      "locator": "Table 1, Niguldipine, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.24.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "5-methyl-urapidil",
+      "locator": "Table 1, 5-methyl-urapidil, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.23.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Benoxathian",
+      "locator": "Table 1, Benoxathian, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.08.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Anisodamine",
+      "locator": "Table 1, Anisodamine, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.21.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "RS17053",
+      "locator": "Table 1, RS17053, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.33.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Urapidil",
+      "locator": "Table 1, Urapidil, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.21.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Indoramin",
+      "locator": "Table 1, Indoramin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.43.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Phentolamine",
+      "locator": "Table 1, Phentolamine, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.15.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Tamsulosin",
+      "locator": "Table 1, Tamsulosin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.67.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Dibenamine",
+      "locator": "Table 1, Dibenamine, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.91.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Atipamezole",
+      "locator": "Table 1, Atipamezole, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.99.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "MK-912",
+      "locator": "Table 1, MK-912, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.76.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "BRL44408",
+      "locator": "Table 1, BRL44408, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.92.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "ARC239",
+      "locator": "Table 1, ARC239, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.35.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Efaroxan",
+      "locator": "Table 1, Efaroxan, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.47.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Naftopidil",
+      "locator": "Table 1, Naftopidil, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.97.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "SKF86466",
+      "locator": "Table 1, SKF86466, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.06.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Sunepitron",
+      "locator": "Table 1, Sunepitron, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.78.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "RX821002",
+      "locator": "Table 1, RX821002, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.51.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "AH11110A",
+      "locator": "Table 1, AH11110A, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.48.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Yohimbine",
+      "locator": "Table 1, Yohimbine, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.23.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Idazoxan",
+      "locator": "Table 1, Idazoxan, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.67.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "RS79948",
+      "locator": "Table 1, RS79948, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.75.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "JP1302",
+      "locator": "Table 1, JP1302, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.21.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Imiloxan",
+      "locator": "Table 1, Imiloxan, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −4.60.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Rec15-2615",
+      "locator": "Table 1, Rec15-2615, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.26.",
+      "aliases": [
+        "Rec 15/2615"
+      ],
+      "cid": 9891980
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "BMY7378",
+      "locator": "Table 1, BMY7378, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.61.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Alfuzosin",
+      "locator": "Table 1, Alfuzosin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.82.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Cyclazosin",
+      "locator": "Table 1, Cyclazosin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.89.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Doxazosin",
+      "locator": "Table 1, Doxazosin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.58.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Terazosin",
+      "locator": "Table 1, Terazosin, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.93.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "SDZ21009",
+      "locator": "Table 1, SDZ21009, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.24.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "CGP12177",
+      "locator": "Table 1, CGP12177, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.14.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "CGP20712A",
+      "locator": "Table 1, CGP20712A, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −4.93.",
+      "aliases": []
+    }
+  ],
+  [
+    "7327383",
+    {
+      "name": "Cyanopindolol",
+      "locator": "Table 1, Cyanopindolol, α1A column",
+      "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.59.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "A61603",
+      "locator": "Table 2, A61603, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −10.32 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Methoxamine",
+      "locator": "Table 2, Methoxamine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.06 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "ST-91",
+      "locator": "Table 2, ST-91, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −9.08 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Metaraminol",
+      "locator": "Table 2, Metaraminol, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.21 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Etilefrine",
+      "locator": "Table 2, Etilefrine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.11 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Cirazoline",
+      "locator": "Table 2, Cirazoline, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −9.18 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Octopamine",
+      "locator": "Table 2, Octopamine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.10 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Apraclonidine",
+      "locator": "Table 2, Para-amino-clonidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.70 at human α1A receptors.",
+      "aliases": [
+        "Para-amino-clonidine"
+      ],
+      "cid": 2216
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Oxedrine",
+      "locator": "Table 2, Synephrine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.66 at human α1A receptors.",
+      "aliases": [
+        "Synephrine"
+      ]
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Naphazoline",
+      "locator": "Table 2, Naphazoline, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.93 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Midodrine",
+      "locator": "Table 2, Midodrine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.23 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Oxymetazoline",
+      "locator": "Table 2, Oxymethazoline, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −9.31 at human α1A receptors.",
+      "aliases": [
+        "Oxymethazoline"
+      ]
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Medetomidine",
+      "locator": "Table 2, Medetomidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.69 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Dobutamine",
+      "locator": "Table 2, Dobutamine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.38 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Tizanidine",
+      "locator": "Table 2, Tizanidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.44 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Moxonidine",
+      "locator": "Table 2, Moxonidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.51 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Guanfacine",
+      "locator": "Table 2, Guanfacine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.28 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Allyphenyline",
+      "locator": "Table 2, Allyphenyline, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.53 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Xylometazoline",
+      "locator": "Table 2, Xylometazoline, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.60 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Brimonidine",
+      "locator": "Table 2, Brimonidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.93 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Xylazine",
+      "locator": "Table 2, Xylazine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.92 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Ephedrine",
+      "locator": "Table 2, Ephedrine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.50 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Fenoterol",
+      "locator": "Table 2, Fenoterol, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.51 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Detomidine",
+      "locator": "Table 2, Detomidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.05 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Rilmenidine",
+      "locator": "Table 2, Rilmenidine, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.68 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "PF3774076",
+      "locator": "Table 2, PF3774076, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.94 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "BHT920",
+      "locator": "Table 2, BHT920, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.68 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Guanabenz",
+      "locator": "Table 2, Guanabenz, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.96 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "Chloroethylclonidine",
+      "locator": "Table 2, CHLOROETHYLCLONIDINE, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.57 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "2-PMDQ",
+      "locator": "Table 2, 2-PMDQ, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.63 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "2-MPMDQ",
+      "locator": "Table 2, 2-MPMDQ, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.69 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "8343220",
+    {
+      "name": "3-MPPI",
+      "locator": "Table 2, 3-MPPI, intracellular calcium release",
+      "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.79 at human α1A receptors.",
+      "aliases": []
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants",
+        "Dissociatives"
+      ],
+      "gene": "GRIN1",
+      "target": "NMDA receptor",
+      "action": "Antagonism",
+      "name": "Esmethadone",
+      "locator": "Table 2, Esmethadone",
+      "result": "The review describes antagonism at the NMDA receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "Dextromethadone",
+        "REL-1017"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "GRIA1",
+      "target": "AMPA receptor",
+      "action": "Positive allosteric modulation",
+      "name": "Osavampator",
+      "locator": "Table 2, Osavampator",
+      "result": "The review describes positive allosteric modulation at the AMPA receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "TAK-653",
+        "NBI-1065845"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants",
+        "Opioids"
+      ],
+      "gene": "OPRK1",
+      "target": "κ-opioid receptor",
+      "action": "Antagonism",
+      "name": "Aticaprant",
+      "locator": "Table 2, Aticaprant",
+      "result": "The review describes antagonism at the κ-opioid receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "LY2456302",
+        "JNJ-67953964"
+      ],
+      "cid": 44129648
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants",
+        "Opioids"
+      ],
+      "gene": "OPRK1",
+      "target": "κ-opioid receptor",
+      "action": "Antagonism",
+      "name": "Navacaprant",
+      "locator": "Table 2, Navacaprant",
+      "result": "The review describes antagonism at the κ-opioid receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "NMRA-140"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants",
+        "Sedatives"
+      ],
+      "gene": "HCRTR2",
+      "target": "Orexin 2 receptor",
+      "action": "Antagonism",
+      "name": "Seltorexant",
+      "locator": "Table 2, Seltorexant",
+      "result": "The review describes antagonism at the Orexin 2 receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "JNJ-42847922"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants",
+        "Sedatives"
+      ],
+      "gene": "HCRTR2",
+      "target": "Orexin 2 receptor",
+      "action": "Antagonism",
+      "name": "Filorexant",
+      "locator": "Table 2, Filorexant",
+      "result": "The review describes antagonism at the Orexin 2 receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "MK-6096"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "P2RX7",
+      "target": "P2X7 receptor",
+      "action": "Antagonism",
+      "name": "JNJ-55308942",
+      "locator": "Table 2, JNJ-55308942",
+      "result": "The review describes antagonism at the P2X7 receptor in the context of investigational treatments for depression.",
+      "aliases": []
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "P2RX7",
+      "target": "P2X7 receptor",
+      "action": "Antagonism",
+      "name": "JNJ-54175446",
+      "locator": "Table 2, JNJ-54175446",
+      "result": "The review describes antagonism at the P2X7 receptor in the context of investigational treatments for depression.",
+      "aliases": []
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "HTR2A",
+      "target": "5-HT2A receptor",
+      "action": "Partial agonism via psilocin",
+      "name": "Psilocybin",
+      "locator": "Table 2, Psilocybin",
+      "result": "The review describes partial agonism via psilocin at the 5-HT2A receptor in the context of investigational treatments for depression.",
+      "aliases": []
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "HTR2A",
+      "target": "5-HT2A receptor",
+      "action": "Partial agonism",
+      "name": "Lysergic acid diethylamide",
+      "locator": "Table 2, Lysergic acid diethylamide",
+      "result": "The review describes partial agonism at the 5-HT2A receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "LSD",
+        "Lysergide"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "HTR1A",
+      "target": "5-HT1A receptor",
+      "action": "Agonism",
+      "name": "5-MeO-DMT",
+      "locator": "Table 2, 5-MeO-DMT",
+      "result": "The review describes agonism at the 5-HT1A receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "5-Methoxy-N,N-dimethyltryptamine",
+        "Mebufotenin"
+      ]
+    }
+  ],
+  [
+    "12028769",
+    {
+      "collections": [
+        "Antidepressants"
+      ],
+      "gene": "HTR1A",
+      "target": "5-HT1A receptor",
+      "action": "Agonism",
+      "name": "N,N-Dimethyltryptamine",
+      "locator": "Table 2, N,N-Dimethyltryptamine",
+      "result": "The review describes agonism at the 5-HT1A receptor in the context of investigational treatments for depression.",
+      "aliases": [
+        "DMT"
+      ]
+    }
+  ],
+  [
+    "3572571",
+    {
+      "name": "MBDB",
+      "locator": "Table 2, MBDB, DAT column",
+      "result": "In the dopamine uptake assay the reported IC₅₀ was 22 µM.",
+      "aliases": [
+        "N-Methyl-1-(1,3-benzodioxol-5-yl)-2-butanamine"
+      ],
+      "smiles": "CNC(CC)Cc1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "3572571",
+    {
+      "name": "MDEA",
+      "locator": "Table 2, MDEA, DAT column",
+      "result": "In the dopamine uptake assay the reported IC₅₀ was 9.3 µM.",
+      "aliases": [
+        "MDE",
+        "3,4-Methylenedioxyethylamphetamine"
+      ],
+      "smiles": "CCNC(C)Cc1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "3572571",
+    {
+      "name": "Mephedrone",
+      "locator": "Table 2, Mephedrone, DAT column",
+      "result": "In the dopamine uptake assay the reported IC₅₀ was 3.31 µM.",
+      "aliases": [
+        "4-MMC",
+        "4-Methylmethcathinone"
+      ]
+    }
+  ],
+  [
+    "3572571",
+    {
+      "name": "Naphyrone",
+      "locator": "Table 2, Naphyrone, DAT column",
+      "result": "In the dopamine uptake assay the reported IC₅₀ was 0.47 µM.",
+      "aliases": [
+        "Naphthylpyrovalerone",
+        "NRG-1"
+      ]
+    }
+  ],
+  [
+    "3572571",
+    {
+      "name": "Butylone",
+      "locator": "Table 2, Butylone, DAT column",
+      "result": "In the dopamine uptake assay the reported IC₅₀ was 2.90 µM.",
+      "aliases": [
+        "bk-MBDB"
+      ]
+    }
+  ],
+  [
+    "3572571",
+    {
+      "name": "Flephedrone",
+      "locator": "Table 2, Flephedrone, DAT column",
+      "result": "In the dopamine uptake assay the reported IC₅₀ was 6.35 µM.",
+      "aliases": [
+        "4-FMC",
+        "4-Fluoromethcathinone"
+      ]
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "Methiopropamine",
+      "locator": "Table 2, Methiopropamine, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 313 nM for the norepinephrine transporter.",
+      "aliases": [
+        "MPA"
+      ]
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "Methylenedioxy-N-benzylcathinone",
+      "locator": "Table 2, Methylenedioxy-N-benzylcathinone, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 1629 nM for the norepinephrine transporter.",
+      "aliases": [
+        "BMDP",
+        "3,4-Methylenedioxy-N-benzylcathinone"
+      ],
+      "smiles": "CC(NCc1ccccc1)C(=O)c1ccc2c(c1)OCO2"
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "5-APB",
+      "locator": "Table 2, 5-APB, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 180 nM for the norepinephrine transporter.",
+      "aliases": [
+        "5-(2-Aminopropyl)benzofuran"
+      ],
+      "smiles": "CC(N)Cc1ccc2occc2c1"
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "Desoxypipradrol",
+      "locator": "Table 2, Desoxypipradrol, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 213 nM for the norepinephrine transporter.",
+      "aliases": [
+        "2-DPMP",
+        "2-Diphenylmethylpiperidine"
+      ]
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "5-Iodo-2-aminoindane",
+      "locator": "Table 2, 5-iod-2-aminoindane, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 311 nM for the norepinephrine transporter.",
+      "aliases": [
+        "5-IAI"
+      ],
+      "smiles": "NC1Cc2cc(I)ccc2C1"
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "Benzedrone",
+      "locator": "Table 2, Benzedrone, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 1222 nM for the norepinephrine transporter.",
+      "aliases": [
+        "4-Methyl-N-benzylcathinone"
+      ],
+      "smiles": "CC(NCc1ccccc1)C(=O)c1ccc(C)cc1"
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "Dimethylamylamine",
+      "locator": "Table 2, Dimethylamylamine, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 649 nM for the norepinephrine transporter.",
+      "aliases": [
+        "DMAA",
+        "Methylhexanamine"
+      ]
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "Methylenedioxy-aminotetralin",
+      "locator": "Table 2, Methylenedioxy-aminotetralin, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 894 nM for the norepinephrine transporter.",
+      "aliases": [
+        "MDAT"
+      ],
+      "smiles": "NC1CCc2cc3c(cc2C1)OCO3"
+    }
+  ],
+  [
+    "3582025",
+    {
+      "name": "1-Naphyrone",
+      "locator": "Table 2, 1-Naphyrone, NET column",
+      "result": "The investigators reported an inhibitory Kᵢ of 536 nM for the norepinephrine transporter.",
+      "aliases": [
+        "α-Naphyrone"
+      ],
+      "smiles": "CCCC(N1CCCC1)C(=O)c1cccc2ccccc12"
+    }
+  ],
+  [
+    "13064788",
+    {
+      "name": "Ethylphenidate",
+      "locator": "Phenidates, Ethylphenidate",
+      "result": "The review describes interactions with both dopamine and norepinephrine transporters.",
+      "aliases": [
+        "EPH"
+      ]
+    }
+  ],
+  [
+    "13064788",
+    {
+      "name": "Isopropylphenidate",
+      "locator": "Phenidates, Isopropylphenidate",
+      "result": "The review describes interactions with both dopamine and norepinephrine transporters.",
+      "aliases": [
+        "IPH"
+      ]
+    }
+  ],
+  [
+    "7923387",
+    {
+      "name": "Mitragynine",
+      "locator": "Table 2, Mitragynine, μ column",
+      "result": "Table 2 and the Results section give a μ-opioid receptor binding Kᵢ of 709 nM (95% CI 451–1130 nM). The abstract reverses the values for the two alkaloids.",
+      "aliases": [
+        "MG"
+      ]
+    }
+  ],
+  [
+    "7923387",
+    {
+      "name": "7-Hydroxymitragynine",
+      "locator": "Table 2, 7-Hydroxymitragynine, μ column",
+      "result": "Table 2 gives a μ-opioid receptor binding Kᵢ of 77.9 nM (95% CI 45.8–152 nM). The abstract reverses the values for the two alkaloids.",
+      "aliases": [
+        "7-OH",
+        "7-OH-Mitragynine"
+      ]
+    }
+  ],
+  [
+    "4119213",
+    {
+      "name": "Tianeptine",
+      "locator": "Figure 2, μ-opioid receptor G-protein activation",
+      "result": "Tianeptine acted as a full agonist in the recombinant μ-opioid receptor assay.",
+      "aliases": [
+        "Stablon",
+        "Coaxil"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Partial agonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Xanomeline is classified as a partial agonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Xanomeline",
+      "locator": "Muscarinic M1 receptor, agonists, IUPHAR ligand 57",
+      "result": "The guide lists Xanomeline as a partial agonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Agonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Methacholine is classified as an agonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Methacholine",
+      "locator": "Muscarinic M1 receptor, agonists, IUPHAR ligand 7438",
+      "result": "The guide lists Methacholine as an agonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Agonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Arecoline is classified as an agonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Arecoline",
+      "locator": "Muscarinic M1 receptor, agonists, IUPHAR ligand 296",
+      "result": "The guide lists Arecoline as an agonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Partial agonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Oxotremorine is classified as a partial agonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Oxotremorine",
+      "locator": "Muscarinic M1 receptor, agonists, IUPHAR ligand 302",
+      "result": "The guide lists Oxotremorine as a partial agonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Agonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Carbachol is classified as an agonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Carbachol",
+      "locator": "Muscarinic M1 receptor, agonists, IUPHAR ligand 298",
+      "result": "The guide lists Carbachol as an agonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Agonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Iperoxo is classified as an agonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Iperoxo",
+      "locator": "Muscarinic M1 receptor, agonists, IUPHAR ligand 6937",
+      "result": "The guide lists Iperoxo as an agonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Tiotropium is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Tiotropium",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 367",
+      "result": "The guide lists Tiotropium as an antagonist at the muscarinic M1 receptor.",
+      "aliases": [],
+      "id": "tiotropium-bromide"
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Aclidinium is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Aclidinium",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 7449",
+      "result": "The guide lists Aclidinium as an antagonist at the muscarinic M1 receptor.",
+      "aliases": [],
+      "id": "aclidinium-bromide"
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Biperiden is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Biperiden",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 7128",
+      "result": "The guide lists Biperiden as an antagonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "4-DAMP is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "4-DAMP",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 307",
+      "result": "The guide lists 4-DAMP as an antagonist at the muscarinic M1 receptor.",
+      "aliases": [
+        "4-Diphenylacetoxy-N-methylpiperidinium"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Darifenacin is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Darifenacin",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 321",
+      "result": "The guide lists Darifenacin as an antagonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Oxybutynin is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Oxybutynin",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 359",
+      "result": "The guide lists Oxybutynin as an antagonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Tolterodine is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Tolterodine",
+      "locator": "Muscarinic M1 receptor, antagonists, IUPHAR ligand 360",
+      "result": "The guide lists Tolterodine as an antagonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M2 receptor",
+      "gene": "CHRM2",
+      "summary": "Tropicamide is classified as an antagonist at the muscarinic M2 receptor. This entry describes a specific receptor interaction.",
+      "name": "Tropicamide",
+      "locator": "Muscarinic M2 receptor, antagonists, IUPHAR ligand 7319",
+      "result": "The guide lists Tropicamide as an antagonist at the muscarinic M2 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "Pirenzepine is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "Pirenzepine",
+      "locator": "Muscarinic M1 receptor, selective antagonists, IUPHAR ligand 328",
+      "result": "The guide lists Pirenzepine as an antagonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M1 receptor",
+      "gene": "CHRM1",
+      "summary": "VU0255035 is classified as an antagonist at the muscarinic M1 receptor. This entry describes a specific receptor interaction.",
+      "name": "VU0255035",
+      "locator": "Muscarinic M1 receptor, selective antagonists, IUPHAR ligand 3274",
+      "result": "The guide lists VU0255035 as an antagonist at the muscarinic M1 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M2 receptor",
+      "gene": "CHRM2",
+      "summary": "AFDX384 is classified as an antagonist at the muscarinic M2 receptor. This entry describes a specific receptor interaction.",
+      "name": "AFDX384",
+      "locator": "Muscarinic M2 receptor, selective antagonists, IUPHAR ligand 3264",
+      "result": "The guide lists AFDX384 as an antagonist at the muscarinic M2 receptor.",
+      "aliases": [
+        "AF-DX 384"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M4 receptor",
+      "gene": "CHRM4",
+      "summary": "PCS1055 is classified as an antagonist at the muscarinic M4 receptor. This entry describes a specific receptor interaction.",
+      "name": "PCS1055",
+      "locator": "Muscarinic M4 receptor, selective antagonists, IUPHAR ligand 11499",
+      "result": "The guide lists PCS1055 as an antagonist at the muscarinic M4 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M4 receptor",
+      "gene": "CHRM4",
+      "summary": "PD 102807 is classified as an antagonist at the muscarinic M4 receptor. This entry describes a specific receptor interaction.",
+      "name": "PD 102807",
+      "locator": "Muscarinic M4 receptor, selective antagonists, IUPHAR ligand 11498",
+      "result": "The guide lists PD 102807 as an antagonist at the muscarinic M4 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Muscarinic receptor ligands",
+      "action": "Antagonism",
+      "target": "Muscarinic M5 receptor",
+      "gene": "CHRM5",
+      "summary": "ML381 is classified as an antagonist at the muscarinic M5 receptor. This entry describes a specific receptor interaction.",
+      "name": "ML381",
+      "locator": "Muscarinic M5 receptor, selective antagonists, IUPHAR ligand 8591",
+      "result": "The guide lists ML381 as an antagonist at the muscarinic M5 receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "α1A-adrenoceptor",
+      "gene": "ADRA1A",
+      "summary": "Dabuzalgron is classified as an agonist at the α1A-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Dabuzalgron",
+      "locator": "α1A-adrenoceptor, selective agonists, IUPHAR ligand 3469",
+      "result": "The guide lists Dabuzalgron as an agonist at the α1A-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "α1D-adrenoceptor",
+      "gene": "ADRA1D",
+      "summary": "Dapiprazole is classified as an antagonist at the α1D-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Dapiprazole",
+      "locator": "α1D-adrenoceptor, antagonists, IUPHAR ligand 7155",
+      "result": "The guide lists Dapiprazole as an antagonist at the α1D-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "α1B-adrenoceptor",
+      "gene": "ADRA1B",
+      "summary": "L-765314 is classified as an antagonist at the α1B-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "L-765314",
+      "locator": "α1B-adrenoceptor, selective antagonists, IUPHAR ligand 506",
+      "result": "The guide lists L-765314 as an antagonist at the α1B-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "α2B-adrenoceptor",
+      "gene": "ADRA2B",
+      "summary": "Tolazoline is classified as an antagonist at the α2B-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Tolazoline",
+      "locator": "α2B-adrenoceptor, antagonists, IUPHAR ligand 7310",
+      "result": "The guide lists Tolazoline as an antagonist at the α2B-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "α2C-adrenoceptor",
+      "gene": "ADRA2C",
+      "summary": "WB 4101 is classified as an antagonist at the α2C-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "WB 4101",
+      "locator": "α2C-adrenoceptor, antagonists, IUPHAR ligand 499",
+      "result": "The guide lists WB 4101 as an antagonist at the α2C-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "α2C-adrenoceptor",
+      "gene": "ADRA2C",
+      "summary": "Spiroxatrine is classified as an antagonist at the α2C-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Spiroxatrine",
+      "locator": "α2C-adrenoceptor, antagonists, IUPHAR ligand 53",
+      "result": "The guide lists Spiroxatrine as an antagonist at the α2C-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β1-adrenoceptor",
+      "gene": "ADRB1",
+      "summary": "Cimaterol is classified as an agonist at the β1-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Cimaterol",
+      "locator": "β1-adrenoceptor, agonists, IUPHAR ligand 12578",
+      "result": "The guide lists Cimaterol as an agonist at the β1-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Indacaterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Indacaterol",
+      "locator": "β2-adrenoceptor, agonists, IUPHAR ligand 7455",
+      "result": "The guide lists Indacaterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Partial agonism",
+      "target": "β1-adrenoceptor",
+      "gene": "ADRB1",
+      "summary": "Xamoterol is classified as a partial agonist at the β1-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Xamoterol",
+      "locator": "β1-adrenoceptor, selective agonists, IUPHAR ligand 538",
+      "result": "The guide lists Xamoterol as a partial agonist at the β1-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Partial agonism",
+      "target": "β1-adrenoceptor",
+      "gene": "ADRB1",
+      "summary": "Denopamine is classified as a partial agonist at the β1-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Denopamine",
+      "locator": "β1-adrenoceptor, selective agonists, IUPHAR ligand 534",
+      "result": "The guide lists Denopamine as a partial agonist at the β1-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Formoterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Formoterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 3465",
+      "result": "The guide lists Formoterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Olodaterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Olodaterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 7543",
+      "result": "The guide lists Olodaterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Zinterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Zinterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 3466",
+      "result": "The guide lists Zinterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Vilanterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Vilanterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 7353",
+      "result": "The guide lists Vilanterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Partial agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Salmeterol is classified as a partial agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Salmeterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 559",
+      "result": "The guide lists Salmeterol as a partial agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Abediterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Abediterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 9326",
+      "result": "The guide lists Abediterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Clenbuterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Clenbuterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 12582",
+      "result": "The guide lists Clenbuterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Procaterol is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Procaterol",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 3464",
+      "result": "The guide lists Procaterol as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Partial agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Terbutaline is classified as a partial agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Terbutaline",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 560",
+      "result": "The guide lists Terbutaline as a partial agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β2-adrenoceptor",
+      "gene": "ADRB2",
+      "summary": "Orciprenaline is classified as an agonist at the β2-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Orciprenaline",
+      "locator": "β2-adrenoceptor, selective agonists, IUPHAR ligand 7250",
+      "result": "The guide lists Orciprenaline as an agonist at the β2-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "β1-adrenoceptor",
+      "gene": "ADRB1",
+      "summary": "SR59230A is classified as an antagonist at the β1-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "SR59230A",
+      "locator": "β1-adrenoceptor, antagonists, IUPHAR ligand 547",
+      "result": "The guide lists SR59230A as an antagonist at the β1-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "β1-adrenoceptor",
+      "gene": "ADRB1",
+      "summary": "ICI-89406 is classified as an antagonist at the β1-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "ICI-89406",
+      "locator": "β1-adrenoceptor, selective antagonists, IUPHAR ligand 12581",
+      "result": "The guide lists ICI-89406 as an antagonist at the β1-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "L 755507 is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "L 755507",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 3931",
+      "result": "The guide lists L 755507 as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "Vibegron is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Vibegron",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 10100",
+      "result": "The guide lists Vibegron as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "Mirabegron is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Mirabegron",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 7445",
+      "result": "The guide lists Mirabegron as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "L742791 is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "L742791",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 3467",
+      "result": "The guide lists L742791 as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "Solabegron is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "Solabegron",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 9512",
+      "result": "The guide lists Solabegron as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "SB251023 is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "SB251023",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 3468",
+      "result": "The guide lists SB251023 as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "BRL 37344 is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "BRL 37344",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 567",
+      "result": "The guide lists BRL 37344 as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Agonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "CL316243 is classified as an agonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "CL316243",
+      "locator": "β3-adrenoceptor, selective agonists, IUPHAR ligand 3462",
+      "result": "The guide lists CL316243 as an agonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "L-748328 is classified as an antagonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "L-748328",
+      "locator": "β3-adrenoceptor, selective antagonists, IUPHAR ligand 3463",
+      "result": "The guide lists L-748328 as an antagonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Autonomic Drugs"
+      ],
+      "subclass": "Adrenergic receptor ligands",
+      "action": "Antagonism",
+      "target": "β3-adrenoceptor",
+      "gene": "ADRB3",
+      "summary": "L-748337 is classified as an antagonist at the β3-adrenoceptor. This entry describes a specific receptor interaction.",
+      "name": "L-748337",
+      "locator": "β3-adrenoceptor, selective antagonists, IUPHAR ligand 3932",
+      "result": "The guide lists L-748337 as an antagonist at the β3-adrenoceptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Levorphanol is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Levorphanol",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 7595",
+      "result": "The guide lists Levorphanol as an agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Etorphine is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Etorphine",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 1625",
+      "result": "The guide lists Etorphine as an agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Cebranopadol is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Cebranopadol",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 8866",
+      "result": "The guide lists Cebranopadol as an agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Partial agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "BU10038 is classified as a partial agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "BU10038",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 14129",
+      "result": "The guide lists BU10038 as a partial agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Partial agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "BU08028 is classified as a partial agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "BU08028",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 9294",
+      "result": "The guide lists BU08028 as a partial agonist at the μ-opioid receptor.",
+      "aliases": [],
+      "cid": 50922685
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "UFP-505 is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "UFP-505",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 9838",
+      "result": "The guide lists UFP-505 as an agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Partial agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "AT-121 is classified as a partial agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "AT-121",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 14128",
+      "result": "The guide lists AT-121 as a partial agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Pethidine is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Pethidine",
+      "locator": "μ-opioid receptor, agonists, IUPHAR ligand 7221",
+      "result": "The guide lists Pethidine as an agonist at the μ-opioid receptor.",
+      "aliases": [],
+      "id": "meperidine"
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Sufentanil is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Sufentanil",
+      "locator": "μ-opioid receptor, selective agonists, IUPHAR ligand 3534",
+      "result": "The guide lists Sufentanil as an agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "PL017 is classified as an agonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "PL017",
+      "locator": "μ-opioid receptor, selective agonists, IUPHAR ligand 1671",
+      "result": "The guide lists PL017 as an agonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "MCOPPB is classified as an agonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "MCOPPB",
+      "locator": "Nociceptin receptor, selective agonists, IUPHAR ligand 12419",
+      "result": "The guide lists MCOPPB as an agonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "UFP-112 is classified as an agonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "UFP-112",
+      "locator": "Nociceptin receptor, selective agonists, IUPHAR ligand 3917",
+      "result": "The guide lists UFP-112 as an agonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "SCH221510 is classified as an agonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "SCH221510",
+      "locator": "Nociceptin receptor, selective agonists, IUPHAR ligand 8868",
+      "result": "The guide lists SCH221510 as an agonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "Ro64-6198 is classified as an agonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "Ro64-6198",
+      "locator": "Nociceptin receptor, selective agonists, IUPHAR ligand 1684",
+      "result": "The guide lists Ro64-6198 as an agonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "AT-403 is classified as an agonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "AT-403",
+      "locator": "Nociceptin receptor, selective agonists, IUPHAR ligand 9747",
+      "result": "The guide lists AT-403 as an agonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Partial agonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "Sunobinop is classified as a partial agonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "Sunobinop",
+      "locator": "Nociceptin receptor, selective agonists, IUPHAR ligand 14125",
+      "result": "The guide lists Sunobinop as a partial agonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Nalmefene is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Nalmefene",
+      "locator": "μ-opioid receptor, antagonists, IUPHAR ligand 1628",
+      "result": "The guide lists Nalmefene as an antagonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Nalorphine is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Nalorphine",
+      "locator": "μ-opioid receptor, antagonists, IUPHAR ligand 1629",
+      "result": "The guide lists Nalorphine as an antagonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "AT-076 is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "AT-076",
+      "locator": "μ-opioid receptor, antagonists, IUPHAR ligand 8870",
+      "result": "The guide lists AT-076 as an antagonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Methylnaltrexone is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Methylnaltrexone",
+      "locator": "μ-opioid receptor, antagonists, IUPHAR ligand 7563",
+      "result": "The guide lists Methylnaltrexone as an antagonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "CTOP is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "CTOP",
+      "locator": "μ-opioid receptor, selective antagonists, IUPHAR ligand 1674",
+      "result": "The guide lists CTOP as an antagonist at the μ-opioid receptor.",
+      "aliases": [],
+      "cid": 5311058
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "β-Funaltrexamine is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "β-Funaltrexamine",
+      "locator": "μ-opioid receptor, selective antagonists, IUPHAR ligand 1631",
+      "result": "The guide lists β-Funaltrexamine as an antagonist at the μ-opioid receptor.",
+      "aliases": [
+        "β-FNA"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "Alvimopan is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Alvimopan",
+      "locator": "μ-opioid receptor, selective antagonists, IUPHAR ligand 7471",
+      "result": "The guide lists Alvimopan as an antagonist at the μ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "μ-opioid receptor",
+      "gene": "OPRM1",
+      "summary": "CTAP is classified as an antagonist at the μ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "CTAP",
+      "locator": "μ-opioid receptor, selective antagonists, IUPHAR ligand 1635",
+      "result": "The guide lists CTAP as an antagonist at the μ-opioid receptor.",
+      "aliases": [],
+      "cid": 10418702
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "UFP-101 is classified as an antagonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "UFP-101",
+      "locator": "Nociceptin receptor, selective antagonists, IUPHAR ligand 1694",
+      "result": "The guide lists UFP-101 as an antagonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "LY2940094 is classified as an antagonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "LY2940094",
+      "locator": "Nociceptin receptor, selective antagonists, IUPHAR ligand 9462",
+      "result": "The guide lists LY2940094 as an antagonist at the nociceptin receptor.",
+      "aliases": [
+        "BTRX-246040"
+      ],
+      "cid": 52914971
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "SB 612111 is classified as an antagonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "SB 612111",
+      "locator": "Nociceptin receptor, selective antagonists, IUPHAR ligand 1693",
+      "result": "The guide lists SB 612111 as an antagonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "Nociceptin receptor",
+      "gene": "OPRL1",
+      "summary": "J-113397 is classified as an antagonist at the nociceptin receptor. This entry describes a specific receptor interaction.",
+      "name": "J-113397",
+      "locator": "Nociceptin receptor, selective antagonists, IUPHAR ligand 1691",
+      "result": "The guide lists J-113397 as an antagonist at the nociceptin receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "DADLE is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "DADLE",
+      "locator": "δ-opioid receptor, agonists, IUPHAR ligand 1607",
+      "result": "The guide lists DADLE as an agonist at the δ-opioid receptor.",
+      "aliases": [
+        "[D-Ala2,D-Leu5]enkephalin"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "PN6047 is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "PN6047",
+      "locator": "δ-opioid receptor, agonists, IUPHAR ligand 10675",
+      "result": "The guide lists PN6047 as an agonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "Nalfurafine is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Nalfurafine",
+      "locator": "κ-opioid receptor, agonists, IUPHAR ligand 1651",
+      "result": "The guide lists Nalfurafine as an agonist at the κ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "Ethylketocyclazocine is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Ethylketocyclazocine",
+      "locator": "κ-opioid receptor, agonists, IUPHAR ligand 1610",
+      "result": "The guide lists Ethylketocyclazocine as an agonist at the κ-opioid receptor.",
+      "aliases": [
+        "Ethyketazocine"
+      ],
+      "cid": 443409
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "UFP-512 is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "UFP-512",
+      "locator": "δ-opioid receptor, selective agonists, IUPHAR ligand 9006",
+      "result": "The guide lists UFP-512 as an agonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "BW373U86 is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "BW373U86",
+      "locator": "δ-opioid receptor, selective agonists, IUPHAR ligand 9002",
+      "result": "The guide lists BW373U86 as an agonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "ADL5859 is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "ADL5859",
+      "locator": "δ-opioid receptor, selective agonists, IUPHAR ligand 9004",
+      "result": "The guide lists ADL5859 as an agonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "DPDPE is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "DPDPE",
+      "locator": "δ-opioid receptor, selective agonists, IUPHAR ligand 1608",
+      "result": "The guide lists DPDPE as an agonist at the δ-opioid receptor.",
+      "aliases": [
+        "[D-Pen2,D-Pen5]enkephalin"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "ADL5747 is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "ADL5747",
+      "locator": "δ-opioid receptor, selective agonists, IUPHAR ligand 9003",
+      "result": "The guide lists ADL5747 as an agonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "SNC80 is classified as an agonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "SNC80",
+      "locator": "δ-opioid receptor, selective agonists, IUPHAR ligand 1611",
+      "result": "The guide lists SNC80 as an agonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "Difelikefalin is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Difelikefalin",
+      "locator": "κ-opioid receptor, selective agonists, IUPHAR ligand 9044",
+      "result": "The guide lists Difelikefalin as an agonist at the κ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "U50488 is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "U50488",
+      "locator": "κ-opioid receptor, selective agonists, IUPHAR ligand 1652",
+      "result": "The guide lists U50488 as an agonist at the κ-opioid receptor.",
+      "aliases": [
+        "U-50,488"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "Enadoline is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Enadoline",
+      "locator": "κ-opioid receptor, selective agonists, IUPHAR ligand 1646",
+      "result": "The guide lists Enadoline as an agonist at the κ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "U69593 is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "U69593",
+      "locator": "κ-opioid receptor, selective agonists, IUPHAR ligand 1655",
+      "result": "The guide lists U69593 as an agonist at the κ-opioid receptor.",
+      "aliases": [
+        "U-69,593"
+      ]
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Agonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "Salvinorin A is classified as an agonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Salvinorin A",
+      "locator": "κ-opioid receptor, selective agonists, IUPHAR ligand 1666",
+      "result": "The guide lists Salvinorin A as an agonist at the κ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "Naltriben is classified as an antagonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Naltriben",
+      "locator": "δ-opioid receptor, selective antagonists, IUPHAR ligand 1640",
+      "result": "The guide lists Naltriben as an antagonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "δ-opioid receptor",
+      "gene": "OPRD1",
+      "summary": "Naltrindole is classified as an antagonist at the δ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Naltrindole",
+      "locator": "δ-opioid receptor, selective antagonists, IUPHAR ligand 1641",
+      "result": "The guide lists Naltrindole as an antagonist at the δ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "Nor-binaltorphimine is classified as an antagonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "Nor-binaltorphimine",
+      "locator": "κ-opioid receptor, selective antagonists, IUPHAR ligand 1642",
+      "result": "The guide lists Nor-binaltorphimine as an antagonist at the κ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "13242166",
+    {
+      "collections": [
+        "Opioids"
+      ],
+      "subclass": "Opioid receptor ligands",
+      "action": "Antagonism",
+      "target": "κ-opioid receptor",
+      "gene": "OPRK1",
+      "summary": "JDTic is classified as an antagonist at the κ-opioid receptor. This entry describes a specific receptor interaction.",
+      "name": "JDTic",
+      "locator": "κ-opioid receptor, selective antagonists, IUPHAR ligand 7362",
+      "result": "The guide lists JDTic as an antagonist at the κ-opioid receptor.",
+      "aliases": []
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "3″-F-DPPy",
+      "id": "3-distal-f-dppy",
+      "aliases": [
+        "3-distal-F-DPPy"
+      ],
+      "locator": "Table 1, 3″-F-DPPy",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 261.84 nM.",
+      "smiles": "Fc1cccc(CC(c2ccccc2)N2CCCC2)c1"
+    }
+  ],
+  [
+    "6899220",
+    {
+      "name": "4″-F-DPPy",
+      "id": "4-distal-f-dppy",
+      "aliases": [
+        "4-distal-F-DPPy"
+      ],
+      "locator": "Table 1, 4″-F-DPPy",
+      "result": "The reported Kᵢ in the MK-801 displacement assay was 10,282.77 nM.",
+      "smiles": "Fc1ccc(CC(c2ccccc2)N2CCCC2)cc1"
+    }
+  ]
+]

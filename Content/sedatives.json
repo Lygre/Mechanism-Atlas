@@ -67,6 +67,14 @@
     "sed-flum": {
       "title": "Flumazenil and midazolam effects on psychomotor and sedation indices",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1676530/"
+    },
+    "sed-drexler-cortex": {
+      "title": "Drexler et al. (2009) · Distinct cortical network effects of etomidate and propofol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19555700/"
+    },
+    "sed-evidence-CA1": {
+      "title": "Etomidate-sensitive inhibition and long-term potentiation in β3(N265M) mice (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387092/"
     }
   },
   "nodes": {
@@ -179,6 +187,11 @@
       "name": "GABA-B signaling during oxybate treatment",
       "kind": "Event",
       "definition": "A proposed mediator of clinical response to sodium oxybate in narcolepsy."
+    },
+    "sed-cortical-burst": {
+      "name": "Neocortical burst duration",
+      "kind": "Endpoint",
+      "definition": "Duration of a spontaneous burst of action potentials in a cortical network recording."
     }
   },
   "drugs": [
@@ -691,6 +704,32 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sed-propofol-cortical-burst",
+          "from": "propofol",
+          "predicate": "lengthens",
+          "to": "sed-cortical-burst",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Spontaneously active neocortical slice cultures from wild-type mice.",
+          "strength": "Well supported",
+          "rationale": "The same preparation distinguishes two agents that both modulate GABA-A receptors. The β3 mutation altered the response.",
+          "evidence": [
+            {
+              "source": "sed-drexler-cortex",
+              "locator": "Abstract, network recordings and β3(N265M) comparison",
+              "system": "Mouse organotypic neocortical slice cultures",
+              "measure": "Duration of spontaneously occurring action-potential bursts.",
+              "result": "Bursts became longer in wild-type cultures. The direction reversed in cultures carrying the β3(N265M) mutation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "propofol",
+                "etomidate"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -755,6 +794,54 @@
                 "propofol",
                 "etomidate"
               ]
+            }
+          ]
+        },
+        {
+          "id": "sed-etomidate-cortical-burst",
+          "from": "etomidate",
+          "predicate": "shortens",
+          "to": "sed-cortical-burst",
+          "branch": "Neural",
+          "stage": "Tissue response",
+          "scope": "Spontaneously active neocortical slice cultures from wild-type mice.",
+          "strength": "Well supported",
+          "rationale": "The same preparation distinguishes two agents that both modulate GABA-A receptors. The β3 mutation altered the response.",
+          "evidence": [
+            {
+              "source": "sed-drexler-cortex",
+              "locator": "Abstract, network recordings and β3(N265M) comparison",
+              "system": "Mouse organotypic neocortical slice cultures",
+              "measure": "Duration of spontaneously occurring action-potential bursts.",
+              "result": "Bursts became shorter in wild-type cultures. The effect disappeared in cultures carrying the β3(N265M) mutation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "propofol",
+                "etomidate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sed-etomidate-ca1-decay",
+          "from": "etomidate",
+          "predicate": "prolongs",
+          "to": "sed-sustain",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Spontaneous inhibitory currents in hippocampal CA1 pyramidal cells from wild-type mice.",
+          "strength": "Well supported",
+          "rationale": "The wild-type response and its loss with a β3 substitution implicate β3-containing GABA-A receptors in this preparation.",
+          "evidence": [
+            {
+              "source": "sed-evidence-CA1",
+              "locator": "Results, spontaneous inhibitory postsynaptic currents",
+              "system": "Mouse hippocampal slices, wild-type and β3(N265M) genotypes",
+              "measure": "Weighted decay time of spontaneous inhibitory currents.",
+              "result": "Etomidate significantly prolonged decay in wild-type cells. The mutant group showed no significant prolongation.",
+              "stance": "Supports",
+              "directness": "Direct"
             }
           ]
         }

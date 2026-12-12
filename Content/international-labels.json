@@ -1,0 +1,341 @@
+{
+  "nipradilol": {
+    "source": {
+      "title": "Nipradilol ophthalmic solution (Sawai) · Japanese package insert, PMDA",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_1319740Q1072_1_07"
+    },
+    "locator": "Adverse reactions, §§11.1–11.2",
+    "findings": [
+      {
+        "region": "eye",
+        "title": "Conjunctival redness",
+        "detail": "The Japanese insert reports conjunctival redness in three of 54 people in an eight-week glaucoma or ocular-hypertension study.",
+        "locator": "Clinical results, §17.1.3"
+      },
+      {
+        "region": "lung",
+        "title": "Asthma attacks",
+        "detail": "The label identifies exacerbation or onset of asthma as a serious reaction with these eye drops.",
+        "locator": "Serious adverse reactions, §11.1.1"
+      },
+      {
+        "region": "heart",
+        "title": "Cardiac conduction disturbance",
+        "detail": "Heart block and sinus-node dysfunction appear among the serious reactions listed for ophthalmic use.",
+        "locator": "Serious adverse reactions, §11.1.3"
+      },
+      {
+        "region": "brain",
+        "title": "Cerebral ischemia",
+        "detail": "The ophthalmic label lists cerebral ischemia among serious reactions of unknown frequency.",
+        "locator": "Serious adverse reactions, §11.1.4"
+      },
+      {
+        "region": "liver",
+        "title": "Elevated liver enzymes",
+        "detail": "ALT and LDH elevations appear in the hepatic laboratory findings for this eye-drop formulation.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "skin",
+        "title": "Rash",
+        "detail": "Rash appears among other reactions reported for the eye drops.",
+        "locator": "Other adverse reactions, §11.2"
+      }
+    ]
+  },
+  "arotinolol": {
+    "source": {
+      "title": "Arotinolol hydrochloride tablets (Sawai) · Japanese package insert, PMDA",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_2123014F1116_1_04"
+    },
+    "locator": "Adverse reactions, §§11.1–11.2",
+    "findings": [
+      {
+        "region": "heart",
+        "title": "Slow heart rate and conduction block",
+        "detail": "The tablet label lists bradycardia, atrioventricular block and sinoatrial block.",
+        "locator": "Serious adverse reactions, §11.1.1"
+      },
+      {
+        "region": "vessels",
+        "title": "Hypotension and cold extremities",
+        "detail": "The circulation table includes low blood pressure and peripheral circulatory symptoms including Raynaud-type changes.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "gut",
+        "title": "Diarrhea and abdominal pain",
+        "detail": "Loose stools, abdominal discomfort and pain are among the reported digestive symptoms.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "lung",
+        "title": "Bronchospasm and wheezing",
+        "detail": "The respiratory entries include bronchospasm, wheezing and cough.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "liver",
+        "title": "Elevated aminotransferases",
+        "detail": "AST and ALT elevations appear in the hepatic laboratory findings.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "kidney",
+        "title": "Increased BUN and creatinine",
+        "detail": "The renal laboratory entries include higher blood urea nitrogen and creatinine. These measurements alone cannot establish kidney tissue injury.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "eye",
+        "title": "Blurred vision",
+        "detail": "The label records blurred vision and eyestrain during oral treatment.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "skin",
+        "title": "Rash and urticaria",
+        "detail": "The hypersensitivity entries include rash, itching and hives.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "reproductive",
+        "title": "Erectile dysfunction",
+        "detail": "Erectile dysfunction is listed among the urogenital reactions to oral treatment.",
+        "locator": "Other adverse reactions, §11.2"
+      }
+    ]
+  },
+  "amosulalol": {
+    "source": {
+      "title": "Amosulalol hydrochloride (Logan tablets) · Japanese package insert, PMDA",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/171911_2149018F1021_2_05"
+    },
+    "locator": "Other adverse reactions, §11.2",
+    "findings": [
+      {
+        "region": "eye",
+        "title": "Reduced tear secretion",
+        "detail": "The oral tablet label records decreased tear secretion and blurred vision.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "heart",
+        "title": "Bradycardia and palpitations",
+        "detail": "Both slowing of the pulse and a sensation of palpitations appear in the cardiovascular table.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "liver",
+        "title": "Aminotransferase elevations",
+        "detail": "The hepatic adverse-event entries include increased AST and ALT.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "lung",
+        "title": "Asthma-like symptoms",
+        "detail": "The respiratory adverse-event entry describes asthma-like symptoms. A long-term hypertension study also reported an asthma attack.",
+        "locator": "§§11.2, 17.1.4"
+      },
+      {
+        "region": "gut",
+        "title": "Nausea and reduced appetite",
+        "detail": "The table includes nausea, appetite loss and other digestive symptoms.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "bladder",
+        "title": "Urinary frequency and incontinence",
+        "detail": "The urinary entries include increased frequency of urination and loss of bladder control.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "ear",
+        "title": "Tinnitus",
+        "detail": "Ringing in the ears appears in the safety table and among complaints in the hypertension study.",
+        "locator": "§§11.2, 17.1.1"
+      },
+      {
+        "region": "skin",
+        "title": "Rash and itching",
+        "detail": "The tablet label includes rash, redness and itching among hypersensitivity reactions.",
+        "locator": "Other adverse reactions, §11.2"
+      }
+    ]
+  },
+  "bevantolol": {
+    "source": {
+      "title": "Bevantolol hydrochloride (Calvan tablets) · Japanese package insert, PMDA",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530213_2149036F1020_1_17"
+    },
+    "locator": "Adverse reactions, §§11.1–11.2",
+    "findings": [
+      {
+        "region": "heart",
+        "title": "Conduction block and sinus-node dysfunction",
+        "detail": "The serious reactions table describes atrioventricular block, heart failure and sinus-node dysfunction.",
+        "locator": "Serious adverse reactions, §11.1.1"
+      },
+      {
+        "region": "lung",
+        "title": "Asthma attacks and dyspnea",
+        "detail": "The label identifies asthma attacks and difficulty breathing as serious respiratory reactions.",
+        "locator": "Serious adverse reactions, §11.1.2"
+      },
+      {
+        "region": "kidney",
+        "title": "Higher creatinine and urea nitrogen",
+        "detail": "The label records increases in creatinine and blood urea nitrogen during oral use. These are laboratory observations.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "liver",
+        "title": "Abnormal liver tests",
+        "detail": "The hepatic entry describes abnormal liver function tests including increased AST and ALT.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "vessels",
+        "title": "Blood pressure decrease",
+        "detail": "Lower blood pressure appears among the cardiovascular observations.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "gut",
+        "title": "Nausea and altered bowel habits",
+        "detail": "The digestive table includes nausea, constipation and diarrhea.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "skin",
+        "title": "Rash and eczema",
+        "detail": "Rash, eczema and itching appear among the hypersensitivity findings.",
+        "locator": "Other adverse reactions, §11.2"
+      },
+      {
+        "region": "bladder",
+        "title": "Difficulty urinating",
+        "detail": "The urinary table includes difficulty passing urine and increased frequency.",
+        "locator": "Other adverse reactions, §11.2"
+      }
+    ]
+  },
+  "tertatolol": {
+    "source": {
+      "title": "ARTEX (tertatolol tablets) · French Summary of Product Characteristics, ANSM",
+      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69859092/extrait"
+    },
+    "locator": "Undesirable effects, §4.8",
+    "findings": [
+      {
+        "region": "heart",
+        "title": "Bradycardia",
+        "detail": "The French product information lists slowing of the heart rate among the common findings in clinical trials.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "vessels",
+        "title": "Cold extremities",
+        "detail": "Patients reported cold hands or feet in clinical trials. The label also lists Raynaud phenomenon as very rare.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "lung",
+        "title": "Bronchospasm",
+        "detail": "The French summary classifies bronchospasm as a very rare report.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "gut",
+        "title": "Stomach pain and nausea",
+        "detail": "Abdominal pain, nausea and vomiting are among the frequently reported digestive findings.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "skin",
+        "title": "Psoriasiform dermatitis",
+        "detail": "The French summary includes psoriasiform dermatitis among very rare skin reactions.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "reproductive",
+        "title": "Erectile dysfunction",
+        "detail": "Erectile dysfunction was among the commonly reported findings during clinical trials.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "systemic",
+        "title": "Sleep disturbance",
+        "detail": "Nightmares and difficulty sleeping appear among the common clinical trial findings.",
+        "locator": "Undesirable effects, §4.8"
+      }
+    ]
+  },
+  "celiprolol": {
+    "source": {
+      "title": "Celiprolol hydrochloride tablets · UK Summary of Product Characteristics (200 mg)",
+      "url": "https://www.medicines.org.uk/emc/product/4338/smpc"
+    },
+    "locator": "Undesirable effects, §4.8",
+    "findings": [
+      {
+        "region": "heart",
+        "title": "Palpitations",
+        "detail": "The celiprolol tablet summary specifically describes reports of palpitations and relates them to beta-2 agonist activity.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "systemic",
+        "title": "Tremor",
+        "detail": "The label specifically describes reports of tremor during celiprolol treatment.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "vessels",
+        "title": "Flushing",
+        "detail": "Flushing is among the occasional reactions described for these tablets.",
+        "locator": "Undesirable effects, §4.8"
+      },
+      {
+        "region": "systemic",
+        "title": "Daytime sleepiness or insomnia",
+        "detail": "Drowsiness and difficulty sleeping are among the occasional reactions described during use.",
+        "locator": "Undesirable effects, §4.8"
+      }
+    ]
+  },
+  "dextromethorphan": {
+    "source": {
+      "title": "Benylin Dry Coughs · single-ingredient dextromethorphan syrup · UK SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/1523/smpc"
+    },
+    "locator": "§4.8 · Undesirable effects, clinical trials and postmarketing experience",
+    "findings": [
+      {
+        "region": "gut",
+        "title": "Gastrointestinal symptoms",
+        "detail": "Nausea, vomiting and abdominal pain appear among human trial and surveillance findings for the oral syrup. Frequency could not be estimated.",
+        "locator": "§4.8 · Undesirable effects, clinical trials and postmarketing experience"
+      },
+      {
+        "region": "skin",
+        "title": "Rash and urticaria",
+        "detail": "The adverse-reaction table includes hives, itching and rash. It combines trial data and postmarketing reports; the rate is unknown.",
+        "locator": "§4.8 · Undesirable effects, clinical trials and postmarketing experience"
+      },
+      {
+        "region": "brain",
+        "title": "Seizures",
+        "detail": "Seizure appears in the label’s human adverse-reaction table, which pools clinical trials and postmarketing reports. It gives neither a denominator nor a causal mechanism.",
+        "locator": "§4.8 · Undesirable effects, clinical trials and postmarketing experience"
+      },
+      {
+        "region": "systemic",
+        "title": "Drowsiness and dizziness",
+        "detail": "The table lists somnolence and dizziness with unknown frequency. It does not identify a specific anatomical site causing either symptom.",
+        "locator": "§4.8 · Undesirable effects, clinical trials and postmarketing experience"
+      }
+    ]
+  }
+}

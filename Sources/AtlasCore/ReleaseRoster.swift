@@ -1,4 +1,5 @@
 import Foundation
+import CryptoKit
 
 /// The release specification is independent of the content being checked. This catches
 /// accidental deletions even when the corresponding collection or catalog row also vanished.
@@ -15,7 +16,7 @@ public enum ReleaseRoster {
 
     public static func verify(atlas: Atlas, audit: CatalogAudit) throws {
         guard Set(atlas.edition.collections.map(\.name)) == Set(teachingRosters.keys) else {
-            throw AtlasError("The first edition requires all six teaching collections.")
+            throw AtlasError("The atlas requires all six teaching collections.")
         }
         for (collection, roster) in teachingRosters {
             let expected = Set(roster.split(separator: " ").map(String.init))
@@ -29,6 +30,21 @@ public enum ReleaseRoster {
         let missing = Set(clinicalBetaBlockers.split(separator: " ").map(String.init)).subtracting(included)
         guard missing.isEmpty else {
             throw AtlasError("Missing reviewed beta-blocker decisions: \(missing.sorted().joined(separator: ", "))")
+        }
+        // Independently pin every class membership and each ATC-to-ingredient
+        // assignment. Counts alone cannot detect a swapped or mismerged molecule.
+        if atlas.edition.version == "1.2" {
+            let rows = atlas.drugs.values.flatMap { drug in
+                (drug.collections + (drug.listing?.atc ?? [])).map { $0 + "/" + drug.id }
+            }
+            let payload = Data(rows.sorted().joined(separator: "\n").utf8)
+            let digest = SHA256.hash(data: payload).map { String(format: "%02x", $0) }.joined()
+            guard digest == "916046696bfe265d69ea104140f848e4835e5630cd2127f6f961dcfe004a2af6",
+                  atlas.edition.collections.allSatisfy({ group in
+                      group.required == atlas.search("", in: group.name).map(\.id).sorted()
+                  }) else {
+                throw AtlasError("The reviewed 1.2 class roster or ingredient codes have changed.")
+            }
         }
     }
 }

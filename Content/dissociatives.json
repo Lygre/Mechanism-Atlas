@@ -83,6 +83,18 @@
     "dis-yoon": {
       "title": "Yoon et al. · Ketamine and naltrexone in depression with alcohol use disorder",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40795937/"
+    },
+    "dis-autry-translation": {
+      "title": "Autry et al. (2011) · NMDA receptor blockade at rest and rapid synaptic protein responses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3172695/"
+    },
+    "dis-leal-pilot": {
+      "title": "Leal et al. (2023) · Placebo-controlled pilot of adjunctive arketamine for treatment-resistant depression",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36871913/"
+    },
+    "dis-dxo-stroke": {
+      "title": "Dextrorphan Study Group · Safety and tolerability during acute stroke",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7831698/"
     }
   },
   "nodes": {
@@ -155,6 +167,41 @@
       "name": "Open-field movement",
       "kind": "Endpoint",
       "definition": "Distance traveled by a laboratory animal during a defined recording period."
+    },
+    "dis-eef2-phosphorylation": {
+      "name": "eEF2 phosphorylation",
+      "kind": "Endpoint",
+      "definition": "Phosphorylation of translation elongation factor eEF2 can regulate the rate of protein synthesis."
+    },
+    "dis-hippocampal-bdnf": {
+      "name": "Hippocampal BDNF protein",
+      "kind": "Endpoint",
+      "definition": "Amount of brain-derived neurotrophic factor measured in hippocampal tissue."
+    },
+    "dis-trd-severity": {
+      "name": "Depressive symptom severity",
+      "kind": "Endpoint",
+      "definition": "Severity of depressive symptoms assessed longitudinally in a treatment-resistant depression trial."
+    },
+    "dis-dxo-stroke-hypotension": {
+      "name": "Symptomatic hypotension",
+      "kind": "Clinical observation",
+      "definition": "A fall in blood pressure accompanied by symptoms."
+    },
+    "dis-dxo-stroke-nystagmus": {
+      "name": "Nystagmus on examination",
+      "kind": "Clinical observation",
+      "definition": "Involuntary rhythmic movement of the eyes."
+    },
+    "dis-dxo-stroke-nausea": {
+      "name": "Nausea and vomiting",
+      "kind": "Clinical observation",
+      "definition": "Digestive symptoms reported or observed during treatment."
+    },
+    "dis-dxo-stroke-somnolence": {
+      "name": "Altered alertness and perception",
+      "kind": "Clinical observation",
+      "definition": "Bedside observations of arousal and reported experience."
     }
   },
   "drugs": [
@@ -277,10 +324,33 @@
               ]
             }
           ]
+        },
+        {
+          "id": "dis-ketamine-eef2",
+          "from": "ketamine",
+          "predicate": "reduces",
+          "to": "dis-eef2-phosphorylation",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Acute ketamine exposure in primary hippocampal neuronal cultures.",
+          "strength": "Well supported",
+          "rationale": "The phosphorylation measurement follows exposure in cultured neurons. Its relationship to clinical symptom change remains unresolved.",
+          "evidence": [
+            {
+              "source": "dis-autry-translation",
+              "locator": "Figure 3a–b",
+              "system": "Primary hippocampal neuronal cultures",
+              "measure": "Phosphorylated eEF2 normalized to total eEF2 by immunoblot.",
+              "result": "The phosphorylated fraction declined after ketamine, including during blockade of action potentials.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
         }
       ],
       "sharedClaims": [
-        "dis-shared-curr"
+        "dis-shared-curr",
+        "dis-nmda-bdnf"
       ]
     },
     {
@@ -426,6 +496,28 @@
               "measure": "Distance traveled during observation.",
               "result": "An increase occurred at the highest R-ketamine exposure in the experiment.",
               "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dis-arketamine-pilot-symptoms",
+          "from": "arketamine",
+          "predicate": "has an unresolved effect on",
+          "to": "dis-trd-severity",
+          "branch": "Mood",
+          "stage": "Clinical observation",
+          "scope": "Ten participants in a double-blind crossover pilot of adjunctive arketamine and saline.",
+          "strength": "Uncertain",
+          "rationale": "Possible carryover prompted a first-period analysis. The small sample could not establish superiority or equivalence.",
+          "evidence": [
+            {
+              "source": "dis-leal-pilot",
+              "locator": "Abstract, Results and Limitations",
+              "system": "Adults with treatment-resistant depression in a randomized pilot trial",
+              "measure": "Modeled effects of treatment, time and their interaction on depressive symptoms.",
+              "result": "The first-period analysis showed a time effect but no significant treatment or treatment-by-time effect.",
+              "stance": "Qualifies",
               "directness": "Direct"
             }
           ]
@@ -657,6 +749,94 @@
               "system": "Spinal neurons in anesthetized rats",
               "measure": "Excitation induced by N-methyl-DL-aspartate.",
               "result": "Dextrorphan reduced the spinal excitatory response.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dextrorphan-human-hypotension",
+          "from": "dextrorphan",
+          "predicate": "was associated with",
+          "to": "dis-dxo-stroke-hypotension",
+          "branch": "Circulation",
+          "stage": "Clinical observation",
+          "scope": "Dose-escalation tolerability study in patients with acute stroke.",
+          "strength": "Limited",
+          "rationale": "The observation applies to the participants and exposure conditions in this study.",
+          "evidence": [
+            {
+              "source": "dis-dxo-stroke",
+              "locator": "Results · treatment-emergent effects during infusion",
+              "system": "Patients receiving intravenous dextrorphan hydrochloride.",
+              "measure": "Symptoms and blood pressure during intravenous infusion.",
+              "result": "Seven patients in the higher loading-rate groups developed symptomatic hypotension. Blood pressure recovered.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dextrorphan-human-nystagmus",
+          "from": "dextrorphan",
+          "predicate": "was associated with",
+          "to": "dis-dxo-stroke-nystagmus",
+          "branch": "Ocular motor findings",
+          "stage": "Clinical observation",
+          "scope": "Dose-escalation tolerability study in patients with acute stroke.",
+          "strength": "Limited",
+          "rationale": "The observation applies to the participants and exposure conditions in this study.",
+          "evidence": [
+            {
+              "source": "dis-dxo-stroke",
+              "locator": "Results · treatment-emergent effects during infusion",
+              "system": "Patients receiving intravenous dextrorphan hydrochloride.",
+              "measure": "Clinical observation of eye movements during treatment.",
+              "result": "Nystagmus was one of the transient findings recorded in dextrorphan-treated patients.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dextrorphan-human-nausea",
+          "from": "dextrorphan",
+          "predicate": "was associated with",
+          "to": "dis-dxo-stroke-nausea",
+          "branch": "Digestive symptoms",
+          "stage": "Clinical observation",
+          "scope": "Dose-escalation tolerability study in patients with acute stroke.",
+          "strength": "Limited",
+          "rationale": "The observation applies to the participants and exposure conditions in this study.",
+          "evidence": [
+            {
+              "source": "dis-dxo-stroke",
+              "locator": "Results · treatment-emergent effects during infusion",
+              "system": "Patients receiving intravenous dextrorphan hydrochloride.",
+              "measure": "Monitoring for treatment-emergent symptoms.",
+              "result": "Nausea and vomiting were among the reversible symptoms described during the study.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "dextrorphan-human-somnolence",
+          "from": "dextrorphan",
+          "predicate": "was associated with",
+          "to": "dis-dxo-stroke-somnolence",
+          "branch": "Arousal and behavior",
+          "stage": "Clinical observation",
+          "scope": "Dose-escalation tolerability study in patients with acute stroke.",
+          "strength": "Limited",
+          "rationale": "The observation applies to the participants and exposure conditions in this study.",
+          "evidence": [
+            {
+              "source": "dis-dxo-stroke",
+              "locator": "Results · treatment-emergent effects during infusion",
+              "system": "Patients receiving intravenous dextrorphan hydrochloride.",
+              "measure": "Assessment of symptoms and alertness.",
+              "result": "The investigators described somnolence, agitation, and hallucinations during dextrorphan exposure.",
               "stance": "Supports",
               "directness": "Direct"
             }
@@ -1144,7 +1324,8 @@
         }
       ],
       "sharedClaims": [
-        "dis-shared-curr"
+        "dis-shared-curr",
+        "dis-nmda-bdnf"
       ]
     }
   ],
@@ -1166,6 +1347,32 @@
           "system": "Cultured rat neurons",
           "measure": "Electrical current evoked by NMDA.",
           "result": "Ketamine and MK-801 each reduced current under the tested conditions.",
+          "stance": "Supports",
+          "directness": "Direct",
+          "comparedSubstances": [
+            "ketamine",
+            "dizocilpine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dis-nmda-bdnf",
+      "from": "dis-channelblock",
+      "predicate": "is associated with an early rise in",
+      "to": "dis-hippocampal-bdnf",
+      "branch": "Neural",
+      "stage": "Tissue response",
+      "scope": "Mouse hippocampus after systemic ketamine or MK-801 (dizocilpine).",
+      "strength": "Well supported",
+      "rationale": "The drugs were compared in the same tissue assay. The time-dependent protein response applies to the tested mouse model.",
+      "evidence": [
+        {
+          "source": "dis-autry-translation",
+          "locator": "Figure 2b",
+          "system": "Mouse hippocampal tissue after ketamine, MK-801 or vehicle",
+          "measure": "BDNF immunoblot signal normalized to GAPDH at 30 minutes and 24 hours.",
+          "result": "BDNF increased after each antagonist at 30 minutes. At 24 hours the study detected no significant group difference.",
           "stance": "Supports",
           "directness": "Direct",
           "comparedSubstances": [

@@ -115,6 +115,10 @@
     "ad-bup-dopamine": {
       "title": "Egerton et al. (2010) · Bupropion and striatal dopamine-sensitive PET in humans and rats",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19969097/"
+    },
+    "ad-hergovich-platelets": {
+      "title": "Hergovich et al. (2000) · Paroxetine, platelet serotonin and plug formation in volunteers",
+      "url": "https://doi.org/10.1067/mcp.2000.110456"
     }
   },
   "nodes": {
@@ -197,6 +201,16 @@
       "name": "DAT engagement during bupropion treatment",
       "kind": "Event",
       "definition": "Measured reduction in the availability of striatal dopamine transporters during treatment with bupropion, which forms active metabolites."
+    },
+    "ad-platelet-serotonin": {
+      "name": "Platelet serotonin stores",
+      "kind": "Endpoint",
+      "definition": "Serotonin retained in circulating platelets after uptake from plasma."
+    },
+    "ad-platelet-closure": {
+      "name": "Platelet plug closure time",
+      "kind": "Endpoint",
+      "definition": "Time for flowing blood to seal an instrument aperture through platelet plug formation."
     }
   },
   "drugs": [
@@ -605,6 +619,50 @@
               "system": "Six-week placebo-controlled studies in adults with major depression",
               "measure": "Change from baseline on the depression scale",
               "result": "The studies favored paroxetine on depression measures, including the Hamilton depressed-mood item.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-paroxetine-platelet-serotonin",
+          "from": "paroxetine",
+          "predicate": "reduces",
+          "to": "ad-platelet-serotonin",
+          "branch": "Blood",
+          "stage": "Tissue response",
+          "scope": "Two weeks of paroxetine in healthy male volunteers in a blinded placebo crossover.",
+          "strength": "Well supported",
+          "rationale": "The trial measured a peripheral pharmacodynamic effect. Clinical bleeding was outside the study endpoint.",
+          "evidence": [
+            {
+              "source": "ad-hergovich-platelets",
+              "locator": "Abstract, Methods and Results",
+              "system": "Platelets and blood from participants in a randomized crossover study",
+              "measure": "Serotonin concentration within platelets.",
+              "result": "Intraplatelet serotonin fell by 83% after paroxetine.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "ad-paroxetine-platelet-closure",
+          "from": "paroxetine",
+          "predicate": "prolongs",
+          "to": "ad-platelet-closure",
+          "branch": "Blood",
+          "stage": "Tissue response",
+          "scope": "Two weeks of paroxetine in healthy male volunteers in a blinded placebo crossover.",
+          "strength": "Well supported",
+          "rationale": "The trial measured a peripheral pharmacodynamic effect. Clinical bleeding was outside the study endpoint.",
+          "evidence": [
+            {
+              "source": "ad-hergovich-platelets",
+              "locator": "Abstract, Methods and Results",
+              "system": "Platelets and blood from participants in a randomized crossover study",
+              "measure": "Closure time in a whole-blood platelet function analyzer.",
+              "result": "Closure time increased by 31%, consistent with slower plug formation in this assay.",
               "stance": "Supports",
               "directness": "Direct"
             }

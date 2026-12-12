@@ -19,16 +19,18 @@ private enum ComparisonSheet: Identifiable {
 }
 
 struct ComparisonView: View {
-    let atlas: Atlas
+    let libraries: StudyLibraries
+    private var atlas: Atlas { libraries.atlas }
     let route: PairRoute
     @State private var leftID: String
     @State private var rightID: String
     @State private var branch: String?
     @State private var sheet: ComparisonSheet?
+    @State private var topic = StudyTopic.pathway
     @Environment(\.dynamicTypeSize) private var typeSize
 
-    init(atlas: Atlas, route: PairRoute) {
-        self.atlas = atlas
+    init(libraries: StudyLibraries, route: PairRoute) {
+        self.libraries = libraries
         self.route = route
         _leftID = State(initialValue: route.left)
         _rightID = State(initialValue: route.right)
@@ -47,9 +49,17 @@ struct ComparisonView: View {
                             .fixedSize(horizontal: false, vertical: true).padding(.top, 8)
                     }
                     Section {
-                        branchPicker(branches)
-                        ForEach(groups.filter { branch == nil || $0.branch == branch }) { group in
-                            traceGroup(group, wide: wide)
+                        TopicPicker(selection: $topic, topics: [.pathway, .anatomy, .evidence])
+                        switch topic {
+                        case .pathway:
+                            PathwayStudy(atlas: atlas, drugIDs: [leftID, rightID], wide: wide, obscured: sheet != nil) { sheet = .reader($0) }
+                        case .anatomy:
+                            AnatomyStudy(libraries: libraries, drugIDs: [leftID, rightID], wide: wide) { sheet = .reader($0) }
+                        case .evidence, .molecule:
+                            branchPicker(branches)
+                            ForEach(groups.filter { branch == nil || $0.branch == branch }) { group in
+                                traceGroup(group, wide: wide)
+                            }
                         }
                     } header: {
                         ViewThatFits(in: .horizontal) {
@@ -96,8 +106,17 @@ struct ComparisonView: View {
     }
 
     @ViewBuilder private var pairButtons: some View {
-        drugButton(leftID, left: true)
-        drugButton(rightID, left: false)
+        pairMember(leftID, left: true)
+        pairMember(rightID, left: false)
+    }
+
+    private func pairMember(_ id: String, left: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            drugButton(id, left: left)
+            NavigationLink(value: InspectorRoute(drugID: id)) {
+                Label("Inspect", systemImage: "viewfinder")
+            }.font(.caption.weight(.semibold)).accessibilityLabel("Inspect \(atlas.label(id))")
+        }
     }
 
     private func drugButton(_ id: String, left: Bool) -> some View {

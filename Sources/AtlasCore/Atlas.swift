@@ -65,6 +65,24 @@ public struct Atlas {
             throw AtlasError("A substance and a biological node share an identifier.")
         }
         let collections = Set(edition.collections.map(\.name))
+        var classifications = [String: String]()
+        for pack in packs {
+            for (id, listing) in pack.listings ?? [:] {
+                guard var drug = allDrugs[id], drug.listing == nil, !listing.subclass.isEmpty,
+                      !listing.collections.isEmpty, Set(listing.collections).isSubset(of: collections),
+                      !listing.sources.isEmpty, listing.sources.allSatisfy({ allSources[$0] != nil }) else {
+                    throw AtlasError("Invalid catalog listing for \(id).")
+                }
+                for code in listing.atc {
+                    guard code.range(of: #"^[A-Z][0-9]{2}[A-Z]{2}[0-9]{2}$"#, options: .regularExpression) != nil,
+                          classifications.updateValue(id, forKey: code) == nil else {
+                        throw AtlasError("Invalid or repeated ingredient code \(code).")
+                    }
+                }
+                drug.apply(listing)
+                allDrugs[id] = drug
+            }
+        }
         guard collections.count == edition.collections.count else { throw AtlasError("Duplicate collection.") }
         for group in edition.collections {
             guard group.featured.count == 2, Set(group.featured).count == 2 else {
@@ -142,16 +160,36 @@ public struct Atlas {
 
     public func search(_ query: String, in collection: String? = nil) -> [Drug] {
         let needle = query.trimmingCharacters(in: .whitespacesAndNewlines)
-        return sortedDrugs.filter { drug in
-            (collection.map(drug.collections.contains) ?? true) &&
-            (needle.isEmpty || ([drug.name] + drug.aliases).contains { $0.localizedStandardContains(needle) })
+        let candidates = collection.map { name in sortedDrugs.filter { $0.collections.contains(name) } } ?? sortedDrugs
+        if needle.isEmpty { return candidates }
+        // Preserve alphabetical order within each tier. A search for morphine
+        // should put the ingredient above derivatives and words in class names.
+        var exact = [Drug](), prefixes = [Drug](), other = [Drug]()
+        for drug in candidates {
+            let terms = [drug.name] + drug.aliases + (drug.listing?.atc ?? [])
+            if terms.contains(where: { $0.localizedCaseInsensitiveCompare(needle) == .orderedSame }) {
+                exact.append(drug)
+            } else if terms.contains(where: { $0.range(of: needle, options: [.caseInsensitive, .anchored]) != nil }) {
+                prefixes.append(drug)
+            } else if terms.contains(where: { $0.localizedStandardContains(needle) })
+                        || drug.listing?.subclass.localizedStandardContains(needle) == true {
+                other.append(drug)
+            }
         }
+        return exact + prefixes + other
     }
 
     /// Align by authored biological branch and stage. Within a group the UI displays
     /// individual claims and their exact endpoints; it does not rank cross-study values.
     public func compare(_ leftID: String, _ rightID: String) -> [ComparisonGroup] {
-        let left = trace(leftID), right = trace(rightID)
+        pathway(for: leftID, alongside: rightID)
+    }
+
+    /// Group only by authored branch, stage and endpoint. Two successive stages may
+    /// summarize different experiments; their order alone does not imply causality.
+    public func pathway(for drugID: String, alongside otherID: String? = nil) -> [ComparisonGroup] {
+        let left = trace(drugID)
+        let right = otherID.map(trace) ?? []
         let branches = Set((left + right).map(\.branch)).sorted()
         return Stage.allCases.flatMap { stage in
             branches.compactMap { branch in

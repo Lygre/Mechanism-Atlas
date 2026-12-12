@@ -1,0 +1,1385 @@
+{
+  "indexURL": "https://files.wwpdb.org/pub/pdb/data/monomers/Components-inchikey.ich",
+  "indexSHA256": "74ab20cd6294e0a20b42c4a97a12ff9ba2c3e111b5b832ad044f40205f9d8241",
+  "rosterCount": 990,
+  "models": {
+    "3-ho-pcp": {
+      "entry": "9PA3",
+      "asym": "F",
+      "ccd": "A1CHE",
+      "key": "AMSXTZUCNOKUEN-UHFFFAOYSA-N",
+      "sha256": "66fef321ceb57a45496b4358263e8cdaad40c6f773870c58dd81d581d4f902e4"
+    },
+    "5-hydroxytryptophan": {
+      "entry": "9T7F",
+      "asym": "G",
+      "ccd": "4PQ",
+      "key": "LDCYZAJDBXYCGN-VIFPVBQESA-N",
+      "sha256": "b87d5ce4df8d42b9cc41703cc1f716743a81463cd162381d0678f2e2181aba00"
+    },
+    "5-meo-dmt": {
+      "entry": "8FY8",
+      "asym": "E",
+      "ccd": "YFW",
+      "key": "ZSTKHSQDNIGFLM-UHFFFAOYSA-N",
+      "sha256": "e4690a9473da9afbec3dad6fa36227f1aad42c031ac7e34ac695ca6fccb8fe9b"
+    },
+    "a61603": {
+      "entry": "8THK",
+      "asym": "F",
+      "ccd": "CGZ",
+      "key": "OQFCXJDXHCDLHX-NSHDSACASA-N",
+      "sha256": "6f6a684cb006de501a38fbf2bd060861024341e960e99ee8d86d301fce74978a"
+    },
+    "acetylcholine": {
+      "entry": "2ACE",
+      "asym": "B",
+      "ccd": "ACH",
+      "key": "OIPILFWXSMYKGL-UHFFFAOYSA-N",
+      "sha256": "e868d6bb431388342cf4bbc54d3ed8bea02aa482de49fe817d02180719a88825"
+    },
+    "adl5859": {
+      "entry": "8Y45",
+      "asym": "F",
+      "ccd": "A1LXY",
+      "key": "OPIKUXLJQFYMSC-UHFFFAOYSA-N",
+      "sha256": "51e0d2275593834d76ecc2a3ddd16078cebf80be11350fa5e6c45114b55d242e"
+    },
+    "adrafinil": {
+      "entry": "7ANS",
+      "asym": "F",
+      "ccd": "RNW",
+      "key": "CGNMLOKEMNBUAI-HXUWFJFHSA-N",
+      "sha256": "2e7128b5ae4043cd15fc1cb7719b8d788ad58be7a75b25c740cbc599d3a1f4ff"
+    },
+    "afdx384": {
+      "entry": "5ZKB",
+      "asym": "B",
+      "ccd": "82F",
+      "key": "MZDYABXXPZNUCT-NRFANRHFSA-N",
+      "sha256": "2b6038479f66bb179d553e8fa339fab6c154b44179c3de2f7ba13236119273a1"
+    },
+    "agomelatine": {
+      "entry": "5Q1S",
+      "asym": "D",
+      "ccd": "AWY",
+      "key": "YJYPHIXNFHFHND-UHFFFAOYSA-N",
+      "sha256": "66d48dd21ead7f22612c809663f3746330fe1362f7825f953abd59f57315f115"
+    },
+    "albuterol": {
+      "entry": "2Y04",
+      "asym": "J",
+      "ccd": "68H",
+      "key": "NDAUXUAQIAJITI-LBPRGKRZSA-N",
+      "sha256": "8e01c5aa6bb0ac95fa2184a856180b50285aba031d2e3a853b4220fc734e7d3f"
+    },
+    "alfaxalone": {
+      "entry": "6CDU",
+      "asym": "K",
+      "ccd": "EY4",
+      "key": "DUHUCHOQIDJXAT-OLVMNOGESA-N",
+      "sha256": "b4e201509d269cd090b5f29413ceb37c310324b0e6a27a44ac1b1dfe92f4e1d4"
+    },
+    "alprazolam": {
+      "entry": "3U5J",
+      "asym": "B",
+      "ccd": "08H",
+      "key": "VREFGVBLTWBCJP-UHFFFAOYSA-N",
+      "sha256": "cd606e125504e6d3471f0b7d53455d191b99cccfd6e21c1f656f5a4357540e25"
+    },
+    "alprenolol": {
+      "entry": "3NYA",
+      "asym": "D",
+      "ccd": "JTZ",
+      "key": "PAZJSJFMUHDSTF-AWEZNQCLSA-N",
+      "sha256": "40eaaa7d74bbbe4f8d5563998b18cab0c7ac838ebdc875bf62327016f4879807"
+    },
+    "alvimopan": {
+      "entry": "7UL4",
+      "asym": "C",
+      "ccd": "NG0",
+      "key": "UPNUIXSCZBYVBB-JVFUWBCBSA-N",
+      "sha256": "f911674a119d977eeef43b3fc3b1c9eac09a116bedde0317701690a4dab77f4f"
+    },
+    "amantadine": {
+      "entry": "3C9J",
+      "asym": "E",
+      "ccd": "308",
+      "key": "DKNWSYNQZKUICI-CHIWXEEVSA-N",
+      "sha256": "9e53f07e6b8a7459f3947f5ae49f122438f053a23290e9f1713f0a0a8ee34ba2"
+    },
+    "amitriptyline": {
+      "entry": "3APV",
+      "asym": "C",
+      "ccd": "TP0",
+      "key": "KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+      "sha256": "38312fe52f7029c5df32710128a1160130012107478733edf9c4cc27a6731d40"
+    },
+    "amphetamine": {
+      "entry": "4LAR",
+      "asym": "B",
+      "ccd": "1WE",
+      "key": "KWTSXDURSIMDCE-QMMMGPOBSA-N",
+      "sha256": "434a4eabbedc165decf61c5d475f9f31252be32c0b68e1e932c61cc35e102533"
+    },
+    "anisodamine": {
+      "entry": "8CVA",
+      "asym": "J",
+      "ccd": "OVR",
+      "key": "WTQYWNWRJNXDEG-RBZJEDDUSA-N",
+      "sha256": "5d4602f281b4156ff994c127d4ddd6642b21d92453a7f60c52978480989e6532"
+    },
+    "arformoterol": {
+      "entry": "6IBL",
+      "asym": "E",
+      "ccd": "H98",
+      "key": "BPZSYCZIITTYBL-YJYMSZOUSA-N",
+      "sha256": "38ecfea5c18b1850dcfd0c48763041af1b95440553da0fd0be5ef5ccf75561a3"
+    },
+    "arketamine": {
+      "entry": "4F8H",
+      "asym": "F",
+      "ccd": "RKE",
+      "key": "YQEZLKZALYSWHR-CYBMUJFWSA-N",
+      "sha256": "ae6c6fda13373f0dea4bee28bec8c7a9fadd1c2620e8d439465778c71f4f3ac2"
+    },
+    "atenolol": {
+      "entry": "2OTF",
+      "asym": "B",
+      "ccd": "2TN",
+      "key": "METKIMKYRPQLGS-GFCCVEGCSA-N",
+      "sha256": "b2e7569832219fd044a1b150fbafd03180eeb346fbdc37693fb9d81ec4c2a82f"
+    },
+    "atomoxetine": {
+      "entry": "8Y92",
+      "asym": "C",
+      "ccd": "A1LX4",
+      "key": "VHGCDTVCOLNTBX-QGZVFWFLSA-N",
+      "sha256": "99f0e745d58d7ede87849f5df39768d1b2c98f3d8f39cfb3631ede5fc38b0299"
+    },
+    "atropine": {
+      "entry": "6TTM",
+      "asym": "C",
+      "ccd": "HYO",
+      "key": "RKUNBYITZUJHSG-FXUDXRNXSA-N",
+      "sha256": "45f8c66196ea3a8606639101766e237e8ed278f890ddc5713d001928af9809eb"
+    },
+    "baclofen": {
+      "entry": "4MS4",
+      "asym": "C",
+      "ccd": "2C0",
+      "key": "KPYSYYIEGFHWSV-QMMMGPOBSA-N",
+      "sha256": "30f715442102acb03814e7b6b7a83936878dab5448f6e8f858f689aa70fb65c1"
+    },
+    "benzatropine": {
+      "entry": "6F6S",
+      "asym": "I",
+      "ccd": "CXQ",
+      "key": "GIJXKZJWITVLHI-PMOLBWCYSA-N",
+      "sha256": "0f9d3eb6aac3d3a0b2541abf27f36137c6f868ff1420370e736d59e0194f7732"
+    },
+    "bretazenil": {
+      "entry": "8BHG",
+      "asym": "F",
+      "ccd": "QMU",
+      "key": "LWUDDYHYYNNIQI-ZDUSSCGKSA-N",
+      "sha256": "53a36371d4d872f05b41f58c767ea2322840aaa05c28f5b972a7953222c3b907"
+    },
+    "brexanolone": {
+      "entry": "8FOI",
+      "asym": "AA",
+      "ccd": "Y4B",
+      "key": "AURFZBICLPNKBZ-SYBPFIFISA-N",
+      "sha256": "f96e341ec7684f3bcd34d610f17bf8dfffd44906b77e8e37c7d3ec2a09a42e55"
+    },
+    "brimonidine": {
+      "entry": "7EJ8",
+      "asym": "F",
+      "ccd": "J59",
+      "key": "XYLJNLCSTIOKRM-UHFFFAOYSA-N",
+      "sha256": "7a720cd704f783551792a3da385a3ddf8960035ac3a08ad879ccf5d02ee34557"
+    },
+    "bupropion": {
+      "entry": "8HFL",
+      "asym": "B",
+      "ccd": "1XR",
+      "key": "SNPPWIUOZRMYNY-VIFPVBQESA-N",
+      "sha256": "977a5c2939ccd515cf199a11a1defebc1ad7fd5adcb2651153c1775a96c09bfe"
+    },
+    "buspirone": {
+      "entry": "8FYX",
+      "asym": "E",
+      "ccd": "YLX",
+      "key": "QWCRAEMEVRGPNT-UHFFFAOYSA-N",
+      "sha256": "c271cffd896cbadccc63d69d57c87202ba4b6ba1f00cf76b23df980acdd2d24a"
+    },
+    "caffeine": {
+      "entry": "1GFZ",
+      "asym": "D",
+      "ccd": "CFF",
+      "key": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "sha256": "79b8813e8c0f3e9facfed0133a3ac5aa17f752da3ca1d1f9b8f6cd4d6b16746f"
+    },
+    "carazolol": {
+      "entry": "2RH1",
+      "asym": "I",
+      "ccd": "CAU",
+      "key": "BQXQGZPYHWWCEB-ZDUSSCGKSA-N",
+      "sha256": "2f407c0b52a9f53a1d62690f2eb6e7563c74b2adfe7c6c05c836001cd6f37ac7"
+    },
+    "carfentanil": {
+      "entry": "8TFP",
+      "asym": "E",
+      "ccd": "84K",
+      "key": "YDSDEBIZUNNPOB-UHFFFAOYSA-N",
+      "sha256": "829da6f8b05d8d625e00d258c11bfa46d867c87145ec625648e1301c23d5649c"
+    },
+    "carvedilol": {
+      "entry": "4AMJ",
+      "asym": "C",
+      "ccd": "CVD",
+      "key": "OGHNVEJMJSYVRP-KRWDZBQOSA-N",
+      "sha256": "bfc4a7d240fdcd82f7ef06e0f9ef627570f380b04a91852ab89a4f22ce17dd12"
+    },
+    "cebranopadol": {
+      "entry": "23OI",
+      "asym": "E",
+      "ccd": "A1E5L",
+      "key": "CSMVOZKEWSOFER-RQNOJGIXSA-N",
+      "sha256": "d0f39779d558ecb81f25fc7391dad563a5bd2cbfaec1bbd16203e6061c9431da"
+    },
+    "chloroform": {
+      "entry": "3G4Q",
+      "asym": "E",
+      "ccd": "MCH",
+      "key": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+      "sha256": "97584918c5207d92f24520627b85fe26f85a2f93bb69601953824c8a06f3ec33"
+    },
+    "citalopram": {
+      "entry": "5I73",
+      "asym": "D",
+      "ccd": "68P",
+      "key": "WSEQXVZVJXJVFP-FQEVSTJZSA-N",
+      "sha256": "1ddaad52405c0185acb79e99087d0e19ac04611af196c778eb2de9a2a93fde4c"
+    },
+    "clidinium": {
+      "entry": "8GTU",
+      "asym": "C",
+      "ccd": "KG2",
+      "key": "HOOSGZJRQIVJSZ-LLBVYWAGSA-N",
+      "sha256": "c0a72763cb44be568e449fd0d93cdf591f58f0470457e9f95b9653946cb86aa3"
+    },
+    "clomipramine": {
+      "entry": "2Q6H",
+      "asym": "J",
+      "ccd": "CXX",
+      "key": "GDLIGKIOYRNHDA-UHFFFAOYSA-N",
+      "sha256": "55633bfddb2bbfff90ae25e94b9b71cf69a66474f0e5d4979b00dc4cfbd1cc95"
+    },
+    "cocaine": {
+      "entry": "1I7Z",
+      "asym": "E",
+      "ccd": "COC",
+      "key": "ZPUCINDJVBIVPJ-LJISPDSOSA-N",
+      "sha256": "11acadfe9e9f68f7ee7fd1507aaef06dc667304ee59d68967f8ae9814e5a8f8f"
+    },
+    "cyclazosin": {
+      "entry": "7B6W",
+      "asym": "B",
+      "ccd": "T0B",
+      "key": "XBRXTUGRUXGBPX-DLBZAZTESA-N",
+      "sha256": "3b1146908065495095697667ef6adfa5c097fd21cb40b3b8ae2d53713f2b11af"
+    },
+    "cytisine": {
+      "entry": "5SYO",
+      "asym": "F",
+      "ccd": "C5E",
+      "key": "ANJTVLIZGCUXLD-DTWKUNHWSA-N",
+      "sha256": "f7498f932e39d1dc53143e7f76efd0803ac6c15743412de6e8c04cfd53f5c1ea"
+    },
+    "damgo": {
+      "entry": "6DDE",
+      "asym": "D",
+      "peptide": [
+        "TYR",
+        "DAL",
+        "GLY",
+        "MEA",
+        "ETA"
+      ],
+      "key": "HPZJMUBDEAMBFI-WTNAPCKOSA-N",
+      "sha256": "364fbab651afa70b46fe9dd4d48188101ea574665a697afdb54215c264caa710"
+    },
+    "daridorexant": {
+      "entry": "6TP3",
+      "asym": "C",
+      "ccd": "NS2",
+      "key": "NBGABHGMJVIVBW-QHCPKHFHSA-N",
+      "sha256": "4b7b2294b93cd6e705b8c23734af1b9e464ec86779fa8bfa78cdc43ab3f410de"
+    },
+    "darifenacin": {
+      "entry": "9PLK",
+      "asym": "D",
+      "ccd": "A1CIW",
+      "key": "HXGBXQDTNZMWGS-RUZDIDTESA-N",
+      "sha256": "020ef7a85583853ddb112af48985b5dc1ccfb28ecf725ab6f031e9b262955264"
+    },
+    "decamethonium": {
+      "entry": "1ACL",
+      "asym": "B",
+      "ccd": "DME",
+      "key": "MTCUAOILFDZKCO-UHFFFAOYSA-N",
+      "sha256": "4200fdce1834f25881c08e334b6502dcd4db6b8dc9202457340e0016ba72db4c"
+    },
+    "desflurane": {
+      "entry": "3P4W",
+      "asym": "H",
+      "ccd": "DSF",
+      "key": "DPYMFVXJLLWWEU-PVQJCKRUSA-N",
+      "sha256": "953e1178de90d9234eb77e67f89897a3ecabc9d088191db982085324d67f29f6"
+    },
+    "desipramine": {
+      "entry": "2QJU",
+      "asym": "J",
+      "ccd": "DSM",
+      "key": "HCYAFALTSJYZDH-UHFFFAOYSA-N",
+      "sha256": "f196eca9687154e95e422e0bdd2fc28e932da9096599b8e09491333d9276cb02"
+    },
+    "desvenlafaxine": {
+      "entry": "4MM7",
+      "asym": "D",
+      "ccd": "29J",
+      "key": "KYYIDSXMWOZKMP-HNNXBMFYSA-N",
+      "sha256": "3c95936e13aaa27b508e037bdaa7200b3508d1ced540d69f7cb8710a99ae8e54"
+    },
+    "dexmedetomidine": {
+      "entry": "6K41",
+      "asym": "F",
+      "ccd": "CZX",
+      "key": "CUHVIMMYOGQXCV-NSHDSACASA-N",
+      "sha256": "174f32e49180bf3b191a826e3250379ec5738ca4d2c22bec1bae921de166e250"
+    },
+    "dexmethylphenidate": {
+      "entry": "8Y2G",
+      "asym": "B",
+      "ccd": "A1D5U",
+      "key": "DUGOZIWVEXMGBE-CHWSQXEVSA-N",
+      "sha256": "f8b583683f3404b9fab4cfedea525ddd61b99d1bef4d9235a8d44713f5844b0e"
+    },
+    "dextroamphetamine": {
+      "entry": "4LAR",
+      "asym": "B",
+      "ccd": "1WE",
+      "key": "KWTSXDURSIMDCE-QMMMGPOBSA-N",
+      "sha256": "434a4eabbedc165decf61c5d475f9f31252be32c0b68e1e932c61cc35e102533"
+    },
+    "dextromethorphan": {
+      "entry": "9DGE",
+      "asym": "C",
+      "ccd": "4NQ",
+      "key": "MKXZASYAUGDDCJ-NJAFHUGGSA-N",
+      "sha256": "bb21c386db976b11b77940625c160dfa63933b21c5a13b66b428afac2879ed6d"
+    },
+    "diazepam": {
+      "entry": "2BXF",
+      "asym": "C",
+      "ccd": "DZP",
+      "key": "AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "sha256": "8f93b71339cdabddf0f35d82ebf116cdcc91eee0d985b6bf141ff339ff8cedc6"
+    },
+    "diethyl-ether": {
+      "entry": "4HP2",
+      "asym": "E",
+      "ccd": "ETZ",
+      "key": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+      "sha256": "d3bdfbac0d0ea0d984c01e00e1767f2bb791c83387284b89f6e0627688ba78c6"
+    },
+    "dimethyltubocurarine": {
+      "entry": "3PEO",
+      "asym": "K",
+      "ccd": "CU9",
+      "key": "JFXBEKISTKFVAB-AJQTZOPKSA-N",
+      "sha256": "ff655d4fc6e03bc239904fad93cab057293c87a6957e953cbc08cf8a581129a3"
+    },
+    "diphenhydramine": {
+      "entry": "2AOT",
+      "asym": "C",
+      "ccd": "2PM",
+      "key": "ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+      "sha256": "085cc4cf93c3d63084dc51a6bf43c32adeb46fab4ed43d119889f34c70dd866f"
+    },
+    "dizocilpine": {
+      "entry": "5UN1",
+      "asym": "M",
+      "ccd": "BMK",
+      "key": "LBOJYSIDWZQNJS-CVEARBPZSA-N",
+      "sha256": "c870d98ef83b95815c2daef3068e0aabfe3413613ca97a4dfbe7613480bf6d8d"
+    },
+    "dobutamine": {
+      "entry": "2Y00",
+      "asym": "J",
+      "ccd": "Y00",
+      "key": "JRWZLRBJNMZMFE-CYBMUJFWSA-N",
+      "sha256": "4da22bbe600d5b96063d65c4c2ab0294b9e9b443a8eb49a76e7923ab98e670c5"
+    },
+    "donepezil": {
+      "entry": "1EVE",
+      "asym": "F",
+      "ccd": "E20",
+      "key": "ADEBPBSSDYVVLD-HXUWFJFHSA-N",
+      "sha256": "54299051c9ab675a383a4e882548f1d38776edcc4362b6c9246e019f3ab35b0b"
+    },
+    "dopamine": {
+      "entry": "5PAH",
+      "asym": "C",
+      "ccd": "LDP",
+      "key": "VYFYYTLLBUKUHU-UHFFFAOYSA-N",
+      "sha256": "6594261985ce06982c6b81000d34b64d767ed9731de53996a862926bf014f26b"
+    },
+    "doxazosin": {
+      "entry": "9M4Q",
+      "asym": "B",
+      "ccd": "A1EM4",
+      "key": "RUZYUOTYCVRMRZ-FQEVSTJZSA-N",
+      "sha256": "c77b25cd1e31b5bb37b3325b2ee5302db8dfaa73a94574cba5a8822e02c43a6c"
+    },
+    "doxepin": {
+      "entry": "3RZE",
+      "asym": "B",
+      "ccd": "5EH",
+      "key": "ODQWQRRAPPTVAG-GZTJUZNOSA-N",
+      "sha256": "abdb87f0e7b1b232dc17128a792cea5a3c53217f8b0b9e3a4a96a4b3d155867a"
+    },
+    "duloxetine": {
+      "entry": "4MM6",
+      "asym": "D",
+      "ccd": "29E",
+      "key": "ZEUITGRIYCTCEM-KRWDZBQOSA-N",
+      "sha256": "664e33a19136466c809570372e4416a18f262e707bd2e2df40c72dc0636ab52b"
+    },
+    "edrophonium": {
+      "entry": "2ACK",
+      "asym": "B",
+      "ccd": "EDR",
+      "key": "VWLHWLSRQJQWRG-UHFFFAOYSA-O",
+      "sha256": "e3a5dec9aabf4f6f93453d2c077bf790b53594022c53f6215f568389b9b68681"
+    },
+    "epinephrine": {
+      "entry": "4A7U",
+      "asym": "C",
+      "ccd": "ALE",
+      "key": "UCTWMZQNUQWSLP-VIFPVBQESA-N",
+      "sha256": "905f33d691137b19a67f42c98a79c6b1779566863fbcecc341d7a6291244251c"
+    },
+    "escitalopram": {
+      "entry": "5I73",
+      "asym": "D",
+      "ccd": "68P",
+      "key": "WSEQXVZVJXJVFP-FQEVSTJZSA-N",
+      "sha256": "1ddaad52405c0185acb79e99087d0e19ac04611af196c778eb2de9a2a93fde4c"
+    },
+    "esketamine": {
+      "entry": "7EU7",
+      "asym": "GA",
+      "ccd": "JC9",
+      "key": "YQEZLKZALYSWHR-ZDUSSCGKSA-N",
+      "sha256": "746577ae72d13841b9b9523f8b17dcfd22af3100a46ae3124b96fab2b9d340bf"
+    },
+    "etamivan": {
+      "entry": "2XDL",
+      "asym": "B",
+      "ccd": "2DL",
+      "key": "BQJODPIMMWWMFC-UHFFFAOYSA-N",
+      "sha256": "1d60847481f38bd707eaecd2b87d0a37d1e9024c2d24095ec947d2b1c110e4ae"
+    },
+    "ethanol": {
+      "entry": "3NIR",
+      "asym": "B",
+      "ccd": "EOH",
+      "key": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+      "sha256": "f6817dc405f7950361de8632e8ab867e89857bcf9c7bf2649a95babb5f1fb25b"
+    },
+    "etomidate": {
+      "entry": "6X3V",
+      "asym": "Q",
+      "ccd": "V8D",
+      "key": "NPUKDXXFDDZOKR-LLVKDONJSA-N",
+      "sha256": "5ec9cb9931e078c6fd338c74dd3ac810fc5353b2af49f31905436a0e91403d59"
+    },
+    "fenoldopam": {
+      "entry": "7CKW",
+      "asym": "F",
+      "ccd": "G3C",
+      "key": "TVURRHSHRRELCG-CYBMUJFWSA-N",
+      "sha256": "f51d7944c438ab4b8405906a2386b8debd5de1e801a700bc7a85339e6c856fe9"
+    },
+    "fenoterol": {
+      "entry": "8SC3",
+      "asym": "B",
+      "ccd": "ZVJ",
+      "key": "LSLYOANBFKQKPT-APPDUMDISA-N",
+      "sha256": "eacc981006a0d0709b2c859230489360561f92e1b8d72358e7df9af832fc9cfc"
+    },
+    "fentanyl": {
+      "entry": "5TZO",
+      "asym": "D",
+      "ccd": "7V7",
+      "key": "PJMPHNIQZUBGLI-UHFFFAOYSA-N",
+      "sha256": "2e9b9c653f07de1ef282df91f52a6e26b05b1c1d02a9b148c8fc6e0d0067c57e"
+    },
+    "filorexant": {
+      "entry": "6TP6",
+      "asym": "C",
+      "ccd": "NT5",
+      "key": "NPFDWHQSDBWQLH-QZTJIDSGSA-N",
+      "sha256": "457d9578ee5f5f89741e4bec7c4140e5e875b0a60d90610cbc42ba1a53404cb3"
+    },
+    "flavoxate": {
+      "entry": "7E4A",
+      "asym": "H",
+      "ccd": "HWL",
+      "key": "SPIUTQOUKAMGCX-UHFFFAOYSA-N",
+      "sha256": "76fce8fbebdfec5335689271f7dfc2584da6b8744b71fa3262b3c6651c7ad460"
+    },
+    "fluetonitazene": {
+      "entry": "9O36",
+      "asym": "F",
+      "ccd": "A1B79",
+      "key": "XCWWXPKOMYPTRP-UHFFFAOYSA-N",
+      "sha256": "d44188ac0b1e6b7de8e8d6ad0c6656aad1e437d2c72844a3671c8f57b3507ffe"
+    },
+    "flumazenil": {
+      "entry": "6D6U",
+      "asym": "CA",
+      "ccd": "FYP",
+      "key": "OFBIFZUFASYYRE-UHFFFAOYSA-N",
+      "sha256": "7f5d7847482b38b432425ad4083681ea84e0de7803c263a4ae7f8d6f27333f96"
+    },
+    "fluoxetine": {
+      "entry": "3GWV",
+      "asym": "E",
+      "ccd": "RFX",
+      "key": "RTHCYVBBDHJXIQ-MRXNPFEDSA-N",
+      "sha256": "4b99cc900d0dd2d8014aec075e35c01df5f6cf18b29a56655a453a6a1ed4af61"
+    },
+    "flurazepam": {
+      "entry": "2YOE",
+      "asym": "L",
+      "ccd": "FL7",
+      "key": "SAADBVWGJQAEFS-UHFFFAOYSA-N",
+      "sha256": "691169d0f615cd3ff8f94045dd60db3fd5efc4b114505de36bbb5a6e5d1ff58a"
+    },
+    "fluvoxamine": {
+      "entry": "4ENH",
+      "asym": "C",
+      "ccd": "FVX",
+      "key": "CJOFXWAVKWHTFT-XSFVSMFZSA-N",
+      "sha256": "3e7f2ac624fafb0d7842157a4e714cc48f9ef3f14570f013873b3e1da432e16d"
+    },
+    "formoterol": {
+      "entry": "6IBL",
+      "asym": "E",
+      "ccd": "H98",
+      "key": "BPZSYCZIITTYBL-YJYMSZOUSA-N",
+      "sha256": "38ecfea5c18b1850dcfd0c48763041af1b95440553da0fd0be5ef5ccf75561a3"
+    },
+    "fospropofol": {
+      "entry": "8YRG",
+      "asym": "F",
+      "ccd": "A1LZU",
+      "key": "QVNNONOFASOXQV-UHFFFAOYSA-N",
+      "sha256": "c24640849511b33a9649050ea751a2f7a7ff70919803cee98eaa7944912bb2f3"
+    },
+    "gabapentin": {
+      "entry": "2COI",
+      "asym": "D",
+      "ccd": "GBN",
+      "key": "UGJMXCAKCUNAIE-UHFFFAOYSA-N",
+      "sha256": "6bbff66fa7b38ba3b397dfcaa8efa208c833ca585f977a9e1b46416894827ff0"
+    },
+    "gaboxadol": {
+      "entry": "7QNC",
+      "asym": "R",
+      "ccd": "EI7",
+      "key": "ZXRVKCBLGJOCEE-UHFFFAOYSA-N",
+      "sha256": "f58d71e30a9117ddc4dc684637cdd66960829edeefa59cbac634d335dd840630"
+    },
+    "galantamine": {
+      "entry": "1DX6",
+      "asym": "D",
+      "ccd": "GNT",
+      "key": "ASUTZQLVASHGKV-JDFRZJQESA-N",
+      "sha256": "b07c07f4999d35343fe16d3341f6bea4a6a736a9232762b998dd433a64806425"
+    },
+    "gepirone": {
+      "entry": "9VJ5",
+      "asym": "F",
+      "ccd": "A1ESA",
+      "key": "QOIGKGMMAGJZNZ-UHFFFAOYSA-N",
+      "sha256": "85865fe4abacf8e9f3f7c4d74aed6367dbb01309cf42b9e81e4218b414eafe10"
+    },
+    "halothane": {
+      "entry": "1E7B",
+      "asym": "C",
+      "ccd": "HLT",
+      "key": "BCQZXOMGPXTTIC-SFOWXEAESA-N",
+      "sha256": "0c10e55103598b0976ccd736959ea35d6605d2aa23cbd3e8314bc41e7b098b83"
+    },
+    "homatropine": {
+      "entry": "1MX5",
+      "asym": "CA",
+      "ccd": "HTQ",
+      "key": "ZTVIKZXZYLEVOL-LXTVHRRPSA-N",
+      "sha256": "987c0bedb09e7eedf9840cfa973390b0ebec357cc50463d3ece081b0438e3160"
+    },
+    "hydroxyamfetamine": {
+      "entry": "3BUF",
+      "asym": "B",
+      "ccd": "AEG",
+      "key": "GIKNHHRFLCDOEU-SSDOTTSWSA-N",
+      "sha256": "9caf42f25350f4d467080dcf43ebd1e35f4db0ae346693942918eb68ad335ea1"
+    },
+    "hyoscyamine": {
+      "entry": "6TTM",
+      "asym": "C",
+      "ccd": "HYO",
+      "key": "RKUNBYITZUJHSG-FXUDXRNXSA-N",
+      "sha256": "45f8c66196ea3a8606639101766e237e8ed278f890ddc5713d001928af9809eb"
+    },
+    "ibogaine": {
+      "entry": "6DZV",
+      "asym": "E",
+      "ccd": "HJM",
+      "key": "HSIBGVUMFOSJPD-CFDPKNGZSA-N",
+      "sha256": "2f0cafb5680b0fd34d16ca61774a0550e45a0a96213ef48f8606319080cf4900"
+    },
+    "ici-118551": {
+      "entry": "3NY8",
+      "asym": "D",
+      "ccd": "JRZ",
+      "key": "VFIDUCMKNJIJTO-XJKSGUPXSA-N",
+      "sha256": "306d18a458c99b581d0fae94e852b7e3f6528f3ee677a8a2c062b925426e85dc"
+    },
+    "ifenprodil": {
+      "entry": "5EWJ",
+      "asym": "J",
+      "ccd": "QEL",
+      "key": "UYNVMODNBIQBMV-KKSFZXQISA-N",
+      "sha256": "0f27662793a1d8c955e9c60780bbb82a81cc3bece8d5224c150dddb7514f89e3"
+    },
+    "imipramine": {
+      "entry": "2Q72",
+      "asym": "J",
+      "ccd": "IXX",
+      "key": "BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+      "sha256": "f893775eddd0284ae3426fb3808e47bbd1d05607e16183a40c3891e8f4e7b005"
+    },
+    "iperoxo": {
+      "entry": "4MQS",
+      "asym": "C",
+      "ccd": "IXO",
+      "key": "WXXOCGISBCTWPW-UHFFFAOYSA-N",
+      "sha256": "26bce22cdd955f3b1b7bb66f9d4123351bd20690e68f66492aebe2d0749ef401"
+    },
+    "ipidacrine": {
+      "entry": "7AF0",
+      "asym": "E",
+      "ccd": "R9W",
+      "key": "YLUSMKAJIQOXPV-UHFFFAOYSA-N",
+      "sha256": "4233e44c888e0c3194c4e382e1450dcdebbdae080dc483738741f4d350af5df6"
+    },
+    "ipratropium": {
+      "entry": "2X8M",
+      "asym": "D",
+      "ccd": "X8M",
+      "key": "OEXHQOGQTVQTAT-KKKDIUQISA-N",
+      "sha256": "6f7e89591bc30a75cb9ab4c5a2f7836fd027ce30641002ec78d8199b4d8744eb"
+    },
+    "isoflurane": {
+      "entry": "4Z90",
+      "asym": "K",
+      "ccd": "4LE",
+      "key": "PIWKPBJCKXDKJR-SFOWXEAESA-N",
+      "sha256": "387612f94fb6d4982d905d3c44e861cefa96986e7d3cb485388f3dcb0f880714"
+    },
+    "isoproterenol": {
+      "entry": "2Y03",
+      "asym": "G",
+      "ccd": "5FW",
+      "key": "JWZZKOKVBUJMES-NSHDSACASA-N",
+      "sha256": "96a1848035afba3edc93834eb9eb5af92904e394677e89a787f4c7fd5f8cb52b"
+    },
+    "jdtic": {
+      "entry": "4DJH",
+      "asym": "C",
+      "ccd": "JDC",
+      "key": "ZLVXBBHTMQJRSX-VMGNSXQWSA-N",
+      "sha256": "48af6ba8d856715821f9e7dc7ea7dc7d3bd23064320d12b3f947217592029712"
+    },
+    "jnj-54175446": {
+      "entry": "8Z0Z",
+      "asym": "F",
+      "ccd": "A1L0I",
+      "key": "CWFVVQFVGMFTBD-SECBINFHSA-N",
+      "sha256": "9c0935fc6e4187eb76c0c421814a4e2076bf7104df3fb932d5e4cb498b32e517"
+    },
+    "ketamine": {
+      "entry": "7EU7",
+      "asym": "GA",
+      "ccd": "JC9",
+      "key": "YQEZLKZALYSWHR-ZDUSSCGKSA-N",
+      "sha256": "746577ae72d13841b9b9523f8b17dcfd22af3100a46ae3124b96fab2b9d340bf"
+    },
+    "lemborexant": {
+      "entry": "6TOT",
+      "asym": "C",
+      "ccd": "NRK",
+      "key": "MUGXRYIUWFITCP-PGRDOPGGSA-N",
+      "sha256": "4a038aecfa46349fb65f91937a1433e051678673addcf3601733b0347e00314b"
+    },
+    "levomethadone": {
+      "entry": "9VJT",
+      "asym": "F",
+      "ccd": "A1ESG",
+      "key": "USSIQXCVUWKGNF-QGZVFWFLSA-N",
+      "sha256": "159a3182cbb874d51847ce2fc0f2266969aae1bcdcee3bec98abe6b052820dfd"
+    },
+    "levosalbutamol": {
+      "entry": "2Y04",
+      "asym": "J",
+      "ccd": "68H",
+      "key": "NDAUXUAQIAJITI-LBPRGKRZSA-N",
+      "sha256": "8e01c5aa6bb0ac95fa2184a856180b50285aba031d2e3a853b4220fc734e7d3f"
+    },
+    "loperamide": {
+      "entry": "9PY3",
+      "asym": "G",
+      "ccd": "A1CMV",
+      "key": "RDOIQAHITMMDAJ-UHFFFAOYSA-N",
+      "sha256": "e7d2c6c3f41ab57bbfd06beeb77eec103b51d4b03ba6cea7278426fc5260e5d4"
+    },
+    "lysergic-acid-diethylamide": {
+      "entry": "5TVN",
+      "asym": "B",
+      "ccd": "7LD",
+      "key": "VAYOSLLFUXYJDT-RDTXWAMCSA-N",
+      "sha256": "b54ffc14760e51bb1373f9fde6fb7ec8d7c8b516a6c8edcf23b333c3d782b934"
+    },
+    "maprotiline": {
+      "entry": "8Y8Z",
+      "asym": "C",
+      "ccd": "A1LX3",
+      "key": "QSLMDECMDJKHMQ-GSXCWMCISA-N",
+      "sha256": "e3c41769cf98229cdc94ea78ffca01424f287dc0b85be9f25d786b80248ce733"
+    },
+    "mazindol": {
+      "entry": "4MME",
+      "asym": "E",
+      "ccd": "29Q",
+      "key": "ZPXSCAKFGYXMGA-MRXNPFEDSA-N",
+      "sha256": "c09d59d58f8f0b213d339adf18315916f8543541a820b08b0931ee1041186306"
+    },
+    "mda": {
+      "entry": "9W8C",
+      "asym": "B",
+      "ccd": "A1EV2",
+      "key": "NGBBVGZWCFBOGO-SSDOTTSWSA-N",
+      "sha256": "0062a65de7457d50951da9e27775d0f5ec28fac21efc8500fc85b2810e54ddac"
+    },
+    "mdma": {
+      "entry": "3GM0",
+      "asym": "B",
+      "ccd": "B41",
+      "key": "SHXWCVYOXRDMCX-QMMMGPOBSA-N",
+      "sha256": "f64a333bbf36d50e85db2caca9645e7a013e66674c8ddb1e59e0719a47d9dff4"
+    },
+    "medetomidine": {
+      "entry": "9FL6",
+      "asym": "B",
+      "ccd": "A1IFR",
+      "key": "CUHVIMMYOGQXCV-LLVKDONJSA-N",
+      "sha256": "e869cb5b7cf47565e762c306f3c20a67e1e7fe8dc29a8fb4f9252fb52564192e"
+    },
+    "melatonin": {
+      "entry": "2QWX",
+      "asym": "E",
+      "ccd": "ML1",
+      "key": "DRLFMBDRBRZALE-UHFFFAOYSA-N",
+      "sha256": "7737c5ca7800b36c7916bf37118a815676d45aa774bcb74affe56101c4bc15bd"
+    },
+    "memantine": {
+      "entry": "4TWD",
+      "asym": "K",
+      "ccd": "377",
+      "key": "BUGYDGFZZOZRHP-CDECOKDKSA-N",
+      "sha256": "288cbc1bcd5b278d60757db4f27628480081be10c9b821b90ce6b523107a3d02"
+    },
+    "methadone": {
+      "entry": "9VJT",
+      "asym": "F",
+      "ccd": "A1ESG",
+      "key": "USSIQXCVUWKGNF-QGZVFWFLSA-N",
+      "sha256": "159a3182cbb874d51847ce2fc0f2266969aae1bcdcee3bec98abe6b052820dfd"
+    },
+    "methamphetamine": {
+      "entry": "3GKZ",
+      "asym": "B",
+      "ccd": "B40",
+      "key": "MYWUZJCMWCOHBA-VIFPVBQESA-N",
+      "sha256": "8a1d3cf33cf1542bd06357fdbcb4e1e601daae2048832866592cfb4d7a7b8a23"
+    },
+    "methaqualone": {
+      "entry": "8VQY",
+      "asym": "AA",
+      "ccd": "A1ADG",
+      "key": "JEYCTXHKTXCGPB-UHFFFAOYSA-N",
+      "sha256": "2ed24fb9669183d3527541582608f198bddbe24bac68a068788c1013126f8800"
+    },
+    "metharbital": {
+      "entry": "5STF",
+      "asym": "C",
+      "ccd": "VOK",
+      "key": "FWJKNZONDWOGMI-UHFFFAOYSA-N",
+      "sha256": "f7c642520546a0b359a79dceea2fa52616299de2826e78497282ec24b1798dab"
+    },
+    "methylphenidate": {
+      "entry": "8Y2G",
+      "asym": "B",
+      "ccd": "A1D5U",
+      "key": "DUGOZIWVEXMGBE-CHWSQXEVSA-N",
+      "sha256": "f8b583683f3404b9fab4cfedea525ddd61b99d1bef4d9235a8d44713f5844b0e"
+    },
+    "methylscopolamine": {
+      "entry": "4U16",
+      "asym": "D",
+      "ccd": "3C0",
+      "key": "LZCOQTDXKCNBEE-IKIFYQGPSA-N",
+      "sha256": "23459db766ae7531b31bdae68c36cef89c7eb01994bd08073d3b462cb255ed06"
+    },
+    "mianserin": {
+      "entry": "8UGY",
+      "asym": "J",
+      "ccd": "WRU",
+      "key": "UEQUQVLFIPOEMF-GOSISDBHSA-N",
+      "sha256": "f800d53162eb24e49b4cf401776814bc6d6e145eaba36519277a7476cb59f49c"
+    },
+    "midazolam": {
+      "entry": "3U5K",
+      "asym": "E",
+      "ccd": "08J",
+      "key": "DDLIGBOFAVUZHB-UHFFFAOYSA-N",
+      "sha256": "337960c7b11d7e27c0c55788d6350a9e651bfeb089a188077c0cc1e5b18d374b"
+    },
+    "milnacipran": {
+      "entry": "6M3Z",
+      "asym": "F",
+      "ccd": "F0F",
+      "key": "GJJFMKBJSRMPLA-HIFRSBDPSA-N",
+      "sha256": "74f9dba509adccbec221bbf939490de64f3506230468c33ebaf9aa4904f191e1"
+    },
+    "mirabegron": {
+      "entry": "7DH5",
+      "asym": "F",
+      "ccd": "H6U",
+      "key": "PBAPPPCECJKMCM-IBGZPJMESA-N",
+      "sha256": "aa72ae10225e5e866ad0535a04e68cad4657414cd42543cf265e1bb711407ba1"
+    },
+    "morphine": {
+      "entry": "1Q0Y",
+      "asym": "D",
+      "ccd": "MOI",
+      "key": "BQJCRHHNABKAKU-KBQPJGBKSA-N",
+      "sha256": "8b9c4afd0762ce74c0600d8f5bc2d106d94ee9900e8b098f26e0770cc9233492"
+    },
+    "n-n-dimethyltryptamine": {
+      "entry": "9AS1",
+      "asym": "B",
+      "ccd": "A1AFV",
+      "key": "DMULVCHRPCFFGV-UHFFFAOYSA-N",
+      "sha256": "3c253f67939140658fc4ce25d4932b70006a3f945f247c2237d011ab46fbc348"
+    },
+    "nalfurafine": {
+      "entry": "7YIT",
+      "asym": "D",
+      "ccd": "IVB",
+      "key": "XGZZHZMWIXFATA-UEZBDDGYSA-N",
+      "sha256": "d1e79afa7690e23779940de32b19ca6ca252bbbfc96b6ada5b93d686611ed020"
+    },
+    "naloxone": {
+      "entry": "9BJK",
+      "asym": "C",
+      "ccd": "A1APV",
+      "key": "UZHSEJADLWPNLE-GRGSLBFTSA-N",
+      "sha256": "137c4d36461e789a1122d1451af884a90704f0352e1db8d49137c9b16cbf3593"
+    },
+    "naltrexone": {
+      "entry": "9PPX",
+      "asym": "F",
+      "ccd": "A1CLJ",
+      "key": "DQCKKXVULJGBQN-XFWGSAIBSA-N",
+      "sha256": "69a99d37d93c8fde736b6f43738f77112c76055d5ac2e76ed3ec1c8db2e18126"
+    },
+    "naltriben": {
+      "entry": "8SI5",
+      "asym": "JA",
+      "ccd": "ZY8",
+      "key": "ZHVWWEYETMPAMX-IFKAHUTRSA-N",
+      "sha256": "ca922128285dfe3ee1c71e148e5c360cfc2beb81d3282264d354c9ba9d190052"
+    },
+    "naltrindole": {
+      "entry": "4EJ4",
+      "asym": "B",
+      "ccd": "EJ4",
+      "key": "WIYUZYBFCWCCQJ-IFKAHUTRSA-N",
+      "sha256": "4a3dc683133000a3cd2787c45f99d162be397f97139e345a5e94733d112f5552"
+    },
+    "nefazodone": {
+      "entry": "9J6V",
+      "asym": "C",
+      "ccd": "A1EAZ",
+      "key": "VRBKIVRKKCLPHA-UHFFFAOYSA-N",
+      "sha256": "40cf6a1b09e948a6de7efdc49614d3ea6740bdee11c5137eda7e4d206f45fcc0"
+    },
+    "nicotine": {
+      "entry": "1P2Y",
+      "asym": "C",
+      "ccd": "NCT",
+      "key": "SNICXCGAKADSCV-JTQLQIEISA-N",
+      "sha256": "fe6c827dbd3efee6a9b0a33c25bfa4f6db676d7c1f5d901dd698d8c4663e457b"
+    },
+    "nomifensine": {
+      "entry": "8Y91",
+      "asym": "E",
+      "ccd": "A1LX5",
+      "key": "XXPANQJNYNUNES-AWEZNQCLSA-N",
+      "sha256": "3f85db447472d9a909ff3be7b51a8659ee965306263d49d4c48500f1051cd9d6"
+    },
+    "nor-binaltorphimine": {
+      "entry": "8VVE",
+      "asym": "F",
+      "ccd": "A1AD6",
+      "key": "APSUXPSYBJVPPS-YAUKWVCOSA-N",
+      "sha256": "bd21ce84698182eff0f3432d9c901a1873e6e20945bf36e347224bcbdce7e557"
+    },
+    "norepinephrine": {
+      "entry": "3HCD",
+      "asym": "D",
+      "ccd": "LNR",
+      "key": "SFLSHLFXELFNJZ-QMMMGPOBSA-N",
+      "sha256": "846998ee9bec52f29e1a7e17e50a55e1adcfa371082259553bfbdf1931fdf83f"
+    },
+    "nortriptyline": {
+      "entry": "4M48",
+      "asym": "G",
+      "ccd": "21B",
+      "key": "PHVGLTMQBUFIQQ-UHFFFAOYSA-N",
+      "sha256": "04909ccc19dc235d7f7030a372207f609c604bcbb6962076559f8b4b3f350237"
+    },
+    "obidoxime": {
+      "entry": "2GYW",
+      "asym": "F",
+      "ccd": "OBI",
+      "key": "HIGRLDNHDGYWQJ-UHFFFAOYSA-P",
+      "sha256": "b29270d4839665a77b6600ea55115258ca504bc96bd8bee3525934042d0dc235"
+    },
+    "octopamine": {
+      "entry": "1RGT",
+      "asym": "H",
+      "ccd": "OTR",
+      "key": "QHGUCRYDKWKLMG-QMMMGPOBSA-N",
+      "sha256": "050aecfa9e712ccb06e734b08911f169f4c63ea081e5a83c34c2d266301c19fb"
+    },
+    "oliceridine": {
+      "entry": "8EFB",
+      "asym": "F",
+      "ccd": "WH2",
+      "key": "DMNOVGJWPASQDL-OAQYLSRUSA-N",
+      "sha256": "3c34557611cd9f76fa70210731c696d9646315a2142d2d9f4987465a2b129f56"
+    },
+    "olodaterol": {
+      "entry": "8JJL",
+      "asym": "B",
+      "ccd": "DZQ",
+      "key": "COUYJEVMBVSIHV-SFHVURJKSA-N",
+      "sha256": "2d90af67026ce23a3e8947b5cae183e2b96a7cbbab7f3dc8cce7a29dbedb9964"
+    },
+    "osavampator": {
+      "entry": "7F3O",
+      "asym": "H",
+      "ccd": "0YK",
+      "key": "PXJBHEHFVQVDDS-UHFFFAOYSA-N",
+      "sha256": "ea8a82c4e2d343074d43ef34000c5b717bf051863b744966aa8dfe5f64c8b778"
+    },
+    "oxycodone": {
+      "entry": "7U63",
+      "asym": "G",
+      "ccd": "OOX",
+      "key": "BRUQQQPBMZOVGD-XFKAJCMBSA-N",
+      "sha256": "22b09a56bf8fe7b560f3c1e704fa683011d109c8cf3933f84f5e370a3b08a1f5"
+    },
+    "oxymetazoline": {
+      "entry": "7EJK",
+      "asym": "F",
+      "ccd": "J5C",
+      "key": "WYWIFABBXFUGLM-UHFFFAOYSA-N",
+      "sha256": "e4854d71974dbb5cd3947e38c5cf377721fb47d9410628431eb2bf224284ab5f"
+    },
+    "paroxetine": {
+      "entry": "3V5W",
+      "asym": "D",
+      "ccd": "8PR",
+      "key": "AHOUBRCZNHFOSL-YOEHRIQHSA-N",
+      "sha256": "cefebf2a7a2db3798291bb2821b5e97c714c8729529cdedb674d9f2399ecaa57"
+    },
+    "pentobarbital": {
+      "entry": "3RAV",
+      "asym": "J",
+      "ccd": "RAV",
+      "key": "WEXRUCMBJFQVBZ-ZETCQYMHSA-N",
+      "sha256": "a7b166f0c00f5b0e7bef8aa8dc7e8a4025e973700f219fc88f598b6c04a2b2da"
+    },
+    "phencyclidine": {
+      "entry": "2PCP",
+      "asym": "E",
+      "ccd": "1PC",
+      "key": "JTJMJGYZQZDUJJ-UHFFFAOYSA-N",
+      "sha256": "92a13398b2741d1b7d2048d4f3b651aa01c34f8324d28affb36d83d86c5cba83"
+    },
+    "phenobarbital": {
+      "entry": "6X3W",
+      "asym": "P",
+      "ccd": "UQA",
+      "key": "DDBREPKUVSBGFI-UHFFFAOYSA-N",
+      "sha256": "29f9aabcb1217a5c5519c3b11b6979d5da4286ac06be4d6c58d616ac07dad973"
+    },
+    "pilocarpine": {
+      "entry": "3T3Z",
+      "asym": "J",
+      "ccd": "9PL",
+      "key": "QCHFTSOMWOSFHM-WPRPVWTQSA-N",
+      "sha256": "fb495b96a9ade53e8b49e4da61f0a56d313fc1f4685295c7e97b458b81c20bc8"
+    },
+    "pindolol": {
+      "entry": "9VNF",
+      "asym": "F",
+      "ccd": "A1ES4",
+      "key": "JZQKKSLKJUAGIC-NSHDSACASA-N",
+      "sha256": "1069504e55643573c0753617c515c68aecbad28801b8f96c3f7e0206dd63c779"
+    },
+    "prazosin": {
+      "entry": "3OWX",
+      "asym": "E",
+      "ccd": "XRA",
+      "key": "IENZQIKPVFGBNW-UHFFFAOYSA-N",
+      "sha256": "7a7354505928a911ce9763a2d9ee8b2ce0ae8028380765e4dbec452f94d4bce5"
+    },
+    "primidone": {
+      "entry": "9B28",
+      "asym": "G",
+      "ccd": "A1AIA",
+      "key": "DQMZLTXERSFNPB-UHFFFAOYSA-N",
+      "sha256": "9a9e038c555218009f9f985e8a15d431caee2238d8d603742b5c8feac4551ef4"
+    },
+    "profenamine": {
+      "entry": "6EQP",
+      "asym": "E",
+      "ccd": "BUW",
+      "key": "CDOZDBSBBXSXLB-OAHLLOKOSA-N",
+      "sha256": "0fa8570019aa802721a04de364d640a986ed95a79f1bbac4edfabb4bd3448c67"
+    },
+    "promethazine": {
+      "entry": "7MQU",
+      "asym": "D",
+      "ccd": "ZM7",
+      "key": "PWWVAXIEGOYWEE-CYBMUJFWSA-N",
+      "sha256": "f7bdfc20bff85d732cde8da9040ea2e00d4d78499957a4b6ea3ffd428065acbe"
+    },
+    "propafenone": {
+      "entry": "7FBS",
+      "asym": "O",
+      "ccd": "4Y4",
+      "key": "JWHAUXFOSRPERK-GOSISDBHSA-N",
+      "sha256": "be28ed6193d168c7d81d7b7839f7f65d4418fd11d353a7968252158794d0ec59"
+    },
+    "propentofylline": {
+      "entry": "3ARX",
+      "asym": "B",
+      "ccd": "POY",
+      "key": "RBQOQRRFDPXAGN-UHFFFAOYSA-N",
+      "sha256": "3ce8a015e78f87d04d9688554138a64185421f800033767cbcfe6f60ce667540"
+    },
+    "propofol": {
+      "entry": "1E7A",
+      "asym": "C",
+      "ccd": "PFL",
+      "key": "OLBCVFGFOZPWHH-UHFFFAOYSA-N",
+      "sha256": "3a9bf799e6c764b150d424a7220ece1001ad8010d1aaec9a3caaa3a5b4f3ab4e"
+    },
+    "propranolol": {
+      "entry": "1DY4",
+      "asym": "D",
+      "ccd": "SNP",
+      "key": "AQHHHDLHHXJYJD-AWEZNQCLSA-N",
+      "sha256": "8c7088492a92ebe6ceb7e95997eb04095ed0b64871b5787d8841ce21ae99fcbd"
+    },
+    "psilocybin": {
+      "entry": "8QXQ",
+      "asym": "C",
+      "ccd": "X8Q",
+      "key": "QVDSEJDULKLHCG-UHFFFAOYSA-N",
+      "sha256": "b196e32f1e9c783a40f851775100a14ea2f68e20fe864ca323f92896887626de"
+    },
+    "ramelteon": {
+      "entry": "6ME9",
+      "asym": "C",
+      "ccd": "JEV",
+      "key": "YLXDSYKOBKBWJQ-LBPRGKRZSA-N",
+      "sha256": "c676565431c288ff50c8456fbecfa38d7f26332978f170abb9ee614fa7b3af7a"
+    },
+    "reboxetine": {
+      "entry": "4XNX",
+      "asym": "J",
+      "ccd": "41X",
+      "key": "CBQGYUDMJHNJBX-RTBURBONSA-N",
+      "sha256": "c06b7c34da26fde0dd631bb1b81bb1d69e94c45459fb6dd16be648e9de0dce1a"
+    },
+    "reserpine": {
+      "entry": "8T6A",
+      "asym": "B",
+      "ccd": "YHR",
+      "key": "QEVHRUUCFGRFIF-MDEJGZGSSA-N",
+      "sha256": "888512250588c88c0b1bd102ea56510959c50bb6a12aa0ee74c209a6f055710f"
+    },
+    "ritodrine": {
+      "entry": "8T5M",
+      "asym": "H",
+      "ccd": "YIF",
+      "key": "IOVGROKTTNBUGK-SJCJKPOMSA-N",
+      "sha256": "ec52334aa2a95dc665de7a429d8a2698bab433669621ea264a272b9608b15731"
+    },
+    "rs79948": {
+      "entry": "6KUX",
+      "asym": "B",
+      "ccd": "E3F",
+      "key": "UMGBFFAJXFXOIL-MNEFBYGVSA-N",
+      "sha256": "b007583edb3d4f34edb4a7999165340a4f52ab34c772bfc8ae0fa384958677c7"
+    },
+    "salmeterol": {
+      "entry": "6MXT",
+      "asym": "C",
+      "ccd": "K5Y",
+      "key": "GIIZNNXWQWCKIB-VWLOTQADSA-N",
+      "sha256": "0b18d2cd85b80c9f6a97588d29b7fcea8ac9e1ce343942fac578fc98aa4bba52"
+    },
+    "salvinorin-a": {
+      "entry": "9UXU",
+      "asym": "I",
+      "ccd": "A1EQK",
+      "key": "OBSYBRPAKCASQB-AGQYDFLVSA-N",
+      "sha256": "de26ffcefe540e6036b1fb32fe89107ad6f22458e1f2c1a453fa0d07b66a73cd"
+    },
+    "sb-612111": {
+      "entry": "5DHH",
+      "asym": "H",
+      "ccd": "DGW",
+      "key": "OHRDCQFCAWLDBP-SBUREZEXSA-N",
+      "sha256": "61b3c60c6275b77c16df6e875137b694c6cb88fe6a358fda364a9ea7d218090f"
+    },
+    "sertraline": {
+      "entry": "3GWU",
+      "asym": "E",
+      "ccd": "SRE",
+      "key": "VGKDLMBJGBXTGI-SJCJKPOMSA-N",
+      "sha256": "b5b2f458e8f92b19b517b87f9ffc02cf3aee7b21099c828744fc1580196973b6"
+    },
+    "sevoflurane": {
+      "entry": "9GV1",
+      "asym": "G",
+      "ccd": "A1IPI",
+      "key": "DFEYYRMXOJXZRJ-UHFFFAOYSA-N",
+      "sha256": "a0cd92bb1d94be55650f38478aced0902f266484dca74c7787dbbf0cdca58c4c"
+    },
+    "silodosin": {
+      "entry": "9M4T",
+      "asym": "B",
+      "ccd": "A1EMV",
+      "key": "PNCPYILNMDWPEY-QGZVFWFLSA-N",
+      "sha256": "62322c9de303589c05fc287d4bc6e9f7dc4107c5c021d89b7327f7cf341f721c"
+    },
+    "snc80": {
+      "entry": "9PPZ",
+      "asym": "F",
+      "ccd": "A1CLI",
+      "key": "KQWVAUSXZDRQPZ-UMTXDNHDSA-N",
+      "sha256": "de8f60fefad523279b0d398b45ec93a6e8f1cc7af6da220c2556e3d7dcae193c"
+    },
+    "succinylcholine": {
+      "entry": "2HA2",
+      "asym": "F",
+      "ccd": "SCK",
+      "key": "AXOIZCJOOAYSMI-UHFFFAOYSA-N",
+      "sha256": "ca31ebfe9b27212fe02f7edd237ddeb14dbc003ca9b1f8739ca80d65a1b5a85d"
+    },
+    "suvorexant": {
+      "entry": "6TO7",
+      "asym": "C",
+      "ccd": "SUV",
+      "key": "JYTNQNCOQXFQPK-MRXNPFEDSA-N",
+      "sha256": "2d04c51e1dc36cb6cfcf1abf58a8f30da8353eb6a27620db007a31b881839d57"
+    },
+    "tacrine": {
+      "entry": "1ACJ",
+      "asym": "B",
+      "ccd": "THA",
+      "key": "YLJREFDVOIBQDA-UHFFFAOYSA-N",
+      "sha256": "6b248f14c788f175f558f0f455d39753263e3c68b7e8ef13a81886d5f3bd17ec"
+    },
+    "talinolol": {
+      "entry": "6HGV",
+      "asym": "C",
+      "ccd": "G3Q",
+      "key": "MXFWWQICDIZSOA-QGZVFWFLSA-N",
+      "sha256": "ac3784c11456f5d52e435f00768353d24049634445f6091ddc34539490f9c316"
+    },
+    "tamsulosin": {
+      "entry": "7YMJ",
+      "asym": "C",
+      "ccd": "JGX",
+      "key": "DRHKJLXJIQTDTD-OAHLLOKOSA-N",
+      "sha256": "4b1e70a2f7d664d33ce919c9ae173c24517c97b22b28eba47d1f63cf2cb167ff"
+    },
+    "terazosin": {
+      "entry": "4O33",
+      "asym": "B",
+      "ccd": "TZN",
+      "key": "VCKUSRYTPJJLNI-CQSZACIVSA-N",
+      "sha256": "4a9762a6f3c656fe1a2b330ec85c39b38f91c734bc8631d1600b763aa4d04b70"
+    },
+    "theobromine": {
+      "entry": "7VRQ",
+      "asym": "B",
+      "ccd": "37T",
+      "key": "YAPQBXQYLJRXSA-UHFFFAOYSA-N",
+      "sha256": "a09d5995da7d33f2805e88f5ca5a74042b387dd570b82c22a594a3ec58bf45df"
+    },
+    "theophylline": {
+      "entry": "1EHT",
+      "asym": "B",
+      "ccd": "TEP",
+      "key": "ZFXYFBGIUFBOJW-UHFFFAOYSA-N",
+      "sha256": "8887569f3ec3733618925cec60a3718b8c596d3e50479abca396da494beafea1"
+    },
+    "thiopental": {
+      "entry": "3RD0",
+      "asym": "B",
+      "ccd": "EDP",
+      "key": "IUJDSEJGGMCXSG-SSDOTTSWSA-N",
+      "sha256": "7f8f73595c203b2751b2022b76dab6e47cc8ea8423fbdae5b5ac3a7075d6783c"
+    },
+    "timolol": {
+      "entry": "3D4S",
+      "asym": "B",
+      "ccd": "TIM",
+      "key": "BLJRIMJGRPQVNF-JTQLQIEISA-N",
+      "sha256": "3607735a9710b60ba8288886b28baa62e4ac34d2c23289e44b063ec0bd931c79"
+    },
+    "trichloroethylene": {
+      "entry": "4UR0",
+      "asym": "Q",
+      "ccd": "TCV",
+      "key": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+      "sha256": "1ce7d18c1da67d4fba3b0ad13aa21889a97c3c7953bfe3b546836561ad5bec73"
+    },
+    "tryptophan": {
+      "entry": "7LKL",
+      "asym": "E",
+      "ccd": "TRP",
+      "key": "QIVBCDIJIAJPQS-VIFPVBQESA-N",
+      "sha256": "11c9958075bab2975ab38bab57455f31e7bc1320e1834b13bf3cb6da99a08b29"
+    },
+    "tyramine": {
+      "entry": "3BRA",
+      "asym": "B",
+      "ccd": "AEF",
+      "key": "DZGWFCGJZKJUFP-UHFFFAOYSA-N",
+      "sha256": "98923b142591ec070a8b5bc5a1b31ca3ceb63f34145c69658621ac2bd83023c7"
+    },
+    "u50488": {
+      "entry": "9W49",
+      "asym": "F",
+      "ccd": "A1LWX",
+      "key": "VQLPLYSROCPWFF-QZTJIDSGSA-N",
+      "sha256": "778093c4b6cfee9c945cb2facdcc6d9aaf0882d3ac43941ecd040865120bac13"
+    },
+    "varenicline": {
+      "entry": "4AFG",
+      "asym": "K",
+      "ccd": "QMR",
+      "key": "JQSHBVHOMNKWFT-DTORHVGOSA-N",
+      "sha256": "c629c471d444f07db977a40e4d65dcf5c9df91ec940734c21607904130f7915e"
+    },
+    "venlafaxine": {
+      "entry": "8F4W",
+      "asym": "B",
+      "ccd": "VFX",
+      "key": "PNVNVHUZROJLTJ-INIZCTEOSA-N",
+      "sha256": "588eb21fa737f39db6715ced608066895aa2a62e1e08a2816ef99fef3d122a93"
+    },
+    "vilazodone": {
+      "entry": "7LWD",
+      "asym": "E",
+      "ccd": "YG7",
+      "key": "SGEGOXDYSFKCPT-UHFFFAOYSA-N",
+      "sha256": "51bc8d574ac2d2cf325ec79a23ec18a99613cabdf27515842a0af5bfc64e43fa"
+    },
+    "vornorexant": {
+      "entry": "21CI",
+      "asym": "B",
+      "ccd": "A1MCY",
+      "key": "AEZZJXJIJFSUEM-QFIPXVFZSA-N",
+      "sha256": "8a36422d6e356be4aabe1ff2a1fe8fcb116e59f94dc8b3656c9fa8306fa5a820"
+    },
+    "vortioxetine": {
+      "entry": "8AW2",
+      "asym": "AA",
+      "ccd": "VTX",
+      "key": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "sha256": "fe0c9a0878a2a84b57f687d65f7bc5f6a23d782e9790e812b6b3db814f358a51"
+    },
+    "xamoterol": {
+      "entry": "6H7N",
+      "asym": "G",
+      "ccd": "FVK",
+      "key": "DXPOSRCHIDYWHW-AWEZNQCLSA-N",
+      "sha256": "519f932ee08b69aa9294e4b1bc7681ea94f191c03bf8de3f8485e28d7062069d"
+    },
+    "xanomeline": {
+      "entry": "8FX5",
+      "asym": "F",
+      "ccd": "XNO",
+      "key": "JOLJIIDDOBNFHW-UHFFFAOYSA-N",
+      "sha256": "c6a4ce47dd1d787d4869701ef2ab913d4957e1f4bddccb580c81d2e9b2a868c9"
+    },
+    "xylazine": {
+      "entry": "10BT",
+      "asym": "I",
+      "ccd": "A1C4R",
+      "key": "BPICBUSOMSTKRF-UHFFFAOYSA-N",
+      "sha256": "735fb8859485d83f5247826b21b930d55a9887fae1ad57042446ea9293756f30"
+    },
+    "zolpidem": {
+      "entry": "8DD2",
+      "asym": "P",
+      "ccd": "R5R",
+      "key": "ZAFYATHCZYHLPB-UHFFFAOYSA-N",
+      "sha256": "30ba8577cd3d25683a184cc14498a6fd34ae322ed153c68610eba993aff320e5"
+    },
+    "zopiclone": {
+      "entry": "4A97",
+      "asym": "K",
+      "ccd": "ZPC",
+      "key": "GBBSUAFBMRNDJC-MRXNPFEDSA-N",
+      "sha256": "645d9009ba26c8a731662636ab87033675275f76bd00f5242dd59259aaa70011"
+    }
+  }
+}

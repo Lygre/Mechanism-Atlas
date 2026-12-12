@@ -27,12 +27,24 @@ struct EditionView: View {
                     LabeledContent("Substances", value: atlas.drugs.count.formatted())
                     LabeledContent("Sourced claims", value: atlas.claims.count.formatted())
                 }
+                Section("Collection coverage") {
+                    ForEach(atlas.edition.collections) { group in
+                        LabeledContent(group.name, value: group.required.count.formatted())
+                    }
+                    Text("One ingredient may belong to several collections. The atlas covers international and historical medicines, investigational substances and research probes identified in the sources below. These sources do not constitute an exhaustive register.")
+                    Text("A class comparison illustrates a reference pathway when a specific mechanism remains unconfirmed. A research finding alone does not establish approval or clinical benefit.")
+                }
                 Section("Editorial review") {
                     Text("This edition was curated from published sources using AI assistance. Independent clinical review is pending.")
                     Text("Each connection links to its own observations and sources. Strength labels express an editorial judgment within the stated experimental setting.")
                 }
+                Section("Reading the visual atlas") {
+                    Text("Each molecular model identifies the chemical form and the source of its coordinates. A flexible molecule can adopt many conformations.")
+                    Text("Target locations distinguish RNA measurements from protein localization. Observed effects link to human studies, prescribing information, or individual reports. An empty organ entry marks a gap in the sources reviewed for this edition.")
+                }
                 if let references = atlas.edition.references {
                     Section("Edition references") {
+                        Text("The ATC index is maintained by the WHO Collaborating Centre for Drug Statistics Methodology in Oslo, Norway. DrugCentral target annotations and SIDER 4.1 label terms were selected, summarized and grouped for this atlas. These adapted data are shared under CC BY-SA 4.0.")
                         ForEach(references, id: \.url) { source in Link(source.title, destination: source.url) }
                     }
                 }

@@ -4,9 +4,26 @@ import Foundation
 /// collections has one identity, while racemates and individual stereoisomers may differ.
 public struct Drug: Decodable, Identifiable {
     public let id, name, role, summary: String
-    public let aliases, collections: [String]
+    public private(set) var aliases, collections: [String]
     public let claims: [Claim]
     public let sharedClaims: [String]?
+    public private(set) var listing: CatalogListing? = nil
+
+    /// An ingredient can have several route-specific codes and several study
+    /// collections. Keep one trace and one model when merging those memberships.
+    mutating func apply(_ listing: CatalogListing) {
+        self.listing = listing
+        for alias in listing.aliases where !([name] + aliases).contains(where: {
+            $0.caseInsensitiveCompare(alias) == .orderedSame
+        }) { aliases.append(alias) }
+        for group in listing.collections where !collections.contains(group) { collections.append(group) }
+    }
+}
+
+public struct CatalogListing: Decodable {
+    public let subclass: String
+    public let aliases, collections, atc: [String]
+    public let sources: [String]
 }
 
 public struct AtlasNode: Decodable {
@@ -75,6 +92,7 @@ public struct ContentPack: Decodable {
     public let nodes: [String: AtlasNode]
     public let drugs: [Drug]
     public let shared: [Claim]?
+    public var listings: [String: CatalogListing]? = nil
 }
 
 public struct CollectionGuide: Decodable, Identifiable {

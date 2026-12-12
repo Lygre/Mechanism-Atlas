@@ -37,6 +37,27 @@ final class AtlasTests: XCTestCase {
         XCTAssertEqual(atlas.claims["shared-step"]?.from, "blockade")
     }
 
+    func testSingleDrugPathwayKeepsItsAuthoredEdgesAndGaps() throws {
+        let atlas = try fixture()
+        let groups = atlas.pathway(for: "second")
+        XCTAssertEqual(Set(groups.flatMap(\.left).map(\.id)), ["second-binding", "shared-step"])
+        XCTAssertTrue(groups.allSatisfy { $0.right.isEmpty })
+        XCTAssertFalse(groups.contains { $0.stage == .clinical })
+        XCTAssertFalse(groups.contains { $0.stage == .tissue })
+
+        let steps = atlas.pathwaySteps(for: "second")
+        XCTAssertEqual(steps.map(\.id.stage), Stage.allCases)
+        let missing = try XCTUnwrap(steps.first { $0.id.stage == .clinical })
+        XCTAssertNil(missing.id.endpoint)
+        XCTAssertTrue(missing.left.isEmpty)
+        let receptor = try XCTUnwrap(atlas.claims["second-binding"])
+        XCTAssertEqual(atlas.continuations(of: receptor, for: "second").map(\.id), ["shared-step"])
+        let pair = atlas.pathwaySteps(for: "first", alongside: "second", branch: "Airway")
+        let tissue = try XCTUnwrap(pair.first { $0.id.stage == .tissue })
+        XCTAssertEqual(tissue.left.map(\.id), ["airway-step"])
+        XCTAssertTrue(tissue.right.isEmpty)
+    }
+
     func testUnmatchedBranchSurvivesSwapAndAliasSearch() throws {
         let atlas = try fixture()
         let group = try XCTUnwrap(atlas.compare("first", "second").first { $0.branch == "Airway" })

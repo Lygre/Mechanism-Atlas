@@ -1,0 +1,6867 @@
+{
+  "targets": {
+    "op-mor": {
+      "genes": [
+        "OPRM1"
+      ],
+      "note": ""
+    },
+    "op-kor": {
+      "genes": [
+        "OPRK1"
+      ],
+      "note": ""
+    },
+    "sed-gabaa": {
+      "genes": [
+        "GABRA1",
+        "GABRB2",
+        "GABRG2"
+      ],
+      "note": "The selected genes encode α1, β2 and γ2 subunits. The linked study identifies its experimental preparation; a signal for a single subunit cannot establish that these proteins form one receptor in this tissue.",
+      "role": "Receptor subunit"
+    },
+    "sed-bzsite": {
+      "genes": [
+        "GABRA1",
+        "GABRG2"
+      ],
+      "note": "These subunits contribute to common benzodiazepine-sensitive GABA-A receptors. A tissue measurement of either subunit cannot resolve the binding site.",
+      "role": "Receptor subunit"
+    },
+    "sed-gabab": {
+      "genes": [
+        "GABBR1",
+        "GABBR2"
+      ],
+      "note": "The active receptor contains both GABA-B subunits. Each measurement describes one subunit.",
+      "role": "Receptor subunit"
+    },
+    "sed-a2": {
+      "genes": [
+        "ADRA2A"
+      ],
+      "note": "α₂A is one member of the α₂ family. This location does not establish subtype selectivity.",
+      "role": "Family example"
+    },
+    "sed-ox1": {
+      "genes": [
+        "HCRTR1"
+      ],
+      "note": ""
+    },
+    "sed-ox2": {
+      "genes": [
+        "HCRTR2"
+      ],
+      "note": ""
+    },
+    "sed-mt1": {
+      "genes": [
+        "MTNR1A"
+      ],
+      "note": ""
+    },
+    "sed-mt2": {
+      "genes": [
+        "MTNR1B"
+      ],
+      "note": ""
+    },
+    "st-dat": {
+      "genes": [
+        "SLC6A3"
+      ],
+      "note": ""
+    },
+    "st-net": {
+      "genes": [
+        "SLC6A2"
+      ],
+      "note": ""
+    },
+    "st-a1": {
+      "genes": [
+        "ADORA1"
+      ],
+      "note": ""
+    },
+    "st-nach": {
+      "genes": [
+        "CHRNA4",
+        "CHRNB2"
+      ],
+      "note": "α4 and β2 are components of the nicotinic receptor studied. Tissue expression alone cannot establish assembly.",
+      "role": "Receptor subunit"
+    },
+    "dis-nmda": {
+      "genes": [
+        "GRIN1"
+      ],
+      "note": "GluN1 is the conventional NMDA receptor’s obligatory subunit. Additional subunits determine the properties of the assembled channel.",
+      "role": "Receptor subunit"
+    },
+    "ad-sert": {
+      "genes": [
+        "SLC6A4"
+      ],
+      "note": ""
+    },
+    "ad-h1": {
+      "genes": [
+        "HRH1"
+      ],
+      "note": ""
+    },
+    "ad-a2": {
+      "genes": [
+        "ADRA2A"
+      ],
+      "note": "α₂A is one member of the presynaptic α₂ family; pooled tissue measurements do not resolve synaptic location.",
+      "role": "Family example"
+    },
+    "ad-2a": {
+      "genes": [
+        "HTR2A"
+      ],
+      "note": ""
+    },
+    "ad-1a": {
+      "genes": [
+        "HTR1A"
+      ],
+      "note": ""
+    },
+    "ad-maob": {
+      "genes": [
+        "MAOB"
+      ],
+      "note": "The drug study measured platelet enzyme activity. These tissue measurements describe MAO-B expression elsewhere."
+    },
+    "aut-ache": {
+      "genes": [
+        "ACHE"
+      ],
+      "note": ""
+    },
+    "aut-alpha": {
+      "genes": [
+        "ADRA1A",
+        "ADRA2A"
+      ],
+      "note": "These are examples from the α₁ and α₂ families. The underlying drug claim addresses α receptors at the family level.",
+      "role": "Family example"
+    },
+    "aut-alpha1": {
+      "genes": [
+        "ADRA1A"
+      ],
+      "note": "α₁A is one member of the α₁ family; subtype selectivity requires a separate measurement.",
+      "role": "Family example"
+    },
+    "aut-beta": {
+      "genes": [
+        "ADRB1",
+        "ADRB2"
+      ],
+      "note": "These are representative members of the β-adrenoceptor family. The drug claim does not resolve subtype selectivity.",
+      "role": "Family example"
+    },
+    "aut-beta1": {
+      "genes": [
+        "ADRB1"
+      ],
+      "note": ""
+    },
+    "aut-beta2": {
+      "genes": [
+        "ADRB2"
+      ],
+      "note": ""
+    },
+    "aut-beta3": {
+      "genes": [
+        "ADRB3"
+      ],
+      "note": ""
+    },
+    "aut-muscarinic": {
+      "genes": [
+        "CHRM2",
+        "CHRM3"
+      ],
+      "note": "M₂ and M₃ are representative family members. These tissue observations do not establish drug selectivity.",
+      "role": "Family example"
+    },
+    "aut-ikr": {
+      "genes": [
+        "KCNH2"
+      ],
+      "note": "The hERG channel contributes to the rapid delayed-rectifier potassium current."
+    },
+    "st-nav15": {
+      "genes": [
+        "SCN5A"
+      ],
+      "note": "The recombinant experiment identified Naᵥ1.5 specifically. The separate nasal-anesthesia study did not resolve sodium-channel isoforms."
+    },
+    "ext-target-chrm3": {
+      "genes": [
+        "CHRM3"
+      ],
+      "note": "Human tissue measurements are indexed by CHRM3."
+    },
+    "ext-target-gabra1": {
+      "genes": [
+        "GABRA1"
+      ],
+      "note": "Human tissue measurements are indexed by GABRA1. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-chrm1": {
+      "genes": [
+        "CHRM1"
+      ],
+      "note": "Human tissue measurements are indexed by CHRM1."
+    },
+    "ext-target-ddc": {
+      "genes": [
+        "DDC"
+      ],
+      "note": "Human tissue measurements are indexed by DDC."
+    },
+    "ext-target-oprd1": {
+      "genes": [
+        "OPRD1"
+      ],
+      "note": "Human tissue measurements are indexed by OPRD1."
+    },
+    "ext-target-chrm2": {
+      "genes": [
+        "CHRM2"
+      ],
+      "note": "Human tissue measurements are indexed by CHRM2."
+    },
+    "ext-target-htr2c": {
+      "genes": [
+        "HTR2C"
+      ],
+      "note": "Human tissue measurements are indexed by HTR2C."
+    },
+    "ext-target-kcnma1": {
+      "genes": [
+        "KCNMA1"
+      ],
+      "note": "Human tissue measurements are indexed by KCNMA1."
+    },
+    "ext-target-maoa": {
+      "genes": [
+        "MAOA"
+      ],
+      "note": "Human tissue measurements are indexed by MAOA."
+    },
+    "ext-target-oprl1": {
+      "genes": [
+        "OPRL1"
+      ],
+      "note": "Human tissue measurements are indexed by OPRL1."
+    },
+    "ext-target-chrna1": {
+      "genes": [
+        "CHRNA1"
+      ],
+      "note": "Human tissue measurements are indexed by CHRNA1. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-slc18a2": {
+      "genes": [
+        "SLC18A2"
+      ],
+      "note": "Human tissue measurements are indexed by SLC18A2."
+    },
+    "ext-target-adra1b": {
+      "genes": [
+        "ADRA1B"
+      ],
+      "note": "Human tissue measurements are indexed by ADRA1B."
+    },
+    "ext-target-adra2b": {
+      "genes": [
+        "ADRA2B"
+      ],
+      "note": "Human tissue measurements are indexed by ADRA2B."
+    },
+    "ext-target-adra2a": {
+      "genes": [
+        "ADRA2A"
+      ],
+      "note": "Human tissue measurements are indexed by ADRA2A."
+    },
+    "ext-target-glra1": {
+      "genes": [
+        "GLRA1"
+      ],
+      "note": "Human tissue measurements are indexed by GLRA1. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-chrna7": {
+      "genes": [
+        "CHRNA7"
+      ],
+      "note": "Human tissue measurements are indexed by CHRNA7. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-adra1d": {
+      "genes": [
+        "ADRA1D"
+      ],
+      "note": "Human tissue measurements are indexed by ADRA1D."
+    },
+    "ext-target-kcnk3": {
+      "genes": [
+        "KCNK3"
+      ],
+      "note": "Human tissue measurements are indexed by KCNK3."
+    },
+    "ext-target-adra2c": {
+      "genes": [
+        "ADRA2C"
+      ],
+      "note": "Human tissue measurements are indexed by ADRA2C."
+    },
+    "ext-target-drd1": {
+      "genes": [
+        "DRD1"
+      ],
+      "note": "Human tissue measurements are indexed by DRD1."
+    },
+    "ext-target-kcnk9": {
+      "genes": [
+        "KCNK9"
+      ],
+      "note": "Human tissue measurements are indexed by KCNK9."
+    },
+    "ext-target-gabrb2": {
+      "genes": [
+        "GABRB2"
+      ],
+      "note": "Human tissue measurements are indexed by GABRB2. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-pde4a": {
+      "genes": [
+        "PDE4A"
+      ],
+      "note": "Human tissue measurements are indexed by PDE4A."
+    },
+    "ext-target-cacna2d1": {
+      "genes": [
+        "CACNA2D1"
+      ],
+      "note": "Human tissue measurements are indexed by CACNA2D1."
+    },
+    "ext-target-gabra4": {
+      "genes": [
+        "GABRA4"
+      ],
+      "note": "Human tissue measurements are indexed by GABRA4. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-grin2b": {
+      "genes": [
+        "GRIN2B"
+      ],
+      "note": "Human tissue measurements are indexed by GRIN2B. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-p2rx7": {
+      "genes": [
+        "P2RX7"
+      ],
+      "note": "Human tissue measurements are indexed by P2RX7."
+    },
+    "ext-target-scn9a": {
+      "genes": [
+        "SCN9A"
+      ],
+      "note": "Human tissue measurements are indexed by SCN9A."
+    },
+    "ext-target-chrna3": {
+      "genes": [
+        "CHRNA3"
+      ],
+      "note": "Human tissue measurements are indexed by CHRNA3. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-gabra2": {
+      "genes": [
+        "GABRA2"
+      ],
+      "note": "Human tissue measurements are indexed by GABRA2. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-gabra3": {
+      "genes": [
+        "GABRA3"
+      ],
+      "note": "Human tissue measurements are indexed by GABRA3. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-chrm5": {
+      "genes": [
+        "CHRM5"
+      ],
+      "note": "Human tissue measurements are indexed by CHRM5."
+    },
+    "ext-target-gria1": {
+      "genes": [
+        "GRIA1"
+      ],
+      "note": "Human tissue measurements are indexed by GRIA1. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    },
+    "ext-target-chrm4": {
+      "genes": [
+        "CHRM4"
+      ],
+      "note": "Human tissue measurements are indexed by CHRM4."
+    },
+    "ext-target-hrh3": {
+      "genes": [
+        "HRH3"
+      ],
+      "note": "Human tissue measurements are indexed by HRH3."
+    },
+    "ext-target-slc29a1": {
+      "genes": [
+        "SLC29A1"
+      ],
+      "note": "Human tissue measurements are indexed by SLC29A1."
+    },
+    "ext-target-adora2a": {
+      "genes": [
+        "ADORA2A"
+      ],
+      "note": "Human tissue measurements are indexed by ADORA2A."
+    },
+    "ext-target-chrna4": {
+      "genes": [
+        "CHRNA4"
+      ],
+      "note": "Human tissue measurements are indexed by CHRNA4. Detection of a subunit alone cannot establish the presence of an assembled receptor."
+    }
+  },
+  "drugs": {
+    "3-meo-pcp": {
+      "targetClaims": [
+        "dis-3-meo-pcp-binding"
+      ],
+      "effectClaims": {}
+    },
+    "acebutolol": {
+      "targetClaims": [
+        "aut-acebutolol-binds-b1",
+        "aut-acebutolol-binds-b2",
+        "aut-acebutolol-binds-b3",
+        "aut-acebutolol-tissue-antagonism"
+      ],
+      "effectClaims": {
+        "aut-acebutolol-observation-ventricular-frequency": "heart"
+      }
+    },
+    "albuterol": {
+      "targetClaims": [
+        "aut-albuterol-target-beta2"
+      ],
+      "effectClaims": {
+        "aut-albuterol-bronchodilation": "lung"
+      }
+    },
+    "alprenolol": {
+      "targetClaims": [
+        "aut-alprenolol-binds-b1",
+        "aut-alprenolol-binds-b2",
+        "aut-alprenolol-binds-b3"
+      ],
+      "effectClaims": {
+        "aut-alprenolol-observation-hr": "heart",
+        "aut-myocardial-cyclase-inhibition": "heart"
+      }
+    },
+    "amitriptyline": {
+      "targetClaims": [
+        "ad-amitriptyline-serotonin",
+        "ad-amitriptyline-net"
+      ],
+      "effectClaims": {
+        "ad-amitriptyline-response": "systemic"
+      }
+    },
+    "amosulalol": {
+      "targetClaims": [
+        "aut-amosulalol-alpha-action",
+        "aut-amosulalol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-amosulalol-observation-bp": "vessels"
+      }
+    },
+    "amphetamine": {
+      "targetClaims": [
+        "st-amphetamine-uptake"
+      ],
+      "effectClaims": {
+        "st-amphetamine-classroom": "systemic"
+      }
+    },
+    "arketamine": {
+      "targetClaims": [
+        "dis-arketamine-nmda"
+      ],
+      "effectClaims": {
+        "dis-arketamine-pilot-symptoms": "systemic"
+      }
+    },
+    "armodafinil": {
+      "targetClaims": [
+        "st-armodafinil-dat"
+      ],
+      "effectClaims": {
+        "st-armodafinil-dat": "brain",
+        "st-armodafinil-dopamine": "brain",
+        "st-armodafinil-wake": "systemic"
+      }
+    },
+    "arotinolol": {
+      "targetClaims": [
+        "aut-arotinolol-alpha-action",
+        "aut-arotinolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-arotinolol-observation-exehr": "heart"
+      }
+    },
+    "atenolol": {
+      "targetClaims": [
+        "aut-atenolol-binds-b1",
+        "aut-atenolol-binds-b2",
+        "aut-atenolol-binds-b3",
+        "aut-atenolol-tissue-antagonism"
+      ],
+      "effectClaims": {
+        "aut-atenolol-observation-ventricular-frequency": "heart",
+        "aut-myocardial-cyclase-inhibition": "heart"
+      }
+    },
+    "atropine": {
+      "targetClaims": [
+        "aut-atropine-target-muscarinic"
+      ],
+      "effectClaims": {}
+    },
+    "befunolol": {
+      "targetClaims": [
+        "aut-befunolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-befunolol-observation-iop": "eye"
+      }
+    },
+    "betaxolol": {
+      "targetClaims": [
+        "aut-betaxolol-binds-b1",
+        "aut-betaxolol-binds-b2",
+        "aut-betaxolol-binds-b3"
+      ],
+      "effectClaims": {
+        "aut-betaxolol-observation-iop": "eye"
+      }
+    },
+    "bethanechol": {
+      "targetClaims": [
+        "aut-bethanechol-target-muscarinic"
+      ],
+      "effectClaims": {
+        "aut-bethanechol-bladder": "bladder"
+      }
+    },
+    "bevantolol": {
+      "targetClaims": [
+        "aut-bevantolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-bevantolol-observation-hr": "heart"
+      }
+    },
+    "bisoprolol": {
+      "targetClaims": [
+        "aut-bisoprolol-binds-b1",
+        "aut-bisoprolol-binds-b2",
+        "aut-bisoprolol-binds-b3"
+      ],
+      "effectClaims": {
+        "aut-bisoprolol-observation-exehr": "heart",
+        "aut-bisoprolol-observation-aircurve": "lung"
+      }
+    },
+    "bopindolol": {
+      "targetClaims": [
+        "aut-bopindolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-bopindolol-observation-hr": "heart"
+      }
+    },
+    "bucumolol": {
+      "targetClaims": [
+        "aut-bucumolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-bucumolol-observation-exehr": "heart"
+      }
+    },
+    "bufetolol": {
+      "targetClaims": [
+        "aut-bufetolol-measured-target"
+      ],
+      "effectClaims": {
+        "bufetolol-human-resistance": "vessels"
+      }
+    },
+    "bufuralol": {
+      "targetClaims": [
+        "aut-bufuralol-blockade"
+      ],
+      "effectClaims": {
+        "aut-bufuralol-observation-exehr": "heart"
+      }
+    },
+    "bunitrolol": {
+      "targetClaims": [
+        "aut-bunitrolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-bunitrolol-observation-hr": "heart",
+        "aut-bunitrolol-observation-resthr": "heart"
+      }
+    },
+    "bunolol": {
+      "targetClaims": [
+        "aut-bunolol-measured-target"
+      ],
+      "effectClaims": {}
+    },
+    "bupranolol": {
+      "targetClaims": [
+        "aut-bupranolol-binds-b1",
+        "aut-bupranolol-binds-b2",
+        "aut-bupranolol-binds-b3"
+      ],
+      "effectClaims": {
+        "aut-bupranolol-observation-iop": "eye"
+      }
+    },
+    "buprenorphine": {
+      "targetClaims": [
+        "op-buprenorphine-mor",
+        "op-buprenorphine-kor"
+      ],
+      "effectClaims": {
+        "op-buprenorphine-vent": "lung",
+        "op-buprenorphine-qt": "heart"
+      }
+    },
+    "bupropion": {
+      "targetClaims": [
+        "ad-bupropion-dat-pet"
+      ],
+      "effectClaims": {
+        "ad-bupropion-dat-pet": "brain",
+        "ad-bupropion-symptoms": "systemic",
+        "ad-bupropion-dopamine": "brain"
+      }
+    },
+    "butidrine": {
+      "targetClaims": [
+        "aut-butidrine-measured-target"
+      ],
+      "effectClaims": {
+        "aut-butidrine-human-ventricular-rate": "heart"
+      }
+    },
+    "butofilolol": {
+      "targetClaims": [
+        "aut-butofilolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-butofilolol-observation-cardiac-index": "heart"
+      }
+    },
+    "caffeine": {
+      "targetClaims": [
+        "st-caffeine-a1"
+      ],
+      "effectClaims": {
+        "st-caffeine-cbf": "brain"
+      }
+    },
+    "carazolol": {
+      "targetClaims": [
+        "aut-carazolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-carazolol-observation-resthr": "heart"
+      }
+    },
+    "carteolol": {
+      "targetClaims": [
+        "aut-carteolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-carteolol-observation-iop": "eye"
+      }
+    },
+    "carvedilol": {
+      "targetClaims": [
+        "aut-carvedilol-binds-b1",
+        "aut-carvedilol-binds-b2",
+        "aut-carvedilol-binds-b3",
+        "aut-carvedilol-alpha1"
+      ],
+      "effectClaims": {
+        "aut-carvedilol-ventricular-force": "heart",
+        "aut-carvedilol-pressor": "vessels"
+      }
+    },
+    "cathinone": {
+      "targetClaims": [
+        "st-cathinone-st-dat",
+        "st-cathinone-st-net"
+      ],
+      "effectClaims": {
+        "st-cathinone-heart": "heart",
+        "st-cathinone-blood-pressure": "vessels"
+      }
+    },
+    "celiprolol": {
+      "targetClaims": [
+        "aut-celiprolol-beta2-partial",
+        "aut-celiprolol-beta1"
+      ],
+      "effectClaims": {
+        "aut-celiprolol-bronchus": "lung"
+      }
+    },
+    "clonidine": {
+      "targetClaims": [
+        "aut-clonidine-target-central-alpha"
+      ],
+      "effectClaims": {}
+    },
+    "cloranolol": {
+      "targetClaims": [
+        "aut-cloranolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-cloranolol-observation-hr": "heart"
+      }
+    },
+    "cocaine": {
+      "targetClaims": [
+        "st-cocaine-dat",
+        "st-cocaine-nav15-block"
+      ],
+      "effectClaims": {
+        "st-cocaine-anesthesia": "peripheralNerves"
+      }
+    },
+    "codeine": {
+      "targetClaims": [
+        "op-codeine-mor"
+      ],
+      "effectClaims": {
+        "op-codeine-pain": "systemic"
+      }
+    },
+    "damgo": {
+      "targetClaims": [
+        "op-damgo-mor"
+      ],
+      "effectClaims": {}
+    },
+    "dexmedetomidine": {
+      "targetClaims": [
+        "sed-dexmedetomidine-a2"
+      ],
+      "effectClaims": {
+        "sed-dexmedetomidine-rass": "systemic"
+      }
+    },
+    "dexmethylphenidate": {
+      "targetClaims": [
+        "st-dexmethylphenidate-dat"
+      ],
+      "effectClaims": {}
+    },
+    "dextroamphetamine": {
+      "targetClaims": [
+        "st-dextroamphetamine-dat"
+      ],
+      "effectClaims": {
+        "st-dextroamphetamine-global-response": "systemic"
+      }
+    },
+    "dextromethorphan": {
+      "targetClaims": [
+        "dis-dextromethorphan-nmda"
+      ],
+      "effectClaims": {}
+    },
+    "dextrorphan": {
+      "targetClaims": [
+        "dis-dextrorphan-nmda"
+      ],
+      "effectClaims": {
+        "dextrorphan-human-hypotension": "vessels",
+        "dextrorphan-human-nystagmus": "eye",
+        "dextrorphan-human-nausea": "gut",
+        "dextrorphan-human-somnolence": "systemic"
+      }
+    },
+    "diamorphine": {
+      "targetClaims": [
+        "op-diamorphine-mor"
+      ],
+      "effectClaims": {}
+    },
+    "diazepam": {
+      "targetClaims": [
+        "sed-diazepam-gabaa"
+      ],
+      "effectClaims": {}
+    },
+    "dilevalol": {
+      "targetClaims": [
+        "aut-dilevalol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-dilevalol-observation-exehr": "heart"
+      }
+    },
+    "diphenidine": {
+      "targetClaims": [
+        "dis-diphenidine-nmda"
+      ],
+      "effectClaims": {}
+    },
+    "dizocilpine": {
+      "targetClaims": [
+        "dis-dizocilpine-nmda"
+      ],
+      "effectClaims": {}
+    },
+    "duloxetine": {
+      "targetClaims": [
+        "ad-duloxetine-uptake-ad-sert",
+        "ad-duloxetine-uptake-st-net"
+      ],
+      "effectClaims": {
+        "ad-duloxetine-response": "systemic"
+      }
+    },
+    "epanolol": {
+      "targetClaims": [
+        "aut-epanolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-epanolol-observation-bp": "vessels"
+      }
+    },
+    "epinephrine": {
+      "targetClaims": [
+        "aut-epinephrine-target-alpha",
+        "aut-epinephrine-target-beta"
+      ],
+      "effectClaims": {}
+    },
+    "escitalopram": {
+      "targetClaims": [
+        "ad-escitalopram-uptake"
+      ],
+      "effectClaims": {
+        "ad-escitalopram-sert-pet": "brain",
+        "ad-escitalopram-symptoms": "systemic"
+      }
+    },
+    "esketamine": {
+      "targetClaims": [
+        "dis-esketamine-nmda"
+      ],
+      "effectClaims": {
+        "dis-esketamine-depression": "systemic"
+      }
+    },
+    "esmolol": {
+      "targetClaims": [
+        "aut-esmolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-esmolol-observation-cardiac-rate-response": "heart",
+        "aut-esmolol-observation-hr": "heart"
+      }
+    },
+    "eszopiclone": {
+      "targetClaims": [
+        "sed-eszopiclone-gabaa"
+      ],
+      "effectClaims": {}
+    },
+    "etomidate": {
+      "targetClaims": [
+        "sed-etomidate-gabaa"
+      ],
+      "effectClaims": {}
+    },
+    "fentanyl": {
+      "targetClaims": [
+        "op-fentanyl-mor"
+      ],
+      "effectClaims": {
+        "op-fentanyl-vent": "lung"
+      }
+    },
+    "flumazenil": {
+      "targetClaims": [
+        "sed-flumazenil-bzsite"
+      ],
+      "effectClaims": {
+        "sed-flumazenil-sedation": "systemic"
+      }
+    },
+    "fluoxetine": {
+      "targetClaims": [
+        "ad-fluoxetine-uptake-ad-sert"
+      ],
+      "effectClaims": {
+        "ad-fluoxetine-sert-pet": "brain",
+        "ad-fluoxetine-symptoms": "systemic"
+      }
+    },
+    "hydromorphone": {
+      "targetClaims": [
+        "op-hydromorphone-mor"
+      ],
+      "effectClaims": {
+        "op-hydromorphone-pupil": "eye"
+      }
+    },
+    "ici-118551": {
+      "targetClaims": [
+        "aut-ici-118551-binding"
+      ],
+      "effectClaims": {
+        "aut-ici-118551-bronchus": "lung"
+      }
+    },
+    "indenolol": {
+      "targetClaims": [
+        "aut-indenolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-indenolol-observation-hr": "heart"
+      }
+    },
+    "ipratropium": {
+      "targetClaims": [
+        "aut-ipratropium-target-muscarinic"
+      ],
+      "effectClaims": {
+        "aut-ipratropium-airway": "lung"
+      }
+    },
+    "isoproterenol": {
+      "targetClaims": [
+        "aut-isoproterenol-target-beta"
+      ],
+      "effectClaims": {
+        "aut-isoproterenol-resistance": "vessels"
+      }
+    },
+    "ketamine": {
+      "targetClaims": [
+        "dis-ketamine-nmda"
+      ],
+      "effectClaims": {
+        "dis-ketamine-diss": "systemic"
+      }
+    },
+    "labetalol": {
+      "targetClaims": [
+        "aut-labetalol-binds-b1",
+        "aut-labetalol-binds-b2",
+        "aut-labetalol-binds-b3",
+        "aut-labetalol-alpha1"
+      ],
+      "effectClaims": {
+        "aut-labetalol-pressor": "vessels"
+      }
+    },
+    "landiolol": {
+      "targetClaims": [
+        "aut-landiolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-landiolol-observation-hr": "heart"
+      }
+    },
+    "levobetaxolol": {
+      "targetClaims": [
+        "aut-levobetaxolol-blockade",
+        "aut-levobetaxolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-levobetaxolol-observation-iop": "eye"
+      }
+    },
+    "levobunolol": {
+      "targetClaims": [
+        "aut-levobunolol-measured-target",
+        "aut-levobunolol-metabolite-blockade"
+      ],
+      "effectClaims": {
+        "aut-levobunolol-observation-iop": "eye"
+      }
+    },
+    "levomoprolol": {
+      "targetClaims": [
+        "aut-levomoprolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-levomoprolol-observation-iop": "eye"
+      }
+    },
+    "lisdexamfetamine": {
+      "targetClaims": [],
+      "effectClaims": {
+        "st-lisdexamfetamine-conversion": "blood",
+        "st-lisdexamfetamine-adhd": "systemic"
+      },
+      "metaboliteTarget": {
+        "conversion": "st-lisdexamfetamine-conversion",
+        "action": "st-dextroamphetamine-dat"
+      }
+    },
+    "loperamide": {
+      "targetClaims": [
+        "op-loperamide-mor"
+      ],
+      "effectClaims": {
+        "op-loperamide-jej": "gut"
+      }
+    },
+    "lorazepam": {
+      "targetClaims": [
+        "sed-lorazepam-gabaa"
+      ],
+      "effectClaims": {
+        "sed-lorazepam-psych": "systemic"
+      }
+    },
+    "mepindolol": {
+      "targetClaims": [
+        "aut-mepindolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-mepindolol-observation-bp": "vessels"
+      }
+    },
+    "methadone": {
+      "targetClaims": [
+        "op-methadone-mor"
+      ],
+      "effectClaims": {
+        "op-methadone-qt": "heart"
+      }
+    },
+    "methamphetamine": {
+      "targetClaims": [
+        "st-methamphetamine-st-dat",
+        "st-methamphetamine-st-net"
+      ],
+      "effectClaims": {}
+    },
+    "methcathinone": {
+      "targetClaims": [
+        "st-methcathinone-st-dat",
+        "st-methcathinone-st-net"
+      ],
+      "effectClaims": {}
+    },
+    "methoxetamine": {
+      "targetClaims": [
+        "dis-methoxetamine-binding"
+      ],
+      "effectClaims": {}
+    },
+    "methoxphenidine": {
+      "targetClaims": [
+        "dis-methoxphenidine-nmda"
+      ],
+      "effectClaims": {}
+    },
+    "methylphenidate": {
+      "targetClaims": [
+        "st-methylphenidate-human-dat"
+      ],
+      "effectClaims": {
+        "st-methylphenidate-human-dat": "brain",
+        "st-methylphenidate-global-response": "systemic"
+      }
+    },
+    "metipranolol": {
+      "targetClaims": [
+        "aut-metipranolol-measured-target",
+        "aut-metipranolol-metabolite-blockade"
+      ],
+      "effectClaims": {
+        "aut-metipranolol-observation-iop": "eye"
+      }
+    },
+    "metoprolol": {
+      "targetClaims": [
+        "aut-metoprolol-binds-b1",
+        "aut-metoprolol-binds-b2",
+        "aut-metoprolol-binds-b3",
+        "aut-metoprolol-functional-blockade"
+      ],
+      "effectClaims": {
+        "aut-metoprolol-observation-exehr": "heart",
+        "aut-metoprolol-observation-aircurve": "lung",
+        "aut-metoprolol-ventricular-force": "heart",
+        "aut-myocardial-cyclase-inhibition": "heart"
+      }
+    },
+    "midazolam": {
+      "targetClaims": [
+        "sed-midazolam-gabaa"
+      ],
+      "effectClaims": {
+        "sed-midazolam-rass": "systemic"
+      }
+    },
+    "mirtazapine": {
+      "targetClaims": [
+        "ad-mirtazapine-adrenergic",
+        "ad-mirtazapine-h1"
+      ],
+      "effectClaims": {
+        "ad-mirtazapine-sleep": "systemic",
+        "ad-mirtazapine-response": "systemic"
+      }
+    },
+    "modafinil": {
+      "targetClaims": [
+        "st-modafinil-dat"
+      ],
+      "effectClaims": {
+        "st-modafinil-dat": "brain",
+        "st-modafinil-dopamine": "brain"
+      }
+    },
+    "morphine": {
+      "targetClaims": [
+        "op-morphine-mor"
+      ],
+      "effectClaims": {
+        "op-morphine-pupil": "eye"
+      }
+    },
+    "nadolol": {
+      "targetClaims": [
+        "aut-nadolol-binds-b1",
+        "aut-nadolol-binds-b2",
+        "aut-nadolol-binds-b3"
+      ],
+      "effectClaims": {
+        "aut-nadolol-observation-exehr": "heart"
+      }
+    },
+    "naloxone": {
+      "targetClaims": [
+        "op-naloxone-mor"
+      ],
+      "effectClaims": {
+        "op-naloxone-oro": "gut"
+      }
+    },
+    "naltrexone": {
+      "targetClaims": [
+        "op-naltrexone-mor"
+      ],
+      "effectClaims": {
+        "op-naltrexone-rating": "systemic"
+      }
+    },
+    "nebivolol": {
+      "targetClaims": [
+        "aut-nebivolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-nebivolol-ventricular-force": "heart",
+        "aut-nebivolol-observation-forearm-flow": "vessels"
+      }
+    },
+    "neostigmine": {
+      "targetClaims": [
+        "aut-neostigmine-target-ache"
+      ],
+      "effectClaims": {
+        "aut-neostigmine-recovery": "muscle"
+      }
+    },
+    "nicotine": {
+      "targetClaims": [
+        "st-nicotine-activation"
+      ],
+      "effectClaims": {
+        "st-nicotine-occupancy": "brain",
+        "st-nicotine-heart": "heart"
+      }
+    },
+    "nifenalol": {
+      "targetClaims": [
+        "aut-nifenalol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-nifenalol-human-pulse": "heart"
+      }
+    },
+    "nipradilol": {
+      "targetClaims": [
+        "aut-nipradilol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-nipradilol-observation-iop": "eye",
+        "aut-nipradilol-aqueous-flow": "eye"
+      }
+    },
+    "nitrous-oxide": {
+      "targetClaims": [
+        "dis-nitrous-oxide-nmda"
+      ],
+      "effectClaims": {
+        "dis-nitrous-oxide-depression": "systemic"
+      }
+    },
+    "norepinephrine": {
+      "targetClaims": [
+        "aut-norepinephrine-target-alpha",
+        "aut-norepinephrine-target-beta"
+      ],
+      "effectClaims": {
+        "aut-norepinephrine-vascular": "vessels"
+      }
+    },
+    "nortriptyline": {
+      "targetClaims": [
+        "ad-nortriptyline-net"
+      ],
+      "effectClaims": {
+        "ad-nortriptyline-recurrence": "systemic"
+      }
+    },
+    "oxprenolol": {
+      "targetClaims": [
+        "aut-oxprenolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-oxprenolol-observation-exehr": "heart"
+      }
+    },
+    "oxycodone": {
+      "targetClaims": [
+        "op-oxycodone-mor"
+      ],
+      "effectClaims": {
+        "op-oxycodone-vent": "lung"
+      }
+    },
+    "paroxetine": {
+      "targetClaims": [
+        "ad-paroxetine-uptake-ad-sert",
+        "ad-paroxetine-net-bind"
+      ],
+      "effectClaims": {
+        "ad-paroxetine-sert-pet": "brain",
+        "ad-paroxetine-symptoms": "systemic",
+        "ad-paroxetine-platelet-serotonin": "blood",
+        "ad-paroxetine-platelet-closure": "blood"
+      }
+    },
+    "penbutolol": {
+      "targetClaims": [
+        "aut-penbutolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-penbutolol-observation-hr": "heart"
+      }
+    },
+    "phencyclidine": {
+      "targetClaims": [
+        "dis-phencyclidine-binding"
+      ],
+      "effectClaims": {}
+    },
+    "phenelzine": {
+      "targetClaims": [
+        "ad-phenelzine-maob"
+      ],
+      "effectClaims": {
+        "ad-phenelzine-maob": "blood",
+        "ad-phenelzine-inpatient-response": "systemic"
+      }
+    },
+    "phenobarbital": {
+      "targetClaims": [
+        "sed-phenobarbital-gabaa"
+      ],
+      "effectClaims": {}
+    },
+    "phenoxybenzamine": {
+      "targetClaims": [
+        "aut-phenoxybenzamine-target-alpha"
+      ],
+      "effectClaims": {
+        "aut-phenoxybenzamine-pressor": "vessels"
+      }
+    },
+    "phenylephrine": {
+      "targetClaims": [
+        "aut-phenylephrine-target-alpha1"
+      ],
+      "effectClaims": {
+        "aut-phenylephrine-pressor": "vessels"
+      }
+    },
+    "pilocarpine": {
+      "targetClaims": [
+        "aut-pilocarpine-target-muscarinic"
+      ],
+      "effectClaims": {}
+    },
+    "pindolol": {
+      "targetClaims": [
+        "aut-pindolol-tissue-antagonism"
+      ],
+      "effectClaims": {
+        "aut-pindolol-observation-exehr": "heart",
+        "aut-myocardial-cyclase-inhibition": "heart"
+      }
+    },
+    "practolol": {
+      "targetClaims": [
+        "aut-practolol-binds-b1",
+        "aut-practolol-binds-b2",
+        "aut-practolol-tissue-antagonism"
+      ],
+      "effectClaims": {
+        "aut-practolol-observation-exehr": "heart"
+      }
+    },
+    "prazosin": {
+      "targetClaims": [
+        "aut-prazosin-target-alpha1"
+      ],
+      "effectClaims": {
+        "aut-prazosin-vascular": "vessels"
+      }
+    },
+    "pronethalol": {
+      "targetClaims": [
+        "aut-pronethalol-binds-b1",
+        "aut-pronethalol-binds-b2",
+        "aut-pronethalol-binds-b3",
+        "aut-pronethalol-blockade"
+      ],
+      "effectClaims": {
+        "aut-pronethalol-observation-angina": "heart"
+      }
+    },
+    "propofol": {
+      "targetClaims": [
+        "sed-propofol-gabaa"
+      ],
+      "effectClaims": {}
+    },
+    "propranolol": {
+      "targetClaims": [
+        "aut-propranolol-binds-b1",
+        "aut-propranolol-binds-b2",
+        "aut-propranolol-binds-b3",
+        "aut-propranolol-functional-blockade"
+      ],
+      "effectClaims": {
+        "aut-propranolol-observation-exehr": "heart",
+        "aut-propranolol-observation-aircurve": "lung",
+        "aut-propranolol-atrial-force": "heart",
+        "aut-myocardial-cyclase-inhibition": "heart"
+      }
+    },
+    "proxodolol": {
+      "targetClaims": [
+        "aut-proxodolol-measured-target",
+        "aut-proxodolol-alpha-activity"
+      ],
+      "effectClaims": {
+        "aut-proxodolol-ocular-pressure": "eye"
+      }
+    },
+    "ramelteon": {
+      "targetClaims": [
+        "sed-ramelteon-mt1",
+        "sed-ramelteon-mt2"
+      ],
+      "effectClaims": {
+        "sed-ramelteon-sleep": "systemic"
+      }
+    },
+    "remifentanil": {
+      "targetClaims": [
+        "op-remifentanil-mor"
+      ],
+      "effectClaims": {
+        "op-remifentanil-vent": "lung"
+      }
+    },
+    "s-atenolol": {
+      "targetClaims": [
+        "aut-s-atenolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-s-atenolol-observation-exehr": "heart"
+      }
+    },
+    "s-metoprolol": {
+      "targetClaims": [
+        "aut-s-metoprolol-beta1-affinity"
+      ],
+      "effectClaims": {
+        "aut-s-metoprolol-human-angina": "heart",
+        "aut-s-metoprolol-human-pulse": "heart",
+        "aut-s-metoprolol-human-pressure": "vessels"
+      }
+    },
+    "sertraline": {
+      "targetClaims": [
+        "ad-sertraline-uptake-ad-sert",
+        "ad-sertraline-dat-bind"
+      ],
+      "effectClaims": {
+        "ad-sertraline-sert-pet": "brain",
+        "ad-sertraline-symptoms": "systemic"
+      }
+    },
+    "sodium-oxybate": {
+      "targetClaims": [
+        "sed-sodium-oxybate-gabab"
+      ],
+      "effectClaims": {
+        "sed-sodium-oxybate-cat": "systemic"
+      }
+    },
+    "solriamfetol": {
+      "targetClaims": [
+        "st-solriamfetol-st-dat",
+        "st-solriamfetol-st-net"
+      ],
+      "effectClaims": {
+        "st-solriamfetol-wake": "systemic"
+      }
+    },
+    "sotalol": {
+      "targetClaims": [
+        "aut-sotalol-binds-b1",
+        "aut-sotalol-binds-b2",
+        "aut-sotalol-binds-b3",
+        "aut-sotalol-potassium"
+      ],
+      "effectClaims": {}
+    },
+    "suvorexant": {
+      "targetClaims": [
+        "sed-suvorexant-ox1",
+        "sed-suvorexant-ox2"
+      ],
+      "effectClaims": {
+        "sed-suvorexant-waso": "systemic"
+      }
+    },
+    "talinolol": {
+      "targetClaims": [
+        "aut-talinolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-talinolol-observation-ventricular-frequency": "heart"
+      }
+    },
+    "tapentadol": {
+      "targetClaims": [
+        "op-tapentadol-mor"
+      ],
+      "effectClaims": {}
+    },
+    "temazepam": {
+      "targetClaims": [
+        "sed-temazepam-bzsite"
+      ],
+      "effectClaims": {
+        "sed-temazepam-sleep": "systemic"
+      }
+    },
+    "tertatolol": {
+      "targetClaims": [
+        "aut-tertatolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-tertatolol-observation-resthr": "heart"
+      }
+    },
+    "tilisolol": {
+      "targetClaims": [
+        "aut-tilisolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-tilisolol-observation-hr": "heart"
+      }
+    },
+    "timolol": {
+      "targetClaims": [
+        "aut-timolol-binds-b1",
+        "aut-timolol-binds-b2",
+        "aut-timolol-binds-b3"
+      ],
+      "effectClaims": {
+        "aut-timolol-observation-iop": "eye",
+        "aut-myocardial-cyclase-inhibition": "heart"
+      }
+    },
+    "toliprolol": {
+      "targetClaims": [
+        "aut-toliprolol-measured-target"
+      ],
+      "effectClaims": {
+        "aut-toliprolol-human-pressure": "vessels",
+        "aut-toliprolol-human-pulse": "heart"
+      }
+    },
+    "tramadol": {
+      "targetClaims": [
+        "op-tramadol-mor"
+      ],
+      "effectClaims": {}
+    },
+    "tranylcypromine": {
+      "targetClaims": [
+        "ad-tranylcypromine-maob"
+      ],
+      "effectClaims": {
+        "ad-tranylcypromine-maob": "blood",
+        "ad-tranylcypromine-inpatient-response": "systemic"
+      }
+    },
+    "trazodone": {
+      "targetClaims": [
+        "ad-trazodone-uptake-ad-sert",
+        "ad-trazodone-5ht2a"
+      ],
+      "effectClaims": {
+        "ad-trazodone-response": "systemic"
+      }
+    },
+    "venlafaxine": {
+      "targetClaims": [
+        "ad-venlafaxine-sert-pet",
+        "ad-venlafaxine-net-pet"
+      ],
+      "effectClaims": {
+        "ad-venlafaxine-sert-pet": "brain",
+        "ad-venlafaxine-symptoms": "systemic"
+      }
+    },
+    "vortioxetine": {
+      "targetClaims": [
+        "ad-vortioxetine-uptake-ad-sert",
+        "ad-vortioxetine-5ht1a"
+      ],
+      "effectClaims": {
+        "ad-vortioxetine-symptoms": "systemic"
+      }
+    },
+    "zolpidem": {
+      "targetClaims": [
+        "sed-zolpidem-gabaa"
+      ],
+      "effectClaims": {}
+    },
+    "1-1-phenylcyclohexyl-azepane": {
+      "targetClaims": [
+        "ext-1-1-phenylcyclohexyl-azepane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "1-naphyrone": {
+      "targetClaims": [
+        "ext-1-naphyrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "1-phenylcyclohexylamine": {
+      "targetClaims": [
+        "ext-1-phenylcyclohexylamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-benzhydryloxyethyl-diethyl-methylammonium-iodide": {
+      "targetClaims": [
+        "ext-2-benzhydryloxyethyl-diethyl-methylammonium-iodide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-bromodiazepam": {
+      "targetClaims": [
+        "ext-2-bromodiazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-bromonordazepam": {
+      "targetClaims": [
+        "ext-2-bromonordazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-chlorodiphenidine": {
+      "targetClaims": [
+        "ext-2-chlorodiphenidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-distal-f-dppy": {
+      "targetClaims": [
+        "ext-2-distal-f-dppy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-fluorodeschloroketamine": {
+      "targetClaims": [
+        "ext-2-fluorodeschloroketamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-mapb": {
+      "targetClaims": [
+        "ext-2-mapb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-mpmdq": {
+      "targetClaims": [
+        "ext-2-mpmdq-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-mxe": {
+      "targetClaims": [
+        "ext-2-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-oxo-pce": {
+      "targetClaims": [
+        "ext-2-oxo-pce-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "2-pmdq": {
+      "targetClaims": [
+        "ext-2-pmdq-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-distal-f-dppy": {
+      "targetClaims": [
+        "ext-3-distal-f-dppy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-f-dppy": {
+      "targetClaims": [
+        "ext-3-f-dppy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-fluoromethcathinone": {
+      "targetClaims": [
+        "ext-3-fluoromethcathinone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-ho-pce": {
+      "targetClaims": [
+        "ext-3-ho-pce-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-ho-pcp": {
+      "targetClaims": [
+        "ext-3-ho-pcp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-hydroxyphenazepam": {
+      "targetClaims": [
+        "ext-3-hydroxyphenazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-meo-pce": {
+      "targetClaims": [
+        "ext-3-meo-pce-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-meo-pcmo": {
+      "targetClaims": [
+        "ext-3-meo-pcmo-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-methoxydiphenidine": {
+      "targetClaims": [
+        "ext-3-methoxydiphenidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-mmc": {
+      "targetClaims": [
+        "ext-3-mmc-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "3-mppi": {
+      "targetClaims": [
+        "ext-3-mppi-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-bromomethcathinone": {
+      "targetClaims": [
+        "ext-4-bromomethcathinone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-cec": {
+      "targetClaims": [
+        "ext-4-cec-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-chloromethcathinone": {
+      "targetClaims": [
+        "ext-4-chloromethcathinone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-cl-alpha-ppp": {
+      "targetClaims": [
+        "ext-4-cl-alpha-ppp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-cl-alpha-pvp": {
+      "targetClaims": [
+        "ext-4-cl-alpha-pvp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-cpd": {
+      "targetClaims": [
+        "ext-4-cpd-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-damp": {
+      "targetClaims": [
+        "ext-4-damp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-distal-f-dppy": {
+      "targetClaims": [
+        "ext-4-distal-f-dppy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-f-alpha-pbp": {
+      "targetClaims": [
+        "ext-4-f-alpha-pbp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-f-alpha-php": {
+      "targetClaims": [
+        "ext-4-f-alpha-php-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-f-alpha-pvp": {
+      "targetClaims": [
+        "ext-4-f-alpha-pvp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-f-dppy": {
+      "targetClaims": [
+        "ext-4-f-dppy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-f-pcp": {
+      "targetClaims": [
+        "ext-4-f-pcp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-f-pcpy": {
+      "targetClaims": [
+        "ext-4-f-pcpy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-fluoroamphetamine": {
+      "targetClaims": [
+        "ext-4-fluoroamphetamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-keto-4-meo-pcp": {
+      "targetClaims": [
+        "ext-4-keto-4-meo-pcp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-keto-pcp": {
+      "targetClaims": [
+        "ext-4-keto-pcp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-meap": {
+      "targetClaims": [
+        "ext-4-meap-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-meo-alpha-pvp": {
+      "targetClaims": [
+        "ext-4-meo-alpha-pvp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-meo-pcp": {
+      "targetClaims": [
+        "ext-4-meo-pcp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-meppp": {
+      "targetClaims": [
+        "ext-4-meppp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-methoxydiphenidine": {
+      "targetClaims": [
+        "ext-4-methoxydiphenidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-methylethcathinone": {
+      "targetClaims": [
+        "ext-4-methylethcathinone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-mpd": {
+      "targetClaims": [
+        "ext-4-mpd-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "4-mxe": {
+      "targetClaims": [
+        "ext-4-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-aminoisotonitazene": {
+      "targetClaims": [
+        "ext-5-aminoisotonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-apb": {
+      "targetClaims": [
+        "ext-5-apb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-hydroxytryptophan": {
+      "targetClaims": [
+        "ext-5-hydroxytryptophan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-iodo-2-aminoindane": {
+      "targetClaims": [
+        "ext-5-iodo-2-aminoindane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-mapb": {
+      "targetClaims": [
+        "ext-5-mapb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-mapdb": {
+      "targetClaims": [
+        "ext-5-mapdb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-meo-dmt": {
+      "targetClaims": [
+        "ext-5-meo-dmt-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-methyl-etodesnitazene": {
+      "targetClaims": [
+        "ext-5-methyl-etodesnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "5-methyl-urapidil": {
+      "targetClaims": [
+        "ext-5-methyl-urapidil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "6-apb": {
+      "targetClaims": [
+        "ext-6-apb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "6-eapb": {
+      "targetClaims": [
+        "ext-6-eapb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "6-mapb": {
+      "targetClaims": [
+        "ext-6-mapb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "7-hydroxymitragynine": {
+      "targetClaims": [
+        "ext-7-hydroxymitragynine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "a61603": {
+      "targetClaims": [
+        "ext-a61603-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "abediterol": {
+      "targetClaims": [
+        "ext-abediterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "aceclidine": {
+      "targetClaims": [
+        "ext-aceclidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "acetylcholine": {
+      "targetClaims": [
+        "ext-acetylcholine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "acetyldihydrocodeine": {
+      "targetClaims": [
+        "ext-acetyldihydrocodeine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "acetylfentanyl": {
+      "targetClaims": [
+        "ext-acetylfentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "acetylglycinamide-chloral-hydrate": {
+      "targetClaims": [
+        "ext-acetylglycinamide-chloral-hydrate-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "acetylmethadol": {
+      "targetClaims": [
+        "ext-acetylmethadol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "aclatonium": {
+      "targetClaims": [
+        "ext-aclatonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "aclidinium-bromide": {
+      "targetClaims": [
+        "ext-aclidinium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "acotiamide": {
+      "targetClaims": [
+        "ext-acotiamide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "acryl-fentanyl": {
+      "targetClaims": [
+        "ext-acryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "adinazolam": {
+      "targetClaims": [
+        "ext-adinazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "adl5747": {
+      "targetClaims": [
+        "ext-adl5747-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "adl5859": {
+      "targetClaims": [
+        "ext-adl5859-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "adrafinil": {
+      "targetClaims": [
+        "ext-adrafinil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "adrenalone": {
+      "targetClaims": [
+        "ext-adrenalone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "afdx384": {
+      "targetClaims": [
+        "ext-afdx384-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "agomelatine": {
+      "targetClaims": [
+        "ext-agomelatine-target-0",
+        "ext-agomelatine-target-1",
+        "ext-agomelatine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "ah11110a": {
+      "targetClaims": [
+        "ext-ah11110a-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alaproclate": {
+      "targetClaims": [
+        "ext-alaproclate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alcuronium": {
+      "targetClaims": [
+        "ext-alcuronium-target-0",
+        "ext-alcuronium-target-1",
+        "ext-alcuronium-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "alfaxalone": {
+      "targetClaims": [
+        "ext-alfaxalone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alfentanil": {
+      "targetClaims": [
+        "ext-alfentanil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alfuzosin": {
+      "targetClaims": [
+        "ext-alfuzosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alimemazine": {
+      "targetClaims": [
+        "ext-alimemazine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "allobarbital": {
+      "targetClaims": [
+        "ext-allobarbital-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "allyphenyline": {
+      "targetClaims": [
+        "ext-allyphenyline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "almitrine": {
+      "targetClaims": [
+        "ext-almitrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpha-methyl-acetyl-fentanyl": {
+      "targetClaims": [
+        "ext-alpha-methyl-acetyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpha-pbp": {
+      "targetClaims": [
+        "ext-alpha-pbp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpha-php": {
+      "targetClaims": [
+        "ext-alpha-php-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpha-ppp": {
+      "targetClaims": [
+        "ext-alpha-ppp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpha-pvp": {
+      "targetClaims": [
+        "ext-alpha-pvp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpha-pvt": {
+      "targetClaims": [
+        "ext-alpha-pvt-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alpidem": {
+      "targetClaims": [
+        "ext-alpidem-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alprazolam": {
+      "targetClaims": [
+        "ext-alprazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "alvimopan": {
+      "targetClaims": [
+        "ext-alvimopan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "amantadine": {
+      "targetClaims": [
+        "ext-amantadine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ambenonium": {
+      "targetClaims": [
+        "ext-ambenonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "amezinium-metilsulfate": {
+      "targetClaims": [
+        "ext-amezinium-metilsulfate-target-0",
+        "ext-amezinium-metilsulfate-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "amineptine": {
+      "targetClaims": [
+        "ext-amineptine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "amobarbital": {
+      "targetClaims": [
+        "ext-amobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "amoxapine": {
+      "targetClaims": [
+        "ext-amoxapine-target-0",
+        "ext-amoxapine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "anileridine": {
+      "targetClaims": [
+        "ext-anileridine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "anisodamine": {
+      "targetClaims": [
+        "ext-anisodamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "apraclonidine": {
+      "targetClaims": [
+        "ext-apraclonidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "aprobarbital": {
+      "targetClaims": [
+        "ext-aprobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "apronal": {
+      "targetClaims": [
+        "ext-apronal-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "arbutamine": {
+      "targetClaims": [
+        "ext-arbutamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "arc239": {
+      "targetClaims": [
+        "ext-arc239-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "arecoline": {
+      "targetClaims": [
+        "ext-arecoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "arformoterol": {
+      "targetClaims": [
+        "ext-arformoterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "at-076": {
+      "targetClaims": [
+        "ext-at-076-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "at-121": {
+      "targetClaims": [
+        "ext-at-121-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "at-403": {
+      "targetClaims": [
+        "ext-at-403-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "aticaprant": {
+      "targetClaims": [
+        "ext-aticaprant-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "atipamezole": {
+      "targetClaims": [
+        "ext-atipamezole-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "atomoxetine": {
+      "targetClaims": [
+        "ext-atomoxetine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "atracurium": {
+      "targetClaims": [
+        "ext-atracurium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "azapetine": {
+      "targetClaims": [
+        "ext-azapetine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "baclofen": {
+      "targetClaims": [
+        "ext-baclofen-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bambuterol": {
+      "targetClaims": [
+        "ext-bambuterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bamethan": {
+      "targetClaims": [
+        "ext-bamethan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "barbital": {
+      "targetClaims": [
+        "ext-barbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bemegride": {
+      "targetClaims": [
+        "ext-bemegride-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benoxathian": {
+      "targetClaims": [
+        "ext-benoxathian-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bentazepam": {
+      "targetClaims": [
+        "ext-bentazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benzatropine": {
+      "targetClaims": [
+        "ext-benzatropine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benzedrone": {
+      "targetClaims": [
+        "ext-benzedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benzgalantamine": {
+      "targetClaims": [
+        "ext-benzgalantamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benzilone": {
+      "targetClaims": [
+        "ext-benzilone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benzoctamine": {
+      "targetClaims": [
+        "ext-benzoctamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "benzphetamine": {
+      "targetClaims": [
+        "ext-benzphetamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "beta-funaltrexamine": {
+      "targetClaims": [
+        "ext-beta-funaltrexamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "beta-hydroxy-thiofentanyl": {
+      "targetClaims": [
+        "ext-beta-hydroxy-thiofentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "beta-methyl-fentanyl": {
+      "targetClaims": [
+        "ext-beta-methyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "betanidine": {
+      "targetClaims": [
+        "ext-betanidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bevonium": {
+      "targetClaims": [
+        "ext-bevonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bezitramide": {
+      "targetClaims": [
+        "ext-bezitramide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bht920": {
+      "targetClaims": [
+        "ext-bht920-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bietaserpine": {
+      "targetClaims": [
+        "ext-bietaserpine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bifemelane": {
+      "targetClaims": [
+        "ext-bifemelane-target-0",
+        "ext-bifemelane-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "biperiden": {
+      "targetClaims": [
+        "ext-biperiden-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bitolterol": {
+      "targetClaims": [
+        "ext-bitolterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bk-dmbdp": {
+      "targetClaims": [
+        "ext-bk-dmbdp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bmy7378": {
+      "targetClaims": [
+        "ext-bmy7378-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bornaprine": {
+      "targetClaims": [
+        "ext-bornaprine-target-0",
+        "ext-bornaprine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "bretazenil": {
+      "targetClaims": [
+        "ext-bretazenil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bretylium": {
+      "targetClaims": [
+        "ext-bretylium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "brexanolone": {
+      "targetClaims": [
+        "ext-brexanolone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "brimonidine": {
+      "targetClaims": [
+        "ext-brimonidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "brl-37344": {
+      "targetClaims": [
+        "ext-brl-37344-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "brl44408": {
+      "targetClaims": [
+        "ext-brl44408-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bromazepam": {
+      "targetClaims": [
+        "ext-bromazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bromazolam": {
+      "targetClaims": [
+        "ext-bromazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bromisoval": {
+      "targetClaims": [
+        "ext-bromisoval-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "brotizolam": {
+      "targetClaims": [
+        "ext-brotizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bu08028": {
+      "targetClaims": [
+        "ext-bu08028-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bu10038": {
+      "targetClaims": [
+        "ext-bu10038-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bunazosin": {
+      "targetClaims": [
+        "ext-bunazosin-target-0",
+        "ext-bunazosin-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "buphenine": {
+      "targetClaims": [
+        "ext-buphenine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "buspirone": {
+      "targetClaims": [
+        "ext-buspirone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "butalbital": {
+      "targetClaims": [
+        "ext-butalbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "butobarbital": {
+      "targetClaims": [
+        "ext-butobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "butonitazene": {
+      "targetClaims": [
+        "ext-butonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "butorphanol": {
+      "targetClaims": [
+        "ext-butorphanol-target-0",
+        "ext-butorphanol-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "butriptyline": {
+      "targetClaims": [
+        "ext-butriptyline-target-0",
+        "ext-butriptyline-target-1",
+        "ext-butriptyline-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "butylone": {
+      "targetClaims": [
+        "ext-butylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "butylscopolamine": {
+      "targetClaims": [
+        "ext-butylscopolamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "butyrylfentanyl": {
+      "targetClaims": [
+        "ext-butyrylfentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "bw373u86": {
+      "targetClaims": [
+        "ext-bw373u86-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cafedrine": {
+      "targetClaims": [
+        "ext-cafedrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "camazepam": {
+      "targetClaims": [
+        "ext-camazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "camylofin": {
+      "targetClaims": [
+        "ext-camylofin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "captodiame": {
+      "targetClaims": [
+        "ext-captodiame-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "carbachol": {
+      "targetClaims": [
+        "ext-carbachol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "carbromal": {
+      "targetClaims": [
+        "ext-carbromal-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "carbuterol": {
+      "targetClaims": [
+        "ext-carbuterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "carfentanil": {
+      "targetClaims": [
+        "ext-carfentanil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "carisoprodol": {
+      "targetClaims": [
+        "ext-carisoprodol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cathine": {
+      "targetClaims": [
+        "ext-cathine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cebranopadol": {
+      "targetClaims": [
+        "ext-cebranopadol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "centhaquine": {
+      "targetClaims": [
+        "ext-centhaquine-target-0",
+        "ext-centhaquine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "cevimeline": {
+      "targetClaims": [
+        "ext-cevimeline-target-0",
+        "ext-cevimeline-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "cgp12177": {
+      "targetClaims": [
+        "ext-cgp12177-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cgp20712a": {
+      "targetClaims": [
+        "ext-cgp20712a-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "chloral-hydrate": {
+      "targetClaims": [
+        "ext-chloral-hydrate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "chloralodol": {
+      "targetClaims": [
+        "ext-chloralodol-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "chlordiazepoxide": {
+      "targetClaims": [
+        "ext-chlordiazepoxide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "chloroethylclonidine": {
+      "targetClaims": [
+        "ext-chloroethylclonidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "chloroform": {
+      "targetClaims": [
+        "ext-chloroform-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "chlorpheniramine": {
+      "targetClaims": [
+        "ext-chlorpheniramine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "choline-alfoscerate": {
+      "targetClaims": [
+        "ext-choline-alfoscerate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cimaterol": {
+      "targetClaims": [
+        "ext-cimaterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cimetropium-bromide": {
+      "targetClaims": [
+        "ext-cimetropium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cinazepam": {
+      "targetClaims": [
+        "ext-cinazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cinolazepam": {
+      "targetClaims": [
+        "ext-cinolazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ciramadol": {
+      "targetClaims": [
+        "ext-ciramadol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cirazoline": {
+      "targetClaims": [
+        "ext-cirazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cisatracurium": {
+      "targetClaims": [
+        "ext-cisatracurium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "citalopram": {
+      "targetClaims": [
+        "ext-citalopram-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cl316243": {
+      "targetClaims": [
+        "ext-cl316243-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clenbuterol": {
+      "targetClaims": [
+        "ext-clenbuterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clidinium": {
+      "targetClaims": [
+        "ext-clidinium-target-0",
+        "ext-clidinium-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "clobazam": {
+      "targetClaims": [
+        "ext-clobazam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clobenzorex": {
+      "targetClaims": [
+        "ext-clobenzorex-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clobromazolam": {
+      "targetClaims": [
+        "ext-clobromazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clomethiazole": {
+      "targetClaims": [
+        "ext-clomethiazole-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clomipramine": {
+      "targetClaims": [
+        "ext-clomipramine-target-0",
+        "ext-clomipramine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "clonazepam": {
+      "targetClaims": [
+        "ext-clonazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clonazolam": {
+      "targetClaims": [
+        "ext-clonazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cloniprazepam": {
+      "targetClaims": [
+        "ext-cloniprazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clonitazene": {
+      "targetClaims": [
+        "ext-clonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clorazepate": {
+      "targetClaims": [
+        "ext-clorazepate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clotiazepam": {
+      "targetClaims": [
+        "ext-clotiazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "clotizolam": {
+      "targetClaims": [
+        "ext-clotizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cloxazolam": {
+      "targetClaims": [
+        "ext-cloxazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "corbadrine": {
+      "targetClaims": [
+        "ext-corbadrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ctap": {
+      "targetClaims": [
+        "ext-ctap-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ctop": {
+      "targetClaims": [
+        "ext-ctop-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyanopindolol": {
+      "targetClaims": [
+        "ext-cyanopindolol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyclazosin": {
+      "targetClaims": [
+        "ext-cyclazosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyclobarbital": {
+      "targetClaims": [
+        "ext-cyclobarbital-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "cyclobutyl-fentanyl": {
+      "targetClaims": [
+        "ext-cyclobutyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyclopentamine": {
+      "targetClaims": [
+        "ext-cyclopentamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyclopentolate": {
+      "targetClaims": [
+        "ext-cyclopentolate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyclopentyl-fentanyl": {
+      "targetClaims": [
+        "ext-cyclopentyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cyclopropylfentanyl": {
+      "targetClaims": [
+        "ext-cyclopropylfentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cycrimine": {
+      "targetClaims": [
+        "ext-cycrimine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "cytisine": {
+      "targetClaims": [
+        "ext-cytisine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dabuzalgron": {
+      "targetClaims": [
+        "ext-dabuzalgron-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dadle": {
+      "targetClaims": [
+        "ext-dadle-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dapiprazole": {
+      "targetClaims": [
+        "ext-dapiprazole-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "daridorexant": {
+      "targetClaims": [
+        "ext-daridorexant-target-0",
+        "ext-daridorexant-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "darifenacin": {
+      "targetClaims": [
+        "ext-darifenacin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "debrisoquine": {
+      "targetClaims": [
+        "ext-debrisoquine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "decamethonium": {
+      "targetClaims": [
+        "ext-decamethonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "delorazepam": {
+      "targetClaims": [
+        "ext-delorazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "demecarium": {
+      "targetClaims": [
+        "ext-demecarium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "denopamine": {
+      "targetClaims": [
+        "ext-denopamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desalkylgidazepam": {
+      "targetClaims": [
+        "ext-desalkylgidazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "deschloroclotizolam": {
+      "targetClaims": [
+        "ext-deschloroclotizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "deschloroetizolam": {
+      "targetClaims": [
+        "ext-deschloroetizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "deschloroketamine": {
+      "targetClaims": [
+        "ext-deschloroketamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "deserpidine": {
+      "targetClaims": [
+        "ext-deserpidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desfesoterodine": {
+      "targetClaims": [
+        "ext-desfesoterodine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desflurane": {
+      "targetClaims": [
+        "ext-desflurane-target-0",
+        "ext-desflurane-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "desipramine": {
+      "targetClaims": [
+        "ext-desipramine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desmethyl-4-mxe": {
+      "targetClaims": [
+        "ext-desmethyl-4-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desmethyl-nor-4-mxe": {
+      "targetClaims": [
+        "ext-desmethyl-nor-4-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desmethyl-nor-mxe": {
+      "targetClaims": [
+        "ext-desmethyl-nor-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desmethylflunitrazepam": {
+      "targetClaims": [
+        "ext-desmethylflunitrazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desoxypipradrol": {
+      "targetClaims": [
+        "ext-desoxypipradrol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "desvenlafaxine": {
+      "targetClaims": [
+        "ext-desvenlafaxine-target-0",
+        "ext-desvenlafaxine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "detomidine": {
+      "targetClaims": [
+        "ext-detomidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dexchlorpheniramine": {
+      "targetClaims": [
+        "ext-dexchlorpheniramine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dexetimide": {
+      "targetClaims": [
+        "ext-dexetimide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dextromoramide": {
+      "targetClaims": [
+        "ext-dextromoramide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dextropropoxyphene": {
+      "targetClaims": [
+        "ext-dextropropoxyphene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dezocine": {
+      "targetClaims": [
+        "ext-dezocine-target-0",
+        "ext-dezocine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "dibenamine": {
+      "targetClaims": [
+        "ext-dibenamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dibenzepin": {
+      "targetClaims": [
+        "ext-dibenzepin-target-0",
+        "ext-dibenzepin-target-1",
+        "ext-dibenzepin-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "dibutylone": {
+      "targetClaims": [
+        "ext-dibutylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "diclazepam": {
+      "targetClaims": [
+        "ext-diclazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dicyclomine": {
+      "targetClaims": [
+        "ext-dicyclomine-target-0",
+        "ext-dicyclomine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "diethyl-ether": {
+      "targetClaims": [
+        "ext-diethyl-ether-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "diethylpropion": {
+      "targetClaims": [
+        "ext-diethylpropion-target-0",
+        "ext-diethylpropion-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "difelikefalin": {
+      "targetClaims": [
+        "ext-difelikefalin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "difemerine": {
+      "targetClaims": [
+        "ext-difemerine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "difenoxin": {
+      "targetClaims": [
+        "ext-difenoxin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "difludiazepam": {
+      "targetClaims": [
+        "ext-difludiazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dihexyverine": {
+      "targetClaims": [
+        "ext-dihexyverine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dihydrocodeine": {
+      "targetClaims": [
+        "ext-dihydrocodeine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dimdazenil": {
+      "targetClaims": [
+        "ext-dimdazenil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dimefline": {
+      "targetClaims": [
+        "ext-dimefline-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "dimetacrine": {
+      "targetClaims": [
+        "ext-dimetacrine-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "dimethylaminopropionylphenothiazine": {
+      "targetClaims": [
+        "ext-dimethylaminopropionylphenothiazine-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "dimethylamylamine": {
+      "targetClaims": [
+        "ext-dimethylamylamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dimethylone": {
+      "targetClaims": [
+        "ext-dimethylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dimethyltubocurarine": {
+      "targetClaims": [
+        "ext-dimethyltubocurarine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dimetofrine": {
+      "targetClaims": [
+        "ext-dimetofrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "diphemanil": {
+      "targetClaims": [
+        "ext-diphemanil-target-0",
+        "ext-diphemanil-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "diphenhydramine": {
+      "targetClaims": [
+        "ext-diphenhydramine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "diphenidol": {
+      "targetClaims": [
+        "ext-diphenidol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "diphenoxylate": {
+      "targetClaims": [
+        "ext-diphenoxylate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dipivefrine": {
+      "targetClaims": [
+        "ext-dipivefrine-target-0",
+        "ext-dipivefrine-target-1",
+        "ext-dipivefrine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "distigmine": {
+      "targetClaims": [
+        "ext-distigmine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dobutamine": {
+      "targetClaims": [
+        "ext-dobutamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "donepezil": {
+      "targetClaims": [
+        "ext-donepezil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dopamine": {
+      "targetClaims": [
+        "ext-dopamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dopexamine": {
+      "targetClaims": [
+        "ext-dopexamine-target-0",
+        "ext-dopexamine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "dosulepin": {
+      "targetClaims": [
+        "ext-dosulepin-target-0",
+        "ext-dosulepin-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "doxacurium-chloride": {
+      "targetClaims": [
+        "ext-doxacurium-chloride-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "doxapram": {
+      "targetClaims": [
+        "ext-doxapram-target-0",
+        "ext-doxapram-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "doxazosin": {
+      "targetClaims": [
+        "ext-doxazosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "doxefazepam": {
+      "targetClaims": [
+        "ext-doxefazepam-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "doxepin": {
+      "targetClaims": [
+        "ext-doxepin-target-0",
+        "ext-doxepin-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "doxylamine": {
+      "targetClaims": [
+        "ext-doxylamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dpdpe": {
+      "targetClaims": [
+        "ext-dpdpe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "dppy": {
+      "targetClaims": [
+        "ext-dppy-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "droxidopa": {
+      "targetClaims": [
+        "ext-droxidopa-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ecothiopate": {
+      "targetClaims": [
+        "ext-ecothiopate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "edrophonium": {
+      "targetClaims": [
+        "ext-edrophonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "efaroxan": {
+      "targetClaims": [
+        "ext-efaroxan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "eluxadoline": {
+      "targetClaims": [
+        "ext-eluxadoline-target-0",
+        "ext-eluxadoline-target-1",
+        "ext-eluxadoline-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "emepronium": {
+      "targetClaims": [
+        "ext-emepronium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "emylcamate": {
+      "targetClaims": [
+        "ext-emylcamate-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "enadoline": {
+      "targetClaims": [
+        "ext-enadoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "enflurane": {
+      "targetClaims": [
+        "ext-enflurane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ephedrine": {
+      "targetClaims": [
+        "ext-ephedrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ephenidine": {
+      "targetClaims": [
+        "ext-ephenidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "esmethadone": {
+      "targetClaims": [
+        "ext-esmethadone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "estazolam": {
+      "targetClaims": [
+        "ext-estazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etallobarbital": {
+      "targetClaims": [
+        "ext-etallobarbital-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "etamivan": {
+      "targetClaims": [
+        "ext-etamivan-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "etanautine": {
+      "targetClaims": [
+        "ext-etanautine-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "ethanol": {
+      "targetClaims": [
+        "ext-ethanol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethchlorvynol": {
+      "targetClaims": [
+        "ext-ethchlorvynol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethyl-loflazepate": {
+      "targetClaims": [
+        "ext-ethyl-loflazepate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethylene-etonitazene": {
+      "targetClaims": [
+        "ext-ethylene-etonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethyleneoxynitazene": {
+      "targetClaims": [
+        "ext-ethyleneoxynitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethylketocyclazocine": {
+      "targetClaims": [
+        "ext-ethylketocyclazocine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethylmorphine": {
+      "targetClaims": [
+        "ext-ethylmorphine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethylone": {
+      "targetClaims": [
+        "ext-ethylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ethylphenidate": {
+      "targetClaims": [
+        "ext-ethylphenidate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "eticyclidine": {
+      "targetClaims": [
+        "ext-eticyclidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etifoxine": {
+      "targetClaims": [
+        "ext-etifoxine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etilamfetamine": {
+      "targetClaims": [
+        "ext-etilamfetamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etilefrine": {
+      "targetClaims": [
+        "ext-etilefrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etilefrine-pivalate": {
+      "targetClaims": [
+        "ext-etilefrine-pivalate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etizolam": {
+      "targetClaims": [
+        "ext-etizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etodesnitazene": {
+      "targetClaims": [
+        "ext-etodesnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etonitazene": {
+      "targetClaims": [
+        "ext-etonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etoperidone": {
+      "targetClaims": [
+        "ext-etoperidone-target-0",
+        "ext-etoperidone-target-1",
+        "ext-etoperidone-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "etorphine": {
+      "targetClaims": [
+        "ext-etorphine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "etybenzatropine": {
+      "targetClaims": [
+        "ext-etybenzatropine-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "fabomotizole": {
+      "targetClaims": [
+        "ext-fabomotizole-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fazadinium-bromide": {
+      "targetClaims": [
+        "ext-fazadinium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fencamfamin": {
+      "targetClaims": [
+        "ext-fencamfamin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fenetylline": {
+      "targetClaims": [
+        "ext-fenetylline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fenoldopam": {
+      "targetClaims": [
+        "ext-fenoldopam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fenoterol": {
+      "targetClaims": [
+        "ext-fenoterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fenoxazoline": {
+      "targetClaims": [
+        "ext-fenoxazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fenozolone": {
+      "targetClaims": [
+        "ext-fenozolone-target-0",
+        "ext-fenozolone-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "fenpiverinium": {
+      "targetClaims": [
+        "ext-fenpiverinium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fentonium": {
+      "targetClaims": [
+        "ext-fentonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fesoterodine": {
+      "targetClaims": [
+        "ext-fesoterodine-target-0",
+        "ext-fesoterodine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "filorexant": {
+      "targetClaims": [
+        "ext-filorexant-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flavoxate": {
+      "targetClaims": [
+        "ext-flavoxate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flephedrone": {
+      "targetClaims": [
+        "ext-flephedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flualprazolam": {
+      "targetClaims": [
+        "ext-flualprazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flubromazepam": {
+      "targetClaims": [
+        "ext-flubromazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flubromazolam": {
+      "targetClaims": [
+        "ext-flubromazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flubrotizolam": {
+      "targetClaims": [
+        "ext-flubrotizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fluclotizolam": {
+      "targetClaims": [
+        "ext-fluclotizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fludiazepam": {
+      "targetClaims": [
+        "ext-fludiazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fluetizolam": {
+      "targetClaims": [
+        "ext-fluetizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fluetonitazene": {
+      "targetClaims": [
+        "ext-fluetonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flunitazene": {
+      "targetClaims": [
+        "ext-flunitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flunitrazepam": {
+      "targetClaims": [
+        "ext-flunitrazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flunitrazolam": {
+      "targetClaims": [
+        "ext-flunitrazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fluorolintane": {
+      "targetClaims": [
+        "ext-fluorolintane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fluostigmine": {
+      "targetClaims": [
+        "ext-fluostigmine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "flurazepam": {
+      "targetClaims": [
+        "ext-flurazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fluvoxamine": {
+      "targetClaims": [
+        "ext-fluvoxamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "formoterol": {
+      "targetClaims": [
+        "ext-formoterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "fospropofol": {
+      "targetClaims": [
+        "ext-fospropofol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "furanylfentanyl": {
+      "targetClaims": [
+        "ext-furanylfentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "gabapentin": {
+      "targetClaims": [
+        "ext-gabapentin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "gaboxadol": {
+      "targetClaims": [
+        "ext-gaboxadol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "galantamine": {
+      "targetClaims": [
+        "ext-galantamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "gallamine": {
+      "targetClaims": [
+        "ext-gallamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "gedocarnil": {
+      "targetClaims": [
+        "ext-gedocarnil-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "gepefrine": {
+      "targetClaims": [
+        "ext-gepefrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "gepirone": {
+      "targetClaims": [
+        "ext-gepirone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "gidazepam": {
+      "targetClaims": [
+        "ext-gidazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "glutethimide": {
+      "targetClaims": [
+        "ext-glutethimide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "glycopyrronium": {
+      "targetClaims": [
+        "ext-glycopyrronium-target-0",
+        "ext-glycopyrronium-target-1",
+        "ext-glycopyrronium-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "guanabenz": {
+      "targetClaims": [
+        "ext-guanabenz-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanadrel": {
+      "targetClaims": [
+        "ext-guanadrel-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanazodine": {
+      "targetClaims": [
+        "ext-guanazodine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanethidine": {
+      "targetClaims": [
+        "ext-guanethidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanfacine": {
+      "targetClaims": [
+        "ext-guanfacine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanoclor": {
+      "targetClaims": [
+        "ext-guanoclor-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanoxabenz": {
+      "targetClaims": [
+        "ext-guanoxabenz-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "guanoxan": {
+      "targetClaims": [
+        "ext-guanoxan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "halazepam": {
+      "targetClaims": [
+        "ext-halazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "halothane": {
+      "targetClaims": [
+        "ext-halothane-target-0",
+        "ext-halothane-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "heptabarbital": {
+      "targetClaims": [
+        "ext-heptabarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hexafluronium": {
+      "targetClaims": [
+        "ext-hexafluronium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hexapropymate": {
+      "targetClaims": [
+        "ext-hexapropymate-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "hexobarbital": {
+      "targetClaims": [
+        "ext-hexobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hexocyclium": {
+      "targetClaims": [
+        "ext-hexocyclium-target-0",
+        "ext-hexocyclium-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "hexoprenaline": {
+      "targetClaims": [
+        "ext-hexoprenaline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "homatropine": {
+      "targetClaims": [
+        "ext-homatropine-target-0",
+        "ext-homatropine-target-1",
+        "ext-homatropine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "homatropine-methylbromide": {
+      "targetClaims": [
+        "ext-homatropine-methylbromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hydrocodone": {
+      "targetClaims": [
+        "ext-hydrocodone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hydroxetamine": {
+      "targetClaims": [
+        "ext-hydroxetamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hydroxyamfetamine": {
+      "targetClaims": [
+        "ext-hydroxyamfetamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hydroxyzine": {
+      "targetClaims": [
+        "ext-hydroxyzine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "hyoscyamine": {
+      "targetClaims": [
+        "ext-hyoscyamine-target-0",
+        "ext-hyoscyamine-target-1",
+        "ext-hyoscyamine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "ibogaine": {
+      "targetClaims": [
+        "ext-ibogaine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ibopamine": {
+      "targetClaims": [
+        "ext-ibopamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ici-89406": {
+      "targetClaims": [
+        "ext-ici-89406-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "idazoxan": {
+      "targetClaims": [
+        "ext-idazoxan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ifenprodil": {
+      "targetClaims": [
+        "ext-ifenprodil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "imidafenacin": {
+      "targetClaims": [
+        "ext-imidafenacin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "imiloxan": {
+      "targetClaims": [
+        "ext-imiloxan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "imipramine": {
+      "targetClaims": [
+        "ext-imipramine-target-0",
+        "ext-imipramine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "imipramine-oxide": {
+      "targetClaims": [
+        "ext-imipramine-oxide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "indacaterol": {
+      "targetClaims": [
+        "ext-indacaterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "indanazoline": {
+      "targetClaims": [
+        "ext-indanazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "indoramin": {
+      "targetClaims": [
+        "ext-indoramin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "iperoxo": {
+      "targetClaims": [
+        "ext-iperoxo-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ipidacrine": {
+      "targetClaims": [
+        "ext-ipidacrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "iprindole": {
+      "targetClaims": [
+        "ext-iprindole-target-0",
+        "ext-iprindole-target-1",
+        "ext-iprindole-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "iproclozide": {
+      "targetClaims": [
+        "ext-iproclozide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "iproniazid": {
+      "targetClaims": [
+        "ext-iproniazid-target-0",
+        "ext-iproniazid-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "isobutyryl-fentanyl": {
+      "targetClaims": [
+        "ext-isobutyryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "isocarboxazid": {
+      "targetClaims": [
+        "ext-isocarboxazid-target-0",
+        "ext-isocarboxazid-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "isoetarine": {
+      "targetClaims": [
+        "ext-isoetarine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "isoflurane": {
+      "targetClaims": [
+        "ext-isoflurane-target-0",
+        "ext-isoflurane-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "isometheptene": {
+      "targetClaims": [
+        "ext-isometheptene-target-0",
+        "ext-isometheptene-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "isopropamide": {
+      "targetClaims": [
+        "ext-isopropamide-target-0",
+        "ext-isopropamide-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "isopropylphenidate": {
+      "targetClaims": [
+        "ext-isopropylphenidate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "isotodesnitazene": {
+      "targetClaims": [
+        "ext-isotodesnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "isotonitazene": {
+      "targetClaims": [
+        "ext-isotonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "isoxsuprine": {
+      "targetClaims": [
+        "ext-isoxsuprine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "itopride": {
+      "targetClaims": [
+        "ext-itopride-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "j-113397": {
+      "targetClaims": [
+        "ext-j-113397-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "jdtic": {
+      "targetClaims": [
+        "ext-jdtic-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "jnj-54175446": {
+      "targetClaims": [
+        "ext-jnj-54175446-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "jnj-55308942": {
+      "targetClaims": [
+        "ext-jnj-55308942-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "jp1302": {
+      "targetClaims": [
+        "ext-jp1302-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ketazolam": {
+      "targetClaims": [
+        "ext-ketazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ketobemidone": {
+      "targetClaims": [
+        "ext-ketobemidone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "l-748328": {
+      "targetClaims": [
+        "ext-l-748328-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "l-748337": {
+      "targetClaims": [
+        "ext-l-748337-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "l-755507": {
+      "targetClaims": [
+        "ext-l-755507-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "l-765314": {
+      "targetClaims": [
+        "ext-l-765314-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "l742791": {
+      "targetClaims": [
+        "ext-l742791-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "lemborexant": {
+      "targetClaims": [
+        "ext-lemborexant-target-0",
+        "ext-lemborexant-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "levacetylmethadol": {
+      "targetClaims": [
+        "ext-levacetylmethadol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "levallorphan": {
+      "targetClaims": [
+        "ext-levallorphan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "levdobutamine": {
+      "targetClaims": [
+        "ext-levdobutamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "levmetamfetamine": {
+      "targetClaims": [
+        "ext-levmetamfetamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "levomethadone": {
+      "targetClaims": [
+        "ext-levomethadone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "levomilnacipran": {
+      "targetClaims": [
+        "ext-levomilnacipran-target-0",
+        "ext-levomilnacipran-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "levorphanol": {
+      "targetClaims": [
+        "ext-levorphanol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "levosalbutamol": {
+      "targetClaims": [
+        "ext-levosalbutamol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "lofepramine": {
+      "targetClaims": [
+        "ext-lofepramine-target-0",
+        "ext-lofepramine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "lofexidine": {
+      "targetClaims": [
+        "ext-lofexidine-target-0",
+        "ext-lofexidine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "loperamide-oxide": {
+      "targetClaims": [
+        "ext-loperamide-oxide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "loprazolam": {
+      "targetClaims": [
+        "ext-loprazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "lormetazepam": {
+      "targetClaims": [
+        "ext-lormetazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ly2940094": {
+      "targetClaims": [
+        "ext-ly2940094-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "lysergic-acid-diethylamide": {
+      "targetClaims": [
+        "ext-lysergic-acid-diethylamide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "m-fluoro-fentanyl": {
+      "targetClaims": [
+        "ext-m-fluoro-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "m-fluoro-isobutyryl-fentanyl": {
+      "targetClaims": [
+        "ext-m-fluoro-isobutyryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "m-methyl-fentanyl": {
+      "targetClaims": [
+        "ext-m-methyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "maprotiline": {
+      "targetClaims": [
+        "ext-maprotiline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mazaticol": {
+      "targetClaims": [
+        "ext-mazaticol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mazindol": {
+      "targetClaims": [
+        "ext-mazindol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mbdb": {
+      "targetClaims": [
+        "ext-mbdb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mcoppb": {
+      "targetClaims": [
+        "ext-mcoppb-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mda": {
+      "targetClaims": [
+        "ext-mda-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdai": {
+      "targetClaims": [
+        "ext-mdai-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdea": {
+      "targetClaims": [
+        "ext-mdea-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdma": {
+      "targetClaims": [
+        "ext-mdma-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdpbp": {
+      "targetClaims": [
+        "ext-mdpbp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdphp": {
+      "targetClaims": [
+        "ext-mdphp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdppp": {
+      "targetClaims": [
+        "ext-mdppp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mdpv": {
+      "targetClaims": [
+        "ext-mdpv-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mebanazine": {
+      "targetClaims": [
+        "ext-mebanazine-target-0",
+        "ext-mebanazine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "mebeverine": {
+      "targetClaims": [
+        "ext-mebeverine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mebutamate": {
+      "targetClaims": [
+        "ext-mebutamate-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "mecamylamine": {
+      "targetClaims": [
+        "ext-mecamylamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "meclonazepam": {
+      "targetClaims": [
+        "ext-meclonazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "medazepam": {
+      "targetClaims": [
+        "ext-medazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "medetomidine": {
+      "targetClaims": [
+        "ext-medetomidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "medifoxamine": {
+      "targetClaims": [
+        "ext-medifoxamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mefenorex": {
+      "targetClaims": [
+        "ext-mefenorex-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "meladrazine": {
+      "targetClaims": [
+        "ext-meladrazine-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "melatonin": {
+      "targetClaims": [
+        "ext-melatonin-target-0",
+        "ext-melatonin-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "melitracen": {
+      "targetClaims": [
+        "ext-melitracen-target-0",
+        "ext-melitracen-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "memantine": {
+      "targetClaims": [
+        "ext-memantine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mepenzolate": {
+      "targetClaims": [
+        "ext-mepenzolate-target-0",
+        "ext-mepenzolate-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "meperidine": {
+      "targetClaims": [
+        "ext-meperidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mephedrone": {
+      "targetClaims": [
+        "ext-mephedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mephenoxalone": {
+      "targetClaims": [
+        "ext-mephenoxalone-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "mephentermine": {
+      "targetClaims": [
+        "ext-mephentermine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mephobarbital": {
+      "targetClaims": [
+        "ext-mephobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mepixanox": {
+      "targetClaims": [
+        "ext-mepixanox-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "meprobamate": {
+      "targetClaims": [
+        "ext-meprobamate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "meptazinol": {
+      "targetClaims": [
+        "ext-meptazinol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metaraminol": {
+      "targetClaims": [
+        "ext-metaraminol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methacholine": {
+      "targetClaims": [
+        "ext-methacholine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methantheline": {
+      "targetClaims": [
+        "ext-methantheline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methaqualone": {
+      "targetClaims": [
+        "ext-methaqualone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metharbital": {
+      "targetClaims": [
+        "ext-metharbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methiopropamine": {
+      "targetClaims": [
+        "ext-methiopropamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methocarbamol": {
+      "targetClaims": [
+        "ext-methocarbamol-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "methohexital": {
+      "targetClaims": [
+        "ext-methohexital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methoserpidine": {
+      "targetClaims": [
+        "ext-methoserpidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methoxamine": {
+      "targetClaims": [
+        "ext-methoxamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methoxyacetyl-fentanyl": {
+      "targetClaims": [
+        "ext-methoxyacetyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methoxyflurane": {
+      "targetClaims": [
+        "ext-methoxyflurane-target-0",
+        "ext-methoxyflurane-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "methoxyphenamine": {
+      "targetClaims": [
+        "ext-methoxyphenamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylatropine": {
+      "targetClaims": [
+        "ext-methylatropine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylclonazepam": {
+      "targetClaims": [
+        "ext-methylclonazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methyldopa": {
+      "targetClaims": [
+        "ext-methyldopa-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methyldopate": {
+      "targetClaims": [
+        "ext-methyldopate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylenedioxy-aminotetralin": {
+      "targetClaims": [
+        "ext-methylenedioxy-aminotetralin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylenedioxy-n-benzylcathinone": {
+      "targetClaims": [
+        "ext-methylenedioxy-n-benzylcathinone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylenedioxynitazene": {
+      "targetClaims": [
+        "ext-methylenedioxynitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylnaltrexone": {
+      "targetClaims": [
+        "ext-methylnaltrexone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylnitazene": {
+      "targetClaims": [
+        "ext-methylnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylone": {
+      "targetClaims": [
+        "ext-methylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "methylpentynol": {
+      "targetClaims": [
+        "ext-methylpentynol-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "methylscopolamine": {
+      "targetClaims": [
+        "ext-methylscopolamine-target-0",
+        "ext-methylscopolamine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "methyprylon": {
+      "targetClaims": [
+        "ext-methyprylon-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metixene": {
+      "targetClaims": [
+        "ext-metixene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metizolam": {
+      "targetClaims": [
+        "ext-metizolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metizoline": {
+      "targetClaims": [
+        "ext-metizoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metodesnitazene": {
+      "targetClaims": [
+        "ext-metodesnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "metonitazene": {
+      "targetClaims": [
+        "ext-metonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mexazolam": {
+      "targetClaims": [
+        "ext-mexazolam-target-0",
+        "ext-mexazolam-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "mexedrone": {
+      "targetClaims": [
+        "ext-mexedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mianserin": {
+      "targetClaims": [
+        "ext-mianserin-target-0",
+        "ext-mianserin-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "midodrine": {
+      "targetClaims": [
+        "ext-midodrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "milnacipran": {
+      "targetClaims": [
+        "ext-milnacipran-target-0",
+        "ext-milnacipran-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "minaprine": {
+      "targetClaims": [
+        "ext-minaprine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mirabegron": {
+      "targetClaims": [
+        "ext-mirabegron-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mitragynine": {
+      "targetClaims": [
+        "ext-mitragynine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mivacurium-chloride": {
+      "targetClaims": [
+        "ext-mivacurium-chloride-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mk-912": {
+      "targetClaims": [
+        "ext-mk-912-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ml381": {
+      "targetClaims": [
+        "ext-ml381-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "moclobemide": {
+      "targetClaims": [
+        "ext-moclobemide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "moppp": {
+      "targetClaims": [
+        "ext-moppp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "moxisylyte": {
+      "targetClaims": [
+        "ext-moxisylyte-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "moxonidine": {
+      "targetClaims": [
+        "ext-moxonidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mphp": {
+      "targetClaims": [
+        "ext-mphp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "mt-45": {
+      "targetClaims": [
+        "ext-mt-45-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-desethyl-etonitazene": {
+      "targetClaims": [
+        "ext-n-desethyl-etonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-desethyl-isotonitazene": {
+      "targetClaims": [
+        "ext-n-desethyl-isotonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-desethyl-protonitazene": {
+      "targetClaims": [
+        "ext-n-desethyl-protonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-ethyl-norketamine": {
+      "targetClaims": [
+        "ext-n-ethyl-norketamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-ethylhexedrone": {
+      "targetClaims": [
+        "ext-n-ethylhexedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-ethylpentedrone": {
+      "targetClaims": [
+        "ext-n-ethylpentedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-ethylpentylone": {
+      "targetClaims": [
+        "ext-n-ethylpentylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-n-dimethyltryptamine": {
+      "targetClaims": [
+        "ext-n-n-dimethyltryptamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-piperidinyl-etonitazene": {
+      "targetClaims": [
+        "ext-n-piperidinyl-etonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-piperidinyl-isotonitazene": {
+      "targetClaims": [
+        "ext-n-piperidinyl-isotonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-piperidinyl-metonitazene": {
+      "targetClaims": [
+        "ext-n-piperidinyl-metonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-piperidinyl-protonitazene": {
+      "targetClaims": [
+        "ext-n-piperidinyl-protonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-propyl-pentedrone": {
+      "targetClaims": [
+        "ext-n-propyl-pentedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-etodesnitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-etodesnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-etonitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-etonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-fluetonitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-fluetonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-isotonitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-isotonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-metodesnitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-metodesnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-metonitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-metonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "n-pyrrolidino-protonitazene": {
+      "targetClaims": [
+        "ext-n-pyrrolidino-protonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "naftopidil": {
+      "targetClaims": [
+        "ext-naftopidil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nalbuphine": {
+      "targetClaims": [
+        "ext-nalbuphine-target-0",
+        "ext-nalbuphine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "naldemedine": {
+      "targetClaims": [
+        "ext-naldemedine-target-0",
+        "ext-naldemedine-target-1",
+        "ext-naldemedine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "nalfurafine": {
+      "targetClaims": [
+        "ext-nalfurafine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nalmefene": {
+      "targetClaims": [
+        "ext-nalmefene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nalorphine": {
+      "targetClaims": [
+        "ext-nalorphine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "naloxegol": {
+      "targetClaims": [
+        "ext-naloxegol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "naltriben": {
+      "targetClaims": [
+        "ext-naltriben-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "naltrindole": {
+      "targetClaims": [
+        "ext-naltrindole-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "naphazoline": {
+      "targetClaims": [
+        "ext-naphazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "naphyrone": {
+      "targetClaims": [
+        "ext-naphyrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "narcobarbital": {
+      "targetClaims": [
+        "ext-narcobarbital-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "navacaprant": {
+      "targetClaims": [
+        "ext-navacaprant-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nefazodone": {
+      "targetClaims": [
+        "ext-nefazodone-target-0",
+        "ext-nefazodone-target-1",
+        "ext-nefazodone-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "nialamide": {
+      "targetClaims": [
+        "ext-nialamide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "niaprazine": {
+      "targetClaims": [
+        "ext-niaprazine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nicergoline": {
+      "targetClaims": [
+        "ext-nicergoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nicofetamide": {
+      "targetClaims": [
+        "ext-nicofetamide-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "nicomorphine": {
+      "targetClaims": [
+        "ext-nicomorphine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nifoxipam": {
+      "targetClaims": [
+        "ext-nifoxipam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "niguldipine": {
+      "targetClaims": [
+        "ext-niguldipine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nikethamide": {
+      "targetClaims": [
+        "ext-nikethamide-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "nimetazepam": {
+      "targetClaims": [
+        "ext-nimetazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nitrazepam": {
+      "targetClaims": [
+        "ext-nitrazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nitrazolam": {
+      "targetClaims": [
+        "ext-nitrazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nomifensine": {
+      "targetClaims": [
+        "ext-nomifensine-target-0",
+        "ext-nomifensine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "nor-2-mxe": {
+      "targetClaims": [
+        "ext-nor-2-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nor-4-mxe": {
+      "targetClaims": [
+        "ext-nor-4-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nor-binaltorphimine": {
+      "targetClaims": [
+        "ext-nor-binaltorphimine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nor-mxe": {
+      "targetClaims": [
+        "ext-nor-mxe-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "nordazepam": {
+      "targetClaims": [
+        "ext-nordazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "norfenefrine": {
+      "targetClaims": [
+        "ext-norfenefrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "norfludiazepam": {
+      "targetClaims": [
+        "ext-norfludiazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "norketamine": {
+      "targetClaims": [
+        "ext-norketamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "normethadone": {
+      "targetClaims": [
+        "ext-normethadone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "o-fluoro-acryl-fentanyl": {
+      "targetClaims": [
+        "ext-o-fluoro-acryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "o-fluoro-butyryl-fentanyl": {
+      "targetClaims": [
+        "ext-o-fluoro-butyryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "o-fluoro-fentanyl": {
+      "targetClaims": [
+        "ext-o-fluoro-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "o-fluoro-isobutyryl-fentanyl": {
+      "targetClaims": [
+        "ext-o-fluoro-isobutyryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "o-methyl-acetyl-fentanyl": {
+      "targetClaims": [
+        "ext-o-methyl-acetyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "o-methyl-fentanyl": {
+      "targetClaims": [
+        "ext-o-methyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "obidoxime": {
+      "targetClaims": [
+        "ext-obidoxime-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "octatropine-methylbromide": {
+      "targetClaims": [
+        "ext-octatropine-methylbromide-target-0",
+        "ext-octatropine-methylbromide-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "octopamine": {
+      "targetClaims": [
+        "ext-octopamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oliceridine": {
+      "targetClaims": [
+        "ext-oliceridine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "olodaterol": {
+      "targetClaims": [
+        "ext-olodaterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ondelopran": {
+      "targetClaims": [
+        "ext-ondelopran-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "opipramol": {
+      "targetClaims": [
+        "ext-opipramol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "orciprenaline": {
+      "targetClaims": [
+        "ext-orciprenaline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "orphenadrine": {
+      "targetClaims": [
+        "ext-orphenadrine-target-0",
+        "ext-orphenadrine-target-1",
+        "ext-orphenadrine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "osavampator": {
+      "targetClaims": [
+        "ext-osavampator-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "otilonium-bromide": {
+      "targetClaims": [
+        "ext-otilonium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxaflozane": {
+      "targetClaims": [
+        "ext-oxaflozane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxazepam": {
+      "targetClaims": [
+        "ext-oxazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxedrine": {
+      "targetClaims": [
+        "ext-oxedrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxitropium-bromide": {
+      "targetClaims": [
+        "ext-oxitropium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxotremorine": {
+      "targetClaims": [
+        "ext-oxotremorine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxybutynin": {
+      "targetClaims": [
+        "ext-oxybutynin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxymetazoline": {
+      "targetClaims": [
+        "ext-oxymetazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "oxymorphone": {
+      "targetClaims": [
+        "ext-oxymorphone-target-0",
+        "ext-oxymorphone-target-1",
+        "ext-oxymorphone-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "oxyphencyclimine": {
+      "targetClaims": [
+        "ext-oxyphencyclimine-target-0",
+        "ext-oxyphencyclimine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "oxyphenonium": {
+      "targetClaims": [
+        "ext-oxyphenonium-target-0",
+        "ext-oxyphenonium-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "p-chloro-fentanyl": {
+      "targetClaims": [
+        "ext-p-chloro-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "p-chloro-isobutyryl-fentanyl": {
+      "targetClaims": [
+        "ext-p-chloro-isobutyryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "p-fluoro-acryl-fentanyl": {
+      "targetClaims": [
+        "ext-p-fluoro-acryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "p-fluoro-fentanyl": {
+      "targetClaims": [
+        "ext-p-fluoro-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "p-fluoro-isobutyryl-fentanyl": {
+      "targetClaims": [
+        "ext-p-fluoro-isobutyryl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "p-methyl-cyclopropyl-fentanyl": {
+      "targetClaims": [
+        "ext-p-methyl-cyclopropyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "p-methyl-fentanyl": {
+      "targetClaims": [
+        "ext-p-methyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pancuronium": {
+      "targetClaims": [
+        "ext-pancuronium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "paraldehyde": {
+      "targetClaims": [
+        "ext-paraldehyde-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "paraoxon": {
+      "targetClaims": [
+        "ext-paraoxon-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pargyline": {
+      "targetClaims": [
+        "ext-pargyline-target-0",
+        "ext-pargyline-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "pcbn": {
+      "targetClaims": [
+        "ext-pcbn-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pcs1055": {
+      "targetClaims": [
+        "ext-pcs1055-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pd-102807": {
+      "targetClaims": [
+        "ext-pd-102807-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pemoline": {
+      "targetClaims": [
+        "ext-pemoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pentazocine": {
+      "targetClaims": [
+        "ext-pentazocine-target-0",
+        "ext-pentazocine-target-1",
+        "ext-pentazocine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "pentedrone": {
+      "targetClaims": [
+        "ext-pentedrone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pentetrazol": {
+      "targetClaims": [
+        "ext-pentetrazol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "penthienate": {
+      "targetClaims": [
+        "ext-penthienate-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "pentobarbital": {
+      "targetClaims": [
+        "ext-pentobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pentolonium": {
+      "targetClaims": [
+        "ext-pentolonium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pentylone": {
+      "targetClaims": [
+        "ext-pentylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pf3774076": {
+      "targetClaims": [
+        "ext-pf3774076-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "phenazepam": {
+      "targetClaims": [
+        "ext-phenazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "phenazocine": {
+      "targetClaims": [
+        "ext-phenazocine-target-0",
+        "ext-phenazocine-target-1",
+        "ext-phenazocine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "phendimetrazine": {
+      "targetClaims": [
+        "ext-phendimetrazine-target-0",
+        "ext-phendimetrazine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "phenglutarimide": {
+      "targetClaims": [
+        "ext-phenglutarimide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "phenibut": {
+      "targetClaims": [
+        "ext-phenibut-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pheniprazine": {
+      "targetClaims": [
+        "ext-pheniprazine-target-0",
+        "ext-pheniprazine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "phenmetrazine": {
+      "targetClaims": [
+        "ext-phenmetrazine-target-0",
+        "ext-phenmetrazine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "phenoperidine": {
+      "targetClaims": [
+        "ext-phenoperidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "phentermine": {
+      "targetClaims": [
+        "ext-phentermine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "phentolamine": {
+      "targetClaims": [
+        "ext-phentolamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "phenylpropanolamine": {
+      "targetClaims": [
+        "ext-phenylpropanolamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pholcodine": {
+      "targetClaims": [
+        "ext-pholcodine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "physostigmine": {
+      "targetClaims": [
+        "ext-physostigmine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pinazepam": {
+      "targetClaims": [
+        "ext-pinazepam-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "pipecuronium-bromide": {
+      "targetClaims": [
+        "ext-pipecuronium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pipenzolate": {
+      "targetClaims": [
+        "ext-pipenzolate-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "piperidolate": {
+      "targetClaims": [
+        "ext-piperidolate-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "pipradrol": {
+      "targetClaims": [
+        "ext-pipradrol-target-0",
+        "ext-pipradrol-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "pirbuterol": {
+      "targetClaims": [
+        "ext-pirbuterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pirenzepine": {
+      "targetClaims": [
+        "ext-pirenzepine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "piritramide": {
+      "targetClaims": [
+        "ext-piritramide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pirlindole": {
+      "targetClaims": [
+        "ext-pirlindole-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pitolisant": {
+      "targetClaims": [
+        "ext-pitolisant-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pivagabine": {
+      "targetClaims": [
+        "ext-pivagabine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pivaloyl-fentanyl": {
+      "targetClaims": [
+        "ext-pivaloyl-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pl017": {
+      "targetClaims": [
+        "ext-pl017-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pn6047": {
+      "targetClaims": [
+        "ext-pn6047-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "poldine": {
+      "targetClaims": [
+        "ext-poldine-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "pralidoxime": {
+      "targetClaims": [
+        "ext-pralidoxime-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "prazepam": {
+      "targetClaims": [
+        "ext-prazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pregabalin": {
+      "targetClaims": [
+        "ext-pregabalin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "prenalterol": {
+      "targetClaims": [
+        "ext-prenalterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pridinol": {
+      "targetClaims": [
+        "ext-pridinol-target-0",
+        "ext-pridinol-target-1",
+        "ext-pridinol-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "prifinium-bromide": {
+      "targetClaims": [
+        "ext-prifinium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "primidone": {
+      "targetClaims": [
+        "ext-primidone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "procaterol": {
+      "targetClaims": [
+        "ext-procaterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "procyclidine": {
+      "targetClaims": [
+        "ext-procyclidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "profenamine": {
+      "targetClaims": [
+        "ext-profenamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "prolintane": {
+      "targetClaims": [
+        "ext-prolintane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "promethazine": {
+      "targetClaims": [
+        "ext-promethazine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propafenone": {
+      "targetClaims": [
+        "ext-propafenone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propanidid": {
+      "targetClaims": [
+        "ext-propanidid-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propantheline": {
+      "targetClaims": [
+        "ext-propantheline-target-0",
+        "ext-propantheline-target-1",
+        "ext-propantheline-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "propentofylline": {
+      "targetClaims": [
+        "ext-propentofylline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propiomazine": {
+      "targetClaims": [
+        "ext-propiomazine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propiram": {
+      "targetClaims": [
+        "ext-propiram-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propiverine": {
+      "targetClaims": [
+        "ext-propiverine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propylnitazene": {
+      "targetClaims": [
+        "ext-propylnitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "propylone": {
+      "targetClaims": [
+        "ext-propylone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "protokylol": {
+      "targetClaims": [
+        "ext-protokylol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "protonitazene": {
+      "targetClaims": [
+        "ext-protonitazene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "protriptyline": {
+      "targetClaims": [
+        "ext-protriptyline-target-0",
+        "ext-protriptyline-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "proxibarbal": {
+      "targetClaims": [
+        "ext-proxibarbal-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "pseudoephedrine": {
+      "targetClaims": [
+        "ext-pseudoephedrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "psilocybin": {
+      "targetClaims": [
+        "ext-psilocybin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pv-8": {
+      "targetClaims": [
+        "ext-pv-8-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pv9": {
+      "targetClaims": [
+        "ext-pv9-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pyrazolam": {
+      "targetClaims": [
+        "ext-pyrazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pyridostigmine": {
+      "targetClaims": [
+        "ext-pyridostigmine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "pyrithyldione": {
+      "targetClaims": [
+        "ext-pyrithyldione-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "pyrovalerone": {
+      "targetClaims": [
+        "ext-pyrovalerone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "quazepam": {
+      "targetClaims": [
+        "ext-quazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "quinupramine": {
+      "targetClaims": [
+        "ext-quinupramine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "racemic-methyldopa": {
+      "targetClaims": [
+        "ext-racemic-methyldopa-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rapacuronium": {
+      "targetClaims": [
+        "ext-rapacuronium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "reboxetine": {
+      "targetClaims": [
+        "ext-reboxetine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rec15-2615": {
+      "targetClaims": [
+        "ext-rec15-2615-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "remimazolam": {
+      "targetClaims": [
+        "ext-remimazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "reposal": {
+      "targetClaims": [
+        "ext-reposal-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "reproterol": {
+      "targetClaims": [
+        "ext-reproterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rescinnamine": {
+      "targetClaims": [
+        "ext-rescinnamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "reserpine": {
+      "targetClaims": [
+        "ext-reserpine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "revefenacin": {
+      "targetClaims": [
+        "ext-revefenacin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rilmazolam": {
+      "targetClaims": [
+        "ext-rilmazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rilmenidine": {
+      "targetClaims": [
+        "ext-rilmenidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rimiterol": {
+      "targetClaims": [
+        "ext-rimiterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ritodrine": {
+      "targetClaims": [
+        "ext-ritodrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rivastigmine": {
+      "targetClaims": [
+        "ext-rivastigmine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ro64-6198": {
+      "targetClaims": [
+        "ext-ro64-6198-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rociverine": {
+      "targetClaims": [
+        "ext-rociverine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rocuronium-bromide": {
+      "targetClaims": [
+        "ext-rocuronium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rolicyclidine": {
+      "targetClaims": [
+        "ext-rolicyclidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rs100329": {
+      "targetClaims": [
+        "ext-rs100329-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rs17053": {
+      "targetClaims": [
+        "ext-rs17053-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rs79948": {
+      "targetClaims": [
+        "ext-rs79948-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "rx821002": {
+      "targetClaims": [
+        "ext-rx821002-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "salmeterol": {
+      "targetClaims": [
+        "ext-salmeterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "salvinorin-a": {
+      "targetClaims": [
+        "ext-salvinorin-a-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sb-612111": {
+      "targetClaims": [
+        "ext-sb-612111-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sb251023": {
+      "targetClaims": [
+        "ext-sb251023-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sch221510": {
+      "targetClaims": [
+        "ext-sch221510-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "scopolamine": {
+      "targetClaims": [
+        "ext-scopolamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sdz21009": {
+      "targetClaims": [
+        "ext-sdz21009-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "secbutabarbital": {
+      "targetClaims": [
+        "ext-secbutabarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "secobarbital": {
+      "targetClaims": [
+        "ext-secobarbital-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "selegiline": {
+      "targetClaims": [
+        "ext-selegiline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "seltorexant": {
+      "targetClaims": [
+        "ext-seltorexant-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sevoflurane": {
+      "targetClaims": [
+        "ext-sevoflurane-target-0",
+        "ext-sevoflurane-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "sibutramine": {
+      "targetClaims": [
+        "ext-sibutramine-target-0",
+        "ext-sibutramine-target-1",
+        "ext-sibutramine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "silodosin": {
+      "targetClaims": [
+        "ext-silodosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "skf86466": {
+      "targetClaims": [
+        "ext-skf86466-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "snap5089": {
+      "targetClaims": [
+        "ext-snap5089-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "snc80": {
+      "targetClaims": [
+        "ext-snc80-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sofpironium-bromide": {
+      "targetClaims": [
+        "ext-sofpironium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "solabegron": {
+      "targetClaims": [
+        "ext-solabegron-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "solifenacin": {
+      "targetClaims": [
+        "ext-solifenacin-target-0",
+        "ext-solifenacin-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "spiroxatrine": {
+      "targetClaims": [
+        "ext-spiroxatrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sr59230a": {
+      "targetClaims": [
+        "ext-sr59230a-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "st-91": {
+      "targetClaims": [
+        "ext-st-91-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "succinylcholine": {
+      "targetClaims": [
+        "ext-succinylcholine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sufentanil": {
+      "targetClaims": [
+        "ext-sufentanil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sunepitron": {
+      "targetClaims": [
+        "ext-sunepitron-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "sunobinop": {
+      "targetClaims": [
+        "ext-sunobinop-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tacrine": {
+      "targetClaims": [
+        "ext-tacrine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "talbutal": {
+      "targetClaims": [
+        "ext-talbutal-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tamsulosin": {
+      "targetClaims": [
+        "ext-tamsulosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tasimelteon": {
+      "targetClaims": [
+        "ext-tasimelteon-target-0",
+        "ext-tasimelteon-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "terazosin": {
+      "targetClaims": [
+        "ext-terazosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "terbutaline": {
+      "targetClaims": [
+        "ext-terbutaline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "terodiline": {
+      "targetClaims": [
+        "ext-terodiline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tetrahydrofuran-fentanyl": {
+      "targetClaims": [
+        "ext-tetrahydrofuran-fentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tetrazepam": {
+      "targetClaims": [
+        "ext-tetrazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tetryzoline": {
+      "targetClaims": [
+        "ext-tetryzoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "th-pvp": {
+      "targetClaims": [
+        "ext-th-pvp-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "thebacon": {
+      "targetClaims": [
+        "ext-thebacon-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "theobromine": {
+      "targetClaims": [
+        "ext-theobromine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "theodrenaline": {
+      "targetClaims": [
+        "ext-theodrenaline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "theophylline": {
+      "targetClaims": [
+        "ext-theophylline-target-0",
+        "ext-theophylline-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "thiamylal": {
+      "targetClaims": [
+        "ext-thiamylal-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "thionordiazepam": {
+      "targetClaims": [
+        "ext-thionordiazepam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "thiopental": {
+      "targetClaims": [
+        "ext-thiopental-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tianeptine": {
+      "targetClaims": [
+        "ext-tianeptine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tiemonium-iodide": {
+      "targetClaims": [
+        "ext-tiemonium-iodide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tiletamine": {
+      "targetClaims": [
+        "ext-tiletamine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tilidine": {
+      "targetClaims": [
+        "ext-tilidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "timepidium-bromide": {
+      "targetClaims": [
+        "ext-timepidium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tiotropium-bromide": {
+      "targetClaims": [
+        "ext-tiotropium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tiropramide": {
+      "targetClaims": [
+        "ext-tiropramide-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "tizanidine": {
+      "targetClaims": [
+        "ext-tizanidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tofisopam": {
+      "targetClaims": [
+        "ext-tofisopam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tolazoline": {
+      "targetClaims": [
+        "ext-tolazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tolonidine": {
+      "targetClaims": [
+        "ext-tolonidine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "toloxatone": {
+      "targetClaims": [
+        "ext-toloxatone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tolterodine": {
+      "targetClaims": [
+        "ext-tolterodine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tramazoline": {
+      "targetClaims": [
+        "ext-tramazoline-target-0",
+        "ext-tramazoline-target-1",
+        "ext-tramazoline-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "tretoquinol": {
+      "targetClaims": [
+        "ext-tretoquinol-target-0",
+        "ext-tretoquinol-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "triazolam": {
+      "targetClaims": [
+        "ext-triazolam-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "trichloroethylene": {
+      "targetClaims": [
+        "ext-trichloroethylene-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "triclofos": {
+      "targetClaims": [
+        "ext-triclofos-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tridihexethyl": {
+      "targetClaims": [
+        "ext-tridihexethyl-target-0",
+        "ext-tridihexethyl-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "trihexyphenidyl": {
+      "targetClaims": [
+        "ext-trihexyphenidyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "trimazosin": {
+      "targetClaims": [
+        "ext-trimazosin-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "trimebutine": {
+      "targetClaims": [
+        "ext-trimebutine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "trimetaphan": {
+      "targetClaims": [
+        "ext-trimetaphan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "trimipramine": {
+      "targetClaims": [
+        "ext-trimipramine-target-0",
+        "ext-trimipramine-target-1",
+        "ext-trimipramine-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "tropatepine": {
+      "targetClaims": [
+        "ext-tropatepine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tropicamide": {
+      "targetClaims": [
+        "ext-tropicamide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "trospium": {
+      "targetClaims": [
+        "ext-trospium-target-0",
+        "ext-trospium-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "tryptophan": {
+      "targetClaims": [
+        "ext-tryptophan-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tuaminoheptane": {
+      "targetClaims": [
+        "ext-tuaminoheptane-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tubocurarine": {
+      "targetClaims": [
+        "ext-tubocurarine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tulobuterol": {
+      "targetClaims": [
+        "ext-tulobuterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tymazoline": {
+      "targetClaims": [
+        "ext-tymazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "tyramine": {
+      "targetClaims": [
+        "ext-tyramine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "u-47700": {
+      "targetClaims": [
+        "ext-u-47700-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "u50488": {
+      "targetClaims": [
+        "ext-u50488-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "u69593": {
+      "targetClaims": [
+        "ext-u69593-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ufp-101": {
+      "targetClaims": [
+        "ext-ufp-101-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ufp-112": {
+      "targetClaims": [
+        "ext-ufp-112-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ufp-505": {
+      "targetClaims": [
+        "ext-ufp-505-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "ufp-512": {
+      "targetClaims": [
+        "ext-ufp-512-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "umeclidinium-bromide": {
+      "targetClaims": [
+        "ext-umeclidinium-bromide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "urapidil": {
+      "targetClaims": [
+        "ext-urapidil-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "valerylfentanyl": {
+      "targetClaims": [
+        "ext-valerylfentanyl-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "valethamate": {
+      "targetClaims": [
+        "ext-valethamate-target-0",
+        "ext-valethamate-target-1",
+        "ext-valethamate-target-2"
+      ],
+      "effectClaims": {}
+    },
+    "valnoctamide": {
+      "targetClaims": [
+        "ext-valnoctamide-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "varenicline": {
+      "targetClaims": [
+        "ext-varenicline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "vecuronium": {
+      "targetClaims": [
+        "ext-vecuronium-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "vibegron": {
+      "targetClaims": [
+        "ext-vibegron-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "vilanterol": {
+      "targetClaims": [
+        "ext-vilanterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "vilazodone": {
+      "targetClaims": [
+        "ext-vilazodone-target-0",
+        "ext-vilazodone-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "viloxazine": {
+      "targetClaims": [
+        "ext-viloxazine-target-0",
+        "ext-viloxazine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "viminol": {
+      "targetClaims": [
+        "ext-viminol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "vinbarbital": {
+      "targetClaims": [
+        "ext-vinbarbital-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "vinyl-ether": {
+      "targetClaims": [
+        "ext-vinyl-ether-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "vinylbital": {
+      "targetClaims": [
+        "ext-vinylbital-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "vornorexant": {
+      "targetClaims": [
+        "ext-vornorexant-target-0",
+        "ext-vornorexant-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "vu0255035": {
+      "targetClaims": [
+        "ext-vu0255035-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "wb-4101": {
+      "targetClaims": [
+        "ext-wb-4101-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "xamoterol": {
+      "targetClaims": [
+        "ext-xamoterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "xanomeline": {
+      "targetClaims": [
+        "ext-xanomeline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "xenon": {
+      "targetClaims": [
+        "ext-xenon-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "xylazine": {
+      "targetClaims": [
+        "ext-xylazine-target-0",
+        "ext-xylazine-target-1"
+      ],
+      "effectClaims": {}
+    },
+    "xylometazoline": {
+      "targetClaims": [
+        "ext-xylometazoline-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "yohimbine": {
+      "targetClaims": [
+        "ext-yohimbine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "zaleplon": {
+      "targetClaims": [
+        "ext-zaleplon-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "zimeldine": {
+      "targetClaims": [
+        "ext-zimeldine-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "zinterol": {
+      "targetClaims": [
+        "ext-zinterol-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "zolazepam": {
+      "targetClaims": [
+        "ext-zolazepam-target-0"
+      ],
+      "effectClaims": {},
+      "comparisonOnly": true
+    },
+    "zopiclone": {
+      "targetClaims": [
+        "ext-zopiclone-target-0"
+      ],
+      "effectClaims": {}
+    },
+    "zuranolone": {
+      "targetClaims": [
+        "ext-zuranolone-target-0",
+        "ext-zuranolone-target-1"
+      ],
+      "effectClaims": {}
+    }
+  }
+}

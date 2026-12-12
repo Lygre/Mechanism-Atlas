@@ -1,0 +1,3050 @@
+{
+  "ACHE": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000087085",
+      "tissue": "urinary bladder",
+      "nTPM": 1.3
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000087085",
+      "tissue": "bone marrow",
+      "nTPM": 7.8
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000087085",
+      "tissue": "hypothalamus",
+      "nTPM": 104.5
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000087085",
+      "tissue": "pituitary gland",
+      "nTPM": 8.1
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000087085",
+      "tissue": "retina",
+      "nTPM": 5.5
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000087085",
+      "tissue": "tongue",
+      "nTPM": 46.2
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000087085",
+      "tissue": "heart muscle",
+      "nTPM": 12.1
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000087085",
+      "tissue": "kidney",
+      "nTPM": 8.5
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000087085",
+      "tissue": "liver",
+      "nTPM": 4.0
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000087085",
+      "tissue": "lung",
+      "nTPM": 4.3
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000087085",
+      "tissue": "skeletal muscle",
+      "nTPM": 157.4
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000087085",
+      "tissue": "prostate",
+      "nTPM": 7.9
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000087085",
+      "tissue": "skin",
+      "nTPM": 1.3
+    }
+  ],
+  "ADORA1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000163485",
+      "tissue": "urinary bladder",
+      "nTPM": 1.5
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000163485",
+      "tissue": "spleen",
+      "nTPM": 6.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000163485",
+      "tissue": "basal ganglia",
+      "nTPM": 44.2
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000163485",
+      "tissue": "pancreas",
+      "nTPM": 12.8
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000163485",
+      "tissue": "retina",
+      "nTPM": 4.7
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000163485",
+      "tissue": "salivary gland",
+      "nTPM": 6.2
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000163485",
+      "tissue": "heart muscle",
+      "nTPM": 11.0
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000163485",
+      "tissue": "kidney",
+      "nTPM": 9.1
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000163485",
+      "tissue": "lung",
+      "nTPM": 1.7
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000163485",
+      "tissue": "skeletal muscle",
+      "nTPM": 1.7
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000163485",
+      "tissue": "testis",
+      "nTPM": 20.9
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000163485",
+      "tissue": "skin",
+      "nTPM": 4.4
+    }
+  ],
+  "ADORA2A": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000128271",
+      "tissue": "urinary bladder",
+      "nTPM": 5.1
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000128271",
+      "tissue": "appendix",
+      "cell": "endocrine cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000128271",
+      "tissue": "caudate",
+      "cell": "synapses",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000128271",
+      "tissue": "pituitary gland",
+      "nTPM": 6.5
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000128271",
+      "tissue": "retina",
+      "nTPM": 2.0
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000128271",
+      "tissue": "small intestine",
+      "cell": "endocrine cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000128271",
+      "tissue": "heart muscle",
+      "nTPM": 13.1
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000128271",
+      "tissue": "kidney",
+      "cell": "proximal tubules (cell body)",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000128271",
+      "tissue": "liver",
+      "nTPM": 14.2
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000128271",
+      "tissue": "lung",
+      "nTPM": 14.1
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000128271",
+      "tissue": "skeletal muscle",
+      "nTPM": 2.4
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000128271",
+      "tissue": "prostate",
+      "nTPM": 5.3
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000128271",
+      "tissue": "skin",
+      "nTPM": 1.5
+    }
+  ],
+  "ADRA1A": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000120907",
+      "tissue": "spleen",
+      "nTPM": 8.9
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000120907",
+      "tissue": "cerebral cortex",
+      "nTPM": 3.9
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000120907",
+      "tissue": "salivary gland",
+      "nTPM": 6.0
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000120907",
+      "tissue": "heart muscle",
+      "nTPM": 7.4
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000120907",
+      "tissue": "liver",
+      "nTPM": 58.3
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000120907",
+      "tissue": "lung",
+      "nTPM": 3.8
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000120907",
+      "tissue": "seminal vesicle",
+      "nTPM": 13.1
+    }
+  ],
+  "ADRA1B": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000170214",
+      "tissue": "spleen",
+      "nTPM": 11.3
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000170214",
+      "tissue": "cerebral cortex",
+      "nTPM": 8.9
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000170214",
+      "tissue": "adrenal gland",
+      "nTPM": 1.7
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000170214",
+      "tissue": "small intestine",
+      "nTPM": 1.3
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000170214",
+      "tissue": "heart muscle",
+      "nTPM": 1.9
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000170214",
+      "tissue": "kidney",
+      "nTPM": 3.8
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000170214",
+      "tissue": "liver",
+      "nTPM": 11.2
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000170214",
+      "tissue": "lung",
+      "nTPM": 3.9
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000170214",
+      "tissue": "fallopian tube",
+      "nTPM": 2.9
+    }
+  ],
+  "ADRA1D": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000171873",
+      "tissue": "urinary bladder",
+      "nTPM": 2.3
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000171873",
+      "tissue": "spleen",
+      "nTPM": 1.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000171873",
+      "tissue": "hippocampal formation",
+      "nTPM": 6.8
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000171873",
+      "tissue": "colon",
+      "nTPM": 1.9
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000171873",
+      "tissue": "lung",
+      "nTPM": 2.3
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000171873",
+      "tissue": "cervix",
+      "nTPM": 7.0
+    }
+  ],
+  "ADRA2A": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000150594",
+      "tissue": "urinary bladder",
+      "nTPM": 15.3
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000150594",
+      "tissue": "spleen",
+      "nTPM": 14.3
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000150594",
+      "tissue": "choroid plexus",
+      "nTPM": 6.4
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000150594",
+      "tissue": "pancreas",
+      "nTPM": 29.6
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000150594",
+      "tissue": "duodenum",
+      "nTPM": 9.7
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000150594",
+      "tissue": "heart muscle",
+      "nTPM": 2.0
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000150594",
+      "tissue": "kidney",
+      "nTPM": 5.8
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000150594",
+      "tissue": "gallbladder",
+      "nTPM": 19.3
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000150594",
+      "tissue": "lung",
+      "nTPM": 4.2
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000150594",
+      "tissue": "skeletal muscle",
+      "nTPM": 1.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000150594",
+      "tissue": "cervix",
+      "nTPM": 45.1
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000150594",
+      "tissue": "skin",
+      "nTPM": 10.5
+    }
+  ],
+  "ADRA2B": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000274286",
+      "tissue": "urinary bladder",
+      "nTPM": 2.4
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000274286",
+      "tissue": "spleen",
+      "nTPM": 8.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000274286",
+      "tissue": "choroid plexus",
+      "nTPM": 4.2
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000274286",
+      "tissue": "adrenal gland",
+      "nTPM": 2.0
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000274286",
+      "tissue": "tongue",
+      "nTPM": 4.8
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000274286",
+      "tissue": "heart muscle",
+      "nTPM": 9.8
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000274286",
+      "tissue": "kidney",
+      "nTPM": 4.9
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000274286",
+      "tissue": "liver",
+      "nTPM": 6.8
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000274286",
+      "tissue": "skeletal muscle",
+      "nTPM": 6.2
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000274286",
+      "tissue": "epididymis",
+      "nTPM": 3.7
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000274286",
+      "tissue": "skin",
+      "nTPM": 1.9
+    }
+  ],
+  "ADRA2C": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000184160",
+      "tissue": "urinary bladder",
+      "nTPM": 4.1
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000184160",
+      "tissue": "spleen",
+      "nTPM": 21.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000184160",
+      "tissue": "basal ganglia",
+      "nTPM": 25.8
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000184160",
+      "tissue": "pituitary gland",
+      "nTPM": 4.7
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000184160",
+      "tissue": "small intestine",
+      "nTPM": 3.1
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000184160",
+      "tissue": "heart muscle",
+      "nTPM": 7.4
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000184160",
+      "tissue": "kidney",
+      "nTPM": 31.9
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000184160",
+      "tissue": "lung",
+      "nTPM": 4.0
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000184160",
+      "tissue": "skeletal muscle",
+      "nTPM": 3.4
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000184160",
+      "tissue": "cervix",
+      "nTPM": 82.1
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000184160",
+      "tissue": "skin",
+      "nTPM": 7.1
+    }
+  ],
+  "ADRB1": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000043591",
+      "tissue": "spleen",
+      "nTPM": 1.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000043591",
+      "tissue": "hippocampus",
+      "cell": "neuronal cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000043591",
+      "tissue": "pancreas",
+      "nTPM": 1.3
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000043591",
+      "tissue": "retina",
+      "nTPM": 2.0
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000043591",
+      "tissue": "salivary gland",
+      "nTPM": 5.2
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000043591",
+      "tissue": "heart muscle",
+      "cell": "cardiomyocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000043591",
+      "tissue": "kidney",
+      "cell": "proximal tubules (cell body)",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000043591",
+      "tissue": "liver",
+      "nTPM": 1.4
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000043591",
+      "tissue": "lung",
+      "nTPM": 12.7
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000043591",
+      "tissue": "skeletal muscle",
+      "nTPM": 2.2
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000043591",
+      "tissue": "placenta",
+      "cell": "trophoblastic cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    }
+  ],
+  "ADRB2": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000169252",
+      "tissue": "urinary bladder",
+      "nTPM": 6.6
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000169252",
+      "tissue": "bone marrow",
+      "nTPM": 12.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000169252",
+      "tissue": "cerebral cortex",
+      "nTPM": 1.7
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000169252",
+      "tissue": "parathyroid gland",
+      "nTPM": 2.1
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000169252",
+      "tissue": "esophagus",
+      "nTPM": 14.6
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000169252",
+      "tissue": "heart muscle",
+      "nTPM": 6.5
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000169252",
+      "tissue": "kidney",
+      "nTPM": 1.0
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000169252",
+      "tissue": "liver",
+      "nTPM": 13.8
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000169252",
+      "tissue": "lung",
+      "nTPM": 18.9
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000169252",
+      "tissue": "skeletal muscle",
+      "nTPM": 11.2
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000169252",
+      "tissue": "breast",
+      "nTPM": 18.1
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000169252",
+      "tissue": "skin",
+      "nTPM": 21.2
+    }
+  ],
+  "ADRB3": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000188778",
+      "tissue": "urinary bladder",
+      "nTPM": 4.5
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000188778",
+      "tissue": "stomach",
+      "nTPM": 2.0
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000188778",
+      "tissue": "gallbladder",
+      "nTPM": 1.6
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000188778",
+      "tissue": "ovary",
+      "nTPM": 11.3
+    }
+  ],
+  "CACNA2D1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000153956",
+      "tissue": "urinary bladder",
+      "nTPM": 6.3
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000153956",
+      "tissue": "spleen",
+      "nTPM": 3.7
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000153956",
+      "tissue": "hippocampus",
+      "cell": "neuronal cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000153956",
+      "tissue": "thyroid gland",
+      "nTPM": 14.2
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000153956",
+      "tissue": "retina",
+      "nTPM": 8.0
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000153956",
+      "tissue": "colon",
+      "cell": "peripheral nerve/ganglion",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000153956",
+      "tissue": "heart muscle",
+      "cell": "cardiomyocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000153956",
+      "tissue": "kidney",
+      "nTPM": 5.9
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000153956",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000153956",
+      "tissue": "lung",
+      "nTPM": 2.8
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000153956",
+      "tissue": "skeletal muscle",
+      "cell": "myocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000153956",
+      "tissue": "ovary",
+      "cell": "ovarian stroma cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000153956",
+      "tissue": "skin 1",
+      "cell": "melanocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    }
+  ],
+  "CHRM1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000168539",
+      "tissue": "cerebellum",
+      "cell": "white matter cells - cytoplasm/membrane",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000168539",
+      "tissue": "adrenal gland",
+      "nTPM": 3.2
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000168539",
+      "tissue": "rectum",
+      "cell": "peripheral nerve/ganglion",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000168539",
+      "tissue": "kidney",
+      "cell": "cells in glomeruli",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000168539",
+      "tissue": "lung",
+      "nTPM": 2.4
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000168539",
+      "tissue": "testis",
+      "cell": "cells in seminiferous ducts",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000168539",
+      "tissue": "skin",
+      "nTPM": 2.7
+    }
+  ],
+  "CHRM2": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000181072",
+      "tissue": "urinary bladder",
+      "nTPM": 8.6
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000181072",
+      "tissue": "appendix",
+      "nTPM": 1.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000181072",
+      "tissue": "hypothalamus",
+      "nTPM": 1.1
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000181072",
+      "tissue": "colon",
+      "nTPM": 20.5
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000181072",
+      "tissue": "heart muscle",
+      "nTPM": 34.9
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000181072",
+      "tissue": "gallbladder",
+      "nTPM": 10.3
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000181072",
+      "tissue": "placenta",
+      "nTPM": 1.4
+    }
+  ],
+  "CHRM3": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000133019",
+      "tissue": "urinary bladder",
+      "nTPM": 6.8
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000133019",
+      "tissue": "cerebral cortex",
+      "nTPM": 9.7
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000133019",
+      "tissue": "pancreas",
+      "nTPM": 10.3
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000133019",
+      "tissue": "retina",
+      "nTPM": 1.6
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000133019",
+      "tissue": "salivary gland",
+      "nTPM": 17.0
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000133019",
+      "tissue": "kidney",
+      "nTPM": 1.1
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000133019",
+      "tissue": "lung",
+      "nTPM": 1.1
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000133019",
+      "tissue": "ovary",
+      "nTPM": 4.3
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000133019",
+      "tissue": "skin",
+      "nTPM": 1.2
+    }
+  ],
+  "CHRM4": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000180720",
+      "tissue": "spleen",
+      "nTPM": 14.9
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000180720",
+      "tissue": "cerebral cortex",
+      "cell": "neuropil",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000180720",
+      "tissue": "pituitary gland",
+      "nTPM": 1.2
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000180720",
+      "tissue": "retina",
+      "nTPM": 3.0
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000180720",
+      "tissue": "stomach 1",
+      "cell": "glandular cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000180720",
+      "tissue": "testis",
+      "nTPM": 4.9
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000180720",
+      "tissue": "skin",
+      "nTPM": 1.9
+    }
+  ],
+  "CHRM5": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000184984",
+      "tissue": "spinal cord",
+      "nTPM": 8.7
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000184984",
+      "tissue": "retina",
+      "nTPM": 1.2
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000184984",
+      "tissue": "placenta",
+      "nTPM": 1.5
+    }
+  ],
+  "CHRNA1": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000138435",
+      "tissue": "tonsil",
+      "nTPM": 1.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000138435",
+      "tissue": "hippocampal formation",
+      "nTPM": 6.2
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000138435",
+      "tissue": "pituitary gland",
+      "nTPM": 3.2
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000138435",
+      "tissue": "tongue",
+      "nTPM": 19.7
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000138435",
+      "tissue": "heart muscle",
+      "cell": "cardiomyocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000138435",
+      "tissue": "skeletal muscle",
+      "cell": "myocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000138435",
+      "tissue": "prostate",
+      "nTPM": 2.0
+    }
+  ],
+  "CHRNA3": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000080644",
+      "tissue": "thymus",
+      "nTPM": 64.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000080644",
+      "tissue": "cerebellum",
+      "nTPM": 4.8
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000080644",
+      "tissue": "adrenal gland",
+      "nTPM": 38.1
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000080644",
+      "tissue": "retina",
+      "cell": "photoreceptor cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000080644",
+      "tissue": "colon",
+      "nTPM": 7.8
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000080644",
+      "tissue": "testis",
+      "nTPM": 1.0
+    }
+  ],
+  "CHRNA4": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000101204",
+      "tissue": "spleen",
+      "nTPM": 2.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000101204",
+      "tissue": "midbrain",
+      "nTPM": 14.3
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000101204",
+      "tissue": "parathyroid gland",
+      "nTPM": 12.3
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000101204",
+      "tissue": "retina",
+      "nTPM": 3.1
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000101204",
+      "tissue": "kidney",
+      "nTPM": 3.3
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000101204",
+      "tissue": "liver",
+      "nTPM": 56.6
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000101204",
+      "tissue": "testis",
+      "nTPM": 1.5
+    }
+  ],
+  "CHRNA7": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000175344",
+      "tissue": "urinary bladder",
+      "cell": "urothelial cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000175344",
+      "tissue": "tonsil",
+      "cell": "squamous epithelial cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000175344",
+      "tissue": "hippocampus",
+      "cell": "neuronal cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000175344",
+      "tissue": "parathyroid gland",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000175344",
+      "tissue": "retina",
+      "nTPM": 2.5
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000175344",
+      "tissue": "small intestine",
+      "cell": "endocrine cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000175344",
+      "tissue": "heart muscle",
+      "cell": "cardiomyocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000175344",
+      "tissue": "kidney",
+      "cell": "cells in tubules",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000175344",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000175344",
+      "tissue": "bronchus",
+      "cell": "respiratory epithelial cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000175344",
+      "tissue": "skeletal muscle",
+      "cell": "myocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000175344",
+      "tissue": "ovary",
+      "cell": "follicle cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000175344",
+      "tissue": "skin 2",
+      "cell": "epidermal cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    }
+  ],
+  "CHRNB2": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000160716",
+      "tissue": "cerebral cortex",
+      "nTPM": 14.3
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000160716",
+      "tissue": "pituitary gland",
+      "nTPM": 3.5
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000160716",
+      "tissue": "retina",
+      "nTPM": 8.0
+    }
+  ],
+  "DDC": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000132437",
+      "tissue": "appendix",
+      "cell": "endocrine cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000132437",
+      "tissue": "cerebellum",
+      "cell": "synaptic glomeruli - capsule",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000132437",
+      "tissue": "adrenal gland",
+      "cell": "glandular cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000132437",
+      "tissue": "retina",
+      "nTPM": 170.3
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000132437",
+      "tissue": "small intestine",
+      "cell": "endocrine cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000132437",
+      "tissue": "kidney",
+      "cell": "proximal tubules (cell body)",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000132437",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000132437",
+      "tissue": "bronchus",
+      "cell": "respiratory epithelial cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000132437",
+      "tissue": "testis",
+      "cell": "sertoli cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    }
+  ],
+  "DRD1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000184845",
+      "tissue": "basal ganglia",
+      "nTPM": 25.9
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000184845",
+      "tissue": "retina",
+      "nTPM": 8.2
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000184845",
+      "tissue": "liver",
+      "nTPM": 1.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000184845",
+      "tissue": "prostate",
+      "nTPM": 1.0
+    }
+  ],
+  "GABBR1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000204681",
+      "tissue": "urinary bladder",
+      "nTPM": 24.4
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000204681",
+      "tissue": "spleen",
+      "nTPM": 38.1
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000204681",
+      "tissue": "basal ganglia",
+      "nTPM": 228.8
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000204681",
+      "tissue": "pituitary gland",
+      "nTPM": 29.9
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000204681",
+      "tissue": "retina",
+      "nTPM": 11.4
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000204681",
+      "tissue": "colon",
+      "nTPM": 32.4
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000204681",
+      "tissue": "heart muscle",
+      "nTPM": 27.4
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000204681",
+      "tissue": "kidney",
+      "nTPM": 16.4
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000204681",
+      "tissue": "liver",
+      "nTPM": 4.6
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000204681",
+      "tissue": "lung",
+      "nTPM": 20.0
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000204681",
+      "tissue": "skeletal muscle",
+      "nTPM": 5.9
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000204681",
+      "tissue": "cervix",
+      "nTPM": 43.8
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000204681",
+      "tissue": "skin",
+      "nTPM": 18.6
+    }
+  ],
+  "GABBR2": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000136928",
+      "tissue": "cerebral cortex",
+      "cell": "neuropil",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000136928",
+      "tissue": "adrenal gland",
+      "nTPM": 3.5
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000136928",
+      "tissue": "retina",
+      "nTPM": 8.3
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000136928",
+      "tissue": "rectum",
+      "cell": "peripheral nerve/ganglion",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000136928",
+      "tissue": "skeletal muscle",
+      "nTPM": 2.7
+    }
+  ],
+  "GABRA1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000022355",
+      "tissue": "cerebral cortex",
+      "cell": "neuropil",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000022355",
+      "tissue": "adrenal gland",
+      "nTPM": 1.1
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000022355",
+      "tissue": "retina",
+      "nTPM": 17.3
+    }
+  ],
+  "GABRA2": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000151834",
+      "tissue": "spleen",
+      "nTPM": 1.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000151834",
+      "tissue": "cerebral cortex",
+      "nTPM": 38.6
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000151834",
+      "tissue": "retina",
+      "nTPM": 2.3
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000151834",
+      "tissue": "small intestine",
+      "nTPM": 5.8
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000151834",
+      "tissue": "kidney",
+      "nTPM": 6.1
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000151834",
+      "tissue": "epididymis",
+      "nTPM": 8.6
+    }
+  ],
+  "GABRA3": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000011677",
+      "tissue": "choroid plexus",
+      "nTPM": 33.0
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000011677",
+      "tissue": "retina",
+      "nTPM": 8.7
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000011677",
+      "tissue": "placenta",
+      "nTPM": 2.8
+    }
+  ],
+  "GABRA4": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000109158",
+      "tissue": "cerebral cortex",
+      "nTPM": 9.7
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000109158",
+      "tissue": "heart muscle",
+      "nTPM": 2.4
+    }
+  ],
+  "GABRB2": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000145864",
+      "tissue": "spleen",
+      "nTPM": 2.3
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000145864",
+      "tissue": "cerebellum",
+      "cell": "synaptic glomeruli - core",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000145864",
+      "tissue": "adrenal gland",
+      "nTPM": 2.2
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000145864",
+      "tissue": "retina",
+      "nTPM": 6.3
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000145864",
+      "tissue": "duodenum",
+      "nTPM": 1.2
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000145864",
+      "tissue": "kidney",
+      "nTPM": 1.7
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000145864",
+      "tissue": "epididymis",
+      "nTPM": 3.4
+    }
+  ],
+  "GABRG2": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000113327",
+      "tissue": "bone marrow",
+      "nTPM": 1.9
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000113327",
+      "tissue": "cerebral cortex",
+      "nTPM": 42.1
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000113327",
+      "tissue": "adrenal gland",
+      "nTPM": 4.5
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000113327",
+      "tissue": "retina",
+      "nTPM": 10.8
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000113327",
+      "tissue": "stomach",
+      "nTPM": 1.9
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000113327",
+      "tissue": "gallbladder",
+      "nTPM": 2.4
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000113327",
+      "tissue": "placenta",
+      "nTPM": 2.0
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000113327",
+      "tissue": "skin",
+      "nTPM": 1.1
+    }
+  ],
+  "GLRA1": [
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000145888",
+      "tissue": "retina",
+      "nTPM": 2.4
+    }
+  ],
+  "GRIA1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000155511",
+      "tissue": "cerebellum",
+      "cell": "processes in molecular layer",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000155511",
+      "tissue": "pituitary gland",
+      "nTPM": 1.2
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000155511",
+      "tissue": "retina",
+      "nTPM": 30.8
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000155511",
+      "tissue": "lung",
+      "nTPM": 9.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000155511",
+      "tissue": "testis",
+      "nTPM": 1.1
+    }
+  ],
+  "GRIN1": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000176884",
+      "tissue": "appendix",
+      "cell": "glandular cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000176884",
+      "tissue": "hippocampus",
+      "cell": "synapses",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000176884",
+      "tissue": "adrenal gland",
+      "cell": "glandular cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000176884",
+      "tissue": "retina",
+      "nTPM": 3.3
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000176884",
+      "tissue": "small intestine",
+      "cell": "glandular cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000176884",
+      "tissue": "bronchus",
+      "cell": "respiratory epithelial cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000176884",
+      "tissue": "testis",
+      "cell": "cells in seminiferous ducts",
+      "level": "Low",
+      "reliability": "Enhanced"
+    }
+  ],
+  "GRIN2B": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000273079",
+      "tissue": "cerebral cortex",
+      "nTPM": 7.1
+    }
+  ],
+  "HCRTR1": [
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000121764",
+      "tissue": "adrenal gland",
+      "nTPM": 1.1
+    }
+  ],
+  "HCRTR2": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000137252",
+      "tissue": "cerebellum",
+      "cell": "granular cells - cytoplasm/membrane",
+      "level": "High",
+      "reliability": "Enhanced"
+    }
+  ],
+  "HRH1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000196639",
+      "tissue": "urinary bladder",
+      "nTPM": 13.8
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000196639",
+      "tissue": "appendix",
+      "nTPM": 3.1
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000196639",
+      "tissue": "cerebral cortex",
+      "nTPM": 6.8
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000196639",
+      "tissue": "adrenal gland",
+      "nTPM": 2.9
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000196639",
+      "tissue": "colon",
+      "nTPM": 8.5
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000196639",
+      "tissue": "heart muscle",
+      "nTPM": 1.5
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000196639",
+      "tissue": "kidney",
+      "nTPM": 4.1
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000196639",
+      "tissue": "gallbladder",
+      "nTPM": 6.8
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000196639",
+      "tissue": "lung",
+      "nTPM": 4.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000196639",
+      "tissue": "fallopian tube",
+      "nTPM": 7.1
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000196639",
+      "tissue": "skin",
+      "nTPM": 4.9
+    }
+  ],
+  "HRH3": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000101180",
+      "tissue": "basal ganglia",
+      "nTPM": 54.1
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000101180",
+      "tissue": "pituitary gland",
+      "nTPM": 2.0
+    }
+  ],
+  "HTR1A": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000178394",
+      "tissue": "cerebral cortex",
+      "nTPM": 2.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000178394",
+      "tissue": "ovary",
+      "nTPM": 1.4
+    }
+  ],
+  "HTR2A": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000102468",
+      "tissue": "cerebellum",
+      "cell": "processes in white matter",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000102468",
+      "tissue": "gallbladder",
+      "nTPM": 1.5
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000102468",
+      "tissue": "testis",
+      "cell": "spermatogonia cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    }
+  ],
+  "HTR2C": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000147246",
+      "tissue": "choroid plexus",
+      "nTPM": 107.4
+    }
+  ],
+  "KCNH2": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000055118",
+      "tissue": "urinary bladder",
+      "nTPM": 12.4
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000055118",
+      "tissue": "bone marrow",
+      "nTPM": 40.8
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000055118",
+      "tissue": "cerebellum",
+      "nTPM": 35.4
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000055118",
+      "tissue": "pituitary gland",
+      "nTPM": 42.1
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000055118",
+      "tissue": "retina",
+      "nTPM": 5.6
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000055118",
+      "tissue": "colon",
+      "nTPM": 34.9
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000055118",
+      "tissue": "heart muscle",
+      "nTPM": 28.7
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000055118",
+      "tissue": "kidney",
+      "nTPM": 1.1
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000055118",
+      "tissue": "gallbladder",
+      "nTPM": 2.7
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000055118",
+      "tissue": "lung",
+      "nTPM": 2.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000055118",
+      "tissue": "testis",
+      "nTPM": 29.9
+    }
+  ],
+  "KCNK3": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000171303",
+      "tissue": "urinary bladder",
+      "nTPM": 3.0
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000171303",
+      "tissue": "appendix",
+      "nTPM": 1.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000171303",
+      "tissue": "cerebellum",
+      "nTPM": 8.5
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000171303",
+      "tissue": "adrenal gland",
+      "nTPM": 170.2
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000171303",
+      "tissue": "retina",
+      "nTPM": 3.1
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000171303",
+      "tissue": "colon",
+      "nTPM": 4.6
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000171303",
+      "tissue": "heart muscle",
+      "nTPM": 10.3
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000171303",
+      "tissue": "kidney",
+      "nTPM": 2.5
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000171303",
+      "tissue": "gallbladder",
+      "nTPM": 1.1
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000171303",
+      "tissue": "lung",
+      "nTPM": 23.2
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000171303",
+      "tissue": "placenta",
+      "nTPM": 23.7
+    }
+  ],
+  "KCNK9": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000169427",
+      "tissue": "cerebellum",
+      "nTPM": 9.2
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000169427",
+      "tissue": "adrenal gland",
+      "nTPM": 1.5
+    }
+  ],
+  "KCNMA1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000156113",
+      "tissue": "urinary bladder",
+      "nTPM": 42.8
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000156113",
+      "tissue": "spleen",
+      "nTPM": 23.6
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000156113",
+      "tissue": "cerebral cortex",
+      "nTPM": 36.7
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000156113",
+      "tissue": "pituitary gland",
+      "nTPM": 26.2
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000156113",
+      "tissue": "retina",
+      "nTPM": 39.0
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000156113",
+      "tissue": "colon",
+      "nTPM": 114.2
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000156113",
+      "tissue": "heart muscle",
+      "nTPM": 3.9
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000156113",
+      "tissue": "kidney",
+      "nTPM": 11.0
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000156113",
+      "tissue": "gallbladder",
+      "nTPM": 21.9
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000156113",
+      "tissue": "lung",
+      "nTPM": 9.3
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000156113",
+      "tissue": "skeletal muscle",
+      "nTPM": 93.2
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000156113",
+      "tissue": "endometrium",
+      "nTPM": 134.1
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000156113",
+      "tissue": "skin",
+      "nTPM": 4.9
+    }
+  ],
+  "MAOA": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000189221",
+      "tissue": "urinary bladder",
+      "cell": "urothelial cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000189221",
+      "tissue": "appendix",
+      "cell": "goblet cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000189221",
+      "tissue": "cerebral cortex",
+      "cell": "endothelial cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000189221",
+      "tissue": "thyroid gland",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000189221",
+      "tissue": "retina",
+      "nTPM": 25.4
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000189221",
+      "tissue": "stomach 2",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000189221",
+      "tissue": "heart muscle",
+      "cell": "cardiomyocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000189221",
+      "tissue": "kidney",
+      "cell": "proximal tubules (cell body)",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000189221",
+      "tissue": "gallbladder",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000189221",
+      "tissue": "lung",
+      "cell": "alveolar cells type II",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000189221",
+      "tissue": "skeletal muscle",
+      "cell": "myocytes",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000189221",
+      "tissue": "testis",
+      "cell": "sertoli cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000189221",
+      "tissue": "skin 2",
+      "cell": "epidermal cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    }
+  ],
+  "MAOB": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000069535",
+      "tissue": "urinary bladder",
+      "cell": "urothelial cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000069535",
+      "tissue": "lymph node",
+      "cell": "germinal center cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000069535",
+      "tissue": "cerebral cortex",
+      "cell": "neuropil",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000069535",
+      "tissue": "thyroid gland",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000069535",
+      "tissue": "retina",
+      "nTPM": 13.5
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000069535",
+      "tissue": "stomach 1",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000069535",
+      "tissue": "heart muscle",
+      "cell": "cardiomyocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000069535",
+      "tissue": "kidney",
+      "cell": "proximal tubules (cell body)",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000069535",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000069535",
+      "tissue": "lung",
+      "cell": "alveolar cells type II",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000069535",
+      "tissue": "skeletal muscle",
+      "cell": "myocytes",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000069535",
+      "tissue": "testis",
+      "cell": "Leydig cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000069535",
+      "tissue": "skin 1",
+      "cell": "fibroblasts",
+      "level": "High",
+      "reliability": "Enhanced"
+    }
+  ],
+  "MTNR1A": [
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000168412",
+      "tissue": "kidney",
+      "nTPM": 1.8
+    }
+  ],
+  "MTNR1B": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000134640",
+      "tissue": "hippocampus",
+      "cell": "glial cells",
+      "level": "High",
+      "reliability": "Supported"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000134640",
+      "tissue": "thyroid gland",
+      "cell": "glandular cells",
+      "level": "Medium",
+      "reliability": "Supported"
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000134640",
+      "tissue": "retina",
+      "cell": "nerve fiber layer",
+      "level": "High",
+      "reliability": "Supported"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000134640",
+      "tissue": "placenta",
+      "cell": "decidual cells",
+      "level": "Medium",
+      "reliability": "Supported"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000134640",
+      "tissue": "skin 1",
+      "cell": "fibroblasts",
+      "level": "Medium",
+      "reliability": "Supported"
+    }
+  ],
+  "OPRD1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000116329",
+      "tissue": "cerebral cortex",
+      "nTPM": 2.8
+    }
+  ],
+  "OPRK1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000082556",
+      "tissue": "cerebral cortex",
+      "cell": "neuronal cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000082556",
+      "tissue": "skeletal muscle",
+      "nTPM": 1.1
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000082556",
+      "tissue": "prostate",
+      "cell": "glandular cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    }
+  ],
+  "OPRL1": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000125510",
+      "tissue": "spleen",
+      "nTPM": 4.4
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000125510",
+      "tissue": "cerebral cortex",
+      "nTPM": 12.8
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000125510",
+      "tissue": "pituitary gland",
+      "nTPM": 1.7
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000125510",
+      "tissue": "small intestine",
+      "nTPM": 1.4
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000125510",
+      "tissue": "lung",
+      "nTPM": 1.3
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000125510",
+      "tissue": "testis",
+      "nTPM": 6.5
+    }
+  ],
+  "OPRM1": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000112038",
+      "tissue": "cerebellum",
+      "nTPM": 2.1
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000112038",
+      "tissue": "esophagus",
+      "nTPM": 1.0
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000112038",
+      "tissue": "testis",
+      "cell": "sertoli cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    }
+  ],
+  "P2RX7": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000089041",
+      "tissue": "urinary bladder",
+      "nTPM": 2.2
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000089041",
+      "tissue": "spleen",
+      "nTPM": 5.8
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000089041",
+      "tissue": "spinal cord",
+      "nTPM": 21.7
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000089041",
+      "tissue": "adrenal gland",
+      "nTPM": 2.4
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000089041",
+      "tissue": "colon",
+      "nTPM": 3.5
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000089041",
+      "tissue": "heart muscle",
+      "nTPM": 1.3
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000089041",
+      "tissue": "liver",
+      "nTPM": 4.4
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000089041",
+      "tissue": "lung",
+      "nTPM": 6.3
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000089041",
+      "tissue": "ovary",
+      "nTPM": 6.2
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000089041",
+      "tissue": "skin",
+      "nTPM": 12.8
+    }
+  ],
+  "PDE4A": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000065989",
+      "tissue": "urinary bladder",
+      "nTPM": 8.0
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000065989",
+      "tissue": "spleen",
+      "nTPM": 8.0
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000065989",
+      "tissue": "cerebral cortex",
+      "nTPM": 25.7
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000065989",
+      "tissue": "parathyroid gland",
+      "nTPM": 21.4
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000065989",
+      "tissue": "retina",
+      "nTPM": 5.1
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000065989",
+      "tissue": "tongue",
+      "nTPM": 16.2
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000065989",
+      "tissue": "heart muscle",
+      "nTPM": 12.1
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000065989",
+      "tissue": "kidney",
+      "nTPM": 6.8
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000065989",
+      "tissue": "gallbladder",
+      "nTPM": 6.3
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000065989",
+      "tissue": "lung",
+      "nTPM": 12.6
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000065989",
+      "tissue": "skeletal muscle",
+      "nTPM": 36.6
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000065989",
+      "tissue": "testis",
+      "nTPM": 23.8
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000065989",
+      "tissue": "skin",
+      "nTPM": 5.2
+    }
+  ],
+  "SCN5A": [
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000183873",
+      "tissue": "retina",
+      "nTPM": 2.0
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000183873",
+      "tissue": "heart muscle",
+      "nTPM": 41.3
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000183873",
+      "tissue": "skeletal muscle",
+      "nTPM": 1.6
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000183873",
+      "tissue": "cervix",
+      "nTPM": 1.7
+    }
+  ],
+  "SCN9A": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000169432",
+      "tissue": "spleen",
+      "nTPM": 3.0
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000169432",
+      "tissue": "hypothalamus",
+      "nTPM": 6.1
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000169432",
+      "tissue": "pancreas",
+      "nTPM": 1.9
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000169432",
+      "tissue": "colon",
+      "nTPM": 3.1
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000169432",
+      "tissue": "kidney",
+      "nTPM": 1.6
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000169432",
+      "tissue": "liver",
+      "nTPM": 3.7
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000169432",
+      "tissue": "lung",
+      "nTPM": 1.9
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000169432",
+      "tissue": "testis",
+      "nTPM": 4.8
+    }
+  ],
+  "SLC18A2": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000165646",
+      "tissue": "urinary bladder",
+      "nTPM": 2.8
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000165646",
+      "tissue": "tonsil",
+      "cell": "non-germinal center cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000165646",
+      "tissue": "caudate",
+      "cell": "neuronal projections",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000165646",
+      "tissue": "adrenal gland",
+      "cell": "medullary cells",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000165646",
+      "tissue": "stomach",
+      "nTPM": 4.2
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000165646",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000165646",
+      "tissue": "lung",
+      "cell": "alveolar cells type II",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000165646",
+      "tissue": "testis",
+      "cell": "Leydig cells",
+      "level": "Medium",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000165646",
+      "tissue": "skin",
+      "nTPM": 6.1
+    }
+  ],
+  "SLC29A1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000112759",
+      "tissue": "urinary bladder",
+      "nTPM": 31.6
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000112759",
+      "tissue": "thymus",
+      "nTPM": 79.2
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000112759",
+      "tissue": "cerebellum",
+      "nTPM": 24.1
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000112759",
+      "tissue": "adrenal gland",
+      "nTPM": 92.9
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000112759",
+      "tissue": "retina",
+      "nTPM": 20.4
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000112759",
+      "tissue": "tongue",
+      "nTPM": 96.8
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000112759",
+      "tissue": "heart muscle",
+      "nTPM": 115.6
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000112759",
+      "tissue": "kidney",
+      "nTPM": 17.1
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000112759",
+      "tissue": "liver",
+      "nTPM": 56.1
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000112759",
+      "tissue": "lung",
+      "nTPM": 32.1
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000112759",
+      "tissue": "skeletal muscle",
+      "nTPM": 139.4
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000112759",
+      "tissue": "placenta",
+      "nTPM": 56.8
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000112759",
+      "tissue": "skin",
+      "nTPM": 51.6
+    }
+  ],
+  "SLC6A2": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000103546",
+      "tissue": "cerebral cortex",
+      "cell": "neuronal projections",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000103546",
+      "tissue": "adrenal gland",
+      "nTPM": 10.1
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000103546",
+      "tissue": "salivary gland",
+      "nTPM": 1.1
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000103546",
+      "tissue": "testis",
+      "cell": "pachytene spermatocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000103546",
+      "tissue": "skin",
+      "nTPM": 4.5
+    }
+  ],
+  "SLC6A3": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000142319",
+      "tissue": "substantia nigra",
+      "cell": "synapses",
+      "level": "High",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000142319",
+      "tissue": "endometrium 1",
+      "cell": "glandular cells",
+      "level": "Low",
+      "reliability": "Enhanced"
+    }
+  ],
+  "SLC6A4": [
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000108576",
+      "tissue": "dorsal raphe",
+      "cell": "synapses",
+      "level": "High",
+      "reliability": "Supported"
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000108576",
+      "tissue": "parathyroid gland",
+      "cell": "glandular cells",
+      "level": "Low",
+      "reliability": "Supported"
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000108576",
+      "tissue": "stomach 2",
+      "cell": "glandular cells",
+      "level": "High",
+      "reliability": "Supported"
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000108576",
+      "tissue": "kidney",
+      "cell": "cells in tubules",
+      "level": "Low",
+      "reliability": "Supported"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000108576",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "Low",
+      "reliability": "Supported"
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000108576",
+      "tissue": "lung",
+      "nTPM": 27.9
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000108576",
+      "tissue": "testis",
+      "cell": "Leydig cells",
+      "level": "High",
+      "reliability": "Supported"
+    }
+  ]
+}

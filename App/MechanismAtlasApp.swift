@@ -1,19 +1,46 @@
 import AtlasCore
 import SwiftUI
 
+/// The index is shared across windows. Molecular geometry stays on disk until a reader opens a drug.
+struct StudyLibraries {
+    let atlas: Atlas
+    let molecules: MoleculeLibrary
+    let anatomy: AnatomyLibrary
+
+    init(directory: URL) throws {
+        atlas = try Atlas.load(directory: directory)
+        molecules = try MoleculeLibrary(directory: directory)
+        anatomy = try AnatomyLibrary(directory: directory, atlas: atlas)
+    }
+}
+
 @main
 struct MechanismAtlasApp: App {
-    private let catalog: Result<Atlas, Error> = Result {
+    private let catalog: Result<StudyLibraries, Error> = Result {
         guard let directory = Bundle.main.url(forResource: "Content", withExtension: nil) else {
             throw AtlasError("The bundled edition is missing.")
         }
-        return try Atlas.load(directory: directory)
+        return try StudyLibraries(directory: directory)
     }
 
     var body: some Scene {
         WindowGroup {
             switch catalog {
-            case .success(let atlas): LibraryView(atlas: atlas)
+            case .success(let libraries):
+                LibraryView(libraries: libraries)
+                    #if os(macOS) && DEBUG
+                    .task {
+                        // A separate full-screen Space isolates this test window from
+                        // desktop widgets that XCTest otherwise mistakes for interruptions.
+                        if ProcessInfo.processInfo.environment["ATLAS_TEST_WINDOW"] == "1" {
+                            try? await Task.sleep(for: .milliseconds(500))
+                            if let window = NSApp.windows.first(where: { $0.isVisible && $0.canBecomeMain }),
+                               !window.styleMask.contains(.fullScreen) {
+                                window.toggleFullScreen(nil)
+                            }
+                        }
+                    }
+                    #endif
             case .failure(let error):
                 ContentUnavailableView("Unable to open this edition", systemImage: "book.closed",
                                        description: Text(error.localizedDescription))

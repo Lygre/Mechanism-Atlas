@@ -1,0 +1,94 @@
+{
+  "OPRM1": [
+    {
+      "region": "gut",
+      "title": "μ receptor in the enteric plexus",
+      "detail": "Antibody staining in intestinal samples from patients with inflammatory bowel disease identified μ-receptor immunoreactivity in the myenteric plexus of noninflamed small bowel. In inflamed mucosa, positive immune cells contributed to the signal. These samples describe the study population.",
+      "locator": "Figure 2A–D · ileum and colon",
+      "source": {
+        "title": "Philippe et al. · intestinal μ-opioid receptor localization · Gut (2006)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1856226/"
+      }
+    }
+  ],
+  "ADRA1A": [
+    {
+      "region": "vessels",
+      "title": "α₁A receptors in human arteries",
+      "detail": "Human vascular samples showed α₁A as the predominant arterial subtype in both transcript and binding measurements. The relative abundance differed between vessel beds.",
+      "locator": "Results · subtype measurements by vessel bed",
+      "source": {
+        "title": "Rudner et al. · human vascular α₁-adrenoceptors",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10587338/"
+      }
+    },
+    {
+      "region": "kidney",
+      "title": "Renal artery α₁A expression",
+      "detail": "The major renal artery and its branches contained substantially more α₁A transcript than α₁B or α₁D transcript in a study of human renal arteries. The sample was a blood vessel within the renal circulation.",
+      "locator": "Results · RNase protection in main and branch renal arteries",
+      "source": {
+        "title": "Human renal artery α₁-adrenoceptor subtype study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10714892/"
+      }
+    }
+  ],
+  "SLC6A2": [
+    {
+      "region": "heart",
+      "title": "Noradrenaline uptake in human atrial tissue",
+      "detail": "In right atrial samples from 42 surgical patients without apparent heart failure, researchers measured transporter density using radioligand binding and measured noradrenaline uptake in tissue slices.",
+      "locator": "Methods and results · atrial membrane binding and slice uptake",
+      "source": {
+        "title": "Cardiac noradrenaline transporter and age · JACC (2002)",
+        "url": "https://doi.org/10.1016/S0735-1097(02)02168-X"
+      }
+    }
+  ],
+  "SLC6A4": [
+    {
+      "region": "blood",
+      "title": "Serotonin transporter on platelets",
+      "detail": "Researchers isolated the serotonin transporter from the human platelet plasma membrane. They compared antagonist binding and serotonin uptake in intact platelets with binding to the purified protein.",
+      "locator": "Abstract and results · human platelet plasma membrane purification",
+      "source": {
+        "title": "Purification of the human platelet serotonin transporter",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1534559/"
+      }
+    }
+  ],
+  "ADRB1": [
+    {
+      "region": "heart",
+      "title": "β₁ binding in the human ventricle",
+      "detail": "Radioligand binding in nonfailing human ventricular myocardium attributed approximately 77% of the measured β-receptor population to β₁. Failing hearts showed selective down-regulation of this subtype.",
+      "locator": "Results · ventricular binding and contractile response",
+      "source": {
+        "title": "Bristow et al. · human ventricular β-adrenoceptors · Circulation Research (1986)",
+        "url": "https://doi.org/10.1161/01.RES.59.3.297"
+      }
+    }
+  ],
+  "ADRB2": [
+    {
+      "region": "heart",
+      "title": "β₂ binding in the human ventricle",
+      "detail": "About 23% of β-receptor binding sites in nonfailing human ventricular samples were assigned to β₂ using radioligand competition. The estimate is specific to these preparations.",
+      "locator": "Results · ventricular radioligand binding",
+      "source": {
+        "title": "Bristow et al. · human ventricular β-adrenoceptors · Circulation Research (1986)",
+        "url": "https://doi.org/10.1161/01.RES.59.3.297"
+      }
+    },
+    {
+      "region": "lung",
+      "title": "β₂ binding in bronchial tissue",
+      "detail": "Autoradiography located β-adrenoceptor binding in bronchial epithelium, submucosal glands and airway smooth muscle. A β₂-selective antagonist displaced most specific binding in samples from people with and without asthma.",
+      "locator": "Results · regional bronchial autoradiography and subtype competition",
+      "source": {
+        "title": "Autoradiographic localization of β-adrenoceptors in human lung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2554767/"
+      }
+    }
+  ]
+}

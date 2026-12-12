@@ -87,6 +87,10 @@
     "op-oxyresp": {
       "title": "Ventilatory response during an oxycodone and buprenorphine comparison",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32978722/"
+    },
+    "op-levitt-lc": {
+      "title": "Levitt and Williams (2012) · Morphine-sensitive potassium currents and tolerance in locus coeruleus neurons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22914548/"
     }
   },
   "nodes": {
@@ -169,6 +173,11 @@
       "name": "Corrected QT interval",
       "kind": "Endpoint",
       "definition": "An ECG measure of ventricular electrical recovery adjusted for heart rate."
+    },
+    "op-mor-nucleotide": {
+      "name": "G-protein nucleotide exchange",
+      "kind": "Endpoint",
+      "definition": "In receptor-expressing cell membranes, binding of a labeled GTP analogue reports receptor-stimulated G-protein activation."
     }
   },
   "drugs": [
@@ -230,10 +239,33 @@
               ]
             }
           ]
+        },
+        {
+          "id": "op-morphine-lc-current",
+          "from": "morphine",
+          "predicate": "increases",
+          "to": "op-girk",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Voltage-clamped locus coeruleus neurons in rat brain slices.",
+          "strength": "Well supported",
+          "rationale": "Recording the agonist response and reversing it with an antagonist isolates the opioid-sensitive current.",
+          "evidence": [
+            {
+              "source": "op-levitt-lc",
+              "locator": "Results, morphine concentration–response recordings",
+              "system": "Rat locus coeruleus brain slices",
+              "measure": "Outward current during morphine application and subsequent naloxone exposure.",
+              "result": "Morphine evoked an outward potassium current. Naloxone reversed it.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
         }
       ],
       "sharedClaims": [
-        "op-shared-impedance"
+        "op-shared-impedance",
+        "op-mor-coupling-high"
       ]
     },
     {
@@ -439,6 +471,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "op-mor-coupling-high"
       ]
     },
     {
@@ -525,6 +560,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "op-mor-coupling-high"
       ]
     },
     {
@@ -861,6 +899,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "op-mor-coupling-partial"
       ]
     },
     {
@@ -925,6 +966,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "op-mor-coupling-partial"
       ]
     },
     {
@@ -1011,6 +1055,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "op-mor-coupling-partial"
       ]
     },
     {
@@ -1145,6 +1192,28 @@
               "directness": "Direct"
             }
           ]
+        },
+        {
+          "id": "op-naloxone-lc-current",
+          "from": "naloxone",
+          "predicate": "reverses morphine-evoked",
+          "to": "op-girk",
+          "branch": "Neural",
+          "stage": "Signaling",
+          "scope": "Locus coeruleus neurons already exposed to morphine in rat slices.",
+          "strength": "Well supported",
+          "rationale": "Naloxone was tested against an ongoing morphine response. The result describes antagonism in that setting.",
+          "evidence": [
+            {
+              "source": "op-levitt-lc",
+              "locator": "Results, reversal of morphine current with naloxone",
+              "system": "Rat locus coeruleus brain slices",
+              "measure": "Change in holding current when naloxone was added during morphine exposure.",
+              "result": "The morphine-evoked outward current reversed after adding naloxone.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
         }
       ]
     },
@@ -1268,6 +1337,66 @@
           "comparedSubstances": [
             "morphine",
             "damgo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op-mor-coupling-partial",
+      "from": "op-act",
+      "predicate": "partially stimulates",
+      "to": "op-mor-nucleotide",
+      "branch": "Receptor pharmacology",
+      "stage": "Signaling",
+      "scope": "Human μ-opioid receptors expressed in CHO cell membranes.",
+      "strength": "Well supported",
+      "rationale": "Responses are normalized within one assay. Receptor expression and assay conditions influence the apparent maximum.",
+      "evidence": [
+        {
+          "source": "op-olson",
+          "locator": "Figure 2 and Table 5, MOR functional responses",
+          "system": "Membranes from CHO cells expressing human μ receptors",
+          "measure": "Radiolabeled GTP analogue binding across agonist concentrations.",
+          "result": "Maximal responses relative to endomorphin-2 were 35% for buprenorphine, 73% for tapentadol and 26% for tramadol.",
+          "stance": "Supports",
+          "directness": "Direct",
+          "comparedSubstances": [
+            "buprenorphine",
+            "tapentadol",
+            "tramadol",
+            "morphine",
+            "hydromorphone",
+            "oxycodone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "op-mor-coupling-high",
+      "from": "op-act",
+      "predicate": "strongly stimulates",
+      "to": "op-mor-nucleotide",
+      "branch": "Receptor pharmacology",
+      "stage": "Signaling",
+      "scope": "Human μ-opioid receptors expressed in CHO cell membranes.",
+      "strength": "Well supported",
+      "rationale": "Responses are normalized within one assay. Receptor expression and assay conditions influence the apparent maximum.",
+      "evidence": [
+        {
+          "source": "op-olson",
+          "locator": "Figure 2 and Table 5, MOR functional responses",
+          "system": "Membranes from CHO cells expressing human μ receptors",
+          "measure": "Radiolabeled GTP analogue binding across agonist concentrations.",
+          "result": "Morphine, hydromorphone and oxycodone each reached at least 87% of the endomorphin-2 maximum.",
+          "stance": "Supports",
+          "directness": "Direct",
+          "comparedSubstances": [
+            "buprenorphine",
+            "tapentadol",
+            "tramadol",
+            "morphine",
+            "hydromorphone",
+            "oxycodone"
           ]
         }
       ]

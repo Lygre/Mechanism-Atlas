@@ -1,0 +1,560 @@
+{
+  "3-meo-pcp": [
+    {
+      "detail": "The patient developed confusion followed by agitation after an analytically documented exposure. A single presentation gives no population frequency.",
+      "locator": "Case presentation, admission examination",
+      "region": "brain",
+      "source": {
+        "title": "Isolated 3-MeO-PCP intoxication · Medicine (2019)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31876705/"
+      },
+      "title": "Confusion and agitation"
+    },
+    {
+      "detail": "Clinicians observed involuntary eye movements during the neurological examination.",
+      "locator": "Case presentation, admission examination",
+      "region": "eye",
+      "source": {
+        "title": "Isolated 3-MeO-PCP intoxication · Medicine (2019)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31876705/"
+      },
+      "title": "Nystagmus"
+    },
+    {
+      "detail": "The emergency team recorded hypertension at presentation.",
+      "locator": "Case presentation, admission examination",
+      "region": "vessels",
+      "source": {
+        "title": "Isolated 3-MeO-PCP intoxication · Medicine (2019)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31876705/"
+      },
+      "title": "Elevated blood pressure"
+    },
+    {
+      "detail": "Tachycardia accompanied the patient's blood pressure elevation.",
+      "locator": "Case presentation, admission examination",
+      "region": "heart",
+      "source": {
+        "title": "Isolated 3-MeO-PCP intoxication · Medicine (2019)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31876705/"
+      },
+      "title": "Increased heart rate"
+    },
+    {
+      "detail": "Hypertonia was documented during the acute presentation.",
+      "locator": "Case presentation, admission examination",
+      "region": "muscle",
+      "source": {
+        "title": "Isolated 3-MeO-PCP intoxication · Medicine (2019)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31876705/"
+      },
+      "title": "Increased muscle tone"
+    }
+  ],
+  "alprenolol": [
+    {
+      "detail": "Fourteen pharmaceutical workers developed eczema while handling alprenolol. Re-exposure after the skin healed reproduced the rash. The exposure in this series was principally occupational.",
+      "locator": "Occupational case series, pp. 190–194",
+      "region": "skin",
+      "source": {
+        "title": "Ekenvall et al. · Contact Dermatitis (1978)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/152182/"
+      },
+      "title": "Occupational contact eczema"
+    }
+  ],
+  "amosulalol": [
+    {
+      "detail": "Blood pressure rose markedly after preoperative amosulalol in a patient with a catecholamine-secreting tumor. The observation concerns this specific disease setting.",
+      "locator": "Preoperative case report, pp. 209–214",
+      "region": "vessels",
+      "source": {
+        "title": "Yamaguchi et al. · Int Urol Nephrol (1991)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1889965/"
+      },
+      "title": "Severe hypertension in pheochromocytoma"
+    },
+    {
+      "detail": "In the same preoperative setting, one patient with pheochromocytoma experienced marked heart-rate fluctuations after amosulalol.",
+      "locator": "Preoperative case report, pp. 209–214",
+      "region": "heart",
+      "source": {
+        "title": "Yamaguchi et al. · Int Urol Nephrol (1991)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1889965/"
+      },
+      "title": "Heart-rate fluctuations in pheochromocytoma"
+    }
+  ],
+  "arketamine": [
+    {
+      "detail": "Three patients with treatment-resistant depression had a year of follow-up after intravenous arketamine. The authors described improved symptoms and work or social functioning. The series had no comparison group.",
+      "locator": "Three-patient follow-up, article 104016",
+      "region": "systemic",
+      "source": {
+        "title": "Włodarczyk et al. · Asian J Psychiatr (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38554563/"
+      },
+      "title": "Depressive symptoms and functioning"
+    }
+  ],
+  "arotinolol": [
+    {
+      "detail": "A patient taking arotinolol developed shock with a slow heart rate during biliary obstruction. Measurements before and after biliary drainage supported delayed drug elimination.",
+      "locator": "Case presentation and serial serum measurements",
+      "region": "heart",
+      "source": {
+        "title": "Iizuka et al. · BMJ Case Rep (2025)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39753273/"
+      },
+      "title": "Bradycardia with cardiogenic shock"
+    },
+    {
+      "detail": "Three patients with tremor during psychiatric drug treatment experienced near-complete improvement after starting arotinolol. This uncontrolled series assessed a motor symptom.",
+      "locator": "Three case histories, pp. 176–178",
+      "region": "systemic",
+      "source": {
+        "title": "Lee et al. · Pharmacopsychiatry (2015)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25970026/"
+      },
+      "title": "Improved drug-induced tremor"
+    }
+  ],
+  "befunolol": [
+    {
+      "detail": "A clinical report documents allergic contact dermatitis associated with befunolol eye drops. The report concerns topical exposure.",
+      "locator": "Case report, p. 198",
+      "region": "skin",
+      "source": {
+        "title": "Mancuso et al. · Contact Dermatitis (1992)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1360394/"
+      },
+      "title": "Contact dermatitis after eye drops"
+    }
+  ],
+  "bupranolol": [
+    {
+      "detail": "In a series of ten patients with open-angle glaucoma, intraocular pressure fell during six months of bupranolol eye drops. Some also received a miotic medication.",
+      "locator": "Ten-patient ophthalmic series, pp. 523–526",
+      "region": "eye",
+      "source": {
+        "title": "Demmler et al. · Klin Monbl Augenheilkd (1980)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7253504/"
+      },
+      "title": "Lower intraocular pressure"
+    }
+  ],
+  "carteolol": [
+    {
+      "detail": "A six-case report of systemic reactions to beta-blocker eye drops included one patient who developed decompensated heart failure a month after starting ophthalmic carteolol.",
+      "locator": "Carteolol case in six-patient series, pp. 41–44",
+      "region": "heart",
+      "source": {
+        "title": "Vinti et al. · Rev Med Interne (1989)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2566193/"
+      },
+      "title": "Heart failure after ocular use"
+    }
+  ],
+  "celiprolol": [
+    {
+      "detail": "A patient developed inflammatory lung disease with impaired gas exchange. The illness recurred during an inadvertent second course and resolved after celiprolol was stopped.",
+      "locator": "Case history and repeat exposure, pp. 588–591",
+      "region": "lung",
+      "source": {
+        "title": "Lombard et al. · Eur Respir J (1993)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8098286/"
+      },
+      "title": "Hypersensitivity pneumonitis"
+    }
+  ],
+  "diamorphine": [
+    {
+      "detail": "A patient developed widespread changes in cerebral and cerebellar white matter seen on MRI after repeated exposure to heroin vapor. The case concerns that exposure setting. The composition of the product and the contribution of pure diamorphine were not established.",
+      "locator": "Case report and T2-weighted imaging, pp. 518–522",
+      "region": "brain",
+      "source": {
+        "title": "Jee et al. · Journal of the Formosan Medical Association (2009)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19515634/"
+      },
+      "title": "White-matter injury after exposure to heroin vapor"
+    }
+  ],
+  "dilevalol": [
+    {
+      "detail": "Investigators studied a patient who developed liver injury during dilevalol use. They tested lymphocyte reactivity to investigate a possible immune mechanism. A single case cannot establish its frequency or mechanism across patients.",
+      "locator": "Clinical case and lymphocyte reactivity assessment, pp. 924–926",
+      "region": "liver",
+      "source": {
+        "title": "Maria & Victorino · Annals of Pharmacotherapy (1992)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1504402/"
+      },
+      "title": "Hepatitis associated with dilevalol"
+    }
+  ],
+  "diphenidine": [
+    {
+      "detail": "A patient with diphenidine detected in plasma and urine was agitated, confused and unable to communicate. Methylphenidate and diclazepam were also present, limiting attribution.",
+      "locator": "Case examination and toxicology, pp. 1107–1111",
+      "region": "brain",
+      "source": {
+        "title": "Gerace et al. · J Forensic Sci (2017)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28597920/"
+      },
+      "title": "Confusion and agitation"
+    },
+    {
+      "detail": "Examination recorded small pupils in one patient with confirmed diphenidine exposure. Methylphenidate and diclazepam were also present.",
+      "locator": "Case examination and toxicology, pp. 1107–1111",
+      "region": "eye",
+      "source": {
+        "title": "Gerace et al. · J Forensic Sci (2017)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28597920/"
+      },
+      "title": "Constricted pupils"
+    },
+    {
+      "detail": "Examination recorded a fast heart rate in one patient with confirmed diphenidine exposure. Methylphenidate and diclazepam were also present.",
+      "locator": "Case examination and toxicology, pp. 1107–1111",
+      "region": "heart",
+      "source": {
+        "title": "Gerace et al. · J Forensic Sci (2017)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28597920/"
+      },
+      "title": "Tachycardia"
+    },
+    {
+      "detail": "Examination recorded an increased respiratory rate in one patient with confirmed diphenidine exposure. Methylphenidate and diclazepam were also present.",
+      "locator": "Case examination and toxicology, pp. 1107–1111",
+      "region": "lung",
+      "source": {
+        "title": "Gerace et al. · J Forensic Sci (2017)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28597920/"
+      },
+      "title": "Rapid breathing"
+    }
+  ],
+  "dizocilpine": [
+    {
+      "detail": "Postmortem examination showed pulmonary congestion and edema. Dizocilpine, benzodiazepines and alcohol were present in blood, and the authors attributed the death to combined toxicity.",
+      "locator": "Autopsy and toxicology, pp. 113–117",
+      "region": "lung",
+      "source": {
+        "title": "Mozayani et al. · Forensic Sci Int (2003)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12742697/"
+      },
+      "title": "Pulmonary edema after mixed exposure"
+    }
+  ],
+  "methcathinone": [
+    {
+      "detail": "In a series of 23 people with prolonged use of contaminated methcathinone, gait and speech were affected. The authors attributed the neurological syndrome to manganese exposure. The study cannot isolate an effect of purified methcathinone.",
+      "locator": "Clinical examination, imaging and interpretation, pp. 1009–1017",
+      "region": "brain",
+      "source": {
+        "title": "Stepens et al. · New England Journal of Medicine (2008)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18322282/"
+      },
+      "title": "Parkinsonism with manganese coexposure"
+    }
+  ],
+  "methoxetamine": [
+    {
+      "detail": "Three patients had impaired coordination after confirmed methoxetamine exposure. All recovered, with the time course varying between patients.",
+      "locator": "Case details, pp. 438–440",
+      "region": "brain",
+      "source": {
+        "title": "Shields et al. · Clinical Toxicology (2012)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22578175/"
+      },
+      "title": "Reversible cerebellar dysfunction"
+    },
+    {
+      "detail": "One of the three patients had nystagmus along with impaired trunk control and reduced alertness.",
+      "locator": "Case details, pp. 438–440",
+      "region": "eye",
+      "source": {
+        "title": "Shields et al. · Clinical Toxicology (2012)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22578175/"
+      },
+      "title": "Nystagmus"
+    }
+  ],
+  "methoxphenidine": [
+    {
+      "detail": "Confusion and amnesia accompanied an exposure confirmed by mass spectrometry. This report describes one patient.",
+      "locator": "Case details and admission laboratory testing",
+      "region": "brain",
+      "source": {
+        "title": "Methoxphenidine toxicity · Clinical Toxicology (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25350467/"
+      },
+      "title": "Confusion and memory loss"
+    },
+    {
+      "detail": "The patient's blood pressure was markedly elevated at presentation.",
+      "locator": "Case details and admission laboratory testing",
+      "region": "vessels",
+      "source": {
+        "title": "Methoxphenidine toxicity · Clinical Toxicology (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25350467/"
+      },
+      "title": "Hypertension"
+    },
+    {
+      "detail": "An elevated heart rate accompanied the acute illness.",
+      "locator": "Case details and admission laboratory testing",
+      "region": "heart",
+      "source": {
+        "title": "Methoxphenidine toxicity · Clinical Toxicology (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25350467/"
+      },
+      "title": "Tachycardia"
+    },
+    {
+      "detail": "The examining team documented involuntary eye movements.",
+      "locator": "Case details and admission laboratory testing",
+      "region": "eye",
+      "source": {
+        "title": "Methoxphenidine toxicity · Clinical Toxicology (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25350467/"
+      },
+      "title": "Nystagmus"
+    },
+    {
+      "detail": "The report describes sustained arching of the neck and back during the acute episode.",
+      "locator": "Case details and admission laboratory testing",
+      "region": "muscle",
+      "source": {
+        "title": "Methoxphenidine toxicity · Clinical Toxicology (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25350467/"
+      },
+      "title": "Abnormal posturing"
+    },
+    {
+      "detail": "ALT and GGT were elevated on testing. These measurements alone do not establish drug-induced liver injury.",
+      "locator": "Case details and admission laboratory testing",
+      "region": "liver",
+      "source": {
+        "title": "Methoxphenidine toxicity · Clinical Toxicology (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25350467/"
+      },
+      "title": "Elevated enzyme measurements"
+    }
+  ],
+  "metipranolol": [
+    {
+      "detail": "Fifteen patients using metipranolol eye drops developed granulomatous inflammation in 26 eyes. Pressure control worsened during some episodes. The mechanism remained uncertain.",
+      "locator": "Case series, pp. 519–523",
+      "region": "eye",
+      "source": {
+        "title": "Akingbehin & Villada · British Journal of Ophthalmology (1991)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1680389/"
+      },
+      "title": "Anterior uveitis during glaucoma treatment"
+    }
+  ],
+  "nitrous-oxide": [
+    {
+      "detail": "Among patients seen with nitrous oxide–associated myeloneuropathy, the most frequent MRI location was the mid-cervical cord.",
+      "locator": "Results of the 119-patient myeloneuropathy series, pp. 681–688",
+      "region": "brain",
+      "source": {
+        "title": "Mair et al. · Journal of Neurology, Neurosurgery & Psychiatry (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37253616/"
+      },
+      "title": "Cervical spinal cord abnormalities"
+    },
+    {
+      "detail": "Tingling was the most common presenting complaint. It affected the lower limbs more often than the upper limbs in this selected clinical series.",
+      "locator": "Results of the 119-patient myeloneuropathy series, pp. 681–688",
+      "region": "peripheralNerves",
+      "source": {
+        "title": "Mair et al. · Journal of Neurology, Neurosurgery & Psychiatry (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37253616/"
+      },
+      "title": "Limb sensory symptoms"
+    },
+    {
+      "detail": "The authors recorded bladder disturbances among the additional features of myeloneuropathy. This was a neurological presentation.",
+      "locator": "Results of the 119-patient myeloneuropathy series, pp. 681–688",
+      "region": "bladder",
+      "source": {
+        "title": "Mair et al. · Journal of Neurology, Neurosurgery & Psychiatry (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37253616/"
+      },
+      "title": "Bladder disturbance"
+    },
+    {
+      "detail": "Patients also reported changes in bowel function in the setting of myeloneuropathy. The study describes cases presenting for neurological care.",
+      "locator": "Results of the 119-patient myeloneuropathy series, pp. 681–688",
+      "region": "gut",
+      "source": {
+        "title": "Mair et al. · Journal of Neurology, Neurosurgery & Psychiatry (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37253616/"
+      },
+      "title": "Bowel disturbance"
+    }
+  ],
+  "oxprenolol": [
+    {
+      "detail": "One patient developed widespread psoriasis with peripheral joint inflammation a week after beginning oxprenolol. Both subsided after withdrawal.",
+      "locator": "Case history, pp. 102–104",
+      "region": "skin",
+      "source": {
+        "title": "Macfarlane et al. · Ann Rheum Dis (1984)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6230060/"
+      },
+      "title": "Psoriatic eruption"
+    }
+  ],
+  "penbutolol": [
+    {
+      "detail": "A woman developed cardiogenic shock shortly after her first penbutolol tablet. Clinicians subsequently discovered an adrenal pheochromocytoma.",
+      "locator": "Case history, pp. 1327–1330",
+      "region": "heart",
+      "source": {
+        "title": "Camaiti et al. · G Ital Cardiol (1992)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1297619/"
+      },
+      "title": "Cardiogenic shock with pheochromocytoma"
+    }
+  ],
+  "phencyclidine": [
+    {
+      "detail": "Involuntary eye movements were frequent on examination in this emergency-department series.",
+      "locator": "Retrospective series of 27 urine-confirmed cases, pp. 243–246",
+      "region": "eye",
+      "source": {
+        "title": "Barton et al. · Annals of Emergency Medicine (1981)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7224272/"
+      },
+      "title": "Nystagmus"
+    },
+    {
+      "detail": "Three hospitalized patients developed muscle breakdown. Screening also identified other exposures in some patients in the study.",
+      "locator": "Retrospective series of 27 urine-confirmed cases, pp. 243–246",
+      "region": "muscle",
+      "source": {
+        "title": "Barton et al. · Annals of Emergency Medicine (1981)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7224272/"
+      },
+      "title": "Rhabdomyolysis"
+    },
+    {
+      "detail": "Two patients with rhabdomyolysis developed acute renal failure. The authors reported this as a complication of the clinical presentation.",
+      "locator": "Retrospective series of 27 urine-confirmed cases, pp. 243–246",
+      "region": "kidney",
+      "source": {
+        "title": "Barton et al. · Annals of Emergency Medicine (1981)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7224272/"
+      },
+      "title": "Acute renal failure after muscle breakdown"
+    },
+    {
+      "detail": "The phencyclidine-positive group had higher blood pressure than age-matched controls.",
+      "locator": "Retrospective series of 27 urine-confirmed cases, pp. 243–246",
+      "region": "vessels",
+      "source": {
+        "title": "Barton et al. · Annals of Emergency Medicine (1981)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7224272/"
+      },
+      "title": "Higher blood pressure"
+    },
+    {
+      "detail": "Heart rate was elevated relative to the comparison group.",
+      "locator": "Retrospective series of 27 urine-confirmed cases, pp. 243–246",
+      "region": "heart",
+      "source": {
+        "title": "Barton et al. · Annals of Emergency Medicine (1981)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7224272/"
+      },
+      "title": "Higher heart rate"
+    }
+  ],
+  "practolol": [
+    {
+      "detail": "Among 27 referred patients with the oculomucocutaneous syndrome, tear production often remained reduced after practolol was withdrawn.",
+      "locator": "Results in 27 patients, pp. 595–598",
+      "region": "eye",
+      "source": {
+        "title": "Wright · BMJ (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1125623/"
+      },
+      "title": "Dry eye and conjunctival scarring"
+    },
+    {
+      "detail": "Some patients with the ocular syndrome also had rashes. This series describes people already affected by the syndrome.",
+      "locator": "Results in 27 patients, pp. 595–598",
+      "region": "skin",
+      "source": {
+        "title": "Wright · BMJ (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1125623/"
+      },
+      "title": "Skin eruptions"
+    },
+    {
+      "detail": "Cochlear injury and middle-ear effusions were among the additional findings in affected patients.",
+      "locator": "Results in 27 patients, pp. 595–598",
+      "region": "ear",
+      "source": {
+        "title": "Wright · BMJ (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1125623/"
+      },
+      "title": "Hearing and middle-ear findings"
+    },
+    {
+      "detail": "The report describes fibrosing peritonitis among the systemic manifestations in some patients.",
+      "locator": "Results in 27 patients, pp. 595–598",
+      "region": "gut",
+      "source": {
+        "title": "Wright · BMJ (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1125623/"
+      },
+      "title": "Peritoneal fibrosis"
+    },
+    {
+      "detail": "Pleurisy occurred in some patients with the syndrome. The series cannot estimate the risk among all people taking practolol.",
+      "locator": "Results in 27 patients, pp. 595–598",
+      "region": "lung",
+      "source": {
+        "title": "Wright · BMJ (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1125623/"
+      },
+      "title": "Pleural inflammation"
+    }
+  ],
+  "talinolol": [
+    {
+      "detail": "One patient developed cholestasis after starting talinolol. Biopsy documented the pattern of liver injury, and symptoms recurred on re-exposure.",
+      "locator": "Case, liver biopsy and re-exposure, pp. 86–88",
+      "region": "liver",
+      "source": {
+        "title": "Wiese et al. · Z Gesamte Inn Med (1979)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34271/"
+      },
+      "title": "Cholestatic liver injury"
+    },
+    {
+      "detail": "In a severe poisoning case, an ECG showed bradyarrhythmia and a widened QRS complex. The observation describes an overdose exposure.",
+      "locator": "Clinical and electrocardiographic findings, pp. 542–543",
+      "region": "heart",
+      "source": {
+        "title": "Weihermüller et al. · Z Gesamte Inn Med (1982)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6128836/"
+      },
+      "title": "Slow rhythm with QRS widening"
+    }
+  ],
+  "tilisolol": [
+    {
+      "detail": "A patient developed photosensitivity while taking tilisolol. Giving the drug again and exposing the skin to UVA reproduced the reaction. The precise mechanism remained uncertain.",
+      "locator": "Patient phototesting, pp. 255–258",
+      "region": "skin",
+      "source": {
+        "title": "Miyauchi et al. · Photodermatol Photoimmunol Photomed (1994)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7727282/"
+      },
+      "title": "UVA-associated skin reaction"
+    }
+  ]
+}

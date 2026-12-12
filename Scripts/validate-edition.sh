@@ -7,7 +7,7 @@ root="${SRCROOT:-$(pwd)}"
 work="${DERIVED_FILE_DIR:-$root/.build-artifacts}/edition-check"
 mkdir -p "$work/modules"
 sdk="$(/usr/bin/xcrun --sdk macosx --show-sdk-path)"
-/usr/bin/xcrun --sdk macosx swiftc -swift-version 5 -sdk "$sdk" \
+/usr/bin/xcrun --sdk macosx swiftc -O -swift-version 5 -sdk "$sdk" \
     -module-cache-path "$work/modules" \
     "$root"/Sources/AtlasCore/*.swift "$root/Sources/AtlasCheck/main.swift" \
     -o "$work/check"

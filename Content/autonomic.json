@@ -392,10 +392,6 @@
       "title": "Functional and binding effects of celiprolol, bisoprolol and propranolol in human tissue",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7858847/"
     },
-    "aut-pm7914114": {
-      "title": "Relative alpha- and beta-blocking activity of proxodolol and comparator agents",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/7914114/"
-    },
     "aut-pm7914124": {
       "title": "Ophthalmic proxodolol, aqueous inflow and intraocular pressure",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7914124/"
@@ -435,6 +431,34 @@
     "aut-toliprolol-tissue": {
       "title": "Zaagsma (1979) · Toliprolol activity in atrial and tracheal tissue",
       "url": "https://doi.org/10.1021/jm00190a017"
+    },
+    "aut-golf-cyclase": {
+      "title": "Golf and Hansson (1986) · β antagonists and catecholamine-stimulated adenylyl cyclase in human myocardium",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2872714/"
+    },
+    "aut-bufetolol-human": {
+      "title": "Hemodynamic effects of four beta blockers in essential hypertension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7688/"
+    },
+    "aut-aneja-2007": {
+      "title": "Aneja et al. · extended-release S-metoprolol and racemic metoprolol in stable angina (2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17542346/"
+    },
+    "aut-doberol-1972": {
+      "title": "Lee et al. · Clinical Experiences with Doberol in Hypertension and Angina Pectoris (1972)",
+      "url": "https://www.ekjm.org/upload/42813651.pdf"
+    },
+    "aut-inpea-1972": {
+      "title": "Groden and Hillis · INPEA and isoprenaline-induced tachycardia in humans (1972)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4403832/"
+    },
+    "aut-botti-1966": {
+      "title": "Botti, Visioli and Ambanelli · clinical effects of butidrine on cardiac rhythm (1966)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5958006/"
+    },
+    "aut-pm7914115": {
+      "title": "Iuzhakov et al. (1994) · comparative α- and β-adrenoceptor blockade by proxodolol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7914115/"
     }
   },
   "nodes": {
@@ -692,6 +716,11 @@
       "name": "Maximum ambulatory heart rate",
       "kind": "Endpoint",
       "definition": "The peak rate observed over the Holter ECG monitoring period."
+    },
+    "aut-bufetolol-human-resistance": {
+      "name": "Total peripheral resistance",
+      "kind": "Clinical observation",
+      "definition": "A hemodynamic estimate of the resistance to flow in the systemic circulation."
     }
   },
   "drugs": [
@@ -1138,6 +1167,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "aut-myocardial-cyclase-inhibition"
       ]
     },
     {
@@ -1494,6 +1526,9 @@
           ],
           "event": "aut-beta-blockade"
         }
+      ],
+      "sharedClaims": [
+        "aut-myocardial-cyclase-inhibition"
       ]
     },
     {
@@ -2341,6 +2376,28 @@
             }
           ],
           "event": "aut-beta-blockade"
+        },
+        {
+          "id": "bufetolol-human-resistance",
+          "from": "bufetolol",
+          "predicate": "was associated with a reduction in",
+          "to": "aut-bufetolol-human-resistance",
+          "branch": "Circulation",
+          "stage": "Clinical observation",
+          "scope": "Five-week study in patients with essential hypertension. This finding was reported for the subgroup whose blood pressure responded.",
+          "strength": "Limited",
+          "rationale": "The observation applies to the participants and exposure conditions in this study.",
+          "evidence": [
+            {
+              "source": "aut-bufetolol-human",
+              "locator": "Abstract · hemodynamic findings in treatment responders",
+              "system": "Patients receiving oral bufetolol hydrochloride.",
+              "measure": "Systemic vascular resistance and cardiac index before and after five weeks of treatment.",
+              "result": "Among patients classified as blood-pressure responders to bufetolol, mean resistance fell and cardiac index did not change significantly.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
         }
       ]
     },
@@ -2788,6 +2845,28 @@
               "system": "Ten conscious dogs with implanted coronary flowmeters",
               "measure": "Flow in the circumflex branch of the left coronary artery",
               "result": "Coronary flow fell with racemic butidrine. An isomer lacking beta-blocking action also reduced flow.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "aut-butidrine-human-ventricular-rate",
+          "from": "butidrine",
+          "predicate": "was followed by lower",
+          "to": "aut-hr",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Patients with atrial fibrillation in a historical clinical report.",
+          "strength": "Limited",
+          "rationale": "This observation concerns ventricular rate in atrial fibrillation. It does not establish a response for every type of arrhythmia.",
+          "evidence": [
+            {
+              "source": "aut-botti-1966",
+              "locator": "English summary · atrial fibrillation findings, pp. 45–58",
+              "system": "Patients with arrhythmias studied with butydrine (butidrine).",
+              "measure": "Ventricular rate in atrial fibrillation",
+              "result": "Ventricular rate decreased in patients with atrial fibrillation, including patients who had already received digitalis.",
               "stance": "Supports",
               "directness": "Direct"
             }
@@ -4920,7 +4999,8 @@
         }
       ],
       "sharedClaims": [
-        "aut-renal-blockade-renin"
+        "aut-renal-blockade-renin",
+        "aut-myocardial-cyclase-inhibition"
       ]
     },
     {
@@ -5295,6 +5375,28 @@
             }
           ],
           "event": "aut-beta-blockade"
+        },
+        {
+          "id": "aut-nifenalol-human-pulse",
+          "from": "nifenalol",
+          "predicate": "attenuated",
+          "to": "aut-cardiac-rate-response",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Human participants during an isoprenaline challenge.",
+          "strength": "Limited",
+          "rationale": "The report establishes the direction of the challenge response. The indexed record gives no numerical change.",
+          "evidence": [
+            {
+              "source": "aut-inpea-1972",
+              "locator": "Article title and report, pp. 487–488",
+              "system": "Human isoprenaline challenge with INPEA (nifenalol).",
+              "measure": "Isoprenaline-induced tachycardia",
+              "result": "Groden and Hillis reported that INPEA blunted the rise in heart rate induced by isoprenaline.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
         }
       ]
     },
@@ -5827,6 +5929,9 @@
           ],
           "event": "aut-beta-blockade"
         }
+      ],
+      "sharedClaims": [
+        "aut-myocardial-cyclase-inhibition"
       ]
     },
     {
@@ -6497,6 +6602,9 @@
           ],
           "event": "aut-beta-blockade"
         }
+      ],
+      "sharedClaims": [
+        "aut-myocardial-cyclase-inhibition"
       ]
     },
     {
@@ -6519,22 +6627,20 @@
           "to": "aut-beta",
           "branch": "Receptor pharmacology",
           "stage": "Target",
-          "scope": "Experimental pharmacology of the oxadiazole lead compound and comparator agents",
+          "scope": "Experimental comparison of named proxodolol and labetalol; receptor family level.",
           "strength": "Limited",
-          "rationale": "The study reports this endpoint in the stated preparation. Translation to other settings requires separate evidence.",
+          "rationale": "The paper identifies the parent compound by name. The indexed results distinguish alpha and beta blockade without resolving individual receptor subtypes.",
           "evidence": [
             {
-              "source": "aut-pm7914114",
-              "locator": "Abstract · comparative antagonist activity of compound 1",
-              "system": "Experimental pharmacology of the oxadiazole lead compound and comparator agents",
-              "measure": "Relative functional beta-blocking potencies",
-              "result": "The study reports stronger beta blockade by the lead compound than by propranolol, oxprenolol or labetalol in the tested systems.",
+              "source": "aut-pm7914115",
+              "locator": "Abstract · comparative α- and β-adrenoceptor blocking activity, pp. 30–33",
+              "system": "Experimental comparative pharmacology of proxodolol and labetalol",
+              "measure": "β-adrenoceptor blocking activity",
+              "result": "Proxodolol showed greater beta-blocking activity than labetalol in the reported experimental comparison.",
               "stance": "Supports",
               "directness": "Direct",
               "comparedSubstances": [
                 "proxodolol",
-                "propranolol",
-                "oxprenolol",
                 "labetalol"
               ]
             }
@@ -6548,16 +6654,16 @@
           "to": "aut-alpha",
           "branch": "Receptor pharmacology",
           "stage": "Target",
-          "scope": "Experimental comparison with labetalol",
+          "scope": "Experimental comparison of named proxodolol and labetalol; receptor family level.",
           "strength": "Limited",
-          "rationale": "The study reports this endpoint in the stated preparation. Translation to other settings requires separate evidence.",
+          "rationale": "The paper identifies the parent compound by name. The indexed results distinguish alpha and beta blockade without resolving individual receptor subtypes.",
           "evidence": [
             {
-              "source": "aut-pm7914114",
-              "locator": "Abstract · comparison with labetalol",
-              "system": "Experimental comparison with labetalol",
-              "measure": "Relative functional alpha-blocking activity",
-              "result": "The lead compound and labetalol had similar alpha-blocking activity under the study conditions.",
+              "source": "aut-pm7914115",
+              "locator": "Abstract · comparative α- and β-adrenoceptor blocking activity, pp. 30–33",
+              "system": "Experimental comparative pharmacology of proxodolol and labetalol",
+              "measure": "α-adrenoceptor blocking activity",
+              "result": "The authors found similar alpha-blocking activity for proxodolol and labetalol.",
               "stance": "Supports",
               "directness": "Direct",
               "comparedSubstances": [
@@ -6751,6 +6857,84 @@
               "result": "The S-enantiomer was much more potent than the R-enantiomer in this functional comparison.",
               "stance": "Supports",
               "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "aut-s-metoprolol-human-angina",
+          "from": "s-metoprolol",
+          "predicate": "was followed by fewer",
+          "to": "aut-angina",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Indian patients with stable angina receiving an extended-release tablet in an eight-week open comparison.",
+          "strength": "Limited",
+          "rationale": "The groups were allocated sequentially and outcomes were compared with baseline. This design limits conclusions about causation and comparative efficacy.",
+          "evidence": [
+            {
+              "source": "aut-aneja-2007",
+              "locator": "Results · angina attacks at baseline and week 8",
+              "system": "Fifty patients per group received S-metoprolol or the racemate.",
+              "measure": "Number of angina attacks",
+              "result": "In the S-metoprolol group the mean fell from 6.3 to 0.7. Both groups improved, and the investigators detected no between-group difference.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "s-metoprolol",
+                "metoprolol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aut-s-metoprolol-human-pulse",
+          "from": "s-metoprolol",
+          "predicate": "was followed by a fall in",
+          "to": "aut-hr",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "Participants with hypertension and stable angina in the eight-week open comparison.",
+          "strength": "Limited",
+          "rationale": "The groups were allocated sequentially and outcomes were compared with baseline. This design limits conclusions about causation and comparative efficacy.",
+          "evidence": [
+            {
+              "source": "aut-aneja-2007",
+              "locator": "Results · heart rate by hypertension status",
+              "system": "Hypertensive subgroup of the extended-release formulation study.",
+              "measure": "Heart rate",
+              "result": "Heart rate fell from baseline in the hypertensive participants in both treatment groups. The change in normotensive participants did not reach statistical significance.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "s-metoprolol",
+                "metoprolol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aut-s-metoprolol-human-pressure",
+          "from": "s-metoprolol",
+          "predicate": "was followed by lower",
+          "to": "aut-bp",
+          "branch": "Vascular",
+          "stage": "Clinical observation",
+          "scope": "Participants with hypertension and stable angina in the eight-week open comparison.",
+          "strength": "Limited",
+          "rationale": "The groups were allocated sequentially and outcomes were compared with baseline. This design limits conclusions about causation and comparative efficacy.",
+          "evidence": [
+            {
+              "source": "aut-aneja-2007",
+              "locator": "Results · systolic and diastolic pressure by hypertension status",
+              "system": "Hypertensive subgroup of the extended-release formulation study.",
+              "measure": "Systolic and diastolic pressures",
+              "result": "Both pressure measurements fell from baseline in the hypertensive participants in each group. The normotensive subgroup showed no statistically significant change.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "comparedSubstances": [
+                "s-metoprolol",
+                "metoprolol"
+              ]
             }
           ]
         }
@@ -7273,6 +7457,9 @@
             }
           ]
         }
+      ],
+      "sharedClaims": [
+        "aut-myocardial-cyclase-inhibition"
       ]
     },
     {
@@ -7286,7 +7473,7 @@
         "Autonomic Drugs"
       ],
       "role": "Clinical medicine",
-      "summary": "An early beta blocker also called Kö 592. The size of its historical exercise effect remains unverified here.",
+      "summary": "An early beta blocker known as Kö 592 or Doberol. A small historical clinical series documented posture-dependent pressure and pulse changes.",
       "claims": [
         {
           "id": "aut-toliprolol-measured-target",
@@ -7332,6 +7519,50 @@
               "directness": "Direct"
             }
           ]
+        },
+        {
+          "id": "aut-toliprolol-human-pressure",
+          "from": "toliprolol",
+          "predicate": "was followed by lower",
+          "to": "aut-bp",
+          "branch": "Vascular",
+          "stage": "Clinical observation",
+          "scope": "A historical series of seven patients with essential hypertension and six with angina who received Doberol (toliprolol).",
+          "strength": "Limited",
+          "rationale": "This small clinical series had no concurrent control. Some participants received additional medicines.",
+          "evidence": [
+            {
+              "source": "aut-doberol-1972",
+              "locator": "Printed p. 43 · English abstract, blood pressure findings",
+              "system": "Patients were assessed both supine and standing.",
+              "measure": "Systolic and diastolic pressures",
+              "result": "Pressures fell in both positions in all seven hypertension cases and five of six angina cases. The reported fall was larger on standing.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        },
+        {
+          "id": "aut-toliprolol-human-pulse",
+          "from": "toliprolol",
+          "predicate": "was followed by a rise in",
+          "to": "aut-hr",
+          "branch": "Cardiac",
+          "stage": "Clinical observation",
+          "scope": "A historical series of seven patients with essential hypertension and six with angina who received Doberol (toliprolol).",
+          "strength": "Limited",
+          "rationale": "This small clinical series had no concurrent control. Some participants received additional medicines.",
+          "evidence": [
+            {
+              "source": "aut-doberol-1972",
+              "locator": "Printed p. 43 · English abstract, pulse findings",
+              "system": "Pulse measurements while lying and standing in the clinical series.",
+              "measure": "Pulse rate",
+              "result": "The investigators reported higher pulse rates in both positions in all cases, with a greater rise while standing.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
         }
       ]
     }
@@ -7359,6 +7590,36 @@
           "comparedSubstances": [
             "metoprolol",
             "betaxolol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aut-myocardial-cyclase-inhibition",
+      "from": "aut-beta-blockade",
+      "predicate": "suppresses",
+      "to": "aut-heart-cyclase",
+      "branch": "Cardiac",
+      "stage": "Signaling",
+      "scope": "Isoproterenol-stimulated membranes isolated from human myocardium.",
+      "strength": "Well supported",
+      "rationale": "The authors measured enzyme activity in the same human tissue preparation across antagonists. Heart rate and blood pressure were outside this assay.",
+      "evidence": [
+        {
+          "source": "aut-golf-cyclase",
+          "locator": "Abstract, antagonist list and isoproterenol-stimulated enzyme activity",
+          "system": "Membrane preparations from human myocardium",
+          "measure": "Adenylyl cyclase activity after stimulation with isoproterenol and graded antagonist exposure.",
+          "result": "Each of the listed study drugs inhibited the stimulated enzyme response as concentration increased.",
+          "stance": "Supports",
+          "directness": "Direct",
+          "comparedSubstances": [
+            "propranolol",
+            "pindolol",
+            "timolol",
+            "alprenolol",
+            "metoprolol",
+            "atenolol"
           ]
         }
       ]

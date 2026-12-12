@@ -11,14 +11,23 @@ packages:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "2.0"
-    CURRENT_PROJECT_VERSION: 5
+    MARKETING_VERSION: "2.1"
+    CURRENT_PROJECT_VERSION: 6
     CODE_SIGN_STYLE: Automatic
     ENABLE_USER_SCRIPT_SANDBOXING: YES
 targets:
   MechanismAtlas:
     type: application
     productName: Mechanism Atlas
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleURLTypes:
+          - CFBundleURLName: com.lygre.MechanismAtlas.study
+            CFBundleTypeRole: Viewer
+            CFBundleURLSchemes: [mechanismatlas]
     supportedDestinations: [iOS, macOS]
     sources:
       - App

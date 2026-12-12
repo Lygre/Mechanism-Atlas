@@ -21,7 +21,13 @@ struct EditionView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("Atlas edition") {
+                Section("Mechanism Atlas") {
+                    let info = Bundle.main.infoDictionary
+                    let version = info?["CFBundleShortVersionString"] as? String ?? "—"
+                    let build = info?["CFBundleVersion"] as? String ?? "—"
+                    LabeledContent("App version", value: "\(version) (\(build))")
+                }
+                Section("Scientific edition") {
                     LabeledContent("Version", value: atlas.edition.version)
                     LabeledContent("Edition date", value: atlas.edition.date)
                     LabeledContent("Substances", value: atlas.drugs.count.formatted())

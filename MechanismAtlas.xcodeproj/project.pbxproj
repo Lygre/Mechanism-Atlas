@@ -58,6 +58,7 @@
 		8B2E2AB5BD6D5E6D24BBB785 /* MoleculeDiagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleculeDiagram.swift; sourceTree = "<group>"; };
 		8D110AAC115C6224543D601C /* AtlasJourneyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasJourneyTests.swift; sourceTree = "<group>"; };
 		99B079DF643BD7B5ED99353F /* MoleculePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleculePanel.swift; sourceTree = "<group>"; };
+		9CCBB275AAE53F5CD66A557B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		AAB4312CBE8F3F0F3A702E7D /* MoleculeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleculeScene.swift; sourceTree = "<group>"; };
 		AB3DC9FED9A6F83DCF159054 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
 		B868CCBDB16ABF36759C8157 /* ClassicMoleculeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassicMoleculeScene.swift; sourceTree = "<group>"; };
@@ -119,6 +120,7 @@
 				790C2574FEF7C4213CF8E17D /* EditionView.swift */,
 				59AAA913E9DD3A0C3878FAD8 /* EvidenceReader.swift */,
 				2E634DE424D260959AA19C07 /* GuideStudy.swift */,
+				9CCBB275AAE53F5CD66A557B /* Info.plist */,
 				AB3DC9FED9A6F83DCF159054 /* LibraryView.swift */,
 				70145863941EB0FAA72F53B0 /* MechanismAtlasApp.swift */,
 				F77472C7C97ABECCB43BEBD2 /* MoleculeAtomPanel.swift */,
@@ -341,7 +343,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -356,7 +358,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 2.0;
+				MARKETING_VERSION = 2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -376,6 +378,7 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Mechanism Atlas";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
@@ -450,6 +453,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Mechanism Atlas";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
@@ -507,7 +511,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -528,7 +532,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 2.0;
+				MARKETING_VERSION = 2.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;

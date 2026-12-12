@@ -1,4 +1,7 @@
 import XCTest
+#if os(macOS)
+import AppKit
+#endif
 
 /// Run the same evidence-reading journey on macOS, iPad and iPhone. The UI uses
 /// only bundled content, so the test needs no API credentials or network service.
@@ -191,9 +194,9 @@ final class AtlasJourneyTests: XCTestCase {
         targets.clickOrTap()
         search("ADRB1", choose: "guide-28", app: app)
         search("salbutamol", choose: "choose-albuterol", app: app)
-        XCTAssertTrue(app.buttons["map-lung"].waitForExistence(timeout: 8))
-        app.buttons["topic-pathway"].clickOrTap()
-        XCTAssertTrue(app.descendants(matching: .any)["guide-interactions"].firstMatch.waitForExistence(timeout: 8))
+        XCTAssertTrue(app.buttons["guide-row-3564"].waitForExistence(timeout: 8))
+        XCTAssertTrue(element("guide-reference-3564-20590599", in: app).exists)
+        XCTAssertFalse(app.buttons["map-lung"].exists)
         capture("Cited assay", app: app)
     }
 
@@ -257,6 +260,293 @@ final class AtlasJourneyTests: XCTestCase {
     }
 
     @MainActor
+    func testAtlasGuideSearchAndResume() throws {
+        let app = XCUIApplication()
+        let start = ContinuousClock.now
+        launch(app)
+        let entry = app.buttons["atlas-search"]
+        XCTAssertTrue(entry.waitForExistence(timeout: 15))
+        print("Process launch to Search Atlas in XCTest: \(start.duration(to: .now))")
+        entry.clickOrTap()
+        search("ADRB1", choose: "result-guide-28", app: app)
+        search("salbutamol", choose: "choose-albuterol", app: app)
+        let assay = app.buttons["guide-row-3564"]
+        XCTAssertTrue(assay.waitForExistence(timeout: 8))
+        assay.clickOrTap()
+        let star = app.buttons["favorite-albuterol"].firstMatch
+        star.clickOrTap()
+        app.buttons["topic-anatomy"].clickOrTap()
+        XCTAssertTrue(app.buttons["map-lung"].waitForExistence(timeout: 8))
+        app.buttons["topic-pathway"].clickOrTap()
+        assertSelected(assay)
+        capture("Selected Guide assay", app: app)
+        app.terminate()
+        launch(app)
+        resume(app)
+        assertSelected(assay)
+        XCTAssertTrue(star.label.contains("Remove") || star.value as? String == "Saved", star.debugDescription)
+        back(app)
+        let favorites = app.buttons["library-favorites"]
+        XCTAssertTrue(favorites.waitForExistence(timeout: 6))
+        favorites.clickOrTap()
+        let row = app.buttons["choose-albuterol"]
+        XCTAssertTrue(row.waitForExistence(timeout: 6))
+        app.buttons["favorite-albuterol"].firstMatch.clickOrTap()
+        XCTAssertTrue(row.waitForNonExistence(timeout: 5))
+    }
+
+    @MainActor
+    func testClaimSearchAndBack() throws {
+        let app = XCUIApplication()
+        #if os(iOS)
+        app.launchArguments += ["-AppleInterfaceStyle", "Dark"]
+        #endif
+        launch(app)
+        let entry = app.buttons["atlas-search"]
+        XCTAssertTrue(entry.waitForExistence(timeout: 15))
+        entry.clickOrTap()
+        let id = "aut-propranolol-atrial-camp"
+        let result = "result-claim-propranolol-" + id
+        search(id, choose: result, app: app)
+        XCTAssertTrue(element("reader-claim-" + id, in: app).waitForExistence(timeout: 8))
+        XCTAssertTrue(element("source-aut-pm2886923", in: app).exists)
+        capture("Claim and source", app: app)
+        app.buttons["close-reader"].clickOrTap()
+        XCTAssertTrue(app.buttons["continue-reader"].waitForExistence(timeout: 6))
+        back(app)
+        XCTAssertTrue(app.buttons[result].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.searchFields.firstMatch.value as? String, id)
+    }
+
+    @MainActor
+    func testCoverageIntersectionAndReset() throws {
+        let app = XCUIApplication()
+        launch(app)
+        openLibrarySearch(app)
+        let filters = app.buttons["coverage-filters"]
+        XCTAssertTrue(filters.waitForExistence(timeout: 8))
+        filters.clickOrTap()
+        for flag in ["guide", "organLesson", "fullADME"] {
+            let toggle = element("filter-" + flag, in: app)
+            XCTAssertTrue(toggle.waitForExistence(timeout: 5))
+            toggle.clickOrTap()
+        }
+        app.buttons["filters-done"].clickOrTap()
+        let total = element("scope-total", in: app)
+        XCTAssertTrue(total.waitForExistence(timeout: 8))
+        XCTAssertTrue(total.readableText.contains("34 substances"), total.readableText)
+        capture("Filtered drugs", app: app)
+        app.buttons["clear-filters"].firstMatch.clickOrTap()
+        XCTAssertTrue(app.buttons["coverage-filters"].waitForExistence(timeout: 5))
+        XCTAssertTrue(total.readableText.contains("990 substances"), total.readableText)
+    }
+
+    @MainActor
+    func testRestoreMeasuredSample() throws {
+        let app = XCUIApplication()
+        launch(app)
+        openLibrarySearch(app)
+        search("caffeine", choose: "choose-caffeine", app: app)
+        app.buttons["topic-kinetics"].clickOrTap()
+        let sample = app.buttons["kinetics-sample-60"]
+        XCTAssertTrue(sample.waitForExistence(timeout: 6))
+        sample.clickOrTap()
+        app.buttons["topic-evidence"].clickOrTap()
+        app.buttons["topic-kinetics"].clickOrTap()
+        assertSelected(sample)
+        app.terminate()
+        launch(app)
+        resume(app)
+        assertSelected(sample)
+        XCTAssertTrue(element("kinetics-profile-caffeine/volkow-2015", in: app).exists)
+        capture("Restored concentration sample", app: app)
+        element("kinetics-study", in: app).clickOrTap()
+        let other = "Caffeine citrate oral solution"
+        #if os(macOS)
+        let option = app.menuItems.matching(NSPredicate(format: "title BEGINSWITH %@ OR label BEGINSWITH %@", other, other)).firstMatch
+        #else
+        let option = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", other)).firstMatch
+        #endif
+        XCTAssertTrue(option.waitForExistence(timeout: 5))
+        option.clickOrTap()
+        XCTAssertTrue(sample.waitForNonExistence(timeout: 5))
+    }
+
+    @MainActor
+    func testRestoreOrganPathwayAndReader() throws {
+        let app = XCUIApplication()
+        launch(app)
+        openLibrarySearch(app)
+        search("propranolol", choose: "choose-propranolol", app: app)
+        app.buttons["topic-pathway"].clickOrTap()
+        app.buttons["stage-Clinical observation"].clickOrTap()
+        app.buttons["pathway-organ-heart"].clickOrTap()
+        app.buttons["organ-focus"].clickOrTap()
+        let detail = element("organ-closeup", in: app)
+        XCTAssertTrue(detail.waitForExistence(timeout: 6))
+        app.buttons["topic-pathway"].clickOrTap()
+        app.buttons["stage-Signaling"].clickOrTap()
+        let id = "aut-propranolol-atrial-camp"
+        let edge = app.buttons["edge-" + id]
+        XCTAssertTrue(edge.waitForExistence(timeout: 6))
+        edge.clickOrTap()
+        let claim = element("reader-claim-" + id, in: app)
+        XCTAssertTrue(claim.waitForExistence(timeout: 6))
+
+        // One resume must restore the frontmost page and both underlying topics.
+        app.terminate()
+        launch(app)
+        resume(app)
+        XCTAssertTrue(claim.waitForExistence(timeout: 8))
+        XCTAssertTrue(element("source-aut-pm2886923", in: app).exists)
+        app.buttons["close-reader"].clickOrTap()
+        XCTAssertTrue(edge.waitForExistence(timeout: 6))
+        XCTAssertFalse(app.buttons["pathway-play"].label.contains("Pause"))
+        app.buttons["topic-anatomy"].clickOrTap()
+        XCTAssertTrue(detail.waitForExistence(timeout: 6))
+        XCTAssertTrue(detail.readableText.localizedCaseInsensitiveContains("Heart"), detail.readableText)
+    }
+
+    @MainActor
+    func testStudyLinksAndInvalidSelection() async throws {
+        let app = XCUIApplication()
+        app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
+        let base = "mechanismatlas://v1/drug/"
+        let guide = try XCTUnwrap(URL(string: base + "albuterol/guide?target=28&row=3564"))
+        let claim = try XCTUnwrap(URL(string: base + "propranolol/claim?id=aut-propranolol-atrial-camp"))
+        let wrongDrug = try XCTUnwrap(URL(string: base + "caffeine/claim?id=aut-propranolol-atrial-camp"))
+        app.terminate()
+        app.open(claim)
+        XCTAssertTrue(app.buttons["close-reader"].firstMatch.waitForExistence(timeout: 15))
+        try await deliver(guide, to: app)
+        XCTAssertTrue(app.buttons["close-reader"].firstMatch.waitForNonExistence(timeout: 8))
+        let row = app.buttons["guide-row-3564"].firstMatch
+        assertSelected(row)
+        try await deliver(wrongDrug, to: app)
+        app.activate()
+        let dismiss = app.buttons["dismiss-link-error"].firstMatch
+        XCTAssertTrue(dismiss.waitForExistence(timeout: 6))
+        dismiss.clickOrTap()
+        assertSelected(row)
+        app.buttons["topic-anatomy"].firstMatch.clickOrTap()
+        try await deliver(guide, to: app)
+        assertSelected(row)
+    }
+
+    @MainActor
+    private func deliver(_ url: URL, to app: XCUIApplication) async throws {
+        #if os(macOS)
+        // XCUIApplication.open launches a separate Mac process each time.
+        // Deliver subsequent URLs to the running build beside this test runner.
+        let bundle = Bundle.main.bundleURL.deletingLastPathComponent().appendingPathComponent("Mechanism Atlas.app")
+        let configuration = NSWorkspace.OpenConfiguration()
+        configuration.createsNewApplicationInstance = false
+        _ = try await NSWorkspace.shared.open([url], withApplicationAt: bundle, configuration: configuration)
+        #else
+        app.open(url)
+        #endif
+    }
+
+    @MainActor
+    func testAnnotatedGroupSearchAndResume() throws {
+        let app = XCUIApplication()
+        launch(app)
+        let entry = app.buttons["atlas-search"]
+        XCTAssertTrue(entry.waitForExistence(timeout: 15))
+        entry.clickOrTap()
+        let group = "aryloxypropanolamine"
+        search(group, choose: "result-group-" + group, app: app)
+        let field = app.searchFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 6))
+        field.clickOrTap()
+        field.typeText("metoprolol")
+        let occurrence = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@",
+                                                           "choose-metoprolol/" + group + ".")).firstMatch
+        XCTAssertTrue(occurrence.waitForExistence(timeout: 8))
+        occurrence.clickOrTap()
+        let feature = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@",
+                                                        "molecule-feature-" + group + "-")).firstMatch
+        assertSelected(feature)
+        app.buttons["molecule-2d"].clickOrTap()
+        capture("Highlighted annotation", app: app)
+        app.terminate()
+        launch(app)
+        resume(app)
+        assertSelected(feature)
+        assertSelected(app.buttons["molecule-2d"])
+    }
+
+    @MainActor
+    func testProcessLaunchToResponsiveFrame() {
+        let app = XCUIApplication()
+        app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
+        let options = XCTMeasureOptions()
+        options.iterationCount = 3
+        // The first frame may show the loading indicator. The Guide journey
+        // separately measures the time through a searchable Library in XCTest.
+        measure(metrics: [XCTApplicationLaunchMetric(waitUntilResponsive: true)], options: options) {
+            app.launch()
+        }
+    }
+
+    #if os(macOS)
+    @MainActor
+    func testSharedFavoritesDoNotNavigateAnotherWindow() throws {
+        let app = XCUIApplication()
+        // Use two regular windows in one Space for this journey.
+        app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
+        app.launch()
+        app.activate()
+        if !app.windows.firstMatch.waitForExistence(timeout: 3) {
+            app.typeKey("n", modifierFlags: .command)
+        }
+        openLibrarySearch(app)
+        search("salbutamol", choose: "choose-albuterol", app: app)
+        let first = app.windows.containing(.button, identifier: "topic-anatomy").firstMatch
+        XCTAssertTrue(first.waitForExistence(timeout: 10))
+        first.buttons["favorite-albuterol"].click()
+        app.typeKey("n", modifierFlags: .command)
+        let second = app.buttons["library-favorites"].firstMatch
+        XCTAssertTrue(second.waitForExistence(timeout: 8))
+        second.click()
+        let directory = app.windows.containing(.button, identifier: "choose-albuterol").firstMatch
+        XCTAssertTrue(directory.waitForExistence(timeout: 8))
+        directory.buttons["favorite-albuterol"].click()
+        XCTAssertTrue(directory.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(first.buttons["topic-anatomy"].exists)
+        XCTAssertEqual(first.buttons["favorite-albuterol"].value as? String, "Unsaved")
+    }
+    #endif
+
+    @MainActor
+    private func element(_ id: String, in app: XCUIApplication) -> XCUIElement {
+        app.descendants(matching: .any).matching(identifier: id).firstMatch
+    }
+
+    @MainActor
+    private func assertSelected(_ button: XCUIElement, file: StaticString = #filePath, line: UInt = #line) {
+        XCTAssertTrue(button.waitForExistence(timeout: 10), file: file, line: line)
+        XCTAssertTrue(button.isSelected || button.value as? String == "Selected", button.debugDescription,
+                      file: file, line: line)
+    }
+
+    @MainActor
+    private func resume(_ app: XCUIApplication) {
+        let resume = app.buttons["resume-study"]
+        XCTAssertTrue(resume.waitForExistence(timeout: 15))
+        resume.clickOrTap()
+    }
+
+    @MainActor
+    private func back(_ app: XCUIApplication) {
+        #if os(macOS)
+        app.typeKey("[", modifierFlags: .command)
+        #else
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        #endif
+    }
+
+    @MainActor
     private func search(_ query: String, choose: String, app: XCUIApplication) {
         let field = app.searchFields.firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 8))
@@ -276,6 +566,9 @@ final class AtlasJourneyTests: XCTestCase {
 
     @MainActor
     private func launch(_ app: XCUIApplication) {
+        if app.launchEnvironment["ATLAS_TEST_LIBRARY"] == nil {
+            app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
+        }
         #if os(macOS)
         app.launchEnvironment["ATLAS_TEST_WINDOW"] = "1"
         #endif

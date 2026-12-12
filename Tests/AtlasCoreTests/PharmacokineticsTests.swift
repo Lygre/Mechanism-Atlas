@@ -76,6 +76,22 @@ final class PharmacokineticsTests: XCTestCase {
         XCTAssertNil(profiles.first { $0.route == "Intravenous" }?.series)
     }
 
+    func testProductLabelsPreservePharmacogeneticsAndAdministrationRoutes() throws {
+        let atlas = try Atlas.load(directory: directory)
+        let library = try PharmacokineticsLibrary(directory: directory, atlas: atlas)
+        let profile = try XCTUnwrap(library.profiles(for: "atomoxetine").first)
+        XCTAssertEqual(profile.kind, .label)
+        let intervals = profile.findings.filter { $0.phase == .halfLife }
+        XCTAssertEqual(intervals.compactMap(\.time), ["5.2 h", "21.6 h"])
+        XCTAssertTrue(intervals.last?.detail.contains("poor metabolizers") == true)
+        let all = atlas.sortedDrugs.flatMap { library.profiles(for: $0.id) }
+        let adme: Set<KineticPhase> = [.absorption, .distribution, .metabolism, .elimination]
+        let complete = all.filter { Set($0.findings.map(\.phase)).isSuperset(of: adme) }
+        XCTAssertGreaterThanOrEqual(Set(complete.map(\.drugID)).count, 100)
+        let keys = all.map { [$0.drugID, $0.route, $0.formulation] }
+        XCTAssertEqual(Set(keys).count, all.count)
+    }
+
     func testReleaseGateRejectsMislabeledOrIncompleteStudies() throws {
         let atlas = try Atlas.load(directory: directory)
         let initial = try Data(contentsOf: directory.appendingPathComponent("kinetics.json"))

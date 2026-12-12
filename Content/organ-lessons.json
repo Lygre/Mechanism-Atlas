@@ -586,5 +586,407 @@
       "endpoint": "Miosis",
       "outcome": "physiological"
     }
+  },
+  "propranolol": {
+    "heart": {
+      "action": "Propranolol competes with agonists at both β₁ and β₂ receptors.",
+      "signaling": "The heart responds less strongly to catecholamines during exertion.",
+      "tissue": "Heart rate and the force of contraction rise less. At a given workload the heart usually requires less oxygen.",
+      "interpretation": "In people with angina, chest pain can start later during exercise. The heart rate measurement below tests one part of this explanation.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Propranolol Hydrochloride · oral · SPL v103",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cd58de4-9c48-46a0-a19e-11339ec33aca"
+        },
+        "locator": "Clinical pharmacology · general and mechanism of action in angina pectoris"
+      }
+    },
+    "lung": {
+      "action": "Propranolol blocks β receptors in the airways as well as in the heart.",
+      "signaling": "After oral propranolol, more inhaled isoprenaline was needed to produce the same degree of bronchodilation.",
+      "tissue": "Investigators measured specific airway conductance, a measure of how readily air flows through the airways relative to lung volume.",
+      "interpretation": "In the eight healthy participants, the dose ratio measured a shift in the bronchodilator response curve. The experiment did not measure the severity of breathing symptoms.",
+      "citation": {
+        "source": {
+          "title": "Tattersfield et al. (1984) · Cardiac and bronchial blockade in healthy participants",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6148959/"
+        },
+        "locator": "Abstract · bronchial blockade and specific airway conductance"
+      }
+    }
+  },
+  "atenolol": {
+    "heart": {
+      "action": "Atenolol preferentially blocks cardiac β₁ receptors.",
+      "signaling": "The sinus node, the heart’s normal pacemaker, becomes less responsive to adrenergic stimulation.",
+      "tissue": "The time between sinus impulses lengthens. The atrioventricular node also conducts impulses more slowly.",
+      "interpretation": "Measuring heart rate during exercise tests how much the sinus node can accelerate under sympathetic stimulation. Testing atrioventricular conduction asks a different question.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Atenolol · oral · SPL v29",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95761173-1c95-46b2-a08f-fbc3e70daba8"
+        },
+        "locator": "Clinical pharmacology · pharmacodynamics, exercise tachycardia and nodal conduction"
+      }
+    },
+    "lung": {
+      "action": "Atenolol favors β₁ receptors, but can also block β₂ receptors at higher exposures.",
+      "signaling": "Bronchial smooth muscle responds to β₂ stimulation. A bronchodilator challenge tests how much of that response remains.",
+      "tissue": "In the placebo-controlled study summarized in the label, oral atenolol preserved the airway response to isoproterenol at the doses tested.",
+      "interpretation": "An exercise heart rate test alone cannot establish whether the airways still respond to a β agonist.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Atenolol · oral · SPL v29",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95761173-1c95-46b2-a08f-fbc3e70daba8"
+        },
+        "locator": "Clinical pharmacology · pharmacodynamics, pulmonary function tests"
+      },
+      "endpoint": "Preserved bronchodilation during isoproterenol challenge",
+      "outcome": "physiological"
+    }
+  },
+  "carvedilol": {
+    "vessels": {
+      "action": "Both enantiomers of carvedilol block α₁ receptors. The S(−) form also blocks β receptors.",
+      "signaling": "Blocking α₁ receptors weakens the constrictor response to an agonist such as phenylephrine.",
+      "tissue": "Vessels dilate and peripheral vascular resistance falls.",
+      "interpretation": "The label describes a larger fall in pressure when standing than when lying down. Posture matters when interpreting a blood pressure measurement.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Carvedilol · oral · SPL v12",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, hypertension"
+      }
+    },
+    "heart": {
+      "action": "The S(−) enantiomer of carvedilol blocks cardiac β receptors.",
+      "signaling": "The heart accelerates less in response to adrenergic stimulation.",
+      "tissue": "In two heart failure trials, heart rate fell early. Initial changes in cardiac output and stroke volume index were small and variable.",
+      "interpretation": "At 12 to 14 weeks, stroke volume index had increased despite a lower heart rate. The early pulse response alone could not capture that change.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Carvedilol · oral · SPL v12",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, heart failure and hypertension"
+      },
+      "endpoint": "Slower pulse and higher stroke volume index at 12 to 14 weeks",
+      "outcome": "physiological"
+    },
+    "kidney": {
+      "action": "Carvedilol blocks α₁ and β receptors.",
+      "signaling": "Reduced α₁ stimulation favors vasodilation. The renal study measured resistance and filtration separately.",
+      "tissue": "In people with hypertension and normal kidney function, renal vascular resistance decreased. Renal plasma flow and glomerular filtration rate remained unchanged.",
+      "interpretation": "A fall in vascular resistance does not by itself demonstrate improved filtration. These measurements apply to participants with normal kidney function.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Carvedilol · oral · SPL v12",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, hypertension and renal hemodynamics"
+      },
+      "endpoint": "Lower renal vascular resistance with stable filtration",
+      "outcome": "physiological"
+    }
+  },
+  "bisoprolol": {
+    "heart": {
+      "action": "Bisoprolol preferentially blocks β₁ receptors.",
+      "signaling": "The sinus node responds less to adrenergic stimulation and takes longer to recover after pacing.",
+      "tissue": "In short-term studies, heart rate and cardiac output fell at rest and during exercise. Stroke volume changed little.",
+      "interpretation": "Cardiac output is the volume per beat multiplied by beats per minute. Here, the change in rate helps explain the fall in output.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Bisoprolol Fumarate · oral · SPL v2",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e"
+        },
+        "locator": "Clinical pharmacology · pharmacodynamics, hemodynamic and electrophysiology studies"
+      }
+    },
+    "lung": {
+      "action": "Bisoprolol preferentially blocks β₁ receptors. Higher doses can also block bronchial β₂ receptors.",
+      "signaling": "Reduced β₂ responsiveness can limit relaxation of airway smooth muscle.",
+      "tissue": "Some pulmonary studies recorded small increases in airway resistance and lower forced expiratory volume at doses of 20 mg or more.",
+      "interpretation": "Those measured changes occurred without symptoms. Spirometry and a person’s experience of breathing can differ.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Bisoprolol Fumarate · oral · SPL v2",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e"
+        },
+        "locator": "Clinical pharmacology · pharmacodynamics, pulmonary function studies"
+      }
+    }
+  },
+  "esmolol": {
+    "heart": {
+      "action": "Intravenous esmolol rapidly blocks cardiac β₁ receptors.",
+      "signaling": "In healthy volunteers, isoproterenol produced a smaller rise in heart rate during blockade.",
+      "tissue": "Electrophysiology studies found longer intervals between sinus impulses and slower conduction from the atrium to the bundle of His.",
+      "interpretation": "Substantial recovery from blockade occurred 10 to 20 minutes after infusion ended. This response interval measures something different from the plasma elimination half-life.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Esmolol Hydrochloride · intravenous · SPL v6",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=519cc19c-e2b6-4984-bfad-45276d4cf0e6"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, volunteer and electrophysiology studies"
+      }
+    }
+  },
+  "labetalol": {
+    "vessels": {
+      "action": "Labetalol competes at α₁ receptors and blocks both major β receptor subtypes.",
+      "signaling": "Phenylephrine raises pressure less during α blockade. Isoproterenol accelerates the heart less during cardiac β blockade.",
+      "tissue": "Blood pressure can fall without the reflex acceleration of the heart that often accompanies vasodilation.",
+      "interpretation": "The label proposes that both actions contribute. Responses to separate agonist challenges help distinguish the two mechanisms.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Labetalol Hydrochloride · intravenous · SPL v9",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dbf1e4c7-7c0c-4f2f-8cad-96bc6b800cfc"
+        },
+        "locator": "Clinical pharmacology · pharmacodynamics, human agonist challenges"
+      }
+    }
+  },
+  "nadolol": {
+    "heart": {
+      "action": "Nadolol competes with agonists at β₁ and β₂ receptors.",
+      "signaling": "Adrenergic stimulation produces a smaller increase in heart rate and contraction strength.",
+      "tissue": "The sinus rhythm slows and impulses travel more slowly through the atrioventricular node. Clinical studies recorded lower cardiac output at rest and during exercise.",
+      "interpretation": "A lower peak heart rate during exercise is consistent with cardiac β blockade. It cannot establish which mechanisms lower blood pressure over time.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Nadolol · oral · SPL v3",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a224f90-24a5-411e-ac26-6496a1930f3a"
+        },
+        "locator": "Clinical pharmacology · β receptor antagonism and clinical hemodynamic studies"
+      }
+    }
+  },
+  "sotalol": {
+    "heart": {
+      "action": "Sotalol blocks β receptors nonselectively and prolongs cardiac action potentials.",
+      "signaling": "The levo isomer accounts for nearly all of the β blockade. Both isomers prolong action potentials.",
+      "tissue": "In people, β blockade slows sinus pacing and atrioventricular conduction. Prolonged action potentials increase the time atrial and ventricular muscle must recover before another response.",
+      "interpretation": "Heart rate and the corrected QT interval (QTc) track different electrical effects. The label describes a dose-related rise in QTc.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Sotalol Hydrochloride · oral · SPL v5",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=866e5717-3de2-4f19-b7c7-2275caeef78b"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, cardiac electrophysiological effects"
+      },
+      "endpoint": "Longer corrected QT interval on the surface ECG",
+      "outcome": "physiological"
+    }
+  },
+  "acebutolol": {
+    "heart": {
+      "action": "Acebutolol favors cardiac β₁ receptors and has some intrinsic sympathomimetic activity.",
+      "signaling": "It can provide weak stimulation while limiting the response to stronger agonists. In rats depleted of catecholamines, intravenous acebutolol increased heart rate.",
+      "tissue": "In clinical studies, acebutolol lowered resting heart rate and blunted the increase during exercise.",
+      "interpretation": "The animal preparation helps reveal intrinsic activity. The human exercise test measures the net response when sympathetic drive rises.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Acebutolol Hydrochloride · oral · SPL v2",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa40a564-a579-15c1-e053-6294a90ad8e9"
+        },
+        "locator": "Clinical pharmacology · pharmacodynamics, intrinsic activity and clinical studies"
+      }
+    }
+  },
+  "nebivolol": {
+    "vessels": {
+      "action": "Nebivolol acts at β₁ receptors and can also dilate blood vessels.",
+      "signaling": "In a forearm experiment, blocking nitric oxide synthesis with L-NMMA weakened the response to locally infused nebivolol. Adding L-arginine reversed that inhibition.",
+      "tissue": "Blood flow increased in the infused forearm. The inhibitor experiment supports a contribution from local nitric oxide production.",
+      "interpretation": "The study tested a local vascular response. It leaves open how much this pathway contributes to blood pressure changes after oral treatment.",
+      "citation": {
+        "source": {
+          "title": "Nebivolol-induced vasodilation in the human forearm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7562470/"
+        },
+        "locator": "Abstract · brachial artery infusion, nitric oxide synthase inhibition and L-arginine"
+      }
+    }
+  },
+  "atropine": {
+    "eye": {
+      "action": "Atropine eye drops compete with acetylcholine at muscarinic receptors.",
+      "signaling": "Acetylcholine can no longer contract the iris sphincter as effectively, leaving the radial dilator muscle less opposed.",
+      "tissue": "The pupil widens (mydriasis). Paralysis of the ciliary muscle also impairs the ability to focus on near objects (cycloplegia).",
+      "interpretation": "With the 1% solution, pupil dilation peaked in about 30 to 40 minutes. Maximum loss of accommodation took 60 to 180 minutes. Pupil size alone therefore gives an incomplete picture.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Atropine Sulfate · ophthalmic · SPL v9",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8093125-ed1a-4eb6-9c81-52c5c7376481"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2 and clinical studies §14"
+      },
+      "endpoint": "Pupil dilation and loss of accommodation after topical atropine",
+      "outcome": "physiological"
+    }
+  },
+  "clonidine": {
+    "vessels": {
+      "action": "Clonidine stimulates α receptors in the brainstem.",
+      "signaling": "This central signal reduces sympathetic outflow to the heart and peripheral circulation.",
+      "tissue": "In acute human studies, cardiac output fell 15% to 20% while participants lay flat, with unchanged peripheral resistance. When tilted 45°, they had a smaller fall in cardiac output and a decrease in resistance.",
+      "interpretation": "During longer treatment, cardiac output tended toward baseline while resistance remained lower. Posture and timing change how much each component contributes to blood pressure.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Clonidine Hydrochloride · oral · SPL v12",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21bfa28f-20df-43fd-bb80-b720d3b40696"
+        },
+        "locator": "Clinical pharmacology · human hemodynamic studies"
+      },
+      "endpoint": "Peripheral resistance depended on posture and duration of exposure",
+      "outcome": "physiological"
+    }
+  },
+  "ipratropium": {
+    "lung": {
+      "action": "Inhaled ipratropium opposes acetylcholine at muscarinic receptors on bronchial smooth muscle.",
+      "signaling": "Animal studies suggest it weakens reflex signals carried by the vagus nerve that would otherwise narrow the airways.",
+      "tissue": "The smooth muscle relaxes and the airway widens. The label attributes bronchodilation primarily to local action in the lungs.",
+      "interpretation": "In 12-week studies of people with COPD and bronchospasm, forced expiratory volume in one second (FEV₁) improved within 15 to 30 minutes after inhalation. The response peaked in 1 to 2 hours.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Ipratropium Bromide · respiratory (inhalation) · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b730dd7-4d93-403a-bfd2-fa0efa298b75"
+        },
+        "locator": "Clinical pharmacology · mechanism and 12-week pulmonary function studies"
+      }
+    }
+  },
+  "prazosin": {
+    "vessels": {
+      "action": "Prazosin dilates resistance vessels.",
+      "signaling": "Animal experiments suggest that blocking postsynaptic α receptors weakens adrenergic constriction.",
+      "tissue": "Dog forelimb experiments localized most of the vasodilation to arterioles. Human studies found a fall in blood pressure without clinically significant changes in heart rate or cardiac output.",
+      "interpretation": "The animal experiments suggest where resistance changes. The human measurements show the net effect on circulation without settling the entire mechanism.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Prazosin Hydrochloride · oral · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d853be1-6a87-4684-9787-b36c0b87715a"
+        },
+        "locator": "Clinical pharmacology · animal and human hemodynamic studies"
+      }
+    }
+  },
+  "flumazenil": {
+    "brain": {
+      "action": "Flumazenil competes for the benzodiazepine recognition site on the GABA receptor complex.",
+      "signaling": "It limits benzodiazepine action at this site and has little or no agonist activity in humans.",
+      "tissue": "In healthy volunteers, intravenous flumazenil countered benzodiazepine-induced sedation and impairment of recall and psychomotor performance.",
+      "interpretation": "The binding site explains the scope of reversal. Sedation caused by a drug acting elsewhere can persist.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Flumazenil · intravenous · SPL v2",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1855bb03-392f-4a0d-8361-24fc2a0e635e"
+        },
+        "locator": "Clinical pharmacology · receptor competition and pharmacodynamics in volunteers"
+      },
+      "endpoint": "Less sedation and impairment of recall after intravenous flumazenil",
+      "outcome": "physiological"
+    }
+  },
+  "propofol": {
+    "brain": {
+      "action": "The label proposes that propofol enhances the activity of GABA-A receptors.",
+      "signaling": "This would strengthen inhibitory signals from GABA in the central nervous system.",
+      "tissue": "After an intravenous injection for induction, anesthesia usually began within about 40 seconds of starting the injection.",
+      "interpretation": "The initial effect can occur before concentrations in blood and brain approach equilibrium. The precise mechanism of general anesthesia remains uncertain.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Propofol · intravenous · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0"
+        },
+        "locator": "Clinical pharmacology · induction and §12.1, mechanism of action"
+      },
+      "endpoint": "Rapid onset of anesthesia after intravenous induction",
+      "outcome": "physiological"
+    }
+  },
+  "dexmedetomidine": {
+    "lung": {
+      "action": "Dexmedetomidine stimulates central α₂ receptors and produces sedation.",
+      "signaling": "Animal experiments show that receptor selectivity changes with exposure and infusion speed. Human studies separately measured breathing during sedation.",
+      "tissue": "In ten healthy adults receiving an intravenous infusion of 0.2 to 0.7 µg/kg/hour, respiratory rate and oxygen saturation remained within normal limits.",
+      "interpretation": "In procedural sedation trials, a drop of more than 25% in breathing rate could meet the study definition of respiratory depression even if the absolute rate stayed above eight breaths per minute. The endpoint and population matter.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Dexmedetomidine Hydrochloride · intravenous · SPL v5",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1faf1ac8-ff9b-4ed9-b562-06dab971173a"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, volunteer study and §6.1, Table 7, footnote 2"
+      },
+      "endpoint": "Respiratory rate and oxygen saturation stayed within normal limits in ten volunteers",
+      "outcome": "physiological"
+    }
+  },
+  "fluoxetine": {
+    "blood": {
+      "action": "Fluoxetine inhibits serotonin uptake.",
+      "signaling": "Human platelets use an uptake mechanism to accumulate serotonin. Fluoxetine reduces this transport into the cell.",
+      "tissue": "Studies in people found that platelets took up less serotonin at clinically relevant exposures.",
+      "interpretation": "This peripheral measurement provides evidence of uptake inhibition. Select the brain to see how imaging studies estimate serotonin transporter occupancy there.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Fluoxetine · oral · SPL v3",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1c768b5-64bb-4036-aa92-797b3a5f92eb"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, human platelet studies"
+      },
+      "endpoint": "Reduced serotonin uptake into human platelets",
+      "outcome": "physiological"
+    }
+  },
+  "duloxetine": {
+    "brain": {
+      "action": "Duloxetine inhibits neuronal reuptake of serotonin and norepinephrine in preclinical studies.",
+      "signaling": "Slower reuptake could amplify signaling by both transmitters in the central nervous system.",
+      "tissue": "The linked brain imaging study estimates how much of the norepinephrine transporter duloxetine occupies.",
+      "interpretation": "A transporter occupancy estimate cannot tell us how much a person’s mood or pain will change. The precise pathways to those clinical outcomes remain uncertain.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Duloxetine · oral · SPL v9",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb37745f-fb40-4f7f-8143-ea1874c38e1b"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "mirtazapine": {
+    "brain": {
+      "action": "Mirtazapine blocks presynaptic α₂ receptors and histamine H₁ receptors.",
+      "signaling": "Preclinical studies suggest that blocking inhibitory α₂ receptors can increase noradrenergic and serotonergic signaling.",
+      "tissue": "H₁ blockade offers a separate explanation for sleepiness. The linked imaging study measured H₁ occupancy in the cerebral cortex.",
+      "interpretation": "The linked study also asked participants how sleepy they felt. The mechanism of antidepressant benefit remains less certain.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Mirtazapine · oral · SPL v4",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb134141-6069-4b86-abac-7783bf5df60d"
+        },
+        "locator": "Clinical pharmacology · §§12.1–12.2, receptor antagonism and somnolence"
+      }
+    }
+  },
+  "modafinil": {
+    "brain": {
+      "action": "Modafinil binds to the dopamine transporter and inhibits dopamine reuptake in laboratory assays.",
+      "signaling": "Reduced uptake can leave more dopamine outside neurons. Animal studies found this change in some brain regions.",
+      "tissue": "In mice lacking the transporter, modafinil failed to promote wakefulness. The human imaging findings below test transporter occupancy and dopamine changes separately.",
+      "interpretation": "Adults with narcolepsy stayed awake longer during formal testing in two placebo-controlled trials. The exact contribution of the transporter to that clinical effect remains uncertain.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Modafinil · oral · SPL v5",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7"
+        },
+        "locator": "Clinical pharmacology · §12.1, transporter studies and §14.1, narcolepsy"
+      },
+      "endpoint": "Greater ability to stay awake in trials of adults with narcolepsy",
+      "outcome": "therapeutic"
+    }
   }
 }

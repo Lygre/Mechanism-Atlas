@@ -455,7 +455,13 @@
         "aut-acebutolol-tissue-antagonism"
       ],
       "effectClaims": {
-        "aut-acebutolol-observation-ventricular-frequency": "heart"
+        "aut-acebutolol-observation-ventricular-frequency": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "albuterol": {
@@ -463,7 +469,13 @@
         "aut-albuterol-target-beta2"
       ],
       "effectClaims": {
-        "aut-albuterol-bronchodilation": "lung"
+        "aut-albuterol-bronchodilation": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "alprenolol": {
@@ -473,8 +485,13 @@
         "aut-alprenolol-binds-b3"
       ],
       "effectClaims": {
-        "aut-alprenolol-observation-hr": "heart",
-        "aut-myocardial-cyclase-inhibition": "heart"
+        "aut-alprenolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "amitriptyline": {
@@ -483,7 +500,13 @@
         "ad-amitriptyline-net"
       ],
       "effectClaims": {
-        "ad-amitriptyline-response": "systemic"
+        "ad-amitriptyline-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "amosulalol": {
@@ -492,7 +515,13 @@
         "aut-amosulalol-measured-target"
       ],
       "effectClaims": {
-        "aut-amosulalol-observation-bp": "vessels"
+        "aut-amosulalol-observation-bp": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "amphetamine": {
@@ -500,7 +529,13 @@
         "st-amphetamine-uptake"
       ],
       "effectClaims": {
-        "st-amphetamine-classroom": "systemic"
+        "st-amphetamine-classroom": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "arketamine": {
@@ -508,7 +543,13 @@
         "dis-arketamine-nmda"
       ],
       "effectClaims": {
-        "dis-arketamine-pilot-symptoms": "systemic"
+        "dis-arketamine-pilot-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "uncertain"
+        }
       }
     },
     "armodafinil": {
@@ -516,9 +557,27 @@
         "st-armodafinil-dat"
       ],
       "effectClaims": {
-        "st-armodafinil-dat": "brain",
-        "st-armodafinil-dopamine": "brain",
-        "st-armodafinil-wake": "systemic"
+        "st-armodafinil-dat": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-armodafinil-dopamine": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-armodafinil-wake": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "arotinolol": {
@@ -527,7 +586,13 @@
         "aut-arotinolol-measured-target"
       ],
       "effectClaims": {
-        "aut-arotinolol-observation-exehr": "heart"
+        "aut-arotinolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "atenolol": {
@@ -538,22 +603,41 @@
         "aut-atenolol-tissue-antagonism"
       ],
       "effectClaims": {
-        "aut-atenolol-observation-ventricular-frequency": "heart",
-        "aut-myocardial-cyclase-inhibition": "heart"
+        "aut-atenolol-observation-ventricular-frequency": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "atropine": {
       "targetClaims": [
         "aut-atropine-target-muscarinic"
       ],
-      "effectClaims": {}
+      "effectClaims": {
+        "aut-atropine-vagal": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
+      }
     },
     "befunolol": {
       "targetClaims": [
         "aut-befunolol-measured-target"
       ],
       "effectClaims": {
-        "aut-befunolol-observation-iop": "eye"
+        "aut-befunolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "betaxolol": {
@@ -563,7 +647,20 @@
         "aut-betaxolol-binds-b3"
       ],
       "effectClaims": {
-        "aut-betaxolol-observation-iop": "eye"
+        "aut-betaxolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "aut-renal-blockade-renin": {
+          "region": "kidney",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bethanechol": {
@@ -571,7 +668,13 @@
         "aut-bethanechol-target-muscarinic"
       ],
       "effectClaims": {
-        "aut-bethanechol-bladder": "bladder"
+        "aut-bethanechol-bladder": {
+          "region": "bladder",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bevantolol": {
@@ -579,7 +682,13 @@
         "aut-bevantolol-measured-target"
       ],
       "effectClaims": {
-        "aut-bevantolol-observation-hr": "heart"
+        "aut-bevantolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bisoprolol": {
@@ -589,8 +698,20 @@
         "aut-bisoprolol-binds-b3"
       ],
       "effectClaims": {
-        "aut-bisoprolol-observation-exehr": "heart",
-        "aut-bisoprolol-observation-aircurve": "lung"
+        "aut-bisoprolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-bisoprolol-observation-aircurve": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bopindolol": {
@@ -598,7 +719,13 @@
         "aut-bopindolol-measured-target"
       ],
       "effectClaims": {
-        "aut-bopindolol-observation-hr": "heart"
+        "aut-bopindolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bucumolol": {
@@ -606,7 +733,13 @@
         "aut-bucumolol-measured-target"
       ],
       "effectClaims": {
-        "aut-bucumolol-observation-exehr": "heart"
+        "aut-bucumolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bufetolol": {
@@ -614,7 +747,13 @@
         "aut-bufetolol-measured-target"
       ],
       "effectClaims": {
-        "bufetolol-human-resistance": "vessels"
+        "bufetolol-human-resistance": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bufuralol": {
@@ -622,7 +761,13 @@
         "aut-bufuralol-blockade"
       ],
       "effectClaims": {
-        "aut-bufuralol-observation-exehr": "heart"
+        "aut-bufuralol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bunitrolol": {
@@ -630,8 +775,20 @@
         "aut-bunitrolol-measured-target"
       ],
       "effectClaims": {
-        "aut-bunitrolol-observation-hr": "heart",
-        "aut-bunitrolol-observation-resthr": "heart"
+        "aut-bunitrolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-bunitrolol-observation-resthr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bunolol": {
@@ -647,7 +804,13 @@
         "aut-bupranolol-binds-b3"
       ],
       "effectClaims": {
-        "aut-bupranolol-observation-iop": "eye"
+        "aut-bupranolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "buprenorphine": {
@@ -656,8 +819,20 @@
         "op-buprenorphine-kor"
       ],
       "effectClaims": {
-        "op-buprenorphine-vent": "lung",
-        "op-buprenorphine-qt": "heart"
+        "op-buprenorphine-vent": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        },
+        "op-buprenorphine-qt": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "bupropion": {
@@ -665,9 +840,28 @@
         "ad-bupropion-dat-pet"
       ],
       "effectClaims": {
-        "ad-bupropion-dat-pet": "brain",
-        "ad-bupropion-symptoms": "systemic",
-        "ad-bupropion-dopamine": "brain"
+        "ad-bupropion-dat-pet": {
+          "region": "brain",
+          "observations": [
+            0,
+            1
+          ],
+          "outcome": "physiological"
+        },
+        "ad-bupropion-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "ad-bupropion-dopamine": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "uncertain"
+        }
       }
     },
     "butidrine": {
@@ -675,7 +869,13 @@
         "aut-butidrine-measured-target"
       ],
       "effectClaims": {
-        "aut-butidrine-human-ventricular-rate": "heart"
+        "aut-butidrine-human-ventricular-rate": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "butofilolol": {
@@ -683,7 +883,13 @@
         "aut-butofilolol-measured-target"
       ],
       "effectClaims": {
-        "aut-butofilolol-observation-cardiac-index": "heart"
+        "aut-butofilolol-observation-cardiac-index": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "caffeine": {
@@ -691,7 +897,20 @@
         "st-caffeine-a1"
       ],
       "effectClaims": {
-        "st-caffeine-cbf": "brain"
+        "st-caffeine-cbf": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-caffeine-a1": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "carazolol": {
@@ -699,7 +918,13 @@
         "aut-carazolol-measured-target"
       ],
       "effectClaims": {
-        "aut-carazolol-observation-resthr": "heart"
+        "aut-carazolol-observation-resthr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "carteolol": {
@@ -707,7 +932,13 @@
         "aut-carteolol-measured-target"
       ],
       "effectClaims": {
-        "aut-carteolol-observation-iop": "eye"
+        "aut-carteolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "carvedilol": {
@@ -718,8 +949,13 @@
         "aut-carvedilol-alpha1"
       ],
       "effectClaims": {
-        "aut-carvedilol-ventricular-force": "heart",
-        "aut-carvedilol-pressor": "vessels"
+        "aut-carvedilol-pressor": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "cathinone": {
@@ -728,8 +964,20 @@
         "st-cathinone-st-net"
       ],
       "effectClaims": {
-        "st-cathinone-heart": "heart",
-        "st-cathinone-blood-pressure": "vessels"
+        "st-cathinone-heart": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-cathinone-blood-pressure": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "celiprolol": {
@@ -737,9 +985,7 @@
         "aut-celiprolol-beta2-partial",
         "aut-celiprolol-beta1"
       ],
-      "effectClaims": {
-        "aut-celiprolol-bronchus": "lung"
-      }
+      "effectClaims": {}
     },
     "clonidine": {
       "targetClaims": [
@@ -752,7 +998,13 @@
         "aut-cloranolol-measured-target"
       ],
       "effectClaims": {
-        "aut-cloranolol-observation-hr": "heart"
+        "aut-cloranolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "cocaine": {
@@ -761,7 +1013,13 @@
         "st-cocaine-nav15-block"
       ],
       "effectClaims": {
-        "st-cocaine-anesthesia": "peripheralNerves"
+        "st-cocaine-anesthesia": {
+          "region": "peripheralNerves",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "codeine": {
@@ -769,7 +1027,13 @@
         "op-codeine-mor"
       ],
       "effectClaims": {
-        "op-codeine-pain": "systemic"
+        "op-codeine-pain": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "damgo": {
@@ -783,7 +1047,13 @@
         "sed-dexmedetomidine-a2"
       ],
       "effectClaims": {
-        "sed-dexmedetomidine-rass": "systemic"
+        "sed-dexmedetomidine-rass": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "dexmethylphenidate": {
@@ -797,7 +1067,13 @@
         "st-dextroamphetamine-dat"
       ],
       "effectClaims": {
-        "st-dextroamphetamine-global-response": "systemic"
+        "st-dextroamphetamine-global-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "dextromethorphan": {
@@ -811,10 +1087,34 @@
         "dis-dextrorphan-nmda"
       ],
       "effectClaims": {
-        "dextrorphan-human-hypotension": "vessels",
-        "dextrorphan-human-nystagmus": "eye",
-        "dextrorphan-human-nausea": "gut",
-        "dextrorphan-human-somnolence": "systemic"
+        "dextrorphan-human-hypotension": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        },
+        "dextrorphan-human-nystagmus": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        },
+        "dextrorphan-human-nausea": {
+          "region": "gut",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        },
+        "dextrorphan-human-somnolence": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        }
       }
     },
     "diamorphine": {
@@ -834,7 +1134,13 @@
         "aut-dilevalol-measured-target"
       ],
       "effectClaims": {
-        "aut-dilevalol-observation-exehr": "heart"
+        "aut-dilevalol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "diphenidine": {
@@ -855,7 +1161,20 @@
         "ad-duloxetine-uptake-st-net"
       ],
       "effectClaims": {
-        "ad-duloxetine-response": "systemic"
+        "ad-duloxetine-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "ad-duloxetine-net-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "epanolol": {
@@ -863,7 +1182,13 @@
         "aut-epanolol-measured-target"
       ],
       "effectClaims": {
-        "aut-epanolol-observation-bp": "vessels"
+        "aut-epanolol-observation-bp": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "epinephrine": {
@@ -878,8 +1203,20 @@
         "ad-escitalopram-uptake"
       ],
       "effectClaims": {
-        "ad-escitalopram-sert-pet": "brain",
-        "ad-escitalopram-symptoms": "systemic"
+        "ad-escitalopram-sert-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-escitalopram-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "esketamine": {
@@ -887,7 +1224,13 @@
         "dis-esketamine-nmda"
       ],
       "effectClaims": {
-        "dis-esketamine-depression": "systemic"
+        "dis-esketamine-depression": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "esmolol": {
@@ -895,8 +1238,20 @@
         "aut-esmolol-measured-target"
       ],
       "effectClaims": {
-        "aut-esmolol-observation-cardiac-rate-response": "heart",
-        "aut-esmolol-observation-hr": "heart"
+        "aut-esmolol-observation-cardiac-rate-response": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-esmolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "eszopiclone": {
@@ -916,7 +1271,13 @@
         "op-fentanyl-mor"
       ],
       "effectClaims": {
-        "op-fentanyl-vent": "lung"
+        "op-fentanyl-vent": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        }
       }
     },
     "flumazenil": {
@@ -924,7 +1285,13 @@
         "sed-flumazenil-bzsite"
       ],
       "effectClaims": {
-        "sed-flumazenil-sedation": "systemic"
+        "sed-flumazenil-sedation": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "fluoxetine": {
@@ -932,8 +1299,20 @@
         "ad-fluoxetine-uptake-ad-sert"
       ],
       "effectClaims": {
-        "ad-fluoxetine-sert-pet": "brain",
-        "ad-fluoxetine-symptoms": "systemic"
+        "ad-fluoxetine-sert-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-fluoxetine-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "hydromorphone": {
@@ -941,23 +1320,40 @@
         "op-hydromorphone-mor"
       ],
       "effectClaims": {
-        "op-hydromorphone-pupil": "eye"
+        "op-hydromorphone-pupil": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "ici-118551": {
       "targetClaims": [
         "aut-ici-118551-binding"
       ],
-      "effectClaims": {
-        "aut-ici-118551-bronchus": "lung"
-      }
+      "effectClaims": {}
     },
     "indenolol": {
       "targetClaims": [
         "aut-indenolol-measured-target"
       ],
       "effectClaims": {
-        "aut-indenolol-observation-hr": "heart"
+        "aut-indenolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-indenolol-clinical-blockade": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "ipratropium": {
@@ -965,7 +1361,13 @@
         "aut-ipratropium-target-muscarinic"
       ],
       "effectClaims": {
-        "aut-ipratropium-airway": "lung"
+        "aut-ipratropium-airway": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "isoproterenol": {
@@ -973,7 +1375,13 @@
         "aut-isoproterenol-target-beta"
       ],
       "effectClaims": {
-        "aut-isoproterenol-resistance": "vessels"
+        "aut-isoproterenol-resistance": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "ketamine": {
@@ -981,7 +1389,21 @@
         "dis-ketamine-nmda"
       ],
       "effectClaims": {
-        "dis-ketamine-diss": "systemic"
+        "dis-ketamine-diss": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "dis-ketamine-improve": {
+          "region": "systemic",
+          "observations": [
+            0,
+            1
+          ],
+          "outcome": "uncertain"
+        }
       }
     },
     "labetalol": {
@@ -992,7 +1414,13 @@
         "aut-labetalol-alpha1"
       ],
       "effectClaims": {
-        "aut-labetalol-pressor": "vessels"
+        "aut-labetalol-pressor": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "landiolol": {
@@ -1000,7 +1428,13 @@
         "aut-landiolol-measured-target"
       ],
       "effectClaims": {
-        "aut-landiolol-observation-hr": "heart"
+        "aut-landiolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "levobetaxolol": {
@@ -1009,7 +1443,13 @@
         "aut-levobetaxolol-measured-target"
       ],
       "effectClaims": {
-        "aut-levobetaxolol-observation-iop": "eye"
+        "aut-levobetaxolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "levobunolol": {
@@ -1018,7 +1458,13 @@
         "aut-levobunolol-metabolite-blockade"
       ],
       "effectClaims": {
-        "aut-levobunolol-observation-iop": "eye"
+        "aut-levobunolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "levomoprolol": {
@@ -1026,14 +1472,25 @@
         "aut-levomoprolol-measured-target"
       ],
       "effectClaims": {
-        "aut-levomoprolol-observation-iop": "eye"
+        "aut-levomoprolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "lisdexamfetamine": {
       "targetClaims": [],
       "effectClaims": {
-        "st-lisdexamfetamine-conversion": "blood",
-        "st-lisdexamfetamine-adhd": "systemic"
+        "st-lisdexamfetamine-adhd": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       },
       "metaboliteTarget": {
         "conversion": "st-lisdexamfetamine-conversion",
@@ -1045,7 +1502,13 @@
         "op-loperamide-mor"
       ],
       "effectClaims": {
-        "op-loperamide-jej": "gut"
+        "op-loperamide-jej": {
+          "region": "gut",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "lorazepam": {
@@ -1053,7 +1516,13 @@
         "sed-lorazepam-gabaa"
       ],
       "effectClaims": {
-        "sed-lorazepam-psych": "systemic"
+        "sed-lorazepam-psych": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "mepindolol": {
@@ -1061,7 +1530,13 @@
         "aut-mepindolol-measured-target"
       ],
       "effectClaims": {
-        "aut-mepindolol-observation-bp": "vessels"
+        "aut-mepindolol-observation-bp": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "methadone": {
@@ -1069,7 +1544,13 @@
         "op-methadone-mor"
       ],
       "effectClaims": {
-        "op-methadone-qt": "heart"
+        "op-methadone-qt": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        }
       }
     },
     "methamphetamine": {
@@ -1103,8 +1584,20 @@
         "st-methylphenidate-human-dat"
       ],
       "effectClaims": {
-        "st-methylphenidate-human-dat": "brain",
-        "st-methylphenidate-global-response": "systemic"
+        "st-methylphenidate-human-dat": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-methylphenidate-global-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "metipranolol": {
@@ -1113,7 +1606,13 @@
         "aut-metipranolol-metabolite-blockade"
       ],
       "effectClaims": {
-        "aut-metipranolol-observation-iop": "eye"
+        "aut-metipranolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "metoprolol": {
@@ -1124,10 +1623,27 @@
         "aut-metoprolol-functional-blockade"
       ],
       "effectClaims": {
-        "aut-metoprolol-observation-exehr": "heart",
-        "aut-metoprolol-observation-aircurve": "lung",
-        "aut-metoprolol-ventricular-force": "heart",
-        "aut-myocardial-cyclase-inhibition": "heart"
+        "aut-metoprolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-metoprolol-observation-aircurve": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-renal-blockade-renin": {
+          "region": "kidney",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "midazolam": {
@@ -1135,7 +1651,13 @@
         "sed-midazolam-gabaa"
       ],
       "effectClaims": {
-        "sed-midazolam-rass": "systemic"
+        "sed-midazolam-rass": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "mirtazapine": {
@@ -1144,8 +1666,27 @@
         "ad-mirtazapine-h1"
       ],
       "effectClaims": {
-        "ad-mirtazapine-sleep": "systemic",
-        "ad-mirtazapine-response": "systemic"
+        "ad-mirtazapine-sleep": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-mirtazapine-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "ad-mirtazapine-h1": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "modafinil": {
@@ -1153,8 +1694,20 @@
         "st-modafinil-dat"
       ],
       "effectClaims": {
-        "st-modafinil-dat": "brain",
-        "st-modafinil-dopamine": "brain"
+        "st-modafinil-dat": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-modafinil-dopamine": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "morphine": {
@@ -1162,7 +1715,13 @@
         "op-morphine-mor"
       ],
       "effectClaims": {
-        "op-morphine-pupil": "eye"
+        "op-morphine-pupil": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "nadolol": {
@@ -1172,7 +1731,13 @@
         "aut-nadolol-binds-b3"
       ],
       "effectClaims": {
-        "aut-nadolol-observation-exehr": "heart"
+        "aut-nadolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "naloxone": {
@@ -1180,7 +1745,13 @@
         "op-naloxone-mor"
       ],
       "effectClaims": {
-        "op-naloxone-oro": "gut"
+        "op-naloxone-oro": {
+          "region": "gut",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "naltrexone": {
@@ -1188,7 +1759,20 @@
         "op-naltrexone-mor"
       ],
       "effectClaims": {
-        "op-naltrexone-rating": "systemic"
+        "op-naltrexone-rating": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "op-naltrexone-mor": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "nebivolol": {
@@ -1196,8 +1780,13 @@
         "aut-nebivolol-measured-target"
       ],
       "effectClaims": {
-        "aut-nebivolol-ventricular-force": "heart",
-        "aut-nebivolol-observation-forearm-flow": "vessels"
+        "aut-nebivolol-observation-forearm-flow": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "neostigmine": {
@@ -1205,7 +1794,13 @@
         "aut-neostigmine-target-ache"
       ],
       "effectClaims": {
-        "aut-neostigmine-recovery": "muscle"
+        "aut-neostigmine-recovery": {
+          "region": "muscle",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "nicotine": {
@@ -1213,8 +1808,20 @@
         "st-nicotine-activation"
       ],
       "effectClaims": {
-        "st-nicotine-occupancy": "brain",
-        "st-nicotine-heart": "heart"
+        "st-nicotine-occupancy": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "st-nicotine-heart": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "nifenalol": {
@@ -1222,7 +1829,13 @@
         "aut-nifenalol-measured-target"
       ],
       "effectClaims": {
-        "aut-nifenalol-human-pulse": "heart"
+        "aut-nifenalol-human-pulse": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "nipradilol": {
@@ -1230,8 +1843,20 @@
         "aut-nipradilol-measured-target"
       ],
       "effectClaims": {
-        "aut-nipradilol-observation-iop": "eye",
-        "aut-nipradilol-aqueous-flow": "eye"
+        "aut-nipradilol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "aut-nipradilol-aqueous-flow": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "nitrous-oxide": {
@@ -1239,7 +1864,13 @@
         "dis-nitrous-oxide-nmda"
       ],
       "effectClaims": {
-        "dis-nitrous-oxide-depression": "systemic"
+        "dis-nitrous-oxide-depression": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "norepinephrine": {
@@ -1248,7 +1879,13 @@
         "aut-norepinephrine-target-beta"
       ],
       "effectClaims": {
-        "aut-norepinephrine-vascular": "vessels"
+        "aut-norepinephrine-vascular": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "nortriptyline": {
@@ -1256,7 +1893,13 @@
         "ad-nortriptyline-net"
       ],
       "effectClaims": {
-        "ad-nortriptyline-recurrence": "systemic"
+        "ad-nortriptyline-recurrence": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "oxprenolol": {
@@ -1264,7 +1907,13 @@
         "aut-oxprenolol-measured-target"
       ],
       "effectClaims": {
-        "aut-oxprenolol-observation-exehr": "heart"
+        "aut-oxprenolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "oxycodone": {
@@ -1272,7 +1921,13 @@
         "op-oxycodone-mor"
       ],
       "effectClaims": {
-        "op-oxycodone-vent": "lung"
+        "op-oxycodone-vent": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        }
       }
     },
     "paroxetine": {
@@ -1281,10 +1936,34 @@
         "ad-paroxetine-net-bind"
       ],
       "effectClaims": {
-        "ad-paroxetine-sert-pet": "brain",
-        "ad-paroxetine-symptoms": "systemic",
-        "ad-paroxetine-platelet-serotonin": "blood",
-        "ad-paroxetine-platelet-closure": "blood"
+        "ad-paroxetine-sert-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-paroxetine-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "ad-paroxetine-platelet-serotonin": {
+          "region": "blood",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-paroxetine-platelet-closure": {
+          "region": "blood",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "penbutolol": {
@@ -1292,7 +1971,13 @@
         "aut-penbutolol-measured-target"
       ],
       "effectClaims": {
-        "aut-penbutolol-observation-hr": "heart"
+        "aut-penbutolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "phencyclidine": {
@@ -1306,8 +1991,27 @@
         "ad-phenelzine-maob"
       ],
       "effectClaims": {
-        "ad-phenelzine-maob": "blood",
-        "ad-phenelzine-inpatient-response": "systemic"
+        "ad-phenelzine-maob": {
+          "region": "blood",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-phenelzine-inpatient-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "ad-phenelzine-correlation": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "phenobarbital": {
@@ -1321,7 +2025,13 @@
         "aut-phenoxybenzamine-target-alpha"
       ],
       "effectClaims": {
-        "aut-phenoxybenzamine-pressor": "vessels"
+        "aut-phenoxybenzamine-pressor": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "phenylephrine": {
@@ -1329,22 +2039,41 @@
         "aut-phenylephrine-target-alpha1"
       ],
       "effectClaims": {
-        "aut-phenylephrine-pressor": "vessels"
+        "aut-phenylephrine-pressor": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "pilocarpine": {
       "targetClaims": [
         "aut-pilocarpine-target-muscarinic"
       ],
-      "effectClaims": {}
+      "effectClaims": {
+        "aut-pilocarpine-outflow": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
+      }
     },
     "pindolol": {
       "targetClaims": [
         "aut-pindolol-tissue-antagonism"
       ],
       "effectClaims": {
-        "aut-pindolol-observation-exehr": "heart",
-        "aut-myocardial-cyclase-inhibition": "heart"
+        "aut-pindolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "practolol": {
@@ -1354,7 +2083,13 @@
         "aut-practolol-tissue-antagonism"
       ],
       "effectClaims": {
-        "aut-practolol-observation-exehr": "heart"
+        "aut-practolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "prazosin": {
@@ -1362,7 +2097,13 @@
         "aut-prazosin-target-alpha1"
       ],
       "effectClaims": {
-        "aut-prazosin-vascular": "vessels"
+        "aut-prazosin-vascular": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "pronethalol": {
@@ -1373,7 +2114,13 @@
         "aut-pronethalol-blockade"
       ],
       "effectClaims": {
-        "aut-pronethalol-observation-angina": "heart"
+        "aut-pronethalol-observation-angina": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "propofol": {
@@ -1390,10 +2137,20 @@
         "aut-propranolol-functional-blockade"
       ],
       "effectClaims": {
-        "aut-propranolol-observation-exehr": "heart",
-        "aut-propranolol-observation-aircurve": "lung",
-        "aut-propranolol-atrial-force": "heart",
-        "aut-myocardial-cyclase-inhibition": "heart"
+        "aut-propranolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-propranolol-observation-aircurve": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "proxodolol": {
@@ -1402,7 +2159,13 @@
         "aut-proxodolol-alpha-activity"
       ],
       "effectClaims": {
-        "aut-proxodolol-ocular-pressure": "eye"
+        "aut-proxodolol-ocular-pressure": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "ramelteon": {
@@ -1411,7 +2174,13 @@
         "sed-ramelteon-mt2"
       ],
       "effectClaims": {
-        "sed-ramelteon-sleep": "systemic"
+        "sed-ramelteon-sleep": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "remifentanil": {
@@ -1419,7 +2188,13 @@
         "op-remifentanil-mor"
       ],
       "effectClaims": {
-        "op-remifentanil-vent": "lung"
+        "op-remifentanil-vent": {
+          "region": "lung",
+          "observations": [
+            0
+          ],
+          "outcome": "adverse"
+        }
       }
     },
     "s-atenolol": {
@@ -1427,7 +2202,13 @@
         "aut-s-atenolol-measured-target"
       ],
       "effectClaims": {
-        "aut-s-atenolol-observation-exehr": "heart"
+        "aut-s-atenolol-observation-exehr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "s-metoprolol": {
@@ -1435,9 +2216,27 @@
         "aut-s-metoprolol-beta1-affinity"
       ],
       "effectClaims": {
-        "aut-s-metoprolol-human-angina": "heart",
-        "aut-s-metoprolol-human-pulse": "heart",
-        "aut-s-metoprolol-human-pressure": "vessels"
+        "aut-s-metoprolol-human-angina": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "aut-s-metoprolol-human-pulse": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "aut-s-metoprolol-human-pressure": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "sertraline": {
@@ -1446,8 +2245,20 @@
         "ad-sertraline-dat-bind"
       ],
       "effectClaims": {
-        "ad-sertraline-sert-pet": "brain",
-        "ad-sertraline-symptoms": "systemic"
+        "ad-sertraline-sert-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-sertraline-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "sodium-oxybate": {
@@ -1455,7 +2266,13 @@
         "sed-sodium-oxybate-gabab"
       ],
       "effectClaims": {
-        "sed-sodium-oxybate-cat": "systemic"
+        "sed-sodium-oxybate-cat": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "solriamfetol": {
@@ -1464,7 +2281,13 @@
         "st-solriamfetol-st-net"
       ],
       "effectClaims": {
-        "st-solriamfetol-wake": "systemic"
+        "st-solriamfetol-wake": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "sotalol": {
@@ -1482,7 +2305,13 @@
         "sed-suvorexant-ox2"
       ],
       "effectClaims": {
-        "sed-suvorexant-waso": "systemic"
+        "sed-suvorexant-waso": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "talinolol": {
@@ -1490,7 +2319,13 @@
         "aut-talinolol-measured-target"
       ],
       "effectClaims": {
-        "aut-talinolol-observation-ventricular-frequency": "heart"
+        "aut-talinolol-observation-ventricular-frequency": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "tapentadol": {
@@ -1504,7 +2339,13 @@
         "sed-temazepam-bzsite"
       ],
       "effectClaims": {
-        "sed-temazepam-sleep": "systemic"
+        "sed-temazepam-sleep": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "tertatolol": {
@@ -1512,7 +2353,13 @@
         "aut-tertatolol-measured-target"
       ],
       "effectClaims": {
-        "aut-tertatolol-observation-resthr": "heart"
+        "aut-tertatolol-observation-resthr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "tilisolol": {
@@ -1520,7 +2367,13 @@
         "aut-tilisolol-measured-target"
       ],
       "effectClaims": {
-        "aut-tilisolol-observation-hr": "heart"
+        "aut-tilisolol-observation-hr": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "timolol": {
@@ -1530,8 +2383,13 @@
         "aut-timolol-binds-b3"
       ],
       "effectClaims": {
-        "aut-timolol-observation-iop": "eye",
-        "aut-myocardial-cyclase-inhibition": "heart"
+        "aut-timolol-observation-iop": {
+          "region": "eye",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "toliprolol": {
@@ -1539,8 +2397,20 @@
         "aut-toliprolol-measured-target"
       ],
       "effectClaims": {
-        "aut-toliprolol-human-pressure": "vessels",
-        "aut-toliprolol-human-pulse": "heart"
+        "aut-toliprolol-human-pressure": {
+          "region": "vessels",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "aut-toliprolol-human-pulse": {
+          "region": "heart",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "tramadol": {
@@ -1554,8 +2424,20 @@
         "ad-tranylcypromine-maob"
       ],
       "effectClaims": {
-        "ad-tranylcypromine-maob": "blood",
-        "ad-tranylcypromine-inpatient-response": "systemic"
+        "ad-tranylcypromine-maob": {
+          "region": "blood",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-tranylcypromine-inpatient-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "trazodone": {
@@ -1564,7 +2446,13 @@
         "ad-trazodone-5ht2a"
       ],
       "effectClaims": {
-        "ad-trazodone-response": "systemic"
+        "ad-trazodone-response": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "venlafaxine": {
@@ -1573,8 +2461,27 @@
         "ad-venlafaxine-net-pet"
       ],
       "effectClaims": {
-        "ad-venlafaxine-sert-pet": "brain",
-        "ad-venlafaxine-symptoms": "systemic"
+        "ad-venlafaxine-sert-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        },
+        "ad-venlafaxine-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        },
+        "ad-venlafaxine-net-pet": {
+          "region": "brain",
+          "observations": [
+            0
+          ],
+          "outcome": "physiological"
+        }
       }
     },
     "vortioxetine": {
@@ -1583,7 +2490,13 @@
         "ad-vortioxetine-5ht1a"
       ],
       "effectClaims": {
-        "ad-vortioxetine-symptoms": "systemic"
+        "ad-vortioxetine-symptoms": {
+          "region": "systemic",
+          "observations": [
+            0
+          ],
+          "outcome": "therapeutic"
+        }
       }
     },
     "zolpidem": {

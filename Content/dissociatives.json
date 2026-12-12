@@ -235,7 +235,8 @@
               "measure": "NMDA-evoked current during antagonist exposure and washout.",
               "result": "The current was inhibited in a voltage-dependent fashion and recovered during washout.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "dis-channelblock"
@@ -311,7 +312,8 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "Ketamine competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -375,7 +377,8 @@
               "measure": "NMDA-evoked cation currents.",
               "result": "Both enantiomers inhibited current. The S-enantiomer was more potent in this preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "dis-channelblock"
@@ -420,7 +423,8 @@
               "measure": "Assessment of evidence for the antidepressant mechanism.",
               "result": "Downstream glutamatergic and plasticity-related mechanisms remain proposed explanations.",
               "stance": "Qualifies",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         }
@@ -456,7 +460,8 @@
               "measure": "NMDA-evoked cation currents.",
               "result": "Both enantiomers inhibited current. The S-enantiomer was more potent in this preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -478,7 +483,8 @@
               "measure": "Distance traveled during observation.",
               "result": "An increase occurred at the highest R-ketamine exposure in the experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -536,7 +542,8 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "Phencyclidine competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -558,7 +565,8 @@
               "measure": "Density of drebrin clusters along dendrites after glutamate.",
               "result": "Phencyclidine opposed the loss of drebrin clusters with an IC₅₀ of 2.02 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -580,7 +588,8 @@
               "measure": "Percentage inhibition of the startle response after a prepulse.",
               "result": "Phencyclidine disrupted prepulse inhibition.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -616,7 +625,8 @@
               "measure": "Unitary current, opening frequency, and mean opening duration.",
               "result": "Openings shortened and became less frequent. Unitary current amplitude was preserved.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -638,7 +648,8 @@
               "measure": "NMDA-evoked change in intracellular calcium.",
               "result": "Dextromethorphan reduced the rise in calcium.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -696,7 +707,8 @@
               "measure": "Binding of radiolabeled dextrorphan.",
               "result": "High-affinity binding predominantly labeled an activated NMDA channel-associated site.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -718,7 +730,8 @@
               "measure": "Excitation induced by N-methyl-DL-aspartate.",
               "result": "Dextrorphan reduced the spinal excitatory response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -843,7 +856,8 @@
               "measure": "Agonist-evoked currents by two-electrode voltage clamp.",
               "result": "Nitrous oxide inhibited the NMDA receptor response noncompetitively.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -865,7 +879,8 @@
               "measure": "Amplitude of evoked NMDA-mediated synaptic currents.",
               "result": "Nitrous oxide attenuated NMDA-mediated synaptic transmission.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -923,7 +938,8 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "Methoxetamine competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -945,7 +961,8 @@
               "measure": "Percentage inhibition of the startle response after a prepulse.",
               "result": "Methoxetamine disrupted prepulse inhibition.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -981,7 +998,8 @@
               "measure": "Displacement of radiolabeled MK-801.",
               "result": "Diphenidine competed with the radioligand.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1003,7 +1021,8 @@
               "measure": "Field EPSP during Schaffer collateral stimulation.",
               "result": "Diphenidine reduced the NMDA-mediated response during superfusion.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1025,7 +1044,8 @@
               "measure": "Prepulse inhibition of startle.",
               "result": "Prepulse inhibition decreased in the tested range.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1062,7 +1082,8 @@
               "measure": "Displacement of radiolabeled MK-801.",
               "result": "Methoxphenidine competed with the radioligand.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1084,7 +1105,8 @@
               "measure": "Field EPSP during Schaffer collateral stimulation.",
               "result": "Methoxphenidine reduced the NMDA-mediated response during superfusion.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1106,7 +1128,8 @@
               "measure": "Prepulse inhibition of startle.",
               "result": "A decrease was evident only at the higher test exposure.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1142,7 +1165,8 @@
               "measure": "Displacement of a labeled ligand at the PCP recognition site.",
               "result": "3-MeO-PCP competed for the channel-associated binding site.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1164,7 +1188,8 @@
               "measure": "Density of drebrin clusters along dendrites after glutamate.",
               "result": "3-MeO-PCP opposed the loss of drebrin clusters with an IC₅₀ of 1.51 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1201,7 +1226,8 @@
               "measure": "NMDA-evoked current during antagonist exposure and washout.",
               "result": "Block developed with receptor use and reversed slowly under the stated voltage-clamp conditions.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "dis-channelblock"
@@ -1224,7 +1250,8 @@
               "measure": "NMDA-evoked rise in intracellular calcium.",
               "result": "MK-801 suppressed the calcium response with use- and temperature-dependent properties.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1246,7 +1273,8 @@
               "measure": "Synaptic response following a long-term potentiation induction stimulus.",
               "result": "MK-801 blocked induction of long-term potentiation under the experimental protocol.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1276,7 +1304,8 @@
           "measure": "Electrical current evoked by NMDA.",
           "result": "Ketamine and MK-801 each reduced current under the tested conditions.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "assay"
         }
       ]
     },
@@ -1298,7 +1327,8 @@
           "measure": "BDNF immunoblot signal normalized to GAPDH at 30 minutes and 24 hours.",
           "result": "BDNF increased after each antagonist at 30 minutes. At 24 hours the study detected no significant group difference.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "animal"
         }
       ]
     }

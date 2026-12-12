@@ -34,13 +34,16 @@ public enum BodyRegion: String, CaseIterable, Decodable, Identifiable {
 public enum AnatomyLayer: String, CaseIterable, Identifiable {
     case targetDistribution, humanEffect
     public var id: String { rawValue }
-    public var title: String { self == .targetDistribution ? "Target distribution" : "Human effects" }
+    public var title: String { self == .targetDistribution ? "Target locations" : "Human findings" }
 }
 
-public enum AnatomyEvidenceKind: String {
+public enum AnatomyEvidenceKind: String, Decodable {
+    case clinicalStudy, labelPharmacology
     case protein, transcript, targetStudy, humanObservation, labelReport, indexedLabel, postmarketingReport, caseReport
     public var title: String {
         switch self {
+        case .clinicalStudy: return "Human study"
+        case .labelPharmacology: return "Product pharmacology"
         case .protein: return "Human protein staining"
         case .targetStudy: return "Human target-localization study"
         case .transcript: return "Human tissue RNA"
@@ -61,6 +64,8 @@ public struct AnatomySite: Identifiable {
     public let title, detail, locator: String
     public let source: Source
     public let claimID: String?
+    public var outcome: Outcome? = nil
+    public var setting: String? = nil
 }
 
 public struct OrganSurvey: Identifiable {
@@ -71,9 +76,14 @@ public struct OrganSurvey: Identifiable {
 
 public struct DrugAnatomy {
     public let targets: [TargetLink]
+    public let experiments: [Experiment]
+    public let lessons: [BodyRegion: OrganLesson]
+    public var hasOnlyIndexedTerms: Bool {
+        hasHumanFindings && !sites.contains { $0.layer == .humanEffect && $0.evidenceKind != .indexedLabel }
+    }
     public var hasHumanFindings: Bool { sites.contains { $0.layer == .humanEffect } }
     public var initialLayer: AnatomyLayer {
-        hasHumanFindings || targets.isEmpty ? .humanEffect : .targetDistribution
+        (hasHumanFindings && !hasOnlyIndexedTerms) || targets.isEmpty ? .humanEffect : .targetDistribution
     }
     public let sites: [AnatomySite]
     public let survey: [OrganSurvey]
@@ -115,7 +125,7 @@ private struct MetaboliteTarget: Decodable {
 private struct ReviewedDrug: Decodable {
     let metaboliteTarget: MetaboliteTarget?
     let targetClaims: [String]
-    let effectClaims: [String: BodyRegion]
+    let effectClaims: [String: EffectMapping]
 }
 
 private struct AnatomyEdition: Decodable {
@@ -181,6 +191,8 @@ private struct TissueSample: Decodable {
 public struct AnatomyLibrary {
     private let entries: [String: DrugAnatomy]
     let index: DiscoveryIndex
+    private let physiology: [String: Physiology]
+    public func physiology(for region: BodyRegion) -> Physiology? { physiology[region.rawValue] }
 
     /// Drug-to-claim memberships are pinned by the reviewed edition. A shared target's
     /// human tissue distribution can be reused; a human observation cannot be transferred
@@ -192,6 +204,19 @@ public struct AnatomyLibrary {
             } catch {
                 throw AtlasError("\(file): \(error)")
             }
+        }
+        physiology = try read("physiology.json")
+        guard Set(physiology.keys) == Set(BodyRegion.allCases.map(\.rawValue)),
+              physiology.values.allSatisfy({ !$0.normal.isEmpty && !$0.interpretation.isEmpty && $0.citation.valid }) else {
+            throw AtlasError("Missing regional physiology or reference.")
+        }
+        let lessons: [String: [String: OrganLesson]] = try read("organ-lessons.json")
+        guard Set(lessons.keys).isSubset(of: atlas.drugs.keys) else {
+            throw AtlasError("Organ lesson for unknown ingredient.")
+        }
+        let studies: [String: [HumanStudy]] = try read("human-studies.json")
+        guard Set(studies.keys).isSubset(of: atlas.drugs.keys) else {
+            throw AtlasError("Human study for unknown ingredient.")
         }
         let edition: AnatomyEdition = try read("anatomy.json")
         let tissues: [String: [TissueSample]] = try read("human-tissues.json")
@@ -258,15 +283,46 @@ public struct AnatomyLibrary {
                     sites += try rows.map { try $0.site(gene: gene, claim: claim, context: context, atlas: atlas, conversion: conversion) }
                 }
             }
-            for (id, region) in review.effectClaims.sorted(by: { $0.key < $1.key }) {
-                guard let claim = trace[id], let observation = claim.evidence.first,
-                      let source = atlas.sources[observation.source] else {
+            // A paper can report both a human and an animal experiment. The manifest
+            // assigns individual observations, never an entire paper, to the human map.
+            for (id, mapping) in review.effectClaims.sorted(by: { $0.key < $1.key }) {
+                guard let claim = trace[id], !mapping.observations.isEmpty else {
                     throw AtlasError("Unresolved human observation: \(drugID)/\(id)")
                 }
-                let detail = [claim.scope, observation.system, observation.measure, observation.result].joined(separator: "\n\n")
-                sites.append(AnatomySite(id: id, region: region, layer: .humanEffect, evidenceKind: .humanObservation,
-                                         title: atlas.label(claim.to), detail: detail, locator: observation.locator,
-                                         source: source, claimID: claim.id))
+                for offset in mapping.observations {
+                    guard claim.evidence.indices.contains(offset) else { throw AtlasError("Unknown observation in \(id)") }
+                    let observation = claim.evidence[offset]
+                    guard observation.experiment == nil, let source = atlas.sources[observation.source] else {
+                        throw AtlasError("Invalid human evidence in \(id)")
+                    }
+                    sites.append(AnatomySite(id: "\(id)/\(offset)", region: mapping.region, layer: .humanEffect,
+                        evidenceKind: .humanObservation, title: atlas.label(claim.to), detail: observation.result,
+                        locator: observation.locator, source: source, claimID: claim.id, outcome: mapping.outcome,
+                        setting: [observation.system, observation.measure].joined(separator: "\n")))
+                }
+            }
+            for (index, study) in (studies[drugID] ?? []).enumerated() {
+                sites.append(try study.site(id: "\(drugID)/human/\(index)"))
+            }
+            var organLessons = [BodyRegion: OrganLesson]()
+            for (key, lesson) in (lessons[drugID] ?? [:]).sorted(by: { $0.key < $1.key }) {
+                guard let region = BodyRegion(rawValue: key) else { throw AtlasError("Unknown organ \(key)") }
+                try lesson.validate()
+                organLessons[region] = lesson
+                if let endpoint = lesson.endpoint, let outcome = lesson.outcome {
+                    sites.append(AnatomySite(id: "\(drugID)/lesson/\(key)", region: region, layer: .humanEffect,
+                        evidenceKind: .labelPharmacology, title: endpoint, detail: lesson.tissue,
+                        locator: lesson.citation.locator, source: lesson.citation.source, claimID: nil, outcome: outcome))
+                }
+            }
+            var experiments = [Experiment]()
+            for claim in atlas.trace(drugID) {
+                for (i, evidence) in claim.evidence.enumerated() {
+                    if let model = evidence.experiment, let source = atlas.sources[evidence.source] {
+                        experiments.append(Experiment(id: "\(claim.id)/\(i)", model: model,
+                                                      claimID: claim.id, evidence: evidence, source: source))
+                    }
+                }
             }
             if let label = labels[drugID] {
                 guard label.source.url.scheme == "https", label.source.url.host != nil, !label.source.title.isEmpty,
@@ -279,7 +335,7 @@ public struct AnatomyLibrary {
                     sites.append(AnatomySite(id: "\(drugID)/label/\(index)", region: finding.region,
                                              layer: .humanEffect, evidenceKind: kind, title: finding.title,
                                              detail: finding.detail, locator: finding.locator ?? label.locator, source: label.source,
-                                             claimID: nil))
+                                             claimID: nil, outcome: kind == .indexedLabel || kind == .postmarketingReport ? .uncertain : .adverse))
                 }
             }
             for (index, report) in (caseReports[drugID] ?? []).enumerated() {
@@ -287,13 +343,14 @@ public struct AnatomyLibrary {
                       !report.source.title.isEmpty else { throw AtlasError("Invalid report source: \(drugID)") }
                 sites.append(AnatomySite(id: "\(drugID)/case/\(index)", region: report.region,
                                          layer: .humanEffect, evidenceKind: .caseReport, title: report.title,
-                                         detail: report.detail, locator: report.locator, source: report.source, claimID: nil))
+                                         detail: report.detail, locator: report.locator, source: report.source, claimID: nil, outcome: .uncertain))
             }
             let scopedSources = trace.values.flatMap(\.evidence).compactMap { atlas.sources[$0.source] }
             let listingSources = (drug.listing?.sources ?? []).compactMap { atlas.sources[$0] }
-            let allSources = (links.isEmpty ? [] : Self.attribution) + sites.map(\.source) + scopedSources + listingSources
+            let localSources = sites.map(\.source) + scopedSources + listingSources
+            let allSources = (links.isEmpty ? [] : Self.attribution) + localSources + organLessons.values.map(\.citation.source)
             let uniqueSources = Dictionary(grouping: allSources, by: \.url).compactMap { $0.value.first }
-            built[drugID] = DrugAnatomy(targets: links, sites: sites,
+            built[drugID] = DrugAnatomy(targets: links, experiments: experiments, lessons: organLessons, sites: sites,
                 survey: BodyRegion.allCases.map { region in OrganSurvey(region: region, sites: sites.filter { $0.region == region }) },
                 reviewSources: uniqueSources.sorted { $0.title < $1.title })
         }
@@ -323,6 +380,7 @@ public struct AnatomyLibrary {
         for (id, entry) in entries {
             guard entry.targets.isEmpty == !entry.sites.contains(where: { $0.layer == .targetDistribution }),
                   !entry.reviewSources.isEmpty,
+                  entry.sites.allSatisfy({ ($0.layer == .humanEffect) == ($0.outcome != nil) }),
                   Set(entry.sites.map(\.id)).count == entry.sites.count,
                   entry.survey.map(\.region) == BodyRegion.allCases,
                   entry.sites.allSatisfy({ !$0.title.isEmpty && !$0.detail.isEmpty && !$0.locator.isEmpty }) else {

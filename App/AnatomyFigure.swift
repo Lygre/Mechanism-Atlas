@@ -1,156 +1,231 @@
 import AtlasCore
 import SwiftUI
 
-// Positions are diagram landmarks, not concentration measurements. Diffuse systems
-// have an outside label; the artwork does not assign them to one anatomical site.
-private struct Landmark {
-    let region: BodyRegion
+// A registration point identifies a structure, not a drug concentration or a
+// measured binding site. The final row has no point because it describes a person.
+private struct Landmark: Identifiable {
+    let id: BodyRegion
     let label: String
-    let point: CGPoint?
+    let x, y: CGFloat
     let right: Bool
     let row: Int
 
-    init(_ region: BodyRegion, _ label: String, _ x: CGFloat?, _ y: CGFloat?, _ right: Bool, _ row: Int) {
-        self.region = region
+    init(_ id: BodyRegion, _ label: String, _ x: CGFloat, _ y: CGFloat, _ right: Bool, _ row: Int) {
+        self.id = id
         self.label = label
-        self.point = x.flatMap { x in y.map { CGPoint(x: x, y: $0) } }
+        self.x = x
+        self.y = y
         self.right = right
         self.row = row
     }
 
     static let all: [Landmark] = [
-        .init(.brain, "Brain", 160, 32, false, 0), .init(.eye, "Eye", 169, 42, true, 0),
-        .init(.ear, "Ear", 143, 46, false, 1), .init(.endocrine, "Endocrine", nil, nil, true, 1),
-        .init(.lung, "Lung", 147, 105, false, 2), .init(.heart, "Heart", 169, 111, true, 2),
-        .init(.liver, "Liver", 148, 139, false, 3), .init(.kidney, "Kidney", 179, 151, true, 3),
-        .init(.gut, "Gut", 157, 167, false, 4), .init(.bladder, "Bladder", 160, 193, true, 4),
-        .init(.vessels, "Vessels", nil, nil, false, 5), .init(.reproductive, "Reproductive", nil, nil, true, 5),
-        .init(.muscle, "Muscle", nil, nil, false, 6), .init(.peripheralNerves, "Nerves", nil, nil, true, 6),
-        .init(.skin, "Skin", nil, nil, false, 7), .init(.blood, "Blood", nil, nil, true, 7),
-        .init(.systemic, "Systemic", nil, nil, false, 8)
+        .init(.brain, "Brain", 180, 31, false, 0), .init(.eye, "Eye", 201, 48, true, 0),
+        .init(.ear, "Ear", 163, 51, false, 1), .init(.endocrine, "Endocrine", 196, 87, true, 1),
+        .init(.lung, "Lungs", 164, 129, false, 2), .init(.heart, "Heart", 201, 144, true, 2),
+        .init(.liver, "Liver", 171, 178, false, 3), .init(.kidney, "Kidneys", 217, 198, true, 3),
+        .init(.gut, "Gut", 176, 226, false, 4), .init(.reproductive, "Reproductive", 205, 253, true, 4),
+        .init(.bladder, "Bladder", 190, 268, false, 5), .init(.peripheralNerves, "Nerves", 230, 303, true, 5),
+        .init(.muscle, "Muscle", 165, 339, false, 6), .init(.vessels, "Vessels", 214, 363, true, 6),
+        .init(.skin, "Skin", 154, 433, false, 7), .init(.blood, "Blood", 212, 449, true, 7)
     ]
 }
 
-/// A normalized anatomical plate with tappable labels. Dense landmarks (eye,
-/// brain, ear) have separate targets outside the figure even on small iPhones.
 struct AnatomyFigure: View {
     let region: BodyRegion
     let available: Set<BodyRegion>
-    let accent: Color
+    let system: BodySystem?
     let select: (BodyRegion) -> Void
     @Environment(\.dynamicTypeSize) private var typeSize
+    @State private var scale: CGFloat = 1
+    @State private var pan = CGSize.zero
+    @GestureState private var magnification: CGFloat = 1
+    @GestureState private var drag = CGSize.zero
+
+    private var zoom: CGFloat { min(max(1, scale * magnification), 3) }
+    private var marks: [Landmark] { Landmark.all.filter { system == nil || $0.id.system == system } }
 
     var body: some View {
-        GeometryReader { geometry in
-            let w = geometry.size.width
-            let h = geometry.size.height
-            ZStack {
-                Canvas { context, _ in
-                    context.scaleBy(x: w / 320, y: h / 368)
-                    drawPlate(context)
-                }.accessibilityHidden(true)
-                if !typeSize.isAccessibilitySize {
-                    ForEach(Landmark.all, id: \.region) { mark in
-                        let active = mark.region == region
-                        let measured = available.contains(mark.region)
-                        Button { select(mark.region) } label: {
-                            HStack(spacing: 2) {
-                                if measured { Circle().fill(accent).frame(width: 5, height: 5) }
-                                Text(mark.label).font(.caption2.weight(active ? .bold : .medium))
-                                    .lineLimit(1).minimumScaleFactor(0.78)
-                            }
-                            .foregroundStyle(active ? .white : Color.atlasInk)
-                            .padding(.horizontal, 4).padding(.vertical, 4)
-                            .background(active ? Color.atlasCover : Color.atlasPaper, in: Capsule())
-                            .overlay(Capsule().strokeBorder(active ? .clear : Color.atlasRule))
-                            .frame(maxWidth: .infinity, maxHeight: .infinity)
-                        }.buttonStyle(.plain)
-                            .accessibilityLabel(mark.region.title)
-                            .accessibilityValue(measured ? "Documented finding" : "No mapped finding")
-                            .accessibilityAddTraits(active ? .isSelected : [])
-                            .accessibilityIdentifier("map-" + mark.region.rawValue)
-                            .frame(width: w * 0.278, height: h * 0.104)
-                            .position(x: (mark.right ? 0.86 : 0.14) * w, y: (20 + CGFloat(mark.row) * 40) * h / 368)
+        VStack(spacing: 6) {
+            GeometryReader { geo in
+                let w = geo.size.width
+                let h = geo.size.height
+                let shift = bounded(CGSize(width: pan.width + drag.width, height: pan.height + drag.height), geo.size)
+                ZStack {
+                    Canvas { context, _ in
+                        context.scaleBy(x: w / 380, y: h / 530)
+                        drawPlate(context)
+                    }
+                    .contentShape(Rectangle())
+                    .onTapGesture(coordinateSpace: .local) { location in
+                        let x = location.x * 380 / w, y = location.y * 530 / h
+                        if let match = marks.min(by: { distance($0, x, y) < distance($1, x, y) }),
+                           distance(match, x, y) < 34 {
+                            select(match.id)
+                        }
+                    }.accessibilityHidden(true)
+                    if !typeSize.isAccessibilitySize {
+                        ForEach(marks) { mark in
+                            callout(mark)
+                                .frame(width: w * 0.27, height: h * 0.107)
+                                .position(x: (mark.right ? 0.86 : 0.14) * w,
+                                          y: (32 + CGFloat(mark.row) * 61) * h / 530)
+                        }
                     }
                 }
+                .scaleEffect(zoom).offset(shift)
+                .simultaneousGesture(MagnifyGesture().updating($magnification) { value, state, _ in
+                    state = value.magnification
+                }.onEnded {
+                    scale = min(3, max(1, scale * $0.magnification))
+                    if scale == 1 { pan = .zero }
+                })
+                .gesture(DragGesture().updating($drag) { value, state, _ in
+                    state = value.translation
+                }.onEnded {
+                    pan = bounded(CGSize(width: pan.width + $0.translation.width,
+                                         height: pan.height + $0.translation.height), geo.size)
+                }, including: scale > 1 ? .all : .subviews)
+            }.aspectRatio(380 / 530.0, contentMode: .fit).clipped()
+            if system == nil || system == .systemic {
+                Button { select(.systemic) } label: {
+                    Label("Whole-person findings", systemImage: region == .systemic ? "checkmark.circle.fill" : "person")
+                        .font(.subheadline.weight(.medium)).frame(minHeight: 42)
+                }.buttonStyle(.plain).foregroundStyle(Color.atlasGreen).accessibilityIdentifier("map-systemic")
             }
-        }.aspectRatio(320 / 368.0, contentMode: .fit)
+            HStack(spacing: 16) {
+                Label("Mapped finding", systemImage: "circle.fill").font(.caption2).foregroundStyle(Color.atlasGreen)
+                Spacer()
+                Button { scale = max(1, scale - 0.5); if scale == 1 { pan = .zero } } label: {
+                    Image(systemName: "minus.magnifyingglass")
+                }.disabled(scale <= 1).accessibilityLabel("Zoom out on body")
+                Button { scale = 1; pan = .zero } label: { Text(zoom, format: .percent.precision(.fractionLength(0))) }
+                    .font(.caption.monospacedDigit()).accessibilityLabel("Reset body zoom")
+                Button { scale = min(3, scale + 0.5) } label: { Image(systemName: "plus.magnifyingglass") }
+                    .disabled(scale >= 3).accessibilityLabel("Zoom in on body")
+            }.buttonStyle(.borderless).frame(minHeight: 38)
+        }.onChange(of: system) { scale = 1; pan = .zero }
+    }
+
+    private func distance(_ point: Landmark, _ x: CGFloat, _ y: CGFloat) -> CGFloat {
+        hypot(point.x - x, point.y - y)
+    }
+
+    private func bounded(_ value: CGSize, _ size: CGSize) -> CGSize {
+        let dx = size.width * (zoom - 1) / 2, dy = size.height * (zoom - 1) / 2
+        return CGSize(width: max(-dx, min(dx, value.width)), height: max(-dy, min(dy, value.height)))
+    }
+
+    private func callout(_ mark: Landmark) -> some View {
+        let active = mark.id == region
+        let measured = available.contains(mark.id)
+        return Button { select(mark.id) } label: {
+            HStack(spacing: 4) {
+                if measured { Circle().fill(active ? Color.white : Color.atlasGreen).frame(width: 6, height: 6) }
+                Text(mark.label).font(.caption.weight(active || measured ? .bold : .regular))
+                    .lineLimit(1).minimumScaleFactor(0.72)
+            }.foregroundStyle(active ? .white : Color.atlasInk)
+                .padding(.horizontal, 6).padding(.vertical, 6)
+                .background(active ? Color.atlasCover : measured ? Color.atlasGreen.opacity(0.1) : Color.atlasPaper, in: Capsule())
+                .overlay(Capsule().strokeBorder(active ? Color.atlasGreen : Color.atlasRule))
+                .frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
+        }.buttonStyle(.plain)
+            .accessibilityLabel(mark.id.title)
+            .accessibilityValue(measured ? "Mapped finding" : "No mapped finding")
+            .accessibilityAddTraits(active ? .isSelected : [])
+            .accessibilityIdentifier("map-" + mark.id.rawValue)
     }
 
     private func drawPlate(_ context: GraphicsContext) {
-        let outline = Color.atlasMuted.opacity(0.72)
-        func paint(_ path: Path, _ color: Color, width: CGFloat = 1) {
-            context.fill(path, with: .color(color))
-            context.stroke(path, with: .color(outline), lineWidth: width)
-        }
-        func organ(_ path: Path, _ site: BodyRegion) {
-            let selected = site == region
-            let present = available.contains(site)
-            context.fill(path, with: .color(selected ? accent.opacity(0.88) : present ? accent.opacity(0.46) : Color.atlasMuted.opacity(0.17)))
-            context.stroke(path, with: .color(selected || present ? accent : Color.atlasMuted), lineWidth: selected ? 1.8 : 0.7)
-        }
-        // Draw a continuous bilateral outline; the medial contour separates the legs.
+        let mirror = CGAffineTransform(a: -1, b: 0, c: 0, d: 1, tx: 380, ty: 0)
         var half = Path()
-        half.move(to: .init(x:160,y:18))
+        half.move(to: .init(x: 190, y: 10))
         func curve(_ x: CGFloat, _ y: CGFloat, _ cx: CGFloat, _ cy: CGFloat) {
             half.addQuadCurve(to: CGPoint(x:x,y:y), control: CGPoint(x:cx,y:cy))
         }
-        curve(176,43,179,19); curve(169,58,176,50); curve(170,66,166,64)
-        curve(190,72,185,68); curve(199,93,197,73); curve(205,135,199,107)
-        curve(217,177,214,151); curve(220,194,222,184); curve(216,197,218,200)
-        curve(207,183,209,192); curve(201,163,206,178); curve(187,125,193,149)
-        curve(181,113,183,117); curve(180,147,176,128); curve(188,184,188,168)
-        curve(185,222,189,203); curve(178,260,180,245); curve(176,296,181,279)
-        curve(171,334,173,312); curve(178,346,173,337); curve(175,350,181,351)
-        curve(161,349,166,352); curve(161,335,159,344); curve(163,294,163,315)
-        curve(161,259,160,279); curve(160,218,162,239); curve(160,213,160,215)
-        var body = half
-        // Appending a reflected contour as separate filled halves leaves the midline open
-        // for overlaid organs while maintaining the same normalized points on each side.
-        let mirror = CGAffineTransform(a: -1, b: 0, c: 0, d: 1, tx: 320, ty: 0)
-        body.addPath(half.applying(mirror))
-        paint(body, Color.atlasMuted.opacity(0.10))
-        func closed(_ points: [(CGFloat, CGFloat)]) -> Path {
-            Path { p in
-                guard let first = points.first else { return }
-                p.move(to: CGPoint(x:first.0,y:first.1))
-                for v in points.dropFirst() { p.addLine(to: CGPoint(x:v.0,y:v.1)) }
-                p.closeSubpath()
+        curve(216,44,219,10); curve(211,61,221,49); curve(202,73,208,68)
+        curve(203,84,200,78); curve(234,96,212,90); curve(246,129,247,100)
+        curve(254,175,248,153); curve(267,247,265,205); curve(272,268,271,257)
+        curve(268,293,274,285); curve(260,292,264,297); curve(255,269,255,280)
+        curve(251,274,249,283); curve(253,249,251,260); curve(235,186,240,222)
+        curve(228,156,231,167); curve(223,196,221,181); curve(235,254,231,224)
+        curve(227,353,241,287); curve(226,382,224,366); curve(215,476,234,414)
+        curve(226,499,213,487); curve(226,510,235,508); curve(202,509,221,515)
+        curve(200,473,200,499); curve(199,395,200,430); curve(195,355,196,375)
+        curve(190,286,193,310)
+        var outline = half
+        outline.addPath(half.applying(mirror))
+        context.fill(outline, with: .linearGradient(Gradient(colors: [.atlasMuted.opacity(0.15), .atlasMuted.opacity(0.05), .atlasMuted.opacity(0.15)]),
+                                                    startPoint: CGPoint(x: 130, y: 100), endPoint: CGPoint(x: 250, y: 100)))
+        context.stroke(outline, with: .color(Color.atlasMuted.opacity(0.64)), lineWidth: 1.2)
+        func detail(_ name: String, _ organ: BodyRegion, _ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat,
+                    reflected: Bool = false) {
+            var layer = context
+            if reflected { layer.concatenate(mirror) }
+            layer.opacity = system == nil || organ.system == system ? 1 : 0.14
+            layer.draw(Image("organ-" + name), in: CGRect(x: x, y: y, width: w, height: h))
+        }
+        func tract(_ points: [(CGFloat,CGFloat)], _ color: Color, _ width: CGFloat, _ opacity: Double = 1) {
+            var line = Path()
+            line.addLines(points.map { CGPoint(x: $0.0, y: $0.1) })
+            context.stroke(line, with: .color(color.opacity(opacity)), style: StrokeStyle(lineWidth: width, lineCap: .round, lineJoin: .round))
+        }
+        let nerves = Color(red: 0.8, green: 0.56, blue: 0.18)
+        let artery = Color(red: 0.72, green: 0.25, blue: 0.21)
+        let vein = Color(red: 0.25, green: 0.49, blue: 0.64)
+        let bloodOpacity = system == .cardiovascular || system == .immune ? 1.0 : system == nil ? 0.66 : 0.16
+        let nerveOpacity = system == .nervous ? 1.0 : system == nil ? 0.6 : 0.15
+        tract([(190,42),(190,229)],nerves,4,nerveOpacity)
+        detail("muscle", .muscle, 150, 274, 36, 100)
+        detail("shin", .muscle, 154, 374, 25, 107)
+        for sign in [-1.0,1.0] as [CGFloat] {
+            func x(_ amount: CGFloat) -> CGFloat { 190 + sign * amount }
+            let arm: [(CGFloat, CGFloat)] = [(x(7),90),(x(43),107),(x(54),175),(x(70),250),(x(72),281)]
+            let leg: [(CGFloat, CGFloat)] = [(x(3),226),(x(22),287),(x(22),357),(x(18),415),(x(17),485)]
+            tract(arm, artery, 2.5, bloodOpacity)
+            tract(leg, artery, 2.6, bloodOpacity)
+            tract(leg.map { ($0.0+3*sign,$0.1) }, vein, 2.1, bloodOpacity)
+            tract(arm.map { ($0.0+3*sign,$0.1) }, vein, 1.9, bloodOpacity)
+            tract([(x(6),45),(x(7),103),(x(3),150),(x(3),226)], sign == 1 ? artery : vein, 3, bloodOpacity)
+            tract([(x(1),81),(x(39),111),(x(51),173),(x(63),234),(x(68),271)],nerves,1.6,nerveOpacity)
+            tract([(x(1),217),(x(30),263),(x(33),305),(x(27),366),(x(24),441),(x(20),479)],nerves,1.6,nerveOpacity)
+            for i in 0..<5 {
+                let y = CGFloat(i)*21 + 268
+                tract([(x(31),y),(x(38),y+14)],nerves,0.9,nerveOpacity)
             }
+            context.fill(Path(ellipseIn: CGRect(x: x(10) - 4, y: 46, width: 8, height: 4)), with: .color(.white))
+            context.fill(Path(ellipseIn: CGRect(x: x(10) - 2, y: 46, width: 4, height: 4)), with: .color(.atlasCover))
         }
-        func oval(_ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat) -> Path {
-            Path(ellipseIn: CGRect(x:x, y:y, width:w, height:h))
-        }
-        organ(oval(148,23,24,17), .brain)
-        organ(oval(151,41,4,2), .eye); organ(oval(166,41,4,2), .eye)
-        organ(oval(142,42,3,8), .ear); organ(oval(175,42,3,8), .ear)
-        var lung = Path()
-        lung.move(to: .init(x:155,y:82))
-        lung.addQuadCurve(to:.init(x:139,y:120),control:.init(x:140,y:86))
-        lung.addQuadCurve(to:.init(x:155,y:119),control:.init(x:138,y:134))
-        lung.addQuadCurve(to:.init(x:155,y:82),control:.init(x:159,y:102))
-        organ(lung,.lung); organ(lung.applying(mirror),.lung)
-        organ(closed([(158,105),(163,101),(169,104),(174,102),(175,111),(167,121),(160,115)]), .heart)
-        organ(closed([(141,130),(158,129),(174,133),(166,139),(151,147),(141,143)]), .liver)
-        organ(oval(139,148,7,13), .kidney); organ(oval(174,148,7,13), .kidney)
-        organ(Path(roundedRect: CGRect(x:147,y:153,width:26,height:28),cornerRadius:7),.gut)
-        for i in 0..<4 {
-            var fold = Path()
-            let y = 158 + CGFloat(i) * 5
-            fold.move(to: .init(x:151,y:y))
-            fold.addQuadCurve(to: .init(x:169,y:y),control: .init(x:161,y:y+5))
-            context.stroke(fold, with:.color(outline), lineWidth: 0.7)
-        }
-        organ(oval(155,188,10,11),.bladder)
-        for mark in Landmark.all where available.contains(mark.region) || mark.region == region {
-            guard let point = mark.point else { continue }
-            let selected = mark.region == region
-            let anchor = CGPoint(x: mark.right ? 239 : 81, y: 20 + CGFloat(mark.row) * 40)
-            var lead = Path()
-            lead.move(to:point); lead.addLine(to: CGPoint(x:mark.right ? 205 : 115, y:point.y)); lead.addLine(to: anchor)
-            context.stroke(lead, with: .color(accent.opacity(selected ? 0.94 : 0.5)), lineWidth: selected ? 1.4 : 0.8)
-            let r: CGFloat = selected ? 3.6 : 2.4
-            context.fill(oval(point.x-r, point.y-r, r*2,r*2), with:.color(accent))
+        detail("brain", .brain, 167, 13, 46, 32)
+        detail("thyroid", .endocrine, 181, 76, 18, 17)
+        detail("lung", .lung, 149, 94, 82, 79)
+        detail("heart", .heart, 182, 114, 31, 56)
+        detail("kidney", .kidney, 157, 185, 66, 56)
+        detail("spleen", .blood, 211, 166, 13, 22)
+        detail("stomach", .gut, 186, 169, 30, 30)
+        detail("liver", .liver, 155, 163, 49, 32)
+        detail("gut", .gut, 164, 199, 50, 49)
+        var pelvis = context
+        pelvis.opacity = system == nil || system == .reproductive ? 1 : 0.14
+        pelvis.draw(Image("organ-pelvis"), in: CGRect(x: 169, y: 245, width: 42, height: 24))
+        var urinary = context
+        urinary.opacity = system == nil || system == .urinary ? 1 : 0.14
+        urinary.clip(to: Path(CGRect(x: 174,y: 252,width: 32,height: 30)))
+        urinary.draw(Image("organ-urinary"), in: CGRect(x: 155,y: 169,width: 70,height: 108))
+        guard !typeSize.isAccessibilitySize else { return }
+        for mark in marks {
+            let selected = mark.id == region
+            let mapped = available.contains(mark.id)
+            let color = selected || mapped ? Color.atlasGreen : Color.atlasMuted
+            let end = CGFloat(mark.right ? 289 : 91)
+            tract([(mark.x,mark.y),(mark.right ? 247 : 133,mark.y),(end,32+CGFloat(mark.row)*61)],
+                  color,selected ? 1.6 : 0.85,selected ? 1 : mapped ? 0.72 : 0.32)
+            if mapped || selected {
+                let radius: CGFloat = selected ? 5 : 3
+                let pin = Path(ellipseIn: CGRect(x: mark.x-radius,y: mark.y-radius,width: radius*2,height: radius*2))
+                context.fill(pin, with: .color(color))
+                context.stroke(pin, with: .color(.white), lineWidth: 1.3)
+            }
         }
     }
 }

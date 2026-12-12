@@ -68,6 +68,7 @@ public struct Evidence: Decodable {
     public let source, locator, system, measure, result: String
     public let stance: Stance
     public let directness: Directness
+    public var experiment: ExperimentalModel? = nil
 }
 
 /// An optional event names the action established by this edge (for example β₁ blockade).

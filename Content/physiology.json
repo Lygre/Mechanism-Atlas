@@ -1,0 +1,189 @@
+{
+  "brain": {
+    "normal": "A neuron uses changes in membrane voltage to carry signals. Opening sodium channels can start an action potential. Potassium current helps return the membrane toward its resting voltage.",
+    "interpretation": "Look for the level of the measurement. Receptor occupancy, neural firing and a change in alertness answer different questions.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+      },
+      "locator": "§12.4 · Neural signaling"
+    }
+  },
+  "eye": {
+    "normal": "The iris controls the amount of light entering the eye by changing pupil diameter. The lens focuses light on the retina, where photoreceptors convert it into electrical signals.",
+    "interpretation": "Pupil diameter, intraocular pressure and visual symptoms describe different parts of eye function. Check which endpoint the study measured.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      "locator": "§14.1 · The iris, pupil and retina"
+    }
+  },
+  "ear": {
+    "normal": "Sensory hair cells in the cochlea translate vibration into neural signals. The vestibular organs respond to head motion and position.",
+    "interpretation": "A hearing test and a report of dizziness measure different things. Dizziness by itself does not locate a change in the inner ear.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      "locator": "§14.1 · Hearing and equilibrium"
+    }
+  },
+  "heart": {
+    "normal": "Pacemaker cells in the sinoatrial node normally set the rhythm. The impulse spreads through the atria and pauses at the atrioventricular node before it activates the ventricles.",
+    "interpretation": "Heart rate describes frequency. A conduction interval describes electrical timing. Neither measures the force of contraction directly.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+      },
+      "locator": "§19.2 · Electrical conduction"
+    }
+  },
+  "vessels": {
+    "normal": "Blood flows down a pressure gradient. When smooth muscle narrows an arteriole, resistance rises and local flow falls if the pressure gradient stays the same.",
+    "interpretation": "Blood pressure also depends on cardiac output. A pressure change alone cannot identify which vessels or receptors were responsible.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"
+      },
+      "locator": "§20.2 · Vascular resistance"
+    }
+  },
+  "lung": {
+    "normal": "Air moves when respiratory muscles create a pressure gradient. Narrower airways offer greater resistance. The brainstem also helps control the rhythm of breathing.",
+    "interpretation": "A forced expiration tests how quickly air can leave the lungs. Quiet breathing also depends on the rate and depth of each breath. Check which of these the study measured.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      },
+      "locator": "§22.3 · Airway resistance and ventilation"
+    }
+  },
+  "gut": {
+    "normal": "Coordinated muscle contractions mix food and move it along the digestive tract. Secretions help break nutrients into forms the intestine can absorb. Neural and hormonal signals regulate both processes.",
+    "interpretation": "Transit time, stool frequency and the sensation of nausea are separate endpoints. A symptom can also originate from signaling outside the gut.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"
+      },
+      "locator": "§23.2 · Motility and secretion"
+    }
+  },
+  "liver": {
+    "normal": "Hepatocytes process substances arriving in the blood and produce bile. The gallbladder concentrates and stores bile before it reaches the small intestine.",
+    "interpretation": "Distinguish a change in a liver blood test from measured drug metabolism. Use the pharmacokinetic record to study clearance.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      },
+      "locator": "§23.6 · Hepatocytes and bile"
+    }
+  },
+  "kidney": {
+    "normal": "The glomerulus filters fluid and small solutes from plasma. Renal tubules return selected substances to the blood and secrete others into the fluid that becomes urine.",
+    "interpretation": "Urine volume, filtration rate and the amount of a drug recovered in urine describe different processes.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      },
+      "locator": "§25.5 · Filtration and tubular transport"
+    }
+  },
+  "bladder": {
+    "normal": "As the bladder fills, stretch signals reach the spinal cord. Emptying requires the detrusor muscle to contract while the outlet relaxes.",
+    "interpretation": "Separate difficulty emptying the bladder from reduced urine production by the kidneys.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+      },
+      "locator": "§25.2 · Storage and emptying"
+    }
+  },
+  "muscle": {
+    "normal": "A motor neuron releases acetylcholine at the neuromuscular junction. Muscle excitation releases calcium inside the fiber, allowing actin and myosin to generate tension.",
+    "interpretation": "A change in measured force can arise at the nerve, the junction or the muscle fiber. Check the preparation used in the experiment.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+      },
+      "locator": "§10.3 · Excitation and contraction"
+    }
+  },
+  "skin": {
+    "normal": "The outer epidermis forms a barrier. The dermis beneath it contains vessels, nerves and glands that contribute to sensation and temperature control.",
+    "interpretation": "Look for the route and site of exposure. A local reaction at an application site has a different scope from a widespread rash.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      },
+      "locator": "§5.3 · Protection, sensation and temperature control"
+    }
+  },
+  "endocrine": {
+    "normal": "Hormones travel through the circulation. A cell responds when it has an appropriate receptor and the signaling machinery for that hormone.",
+    "interpretation": "A hormone concentration, a downstream metabolic change and a symptom occupy different levels of evidence.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones"
+      },
+      "locator": "§17.2 · Hormone signaling"
+    }
+  },
+  "blood": {
+    "normal": "Plasma carries solutes and proteins. Red cells transport oxygen, white cells participate in immune defense and platelets help limit bleeding.",
+    "interpretation": "A blood cell count, a platelet function test and a drug concentration measure different endpoints. A test on isolated cells also needs a study setting.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood"
+      },
+      "locator": "§18.1 · Blood cells and plasma"
+    }
+  },
+  "reproductive": {
+    "normal": "The ovaries release hormones that regulate changes in the uterine lining. The brain and pituitary coordinate this cycle through feedback signals.",
+    "interpretation": "Check the population and the organ studied. Hormone concentrations, menstrual changes and sexual function are distinct outcomes, and each can involve several systems.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system"
+      },
+      "locator": "§27.2 · Hormones and reproductive tissues"
+    }
+  },
+  "peripheralNerves": {
+    "normal": "Peripheral nerves connect the brain and spinal cord with tissues throughout the body. Sensory fibers carry information toward the central nervous system. Motor fibers carry signals to muscles and glands.",
+    "interpretation": "Distinguish measured nerve conduction from a sensory symptom such as tingling. Neither identifies a molecular target by itself.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+      },
+      "locator": "§13.4 · Sensory and motor pathways"
+    }
+  },
+  "systemic": {
+    "normal": "Feedback between sensors, control centers and responding tissues helps maintain stable conditions as the body changes.",
+    "interpretation": "A symptom score or an overall clinical outcome can reflect several systems. It belongs to the person as a whole and has no single organ marker.",
+    "citation": {
+      "source": {
+        "title": "OpenStax · Anatomy and Physiology 2e",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis"
+      },
+      "locator": "§1.5 · Coordinated responses"
+    }
+  }
+}

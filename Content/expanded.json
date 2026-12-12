@@ -18509,7 +18509,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 13.9 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18547,7 +18548,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 536 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18585,7 +18587,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 205.5 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18661,7 +18664,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.67 nM (95% CI 2.33–5.72 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18699,7 +18703,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.862 nM (95% CI 0.435–1.54 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18737,7 +18742,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 9.3 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -18775,7 +18781,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 609.74 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -18813,7 +18820,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 2,540 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18851,7 +18859,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.233 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18889,7 +18898,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.69 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18927,7 +18937,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 4,390 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -18965,7 +18976,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 1,690 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19003,7 +19015,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.63 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19041,7 +19054,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 261.84 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -19079,7 +19093,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 632.64 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -19117,7 +19132,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.214 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19155,7 +19171,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 29.3 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19231,7 +19248,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.79 nM (95% CI 1.24–10.4 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19269,7 +19287,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 56.4 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19307,7 +19326,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 81.4 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19345,7 +19365,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 19.3 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -19383,7 +19404,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.433 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19421,7 +19443,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.79 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19459,7 +19482,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.471 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19497,7 +19521,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.931 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19535,7 +19560,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.208 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19573,7 +19599,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.73 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19611,7 +19638,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0248 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19649,7 +19677,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.486 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19725,7 +19754,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 10,282.77 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -19763,7 +19793,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.50 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19801,7 +19832,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0382 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19839,7 +19871,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.119 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19877,7 +19910,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 953.37 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -19915,7 +19949,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 127.7 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19953,7 +19988,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 151.8 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -19991,7 +20027,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.091 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20029,7 +20066,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 29.9 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20067,7 +20105,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 2,100 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20105,7 +20144,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.179 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20143,7 +20183,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.1126 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20181,7 +20222,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 190.1 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20219,7 +20261,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.75 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20257,7 +20300,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 461.0 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -20295,7 +20339,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.96 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20333,7 +20378,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.188 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20371,7 +20417,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 2,020 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20409,7 +20456,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 4.98 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20447,7 +20495,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 180 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20523,7 +20572,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 311 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20561,7 +20611,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.099 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20599,7 +20650,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.79 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20675,7 +20727,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.69 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20713,7 +20766,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.23.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20751,7 +20805,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.121 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20789,7 +20844,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.051 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20827,7 +20883,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.052 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20865,7 +20922,8 @@
               "measure": "Competition with labeled DAMGO",
               "result": "Table 2 gives a μ-opioid receptor binding Kᵢ of 77.9 nM (95% CI 45.8–152 nM). The abstract reverses the values for the two alkaloids.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -20903,7 +20961,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −10.32 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -21146,7 +21205,8 @@
               "measure": "cAMP inhibition and β-arrestin 2 recruitment",
               "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -21389,7 +21449,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 2.1 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -21772,7 +21833,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.48.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22041,7 +22103,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.82.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -22161,7 +22224,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.53 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22237,7 +22301,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 19 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22275,7 +22340,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.078 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22313,7 +22379,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.06 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22351,7 +22418,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.56 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22389,7 +22457,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.03 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22427,7 +22496,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.3428 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -22512,7 +22582,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 14.7 nM (95% CI 8.41–24.8 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -23057,7 +23128,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.21.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -23095,7 +23167,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.70 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -23253,7 +23326,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.35.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -23542,7 +23616,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.99.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -23915,7 +23990,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.08.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -23953,7 +24029,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 92.7 nM (95% CI 39.8–216 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24060,7 +24137,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 1222 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24319,7 +24397,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 6.2 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24357,7 +24436,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 14 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24518,7 +24598,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.68 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24741,7 +24822,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.233 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24779,7 +24861,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.61.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -24879,7 +24962,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 2.38 nM (95% CI 0.955–5.44 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -25024,7 +25108,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.93 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -25122,7 +25207,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.92.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -25220,7 +25306,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 15.1 nM (95% CI 6.33–34.1 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -25296,7 +25383,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.87 nM (95% CI 0.92–3.62 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -25664,7 +25752,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.47 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -25890,7 +25979,8 @@
               "measure": "Dopamine uptake inhibition",
               "result": "In the dopamine uptake assay the reported IC₅₀ was 2.90 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -25988,7 +26078,8 @@
               "measure": "cAMP inhibition and β-arrestin 2 recruitment",
               "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -26665,7 +26756,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.14.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -26703,7 +26795,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −4.93.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -26861,7 +26954,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.57 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -27089,7 +27183,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 148 nM (95% CI 83.9–253 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -27212,7 +27307,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −9.18 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -27660,7 +27756,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.50 nM (95% CI 1.61–7.03 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -27829,7 +27926,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 2.95 nM (95% CI 1.64–5.17 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -27889,7 +27987,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.363 nM (95% CI 0.082–1.24 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -27927,7 +28026,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 26.3 nM (95% CI 7.21–74.9 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -27965,7 +28065,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 3.9 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -28110,7 +28211,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 6.47 nM (95% CI 3.50–11.8 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -28309,7 +28411,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.59.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -28347,7 +28450,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.89.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -28398,7 +28502,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 5 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -28543,7 +28648,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 6.6 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -28581,7 +28687,8 @@
               "measure": "cAMP inhibition and β-arrestin 2 recruitment",
               "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29047,7 +29154,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.724 nM (95% CI 0.338–1.34 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29170,7 +29278,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 13.9 nM (95% CI 4.94–35.1 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29208,7 +29317,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 65.1 nM (95% CI 37.4–111 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29246,7 +29356,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 54.6 nM (95% CI 17.8–148 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29284,7 +29395,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 23.6 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29578,7 +29690,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 219.5 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29616,7 +29729,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 5.0 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29654,7 +29768,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 5.1 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29692,7 +29807,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.51 nM (95% CI 2.15–13.2 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29730,7 +29846,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 213 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -29870,7 +29987,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.05 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -30171,7 +30289,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.91.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -30295,7 +30414,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.302 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -30333,7 +30453,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.48 nM (95% CI 0.775–2.62 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -30736,7 +30857,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.50 nM (95% CI 0.370–4.21 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -30958,7 +31080,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 649 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -30996,7 +31119,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.22 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -31535,7 +31659,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.38 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -32028,7 +32153,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.58.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -32280,7 +32406,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 280 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -32525,7 +32652,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.47.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -32830,7 +32958,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.50 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -32890,7 +33019,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "Ephenidine displaced labeled MK-801 with a reported Kᵢ of 66 nM. The investigators also observed inhibition of NMDA-dependent responses in brain slices.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -33198,7 +33328,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.03 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33236,7 +33367,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 3.93 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33350,7 +33482,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 1.72 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33426,7 +33559,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 745.6 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33549,7 +33683,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.11 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33634,7 +33769,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 12.0 nM (95% CI 5.09–26.7 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33672,7 +33808,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.024 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -33710,7 +33847,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.206 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34115,7 +34253,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.51 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34539,7 +34678,8 @@
               "measure": "Dopamine uptake inhibition",
               "result": "In the dopamine uptake assay the reported IC₅₀ was 6.35 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34577,7 +34717,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 4.61 nM (95% CI 3.08–6.75 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34615,7 +34756,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.24 nM (95% CI 3.39–7.93 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34653,7 +34795,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 1.55 nM (95% CI 0.657–3.29 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34691,7 +34834,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.34 nM (95% CI 1.59–6.51 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34729,7 +34873,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.87 nM (95% CI 3.28–10.2 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34767,7 +34912,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 7.04 nM (95% CI 4.14–11.9 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34805,7 +34951,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 150 nM (95% CI 72.9–296 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34843,7 +34990,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.354 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34881,7 +35029,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 12.49 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -34979,7 +35128,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 8.40 nM (95% CI 3.01–21.9 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -35017,7 +35167,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The reported Kᵢ in the MK-801 displacement assay was 87.92 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -35360,7 +35511,8 @@
               "measure": "cAMP inhibition and β-arrestin 2 recruitment",
               "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -35701,7 +35853,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 13.2 nM (95% CI 1.69–48.1 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -35912,7 +36065,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.96 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -36082,7 +36236,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.28 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -36852,7 +37007,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 205.5 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -37197,7 +37353,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.67.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -37320,7 +37477,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −4.60.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -37605,7 +37763,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.43.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -37923,7 +38082,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 6.6 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -38392,7 +38552,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.85 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -38430,7 +38591,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.219 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -38718,7 +38880,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.21.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -39912,7 +40075,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 10.0 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -39950,7 +40114,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.5 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -39988,7 +40153,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 5.5 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40133,7 +40299,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.0146 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40171,7 +40338,8 @@
               "measure": "Dopamine uptake inhibition",
               "result": "In the dopamine uptake assay the reported IC₅₀ was 22 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40247,7 +40415,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The IC₅₀ for inhibition of dopamine uptake was 17 µM. Norepinephrine uptake was also inhibited (IC₅₀ 0.38 µM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40285,7 +40454,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 3.48 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40323,7 +40493,8 @@
               "measure": "Dopamine uptake inhibition",
               "result": "In the dopamine uptake assay the reported IC₅₀ was 9.3 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40361,7 +40532,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.479 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40399,7 +40571,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.07 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40437,7 +40610,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.05 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40475,7 +40649,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.54 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40513,7 +40688,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.03 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40773,7 +40949,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 5.11 nM (95% CI 1.21–19.6 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -40849,7 +41026,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.69 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -41131,7 +41309,8 @@
               "measure": "Competition with radiolabeled MK-801",
               "result": "The compound displaced labeled MK-801 with a reported Kᵢ of 378.4 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -41353,7 +41532,8 @@
               "measure": "Dopamine uptake inhibition",
               "result": "In the dopamine uptake assay the reported IC₅₀ was 3.31 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -41618,7 +41798,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.21 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -41839,7 +42020,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 313 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -41997,7 +42179,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.06 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42035,7 +42218,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 17 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42229,7 +42413,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 3.51 nM (95% CI 2.36–5.15 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42383,7 +42568,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 894 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42421,7 +42607,8 @@
               "measure": "Norepinephrine transporter inhibition",
               "result": "The investigators reported an inhibitory Kᵢ of 1629 nM for the norepinephrine transporter.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42459,7 +42646,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 28.8 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42557,7 +42745,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 2.80 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42595,7 +42784,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The IC₅₀ for inhibition of dopamine uptake was 6.6 µM. Norepinephrine uptake was also inhibited (IC₅₀ 0.56 µM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42833,7 +43023,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 49.9 nM (95% CI 19.1–130 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42909,7 +43100,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 19.3 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -42947,7 +43139,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.49 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43047,7 +43240,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.75 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43169,7 +43363,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.23 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -43411,7 +43606,8 @@
               "measure": "Competition with labeled DAMGO",
               "result": "Table 2 and the Results section give a μ-opioid receptor binding Kᵢ of 709 nM (95% CI 451–1130 nM). The abstract reverses the values for the two alkaloids.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43518,7 +43714,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.76.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43654,7 +43851,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 4.6 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43730,7 +43928,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.51 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -43790,7 +43989,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.06 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43828,7 +44028,8 @@
               "measure": "Receptor binding and G-protein activation",
               "result": "Binding to mouse MOR-1 gave a Kᵢ of 44 nM. The compound also activated G-protein signaling.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43866,7 +44067,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.317 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43904,7 +44106,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.252 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43942,7 +44145,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.80 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -43980,7 +44184,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 343.5 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44018,7 +44223,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.18 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44056,7 +44262,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.165 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44094,7 +44301,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0549 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44170,7 +44378,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.51 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44208,7 +44417,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.266 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44246,7 +44456,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 24.0 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44284,7 +44495,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 1.29 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44322,7 +44534,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.127 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44360,7 +44573,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 3.36 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44398,7 +44612,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.240 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44436,7 +44651,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.342 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44474,7 +44690,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.260 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44512,7 +44729,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 87 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44550,7 +44768,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.929 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44588,7 +44807,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.74 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -44626,7 +44846,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.97.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45128,7 +45349,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.93 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -45188,7 +45410,8 @@
               "measure": "Dopamine uptake inhibition",
               "result": "In the dopamine uptake assay the reported IC₅₀ was 0.47 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45587,7 +45810,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 93.1 nM (95% CI 22.2–372 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45625,7 +45849,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.24.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45714,7 +45939,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 51.9 nM (95% CI 19.9–137 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -45774,7 +46000,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 6.25 nM (95% CI 5.34–42.7 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45874,7 +46101,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 1,820 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45912,7 +46140,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 30.5 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -45988,7 +46217,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 674 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46026,7 +46256,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 23.1 nM (95% CI 7.55–59.4 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46102,7 +46333,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 4.33 nM (95% CI 1.84–9.75 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46216,7 +46448,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 1.1 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46254,7 +46487,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 0.7 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46292,7 +46526,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 0.4 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46330,7 +46565,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 1.3 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46368,7 +46604,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 43 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46406,7 +46643,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 3.4 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -46562,7 +46800,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.10 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47147,7 +47386,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −6.66 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47321,7 +47561,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −9.31 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -47676,7 +47917,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 45 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47714,7 +47956,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 82 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47752,7 +47995,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.3 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47790,7 +48034,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.2 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47828,7 +48073,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 24 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47866,7 +48112,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 7.2 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -47904,7 +48151,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.2 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -48165,7 +48413,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 84.5 nM. ERK activation was not detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -48425,7 +48674,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.1762 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -48630,7 +48880,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.167 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -48668,7 +48919,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.94 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -48706,7 +48958,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 0.890 nM (95% CI 0.35–2.12 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -49284,7 +49537,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.15.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -49952,7 +50206,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 4.5 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -50596,7 +50851,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.100 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51115,7 +51371,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.92 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51153,7 +51410,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.38 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51238,7 +51496,8 @@
               "measure": "Radioligand displacement and G-protein activation",
               "result": "Competition with labeled DAMGO yielded a μ-opioid receptor Kᵢ of 0.295 nM. A separate G-protein assay measured receptor activation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51498,7 +51757,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The estimated IC₅₀ for inhibition of dopamine uptake was 0.0145 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51536,7 +51796,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.0502 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51574,7 +51835,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 13.3 nM (95% CI 5.00–33.0 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51694,7 +51956,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 0.05 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -51984,7 +52247,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.26.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52340,7 +52604,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 12.4 nM (95% CI 4.88–38.4 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52378,7 +52643,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.68 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52706,7 +52972,8 @@
               "measure": "Displacement of radiolabeled TCP and ERK activation",
               "result": "The reported NMDA receptor binding Kᵢ was 175.4 nM. ERK activation was detected in the accompanying cell assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52744,7 +53011,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.60.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52782,7 +53050,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.33.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52820,7 +53089,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.75.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -52858,7 +53128,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.51.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -53178,7 +53449,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.24.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -53699,7 +53971,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.61.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -53759,7 +54032,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.06.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -53797,7 +54071,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −8.89.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -54149,7 +54424,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −9.08 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -54316,7 +54592,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −5.78.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -54486,7 +54763,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −9.67.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -54648,7 +54926,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.93.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -54806,7 +55085,8 @@
               "measure": "Competition binding affinity",
               "result": "In this human receptor assay the reported μ-opioid receptor Kᵢ was 31 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -54951,7 +55231,8 @@
               "measure": "Inhibition of radiolabeled dopamine uptake",
               "result": "The compound inhibited dopamine uptake at human DAT with an IC₅₀ of 2.40 µM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -55227,7 +55508,8 @@
               "measure": "Patch-clamp recording of GABA-evoked ion current",
               "result": "GABA-evoked current increased. The estimated EC₅₀ was 51.4 nM (95% CI 18.5–136 nM).",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -55322,7 +55604,8 @@
               "measure": "G-protein activation",
               "result": "Tianeptine acted as a full agonist in the recombinant μ-opioid receptor assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -55594,7 +55877,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −7.44 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -57035,7 +57319,8 @@
               "measure": "Receptor binding and G-protein activation",
               "result": "Binding to mouse MOR-1 gave a Kᵢ of 57 nM. The compound also activated G-protein signaling.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -57370,7 +57655,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −7.21.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -57408,7 +57694,8 @@
               "measure": "cAMP inhibition and β-arrestin 2 recruitment",
               "result": "The analogue inhibited cAMP accumulation and recruited β-arrestin 2 in the two receptor signaling assays.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -58363,7 +58650,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −5.92 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -58403,7 +58691,8 @@
               "measure": "Intracellular calcium mobilization",
               "result": "The reported log EC₅₀ (M) for calcium mobilization was −8.60 at human α1A receptors.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -58441,7 +58730,8 @@
               "measure": "Competition with radiolabeled prazosin",
               "result": "The reported log Kᴅ (M) for the human α1A receptor was −6.23.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }

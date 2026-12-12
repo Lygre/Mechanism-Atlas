@@ -1,0 +1,590 @@
+{
+  "albuterol": {
+    "lung": {
+      "action": "Albuterol stimulates β₂-adrenoceptors on airway smooth muscle.",
+      "signaling": "Adenylyl cyclase produces more cAMP. Protein kinase A activity rises, intracellular calcium falls and less myosin is phosphorylated.",
+      "tissue": "The smooth muscle relaxes, widening the airway.",
+      "interpretation": "An increase in FEV₁ gives a functional readout of airflow. It does not measure cAMP directly.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Albuterol Sulfate · respiratory (inhalation) · SPL v3",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32dbec5e-044a-40b6-9b88-e1396c4b4b6e"
+        },
+        "locator": "Clinical pharmacology · mechanism of action"
+      }
+    }
+  },
+  "metoprolol": {
+    "heart": {
+      "action": "Metoprolol preferentially blocks β₁-adrenoceptors.",
+      "signaling": "Blockade reduces the response to adrenergic stimulation. Selectivity diminishes at higher plasma concentrations.",
+      "tissue": "Sinus rate slows and conduction through the AV node decreases.",
+      "interpretation": "Exercise tests probe the heart’s response when sympathetic drive rises. A resting pulse and an exercise response answer different questions.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Metoprolol Succinate · oral · SPL v13",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff3eaf6a-5697-4ad9-98c4-86925e6da257"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    },
+    "lung": {
+      "action": "Metoprolol favors β₁ receptors, but can also inhibit bronchial β₂ receptors.",
+      "signaling": "At higher concentrations, the margin of β₁ selectivity narrows.",
+      "tissue": "Airway response can therefore change even with a cardioselective blocker.",
+      "interpretation": "Check the study population and exposure before interpreting spirometry. Relative selectivity does not guarantee airway sparing.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Metoprolol Succinate · oral · SPL v13",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff3eaf6a-5697-4ad9-98c4-86925e6da257"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "pilocarpine": {
+    "eye": {
+      "action": "Pilocarpine directly activates muscarinic receptors.",
+      "signaling": "Cholinergic stimulation contracts ciliary muscle.",
+      "tissue": "Traction on the scleral spur opens spaces in the trabecular meshwork. Aqueous humor drains more readily.",
+      "interpretation": "Lower resistance to fluid outflow helps reduce intraocular pressure. Pupil constriction can also help lower pressure in some forms of angle closure.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Pilocarpine Hydrochloride · ophthalmic · SPL v3",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=189762b1-608a-4240-b1b5-0db3278224bb"
+        },
+        "locator": "Clinical pharmacology · mechanism of action"
+      }
+    }
+  },
+  "timolol": {
+    "eye": {
+      "action": "Timolol blocks both β₁ and β₂ receptors.",
+      "signaling": "The precise steps between receptor blockade and pressure reduction remain unresolved.",
+      "tissue": "The label points to a reduction in aqueous humor production.",
+      "interpretation": "Eye pressure reflects the balance of fluid production and outflow. Pressure alone does not distinguish them.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Timolol Maleate · ophthalmic · SPL v20",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64561dfd-3704-4820-aef6-d0d26cef7255"
+        },
+        "locator": "Clinical pharmacology · mechanism of action"
+      }
+    }
+  },
+  "phenylephrine": {
+    "eye": {
+      "action": "Topical phenylephrine activates α₁-adrenoceptors.",
+      "signaling": "Adrenergic input contracts the iris dilator muscle.",
+      "tissue": "The pupil widens. Conjunctival arterioles also constrict.",
+      "interpretation": "This finding concerns ocular exposure. Systemic pressure studies address a separate endpoint.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Phenylephrine Hydrochloride · ophthalmic · SPL v7",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1767c4b7-36a0-4e64-9091-2af22161402f"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Pupil dilation after eye drops",
+      "outcome": "physiological"
+    }
+  },
+  "bethanechol": {
+    "bladder": {
+      "action": "Bethanechol produces a parasympathetic-like cholinergic response.",
+      "signaling": "The detrusor receives a contractile stimulus.",
+      "tissue": "Increased bladder wall tone can initiate emptying.",
+      "interpretation": "Emptying also requires an open outlet. A contraction measurement alone is insufficient to demonstrate urine flow.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Bethanechol Chloride · oral · SPL v14",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80393410-dd51-4cac-b27c-50ece00cca37"
+        },
+        "locator": "Clinical pharmacology"
+      }
+    }
+  },
+  "loperamide": {
+    "gut": {
+      "action": "Loperamide engages opioid receptors in the bowel wall.",
+      "signaling": "The label describes reduced acetylcholine and prostaglandin release in the proposed pathway.",
+      "tissue": "Less propulsive contraction slows intestinal transit.",
+      "interpretation": "Much of the proposed mechanism comes from laboratory and animal work. Human intestinal studies measure the functional response separately.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Loperamide Hydrochloride · oral · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74b9893a-18c3-4117-85c2-edab8e7b3b3b"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "neostigmine": {
+    "muscle": {
+      "action": "Neostigmine inhibits cholinesterase.",
+      "signaling": "Acetylcholine breaks down more slowly and accumulates in the synaptic cleft.",
+      "tissue": "More acetylcholine is available to compete with a nondepolarizing blocker at the motor endplate.",
+      "interpretation": "Recovery of neuromuscular transmission can be assessed by the response to stimulation.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Neostigmine Methylsulfate · intravenous · SPL v11",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=673140f7-273e-4543-98b5-6b12c59f540b"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "succinylcholine": {
+    "muscle": {
+      "action": "Succinylcholine activates cholinergic receptors at the motor endplate.",
+      "signaling": "Initial depolarization can produce brief fasciculations.",
+      "tissue": "Continued depolarization prevents effective transmission, leaving muscle relaxed.",
+      "interpretation": "Twitching at onset and subsequent flaccid paralysis reflect different phases of the response.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Succinylcholine Chloride · intramuscular, intravenous · SPL v3",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe5a242-5ba0-4b14-844c-206a79850d81"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Depolarizing neuromuscular block",
+      "outcome": "physiological"
+    }
+  },
+  "epinephrine": {
+    "vessels": {
+      "action": "Epinephrine activates α- and β-adrenoceptors.",
+      "signaling": "The α-adrenergic component opposes vascular dilation and increased permeability during anaphylaxis.",
+      "tissue": "This helps counter the loss of effective circulating volume.",
+      "interpretation": "This explanation concerns anaphylaxis. An isolated receptor test cannot quantify the net pressure response.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Neffy · nasal · SPL v8",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1758142-a905-401d-8961-05829f51023a"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Vascular response during anaphylaxis",
+      "outcome": "therapeutic"
+    }
+  },
+  "norepinephrine": {
+    "vessels": {
+      "action": "Norepinephrine stimulates peripheral α-adrenoceptors.",
+      "signaling": "Adrenergic signaling promotes vasoconstriction.",
+      "tissue": "Resistance rises as vessels narrow. Cardiac β-adrenergic effects also contribute to the overall response.",
+      "interpretation": "An increase in blood pressure does not imply that every tissue receives more flow.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Norepinephrine · intravenous · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a780de58-8e50-4e61-ade8-0b6224708231"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "nicotine": {
+    "heart": {
+      "action": "Nicotine binds to nicotinic acetylcholine receptors, including those in autonomic ganglia and the adrenal medulla.",
+      "signaling": "Autonomic stimulation affects both the heart and peripheral vessels.",
+      "tissue": "The nasal product label describes tachycardia, peripheral vasoconstriction and elevated blood pressure.",
+      "interpretation": "Look at the route. A lozenge study and nasal product pharmacology describe distinct exposures.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Nicotrol · nasal · SPL v19",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acb7d02d-249b-4645-ac1b-8ff9a56dd244"
+        },
+        "locator": "Clinical pharmacology · pharmacologic action and pharmacodynamics"
+      }
+    }
+  },
+  "caffeine": {
+    "brain": {
+      "action": "Caffeine antagonizes adenosine receptors.",
+      "signaling": "Blocking the response to adenosine is one proposed component of central stimulation.",
+      "tissue": "The caffeine citrate label discusses increased respiratory drive as a possible explanation in premature infants.",
+      "interpretation": "The exact mechanism in apnea of prematurity remains unresolved. Adult receptor imaging cannot establish that mechanism in infants.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Caffeine Citrate · intravenous, oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a"
+        },
+        "locator": "Clinical pharmacology · mechanism of action"
+      }
+    }
+  },
+  "lisdexamfetamine": {
+    "brain": {
+      "action": "Lisdexamfetamine is converted to dextroamphetamine.",
+      "signaling": "The active form affects dopamine and norepinephrine uptake and release. In vitro, lisdexamfetamine itself does not bind to the dopamine or norepinephrine reuptake sites.",
+      "tissue": "These changes alter monoamine signaling outside the presynaptic neuron.",
+      "interpretation": "The precise link to improvement in ADHD remains uncertain. Clinical symptom scores are a separate outcome.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Lisdexamfetamine Dimesylate · oral · SPL v6",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a79b2ab-4131-4978-99a0-0119df57d5fe"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "methylphenidate": {
+    "brain": {
+      "action": "Methylphenidate interferes with neuronal dopamine and norepinephrine reuptake.",
+      "signaling": "Transporter inhibition changes the availability of these monoamines outside the neuron.",
+      "tissue": "The label describes central stimulation. The racemate contains two enantiomers with different pharmacological activity.",
+      "interpretation": "A transporter measurement cannot determine a child’s classroom response.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Methylphenidate Hydrochloride Cd · oral · SPL v13",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e45c75dc-d381-475b-b649-a871c8a36e60"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "bupropion": {
+    "brain": {
+      "action": "Bupropion is a relatively weak inhibitor of neuronal norepinephrine and dopamine uptake.",
+      "signaling": "Noradrenergic and dopaminergic mechanisms have been proposed.",
+      "tissue": "In the linked task study, PET showed no significant change in tracer binding that would indicate a rise in striatal dopamine.",
+      "interpretation": "The mechanism of antidepressant action remains uncertain. The linked imaging studies test separate parts of the hypothesis.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Bupropion Hydrochloride (Xl) · oral · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e2dd5c3-bef4-46a9-98c6-cc1b5431a3ef"
+        },
+        "locator": "Clinical pharmacology · mechanism of action"
+      }
+    }
+  },
+  "ketamine": {
+    "brain": {
+      "action": "Racemic ketamine antagonizes NMDA receptors noncompetitively.",
+      "signaling": "NMDA receptors are glutamate-gated ion channels. Antagonism inhibits their response to glutamate.",
+      "tissue": "The injection label describes a dissociative anesthetic state.",
+      "interpretation": "An anesthetic effect and improvement in depressive symptoms are different endpoints. One cannot establish the mechanism of the other.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Ketamine Hydrochloride · intramuscular, intravenous · SPL v9",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64a483f2-eb08-4993-84ce-9d8ddc757f2c"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Dissociative anesthesia",
+      "outcome": "physiological"
+    }
+  },
+  "esketamine": {
+    "brain": {
+      "action": "Esketamine is the S-enantiomer of ketamine.",
+      "signaling": "It antagonizes NMDA-type glutamate receptors noncompetitively.",
+      "tissue": "This identifies a molecular interaction. The intervening circuit changes responsible for clinical benefit remain uncertain.",
+      "interpretation": "The nasal product label does not establish how NMDA antagonism produces an antidepressant effect.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Spravato · nasal · SPL v21",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "suvorexant": {
+    "brain": {
+      "action": "Suvorexant blocks orexin receptors.",
+      "signaling": "Orexin normally supports wakefulness. Antagonism interferes with that signal.",
+      "tissue": "Reducing wake-promoting drive is the proposed basis of the sleep effect.",
+      "interpretation": "Time awake after sleep onset measures sleep maintenance. Receptor assays cannot predict that duration.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Belsomra · oral · SPL v22",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "zolpidem": {
+    "brain": {
+      "action": "Zolpidem positively modulates GABA-A receptors.",
+      "signaling": "It favors receptors containing the α1 subunit. Binding at the benzodiazepine site increases how often GABA-gated chloride channels open.",
+      "tissue": "This strengthens inhibitory signaling in the proposed sleep pathway.",
+      "interpretation": "A receptor preference cannot by itself explain the duration of sleep.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Zolpidem Tartrate · oral · SPL v4",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=625fad5b-8817-4773-a2fc-20b662140e6e"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Sedative action in insomnia",
+      "outcome": "therapeutic"
+    }
+  },
+  "escitalopram": {
+    "brain": {
+      "action": "Escitalopram inhibits neuronal serotonin uptake.",
+      "signaling": "Blocking reuptake limits transport of serotonin back into the presynaptic neuron.",
+      "tissue": "The label proposes that this enhances serotonergic signaling in the central nervous system.",
+      "interpretation": "A transporter measurement and a change in depression scores are distinct. The pathway does not establish how much an individual will improve.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Escitalopram · oral · SPL v6",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e56e8d41-188c-5a6f-e053-2a95a90a70e6"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "sertraline": {
+    "brain": {
+      "action": "Sertraline inhibits neuronal serotonin uptake.",
+      "signaling": "Blocking reuptake limits transport of serotonin back into the presynaptic neuron.",
+      "tissue": "This increases serotonergic signaling in the central nervous system.",
+      "interpretation": "A transporter measurement and a change in depression scores are distinct. The pathway does not establish how much an individual will improve.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Sertraline Hydrochloride · oral · SPL v21",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      }
+    }
+  },
+  "morphine": {
+    "lung": {
+      "action": "Morphine is a μ-opioid agonist.",
+      "signaling": "It reduces the responsiveness of respiratory centers in the brainstem to rising carbon dioxide.",
+      "tissue": "Respiratory drive can fall. The map marks breathing because it is the affected function.",
+      "interpretation": "The central site of action and the measured respiratory endpoint are in different parts of the body.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Morphine Sulfate · oral · SPL v15",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07593aa4-f2c4-4d6e-b186-ab2a4ecaa38a"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Depressed respiratory drive",
+      "outcome": "adverse"
+    },
+    "gut": {
+      "action": "Morphine has opioid effects on gastrointestinal smooth muscle.",
+      "signaling": "Propulsive contractions decrease while muscle tone can rise.",
+      "tissue": "Slower forward movement of intestinal contents can result in constipation.",
+      "interpretation": "A change in propulsive motility is distinct from a change in resting muscle tone.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Morphine Sulfate · oral · SPL v15",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07593aa4-f2c4-4d6e-b186-ab2a4ecaa38a"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Reduced propulsive motility",
+      "outcome": "adverse"
+    },
+    "eye": {
+      "action": "Morphine acts at opioid receptors.",
+      "signaling": "The label describes a pupil response among the central nervous system effects.",
+      "tissue": "Pupils can constrict even in darkness.",
+      "interpretation": "Pupil size is an observable response. It is not a quantitative measure of respiratory function.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Morphine Sulfate · oral · SPL v15",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07593aa4-f2c4-4d6e-b186-ab2a4ecaa38a"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Miosis",
+      "outcome": "physiological"
+    }
+  },
+  "oxycodone": {
+    "lung": {
+      "action": "Oxycodone is a μ-opioid agonist.",
+      "signaling": "It reduces the responsiveness of respiratory centers in the brainstem to rising carbon dioxide.",
+      "tissue": "Respiratory drive can fall. The map marks breathing because it is the affected function.",
+      "interpretation": "The central site of action and the measured respiratory endpoint are in different parts of the body.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Oxycodone Hydrochloride · oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a6b0659-6816-4f44-81bd-9bac4da5380d"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Depressed respiratory drive",
+      "outcome": "adverse"
+    },
+    "gut": {
+      "action": "Oxycodone has opioid effects on gastrointestinal smooth muscle.",
+      "signaling": "Propulsive contractions decrease while muscle tone can rise.",
+      "tissue": "Slower forward movement of intestinal contents can result in constipation.",
+      "interpretation": "A change in propulsive motility is distinct from a change in resting muscle tone.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Oxycodone Hydrochloride · oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a6b0659-6816-4f44-81bd-9bac4da5380d"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Reduced propulsive motility",
+      "outcome": "adverse"
+    },
+    "eye": {
+      "action": "Oxycodone acts at opioid receptors.",
+      "signaling": "The label describes a pupil response among the central nervous system effects.",
+      "tissue": "Pupils can constrict even in darkness.",
+      "interpretation": "Pupil size is an observable response. It is not a quantitative measure of respiratory function.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Oxycodone Hydrochloride · oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a6b0659-6816-4f44-81bd-9bac4da5380d"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Miosis",
+      "outcome": "physiological"
+    }
+  },
+  "fentanyl": {
+    "lung": {
+      "action": "Fentanyl is a μ-opioid agonist.",
+      "signaling": "It reduces the responsiveness of respiratory centers in the brainstem to rising carbon dioxide.",
+      "tissue": "Respiratory drive can fall. The map marks breathing because it is the affected function.",
+      "interpretation": "The central site of action and the measured respiratory endpoint are in different parts of the body.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Fentanyl Transdermal · transdermal · SPL v58",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e15a7e9b-8025-49dd-9a6d-bafcccf1959f"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Depressed respiratory drive",
+      "outcome": "adverse"
+    },
+    "gut": {
+      "action": "Fentanyl has opioid effects on gastrointestinal smooth muscle.",
+      "signaling": "Propulsive contractions decrease while muscle tone can rise.",
+      "tissue": "Slower forward movement of intestinal contents can result in constipation.",
+      "interpretation": "A change in propulsive motility is distinct from a change in resting muscle tone.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Fentanyl Transdermal · transdermal · SPL v58",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e15a7e9b-8025-49dd-9a6d-bafcccf1959f"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Reduced propulsive motility",
+      "outcome": "adverse"
+    },
+    "eye": {
+      "action": "Fentanyl acts at opioid receptors.",
+      "signaling": "The label describes a pupil response among the central nervous system effects.",
+      "tissue": "Pupils can constrict even in darkness.",
+      "interpretation": "Pupil size is an observable response. It is not a quantitative measure of respiratory function.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Fentanyl Transdermal · transdermal · SPL v58",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e15a7e9b-8025-49dd-9a6d-bafcccf1959f"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Miosis",
+      "outcome": "physiological"
+    }
+  },
+  "hydromorphone": {
+    "lung": {
+      "action": "Hydromorphone is a μ-opioid agonist.",
+      "signaling": "It reduces the responsiveness of respiratory centers in the brainstem to rising carbon dioxide.",
+      "tissue": "Respiratory drive can fall. The map marks breathing because it is the affected function.",
+      "interpretation": "The central site of action and the measured respiratory endpoint are in different parts of the body.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Hydromorphone Hydrochloride · oral · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59d88866-e1ba-9d97-e063-6394a90a7b27"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Depressed respiratory drive",
+      "outcome": "adverse"
+    },
+    "gut": {
+      "action": "Hydromorphone has opioid effects on gastrointestinal smooth muscle.",
+      "signaling": "Propulsive contractions decrease while muscle tone can rise.",
+      "tissue": "Slower forward movement of intestinal contents can result in constipation.",
+      "interpretation": "A change in propulsive motility is distinct from a change in resting muscle tone.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Hydromorphone Hydrochloride · oral · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59d88866-e1ba-9d97-e063-6394a90a7b27"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Reduced propulsive motility",
+      "outcome": "adverse"
+    },
+    "eye": {
+      "action": "Hydromorphone acts at opioid receptors.",
+      "signaling": "The label describes a pupil response among the central nervous system effects.",
+      "tissue": "Pupils can constrict even in darkness.",
+      "interpretation": "Pupil size is an observable response. It is not a quantitative measure of respiratory function.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Hydromorphone Hydrochloride · oral · SPL v1",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59d88866-e1ba-9d97-e063-6394a90a7b27"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Miosis",
+      "outcome": "physiological"
+    }
+  },
+  "methadone": {
+    "lung": {
+      "action": "Methadone is a μ-opioid agonist.",
+      "signaling": "It reduces the responsiveness of respiratory centers in the brainstem to rising carbon dioxide.",
+      "tissue": "Respiratory drive can fall. The map marks breathing because it is the affected function.",
+      "interpretation": "The central site of action and the measured respiratory endpoint are in different parts of the body.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Methadone Hydrochloride · oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5baef1bf-8bf0-429c-a4ce-1c93171f3f15"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Depressed respiratory drive",
+      "outcome": "adverse"
+    },
+    "gut": {
+      "action": "Methadone has opioid effects on gastrointestinal smooth muscle.",
+      "signaling": "Propulsive contractions decrease while muscle tone can rise.",
+      "tissue": "Slower forward movement of intestinal contents can result in constipation.",
+      "interpretation": "A change in propulsive motility is distinct from a change in resting muscle tone.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Methadone Hydrochloride · oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5baef1bf-8bf0-429c-a4ce-1c93171f3f15"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Reduced propulsive motility",
+      "outcome": "adverse"
+    },
+    "eye": {
+      "action": "Methadone acts at opioid receptors.",
+      "signaling": "The label describes a pupil response among the central nervous system effects.",
+      "tissue": "Pupils can constrict even in darkness.",
+      "interpretation": "Pupil size is an observable response. It is not a quantitative measure of respiratory function.",
+      "citation": {
+        "source": {
+          "title": "DailyMed · Methadone Hydrochloride · oral · SPL v10",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5baef1bf-8bf0-429c-a4ce-1c93171f3f15"
+        },
+        "locator": "Clinical pharmacology · mechanism of action and pharmacodynamics"
+      },
+      "endpoint": "Miosis",
+      "outcome": "physiological"
+    }
+  }
+}

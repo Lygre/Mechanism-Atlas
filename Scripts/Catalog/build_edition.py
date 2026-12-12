@@ -211,6 +211,12 @@ def drugcentral_claim(drug, gene, row):
 def study_claim(study):
     ref = source(study["sourceTitle"], study["sourceURL"])
     observation = evidence(ref, study["locator"], study["system"], study["measure"], study["result"], study.get("direct", True))
+    # These pharmacology panels measure a preparation. Human receptor origin
+    # alone cannot turn the experiment into an observation in people.
+    if study["system"].startswith(("CHO ", "HEK", "Recombinant ", "In vitro ")):
+        observation["experiment"] = "assay"
+    elif study["system"] == "Rat brain membrane preparation":
+        observation["experiment"] = "animal"
     return study["gene"], ACTIONS.get(study["action"].upper(), study["action"]), [observation], study["summary"]
 
 

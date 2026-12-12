@@ -244,7 +244,8 @@
               "measure": "Serotonin uptake",
               "result": "Fluoxetine inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -324,7 +325,8 @@
               "measure": "Serotonin uptake",
               "result": "Sertraline inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -368,7 +370,8 @@
               "measure": "Equilibrium dissociation constant",
               "result": "Sertraline showed measurable DAT affinity, with a reported Kᴅ of 25 ± 2 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -428,7 +431,8 @@
               "measure": "Neuronal serotonin reuptake",
               "result": "Escitalopram selectively inhibits the uptake of serotonin.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ],
           "event": "ad-esc-block"
@@ -473,7 +477,8 @@
               "measure": "Serotonin in microdialysis samples",
               "result": "Prefrontal extracellular serotonin increased during escitalopram exposure.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ]
         },
@@ -554,7 +559,8 @@
               "measure": "Serotonin uptake",
               "result": "Paroxetine inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -598,7 +604,8 @@
               "measure": "Affinity for human NET",
               "result": "Paroxetine had measurable NET affinity below 50 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -781,7 +788,8 @@
               "measure": "Serotonin uptake",
               "result": "Duloxetine inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -803,7 +811,8 @@
               "measure": "Norepinephrine uptake",
               "result": "Duloxetine inhibited norepinephrine uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -948,7 +957,8 @@
               "measure": "Striatal [¹¹C]raclopride binding",
               "result": "The tracer signal fell in rats. The rat exposures produced higher DAT occupancy than expected in the human experiment.",
               "stance": "Qualifies",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ]
         }
@@ -984,7 +994,8 @@
               "measure": "Presynaptic α₂ antagonism",
               "result": "The source identifies antagonism of central presynaptic inhibitory α₂ receptors.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -1087,7 +1098,8 @@
               "measure": "Serotonin uptake",
               "result": "Trazodone inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -1109,7 +1121,8 @@
               "measure": "5-HT₂A antagonist activity",
               "result": "The source reports 5-HT₂A antagonism with a Kᵢ of 35.6 nM.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -1167,7 +1180,8 @@
               "measure": "Serotonin uptake",
               "result": "Amitriptyline inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1189,7 +1203,8 @@
               "measure": "Norepinephrine uptake",
               "result": "Amitriptyline inhibited norepinephrine uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1270,7 +1285,8 @@
               "measure": "Norepinephrine uptake",
               "result": "Nortriptyline inhibited norepinephrine uptake; its potency exceeded its effect in the serotonin uptake preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -1468,7 +1484,8 @@
               "measure": "Serotonin uptake",
               "result": "Vortioxetine inhibited serotonin uptake.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -1490,7 +1507,8 @@
               "measure": "5-HT₁A receptor activity",
               "result": "Vortioxetine acted as a 5-HT₁A agonist.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },

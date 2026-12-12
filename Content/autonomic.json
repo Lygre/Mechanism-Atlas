@@ -752,7 +752,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.46.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -774,7 +775,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.08.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -796,7 +798,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -4.41.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -840,7 +843,8 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -977,7 +981,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.83.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -999,7 +1004,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.04.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1021,7 +1027,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.93.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1124,7 +1131,8 @@
               "measure": "Functional antagonist potencies at beta receptor subtypes",
               "result": "The parent racemate antagonized both β₁ and β₂ responses in the tissue experiments.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "aut-beta-blockade"
@@ -1203,7 +1211,8 @@
               "measure": "Relative β₁-blocking potency",
               "result": "Arotinolol and pindolol showed similar cardiac antagonist activity and both exceeded propranolol in the atrial preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -1238,7 +1247,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.66.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1260,7 +1270,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.99.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1282,7 +1293,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -4.11.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1326,7 +1338,8 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -1443,7 +1456,8 @@
               "measure": "Antagonist potency against isoprenaline and activity of befunolol alone",
               "result": "Befunolol opposed isoprenaline. Tested alone, it elicited 22–28% of the reference agonist response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -1480,7 +1494,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.21.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1502,7 +1517,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.38.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1524,7 +1540,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.97.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1685,7 +1702,8 @@
               "measure": "Radioligand displacement at adrenergic receptor subtypes",
               "result": "Bevantolol showed preferential binding to β₁ sites among the β subtypes examined.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1719,7 +1737,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.83.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1741,7 +1760,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.70.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1763,7 +1783,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.67.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1829,7 +1850,8 @@
               "measure": "Tissue cyclic AMP after agonist stimulation",
               "result": "The cAMP rise declined with increasing bisoprolol concentration.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         }
@@ -1885,7 +1907,8 @@
               "measure": "pA₂ from atrial and tracheal responses",
               "result": "The parent antagonized responses in both tissues. Functional potencies showed no significant difference between subtypes in this experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "aut-beta-blockade"
@@ -1930,7 +1953,8 @@
               "measure": "Antagonism of isoproterenol responses",
               "result": "18-502 had greater functional antagonist potency than the parent in the preparations studied.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -1988,7 +2012,8 @@
               "measure": "Inhibition of the agonist-induced heart-rate rise",
               "result": "Racemic bucumolol blocked the heart-rate response. The levo-isomer was approximately twice as potent as the racemate in both species.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -2026,7 +2051,8 @@
               "measure": "Adenylyl cyclase activity",
               "result": "Bufetolol attenuated catecholamine-stimulated enzyme activity. Glucagon-stimulated activity was preserved.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -2048,7 +2074,8 @@
               "measure": "Catecholamine-stimulated versus glucagon-stimulated adenylyl cyclase activity",
               "result": "Bufetolol inhibited stimulation by adrenergic agonists while sparing the glucagon response. This supports an adrenergic site of action.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -2151,7 +2178,8 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -2230,7 +2258,8 @@
               "measure": "Inhibition constants from displacement curves",
               "result": "Estimated β₁ Ki was 2.01 nM, versus 12.67 nM at β₂ sites in this assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -2267,7 +2296,8 @@
               "measure": "Antagonism of the chronotropic response over time",
               "result": "The racemate blocked isoprenaline-induced tachycardia. Its blockade persisted longer than that of an equieffective dose of the L-isomer.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -2290,7 +2320,8 @@
               "measure": "Agonist-induced tachycardia",
               "result": "The rise in heart rate during the challenge was blunted following racemic bunolol.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -2324,7 +2355,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.51.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -2346,7 +2378,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.85.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -2368,7 +2401,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.04.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -2452,7 +2486,8 @@
               "measure": "Flow in the circumflex branch of the left coronary artery",
               "result": "Coronary flow fell with racemic butidrine. An isomer lacking beta-blocking action also reduced flow.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -2587,7 +2622,8 @@
               "measure": "X-ray electron density for receptor-bound carazolol",
               "result": "S-carazolol occupied the ligand-binding pocket in a structure resolved at 2.4 Å.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -2643,7 +2679,8 @@
               "measure": "Inotropic and chronotropic agonist and antagonist concentrations",
               "result": "Carteolol opposed isoprenaline at concentrations about three orders of magnitude below those at which it stimulated these preparations.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -2678,7 +2715,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.75.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -2700,7 +2738,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.40.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -2722,7 +2761,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.30.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -2744,7 +2784,8 @@
               "measure": "Force following isoprenaline stimulation and beta-blocker exposure",
               "result": "Force fell in the agonist-stimulated preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -2822,7 +2863,8 @@
               "measure": "Relaxation during exposure to celiprolol",
               "result": "The investigators found no agonist effect in intact bronchi.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -2844,7 +2886,8 @@
               "measure": "Beta-2-mediated responses in animal and cell systems",
               "result": "The preclinical review describes partial agonist activity at beta-2 receptors.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             },
             {
               "source": "aut-pm7858847",
@@ -2853,7 +2896,8 @@
               "measure": "Relaxation during celiprolol exposure",
               "result": "The investigators found no detectable agonist response in these intact bronchi.",
               "stance": "Qualifies",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -2875,7 +2919,8 @@
               "measure": "Competition for radiolabeled receptor sites in myocardial membranes",
               "result": "Celiprolol bound the myocardial β₁ sites with high affinity. The airway organ-bath experiment was performed on a different tissue.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         }
@@ -3057,7 +3102,8 @@
               "measure": "pA₂ for surmountable antagonism at cardiac β₁ receptors",
               "result": "The pA₂ was 8.98 for dilevalol and 8.60 for labetalol in rat atria.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -3114,7 +3160,8 @@
               "measure": "pA₂ in cardiac and airway preparations",
               "result": "The atrial pA₂ was 8.42, versus 6.33 in the tracheal assay. The concentration–response data support cardiac selectivity in this model.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -3274,7 +3321,8 @@
               "measure": "Relative affinity for the two receptor subtypes",
               "result": "The β₁/β₂ selectivity ratio was 30-fold under these matched assay conditions.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -3311,7 +3359,8 @@
               "measure": "Competition binding of radiolabeled CGP 12177",
               "result": "The β₂ log₁₀(KD in mol/L) was −9.26, compared with −6.52 at β₁.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -3333,7 +3382,8 @@
               "measure": "Agonist concentration–response curves in the presence of antagonists",
               "result": "In isolated human bronchi challenged with isoprenaline, pA₂ was 9.1 for ICI 118,551, 9.3 for propranolol and 5.3 for atenolol.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-bronchial-b2-blockade"
@@ -3356,7 +3406,8 @@
               "measure": "Isoprenaline-induced relaxation",
               "result": "In isolated human bronchi challenged with isoprenaline, pA₂ was 9.1 for ICI 118,551, 9.3 for propranolol and 5.3 for atenolol.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         }
@@ -3583,7 +3634,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.63.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -3605,7 +3657,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.03.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -3627,7 +3680,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.18.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -3727,7 +3781,8 @@
               "measure": "Relative affinity for the two receptor subtypes",
               "result": "The β₁/β₂ selectivity ratio was 216-fold under these matched assay conditions.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -3829,7 +3884,8 @@
               "measure": "Concentration displacing half of bound tritiated CGP 12177",
               "result": "The cardiac binding IC₅₀ was 24.9 nM. In lung membranes, the β₂ binding IC₅₀ was 4810 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -3887,7 +3943,8 @@
               "measure": "Concentration displacing half of bound tritiated CGP 12177",
               "result": "The cardiac binding IC₅₀ was 42 nM. In lung membranes, the β₂ binding IC₅₀ was 0.3 nM.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -3909,7 +3966,8 @@
               "measure": "Metabolite identification by high-resolution mass spectrometry",
               "result": "Dihydrolevobunolol was identified as a product of levobunolol metabolism.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -3931,7 +3989,8 @@
               "measure": "Suppression of the agonist-induced fall in ocular pressure",
               "result": "The isolated metabolite nearly abolished the response. Its potency was similar to timolol in this assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -3989,7 +4048,8 @@
               "measure": "Inotropic and chronotropic responses to isoprenaline",
               "result": "Levomoprolol antagonized both responses. Reported half-effective concentrations were 1.2 nM for force and 5.8 nM for rate.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -4046,7 +4106,8 @@
               "measure": "Antagonist potency against atrial rate and force responses",
               "result": "Mepindolol pA₂ was 9.96 for rate and 9.52 for force. Pindolol values were 9.20 and 8.85 in the same assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -4103,7 +4164,8 @@
               "measure": "Functional antagonist potency",
               "result": "The atrial β₁ pA₂ was 8.3. The uterine β₂ pA₂ was 8.4.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -4185,7 +4247,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.26.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -4207,7 +4270,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.89.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -4229,7 +4293,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.16.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -4295,7 +4360,8 @@
               "measure": "Force following isoprenaline stimulation and beta-blocker exposure",
               "result": "Force fell in the agonist-stimulated preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -4340,7 +4406,8 @@
               "measure": "Antagonist potency against isoproterenol-evoked tissue responses",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -4379,7 +4446,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.23.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -4401,7 +4469,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.60.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -4423,7 +4492,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.18.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -4479,7 +4549,8 @@
               "measure": "Force following isoprenaline stimulation and beta-blocker exposure",
               "result": "Force fell in the agonist-stimulated preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -4523,7 +4594,8 @@
               "measure": "Norepinephrine-induced cAMP accumulation",
               "result": "Racemic nebivolol inhibited this β₁-dominant response with an IC₅₀ of 22 nM. The d-enantiomer accounted for the antagonist activity.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -4639,7 +4711,8 @@
               "measure": "Agonist-induced fall in arterial pressure",
               "result": "The lower exposure attenuated the fall by 13%. The higher exposure suppressed it in three animals.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -4661,7 +4734,8 @@
               "measure": "Reduction of the isoprenaline-induced fall in blood pressure",
               "result": "INPEA attenuated the isoprenaline response in a dose-dependent manner and abolished it at the upper exposure tested.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -4762,7 +4836,8 @@
               "measure": "Isoprenaline-induced relaxation",
               "result": "Nipradilol opposed the concentration-dependent relaxation caused by isoprenaline.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "aut-beta-blockade"
@@ -4899,7 +4974,8 @@
               "measure": "Relative β₁-blocking potency",
               "result": "Oxprenolol and propranolol showed similar cardiac antagonist activity.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -4959,7 +5035,8 @@
               "measure": "Beta-blocking potency of racemate and optical isomers",
               "result": "The levo-isomer was approximately threefold more potent than the racemate as a beta antagonist.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -5185,7 +5262,8 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -5223,7 +5301,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.14.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5245,7 +5324,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -4.99.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5289,7 +5369,8 @@
               "measure": "Functional antagonist potency (pA₂)",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -5383,7 +5464,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.44.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5405,7 +5487,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -7.36.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5427,7 +5510,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.89.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5507,7 +5591,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.16.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5529,7 +5614,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.08.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5551,7 +5637,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.93.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -5617,7 +5704,8 @@
               "measure": "Tissue cyclic AMP after agonist stimulation",
               "result": "Propranolol suppressed the agonist-evoked cAMP rise.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -5639,7 +5727,8 @@
               "measure": "Stimulated force of contraction",
               "result": "At 0.1 µmol/L propranolol, the force increment fell by 35% while the cAMP rise was suppressed.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -5661,7 +5750,8 @@
               "measure": "Concurrent cAMP and force responses",
               "result": "A force response persisted after the measured cAMP increase was suppressed. An additional mechanism remains possible.",
               "stance": "Qualifies",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -5683,7 +5773,8 @@
               "measure": "Antagonist potency against isoproterenol-evoked tissue responses",
               "result": "The investigators measured antagonist pA₂ against isoproterenol in human and guinea-pig tissues. They found no significant species difference in the bronchial or tracheal assays for this drug.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ],
           "event": "aut-beta-blockade"
@@ -5849,7 +5940,8 @@
               "measure": "Heart-rate response fitted with an agonist–antagonist model",
               "result": "The model estimated a β₁ antagonist affinity of 46 nM. It inferred affinity from the physiological response.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta1-blockade"
@@ -5886,7 +5978,8 @@
               "measure": "Competition with radiolabeled pindolol",
               "result": "S-metoprolol had higher affinity than R-metoprolol in the ventricular preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -5908,7 +6001,8 @@
               "measure": "Heart-rate response to sympathetic stimulation",
               "result": "S-metoprolol attenuated the stimulated rise in heart rate.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -5930,7 +6024,8 @@
               "measure": "Intravenous exposure needed to halve the stimulated heart-rate response",
               "result": "The S-enantiomer was much more potent than the R-enantiomer in this functional comparison.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -6030,7 +6125,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.77.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -6052,7 +6148,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.85.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -6074,7 +6171,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -5.05.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -6096,7 +6194,8 @@
               "measure": "Duration of the cardiac action potential",
               "result": "The class III action prolongs repolarization in cardiac preparations.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -6118,7 +6217,8 @@
               "measure": "hERG current across concentrations",
               "result": "Sotalol inhibited hERG current in a concentration-dependent manner.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -6174,7 +6274,8 @@
               "measure": "Binding to β₁ and β₂ sites following systemic exposure",
               "result": "The assay detected beta-receptor binding. Exercise effects provided a separate functional index of β₁ selectivity.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -6230,7 +6331,8 @@
               "measure": "Antagonism of agonist concentration–response curves",
               "result": "Tertatolol inhibited the tissue responses in a concentration-dependent manner.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -6289,7 +6391,8 @@
               "measure": "Radioligand competition measured as Ki",
               "result": "Tilisolol (N-696) displaced the beta-receptor radioligand under the same conditions used for arotinolol and nipradilol.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -6325,7 +6428,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -8.27.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -6347,7 +6451,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -9.68.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -6369,7 +6474,8 @@
               "measure": "Displacement of radiolabeled CGP 12177",
               "result": "log₁₀(KD in mol/L) = -6.80.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -6431,7 +6537,8 @@
               "measure": "Shift in isoprenaline concentration–response curves",
               "result": "Toliprolol produced pA₂ values of 8.76 in the atrium and 7.97 in the trachea.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ],
           "event": "aut-beta-blockade"
@@ -6454,7 +6561,8 @@
               "measure": "Agonist concentration needed to increase beating rate",
               "result": "More agonist was required after toliprolol. The atrial pA₂ was 8.76 ± 0.10.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -6546,7 +6654,8 @@
           "measure": "Adenylyl cyclase activity after stimulation with isoproterenol and graded antagonist exposure.",
           "result": "Each of the listed study drugs inhibited the stimulated enzyme response as concentration increased.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "isolatedTissue"
         }
       ]
     }

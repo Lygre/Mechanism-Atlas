@@ -225,7 +225,8 @@
               "measure": "Amplitude of GABA-elicited current with and without the modulator.",
               "result": "Diazepam enhanced the α1β2γ2 receptor response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "sed-facil"
@@ -248,7 +249,8 @@
               "measure": "Mean channel open time during GABA exposure.",
               "result": "Diazepam increased the mean open time observed in this experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -287,7 +289,8 @@
               "measure": "Amplitude of GABA-elicited current with and without the modulator.",
               "result": "Midazolam enhanced the α1β2γ2 receptor response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "sed-facil"
@@ -349,7 +352,8 @@
               "measure": "Amplitude of GABA-elicited current with and without the modulator.",
               "result": "Lorazepam enhanced the α1β2γ2 receptor response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "sed-facil"
@@ -411,7 +415,8 @@
               "measure": "Competition with agonist- and antagonist-site tracers.",
               "result": "Temazepam showed measurable binding with differing apparent affinities across tracers.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -469,7 +474,8 @@
               "measure": "Amplitude of GABA-elicited current with and without the modulator.",
               "result": "Zolpidem enhanced the α1β2γ2 receptor response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "sed-facil"
@@ -492,7 +498,8 @@
               "measure": "Time course of GABA-A channel activity.",
               "result": "Zolpidem prolonged activity evoked by GABA.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -531,7 +538,8 @@
               "measure": "Time course of GABA-A channel activity.",
               "result": "Eszopiclone prolonged activity evoked by GABA.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -553,7 +561,8 @@
               "measure": "Response to the GABA-A agonist isoguvacine.",
               "result": "Eszopiclone enhanced the postsynaptic GABA-A response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -589,7 +598,8 @@
               "measure": "Mean channel open time during GABA exposure.",
               "result": "Phenobarbital increased the mean open time observed in this experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -611,7 +621,8 @@
               "measure": "GABA receptor current during phenobarbital exposure.",
               "result": "Current increased in the presence of phenobarbital.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -647,7 +658,8 @@
               "measure": "GABA-evoked current before and during exposure.",
               "result": "Propofol potentiated the current in the wild-type receptor.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -669,7 +681,8 @@
               "measure": "Suppression of a withdrawal reflex after anesthetic exposure.",
               "result": "The immobilizing effect of propofol in wild-type animals was lost or markedly attenuated in the mutant.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -691,7 +704,8 @@
               "measure": "Duration of spontaneously occurring action-potential bursts.",
               "result": "Bursts became longer in wild-type cultures. The direction reversed in cultures carrying the β3(N265M) mutation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -727,7 +741,8 @@
               "measure": "GABA-evoked current before and during exposure.",
               "result": "Etomidate potentiated the current in the wild-type receptor.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -749,7 +764,8 @@
               "measure": "Suppression of a withdrawal reflex after anesthetic exposure.",
               "result": "The immobilizing effect of etomidate in wild-type animals was lost or markedly attenuated in the mutant.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -771,7 +787,8 @@
               "measure": "Duration of spontaneously occurring action-potential bursts.",
               "result": "Bursts became shorter in wild-type cultures. The effect disappeared in cultures carrying the β3(N265M) mutation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -793,7 +810,8 @@
               "measure": "Weighted decay time of spontaneous inhibitory currents.",
               "result": "Etomidate significantly prolonged decay in wild-type cells. The mutant group showed no significant prolongation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -830,7 +848,8 @@
               "measure": "Membrane potential and spontaneous firing in identified neurons.",
               "result": "Dexmedetomidine hyperpolarized neurons and suppressed spontaneous firing.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ],
           "event": "sed-a2lc"
@@ -853,7 +872,8 @@
               "measure": "Unit firing rate.",
               "result": "Firing frequency declined as exposure increased.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             },
             {
               "source": "sed-lc2",
@@ -862,7 +882,8 @@
               "measure": "Membrane potential and action-potential firing.",
               "result": "Firing stopped in all 21 neurons tested under one experimental condition.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -922,7 +943,8 @@
               "measure": "Receptor-dependent potassium current after application of GHB.",
               "result": "GHB behaved as a weak agonist.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1002,7 +1024,8 @@
               "measure": "Binding affinity for Orexin 1 receptor.",
               "result": "The reported Ki was 0.55 nM.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -1024,7 +1047,8 @@
               "measure": "Binding affinity for Orexin 2 receptor.",
               "result": "The reported Ki was 0.35 nM.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -1162,7 +1186,8 @@
               "measure": "GABA-evoked current with benzodiazepine and flumazenil.",
               "result": "Flumazenil suppressed potentiation in the lower tested benzodiazepine condition.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             },
             {
               "source": "sed-bdz",
@@ -1171,7 +1196,8 @@
               "measure": "Residual potentiation after antagonist.",
               "result": "A component of the diazepam response persisted at higher concentrations.",
               "stance": "Qualifies",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1219,7 +1245,8 @@
           "measure": "Current recorded after GABA stimulation.",
           "result": "Positive modulators increased the GABA-evoked response above the GABA-only control.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "assay"
         }
       ]
     }

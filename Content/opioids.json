@@ -209,7 +209,8 @@
               "measure": "Cell-index trajectory with agonist and antagonist controls.",
               "result": "Morphine elicited an electrical response that naloxone pretreatment prevented.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "op-act"
@@ -254,7 +255,8 @@
               "measure": "Outward current during morphine application and subsequent naloxone exposure.",
               "result": "Morphine evoked an outward potassium current. Naloxone reversed it.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -292,7 +294,8 @@
               "measure": "Displacement-derived μ-receptor affinity.",
               "result": "Codeine showed measurable affinity in the reported assay.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -395,7 +398,8 @@
               "measure": "Receptor-stimulated G-protein activation.",
               "result": "6-monoacetylmorphine stimulated signaling with greater efficacy than morphine in this assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -451,7 +455,8 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "The compound stimulated G-protein signaling with a near-maximal response relative to the reference agonist.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -488,7 +493,8 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "The compound stimulated G-protein signaling with a near-maximal response relative to the reference agonist.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -510,7 +516,8 @@
               "measure": "Concentration-response for arrestin-3 recruitment.",
               "result": "Oxycodone produced a measurable recruitment response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -569,7 +576,8 @@
               "measure": "Concentration-response for arrestin-3 recruitment.",
               "result": "Fentanyl produced a measurable recruitment response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -591,7 +599,8 @@
               "measure": "Reported μ-receptor binding affinity.",
               "result": "The table reports measurable μ-receptor affinity for fentanyl.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -647,7 +656,8 @@
               "measure": "Inhibition of cAMP relative to receptor occupancy.",
               "result": "Remifentanil produced a quantifiable cAMP response used as a comparator for carfentanil.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -703,7 +713,8 @@
               "measure": "Concentration-response for arrestin-3 recruitment.",
               "result": "Methadone produced a measurable recruitment response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -725,7 +736,8 @@
               "measure": "G-protein activation relative to DAMGO.",
               "result": "Relative efficacy was 0.98 with DAMGO defined as 1.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -781,7 +793,8 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "Maximum response was 34.7% of the reference response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -803,7 +816,8 @@
               "measure": "Inhibition of agonist-stimulated G-protein signaling.",
               "result": "Buprenorphine inhibited the κ-receptor response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -884,7 +898,8 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "Maximum response was 25.5% of the reference response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -906,7 +921,8 @@
               "measure": "Accumulation of radiolabeled norepinephrine.",
               "result": "Tramadol inhibited norepinephrine uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -943,7 +959,8 @@
               "measure": "Agonist-stimulated binding of a radiolabeled GTP analogue.",
               "result": "Maximum response was 73.0% of the reference response.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -965,7 +982,8 @@
               "measure": "Enhancement of the response to noradrenaline during voltage clamp.",
               "result": "The response was consistent with inhibition of noradrenaline clearance.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ]
         },
@@ -987,7 +1005,8 @@
               "measure": "Outward current measured by whole-cell patch clamp.",
               "result": "Tapentadol activated an outward current in recorded neurons.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1024,7 +1043,8 @@
               "measure": "Effect of opioid antagonism on loperamide responses.",
               "result": "Blocking μ-opioid signaling attenuated the intestinal response.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "animal"
             }
           ]
         },
@@ -1080,7 +1100,8 @@
               "measure": "Cell index after DAMGO or morphine stimulation with naloxone pretreatment.",
               "result": "Both responses seen in control wells were abolished.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "op-block"
@@ -1103,7 +1124,8 @@
               "measure": "Impedance trajectories after antagonist pretreatment.",
               "result": "Naloxone prevented the characteristic rise in cell index.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1147,7 +1169,8 @@
               "measure": "Change in holding current when naloxone was added during morphine exposure.",
               "result": "The morphine-evoked outward current reversed after adding naloxone.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -1239,7 +1262,8 @@
               "measure": "Cell-index trajectory with agonist and antagonist controls.",
               "result": "DAMGO elicited an electrical response that naloxone pretreatment prevented.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ],
           "event": "op-act"
@@ -1269,7 +1293,8 @@
           "measure": "Normalized electrical impedance over time.",
           "result": "Both traces rose above baseline and showed a distinct early peak.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "assay"
         }
       ]
     },
@@ -1291,7 +1316,8 @@
           "measure": "Radiolabeled GTP analogue binding across agonist concentrations.",
           "result": "Maximal responses relative to endomorphin-2 were 35% for buprenorphine, 73% for tapentadol and 26% for tramadol.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "assay"
         }
       ]
     },
@@ -1313,7 +1339,8 @@
           "measure": "Radiolabeled GTP analogue binding across agonist concentrations.",
           "result": "Morphine, hydromorphone and oxycodone each reached at least 87% of the endomorphin-2 maximum.",
           "stance": "Supports",
-          "directness": "Direct"
+          "directness": "Direct",
+          "experiment": "assay"
         }
       ]
     }

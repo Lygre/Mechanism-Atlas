@@ -307,7 +307,8 @@
               "measure": "Dopamine tracer uptake",
               "result": "The D-isomer inhibited inward dopamine transport.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -329,7 +330,8 @@
               "measure": "Dopamine accumulated in the preparation",
               "result": "The D-isomer inhibited accumulation more potently than the L-isomer.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -351,7 +353,8 @@
               "measure": "Vesicular dopamine accumulation",
               "result": "Dextroamphetamine reduced accumulation and was more potent than its L-isomer.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -373,7 +376,8 @@
               "measure": "Dopamine outflow in basal and electrically stimulated conditions",
               "result": "The D-isomer was more potent than the L-isomer in both release measurements.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -433,7 +437,8 @@
               "measure": "Formation of dextroamphetamine after addition of lisdexamfetamine",
               "result": "Dextroamphetamine appeared in the cytosolic preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "isolatedTissue"
             }
           ]
         },
@@ -455,7 +460,8 @@
               "measure": "Binding at dopamine reuptake sites",
               "result": "The parent compound showed no detectable binding to these sites.",
               "stance": "Supports",
-              "directness": "Indirect"
+              "directness": "Indirect",
+              "experiment": "assay"
             }
           ]
         },
@@ -514,7 +520,8 @@
               "measure": "Accumulation of labeled dopamine",
               "result": "Methamphetamine inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -536,7 +543,8 @@
               "measure": "Accumulation of labeled norepinephrine",
               "result": "Methamphetamine inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -558,7 +566,8 @@
               "measure": "Loss of preloaded intracellular dopamine",
               "result": "Methamphetamine produced dopamine efflux in the release experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -596,7 +605,8 @@
               "measure": "Dopamine accumulation during methylphenidate exposure",
               "result": "Methylphenidate potently inhibited accumulation in the terminal preparation.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -618,7 +628,8 @@
               "measure": "Relative sensitivity of dopamine accumulation to methylphenidate",
               "result": "Vesicular accumulation was less sensitive than terminal uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -640,7 +651,8 @@
               "measure": "Dopamine concentration in striatal dialysate",
               "result": "Extracellular striatal dopamine increased following methylphenidate.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         },
@@ -743,7 +755,8 @@
               "measure": "Extracellular dopamine concentration",
               "result": "The D form increased extracellular dopamine; the L form produced no detectable increase under the tested conditions.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -780,7 +793,8 @@
               "measure": "Dopamine uptake",
               "result": "Cocaine inhibited uptake and served as a blocker control in the efflux assay.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -869,7 +883,8 @@
               "measure": "Sodium current during pulses inducing channel opening or inactivation",
               "result": "Cocaine inhibited open and inactivated channels. Mutations in the pore region altered inhibition.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         }
@@ -949,7 +964,8 @@
               "measure": "Wake time scored from EEG and EMG after drug administration.",
               "result": "Modafinil increased wake time in controls and in mice lacking A₂A receptors in the nucleus accumbens.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1067,7 +1083,8 @@
               "measure": "Dopamine uptake IC₅₀",
               "result": "Half-maximal inhibition occurred at 2.9 µM under the assay conditions.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1089,7 +1106,8 @@
               "measure": "Norepinephrine uptake IC₅₀",
               "result": "Half-maximal inhibition occurred at 4.4 µM under the assay conditions.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1191,7 +1209,8 @@
               "measure": "Wake time scored from EEG and EMG after drug administration.",
               "result": "Caffeine increased wake time in control mice. The response disappeared after local A₂A receptor deletion.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }
@@ -1229,7 +1248,8 @@
               "measure": "Current evoked by nicotine under voltage clamp",
               "result": "Nicotine activated a receptor-mediated current.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1273,7 +1293,8 @@
               "measure": "Acetylcholine-evoked currents following nicotine incubation",
               "result": "Prior nicotine exposure depressed the subsequent current; the co-incubation experiment implicated nicotine released from oocytes.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1332,7 +1353,8 @@
               "measure": "Accumulation of labeled dopamine",
               "result": "Cathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1354,7 +1376,8 @@
               "measure": "Accumulation of labeled norepinephrine",
               "result": "Cathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1376,7 +1399,8 @@
               "measure": "Loss of preloaded intracellular dopamine",
               "result": "Cathinone produced dopamine efflux in the release experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1456,7 +1480,8 @@
               "measure": "Accumulation of labeled dopamine",
               "result": "Methcathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1478,7 +1503,8 @@
               "measure": "Accumulation of labeled norepinephrine",
               "result": "Methcathinone inhibited tracer uptake.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1500,7 +1526,8 @@
               "measure": "Loss of preloaded intracellular dopamine",
               "result": "Methcathinone produced dopamine efflux in the release experiment.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "assay"
             }
           ]
         },
@@ -1522,7 +1549,8 @@
               "measure": "Horizontal movement over time",
               "result": "Methcathinone produced a time-dependent increase in locomotor activity.",
               "stance": "Supports",
-              "directness": "Direct"
+              "directness": "Direct",
+              "experiment": "animal"
             }
           ]
         }

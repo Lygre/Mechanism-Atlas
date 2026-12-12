@@ -10,7 +10,7 @@ import re
 from collections import Counter
 from xml.etree import ElementTree
 
-from collect import ABSTRACTS, CONTENT, RESEARCH, load, subjects
+from collect import ABSTRACTS, CONTENT, OUTPUT, RESEARCH, endpoint, load, subjects
 
 REGIONS = {
     "brain", "eye", "ear", "heart", "vessels", "lung", "gut", "liver",
@@ -69,6 +69,23 @@ def check_source(drug, row, use_cache):
                       for x in records), "No matching FDA label version")
 
 
+def check_screen():
+    """Verify search coverage separately from the strength of the findings."""
+    roster = dict(subjects())
+    citations = set()
+    with_hits = 0
+    for drug, names in roster.items():
+        search = load(OUTPUT / (drug + ".json"))
+        check(search["url"] == endpoint(names), f"Stale title search for {drug}")
+        response = search["result"]
+        check(len(response["ids"]) == min(response["total"], 8), f"Incomplete search for {drug}")
+        with_hits += int(response["total"] > 0)
+        citations.update(response["ids"])
+    missing = [i for i in citations if not (ABSTRACTS / (i + ".xml")).exists()]
+    check(not missing, f"Missing citation records for {missing[:8]}")
+    print(f"{len(roster)} searches, {with_hits} with hits, {len(citations)} distinct candidate citations")
+
+
 def validate(use_cache=False):
     records = load(CONTENT / "human-studies.json")
     check(records and not set(records) - dict(subjects()).keys(), "Unknown or missing drug IDs")
@@ -96,4 +113,8 @@ def validate(use_cache=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", action="store_true", help="Require the local source cache")
-    validate(parser.parse_args().sources)
+    parser.add_argument("--screen", action="store_true", help="Check the full title search cache")
+    options = parser.parse_args()
+    validate(options.sources)
+    if options.screen:
+        check_screen()

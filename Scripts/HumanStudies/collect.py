@@ -3,8 +3,10 @@
 Run with --ncats to retrieve citations discovered in the NCATS FRDB v1.5
 public data from December 2024 (https://drugs.ncats.io/downloads-public).
 Run without options for a separate title search across the complete roster.
-Both modes cache abstracts and metadata under .build-artifacts/v2/research. Never distribute them with the app. The edition contains only
-separately selected, attributed findings in human-studies.json.
+Use --cited to fetch abstracts for the published findings, including papers
+identified by supplementary searches. Cache abstracts and metadata under
+.build-artifacts/v2/research. Never distribute them with the app. The edition
+contains only separately selected, attributed findings in human-studies.json.
 
 A title hit for a molecule can mean an unconfirmed exposure, a comparison
 arm or an ex vivo experiment. None is promoted to a human effect by code.
@@ -61,6 +63,8 @@ def search(names):
     result = json.loads(response.stdout)["esearchresult"]
     # For unknown titles, PubMed returns the original untranslated query.
     translation = result.get("querytranslation", "")
+    if int(result["count"]) > 0 and not result.get("idlist"):
+        raise ValueError("PubMed returned a hit count without citation IDs")
     if ' NOT "retracted publication"' not in translation and not (
         result["count"] == "0" and translation.endswith(" NOT retracted publication[pt]")
     ):
@@ -114,10 +118,20 @@ def fetch_abstracts(pmids):
 
 def run():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ncats", action="store_true", help="Retrieve citations for FRDB records only")
+    retrieval = parser.add_mutually_exclusive_group()
+    retrieval.add_argument("--ncats", action="store_true", help="Retrieve citations for FRDB records only")
+    retrieval.add_argument("--cited", action="store_true", help="Retrieve the edition's cited PubMed records")
     parser.add_argument("--drug", action="append", help="Limit to specific catalog IDs")
     parser.add_argument("--limit", type=int)
     args = parser.parse_args()
+    if args.cited:
+        records = load(CONTENT / "human-studies.json")
+        ids = {row["source"]["url"].split("/")[-2]
+               for rows in records.values() for row in rows if row["kind"] != "labelPharmacology"}
+        if not all(i.isdecimal() for i in ids):
+            raise ValueError("Invalid PubMed URL. Run validate.py to identify the record.")
+        fetch_abstracts(sorted(ids))
+        return 0
     if args.ncats:
         fetch_abstracts(studies())
         return 0

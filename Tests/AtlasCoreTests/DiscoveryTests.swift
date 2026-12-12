@@ -62,8 +62,36 @@ final class DiscoveryTests: XCTestCase {
             let anatomy = try XCTUnwrap(library.entry(for: drug.id))
             XCTAssertTrue(anatomy.targets.isEmpty)
             XCTAssertFalse(anatomy.sites.contains { $0.layer == .targetDistribution })
-            XCTAssertTrue(atlas.trace(drug.id).allSatisfy { $0.stage == .clinical })
+            XCTAssertTrue(atlas.trace(drug.id).allSatisfy { claim in
+                claim.stage == .clinical ||
+                    (claim.stage != .target && claim.evidence.allSatisfy { $0.experiment != nil })
+            })
             XCTAssertFalse(try XCTUnwrap(drug.listing).sources.isEmpty)
+        }
+    }
+
+    func testPharmacologyWithLimitedTargetResolution() throws {
+        let atlas = try Atlas.load(directory: content)
+        let library = try AnatomyLibrary(directory: content, atlas: atlas)
+        let pinazepam = try XCTUnwrap(library.entry(for: "pinazepam"))
+        XCTAssertEqual(pinazepam.targets.first?.via, "nordazepam")
+        let tissue = try XCTUnwrap(library.entry(for: "piperidolate"))
+        XCTAssertEqual(tissue.targets.count, 3)
+        XCTAssertEqual(tissue.experiments.count, 3)
+        XCTAssertTrue(tissue.experiments.allSatisfy { $0.model == .animal })
+        for key in ["pyrithyldione", "carbromal"] {
+            let screen = try XCTUnwrap(atlas.trace(key).first { $0.stage == .target })
+            XCTAssertEqual(screen.evidence.count, 2)
+            XCTAssertTrue(screen.hasChallenge)
+            XCTAssertEqual(screen.strength, .uncertain)
+            XCTAssertTrue(screen.evidence.allSatisfy { $0.experiment == .assay })
+            XCTAssertFalse(atlas.trace(key).contains { $0.stage == .signaling })
+        }
+        for key in ["paraldehyde", "methylpentynol", "tiropramide", "allobarbital", "cyclobarbital"] {
+            let entry = try XCTUnwrap(library.entry(for: key))
+            XCTAssertFalse(entry.experiments.isEmpty, key)
+            XCTAssertTrue(entry.targets.isEmpty)
+            XCTAssertNotNil(atlas.drugs[key]?.targetGap)
         }
     }
 }

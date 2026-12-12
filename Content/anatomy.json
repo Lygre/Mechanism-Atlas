@@ -283,6 +283,12 @@
       ],
       "note": "Human tissue measurements are indexed by ADRA1B."
     },
+    "ext-target-cyp2d6": {
+      "genes": [
+        "CYP2D6"
+      ],
+      "note": "Human tissue measurements are indexed by CYP2D6."
+    },
     "ext-target-adra2b": {
       "genes": [
         "ADRA2B"
@@ -336,6 +342,12 @@
         "KCNK9"
       ],
       "note": "Human tissue measurements are indexed by KCNK9."
+    },
+    "ext-target-hsp90aa1": {
+      "genes": [
+        "HSP90AA1"
+      ],
+      "note": "Human tissue measurements are indexed by HSP90AA1."
     },
     "ext-target-gabrb2": {
       "genes": [
@@ -426,6 +438,12 @@
         "SLC29A1"
       ],
       "note": "Human tissue measurements are indexed by SLC29A1."
+    },
+    "ext-target-cyp1a2": {
+      "genes": [
+        "CYP1A2"
+      ],
+      "note": "Human tissue measurements are indexed by CYP1A2."
     },
     "ext-target-adora2a": {
       "genes": [
@@ -3592,7 +3610,9 @@
       "effectClaims": {}
     },
     "carbromal": {
-      "targetClaims": [],
+      "targetClaims": [
+        "ext-carbromal-target-0"
+      ],
       "effectClaims": {}
     },
     "carbuterol": {
@@ -4190,7 +4210,9 @@
       "effectClaims": {}
     },
     "dimetacrine": {
-      "targetClaims": [],
+      "targetClaims": [
+        "ext-dimetacrine-target-0"
+      ],
       "effectClaims": {}
     },
     "dimethylaminopropionylphenothiazine": {
@@ -4423,7 +4445,9 @@
       "effectClaims": {}
     },
     "etamivan": {
-      "targetClaims": [],
+      "targetClaims": [
+        "ext-etamivan-target-0"
+      ],
       "effectClaims": {}
     },
     "etanautine": {
@@ -6528,7 +6552,11 @@
     },
     "pinazepam": {
       "targetClaims": [],
-      "effectClaims": {}
+      "effectClaims": {},
+      "metaboliteTarget": {
+        "conversion": "ext-pinazepam-conversion",
+        "action": "ext-nordazepam-target-0"
+      }
     },
     "pipecuronium-bromide": {
       "targetClaims": [
@@ -6543,7 +6571,11 @@
       "effectClaims": {}
     },
     "piperidolate": {
-      "targetClaims": [],
+      "targetClaims": [
+        "ext-piperidolate-target-0",
+        "ext-piperidolate-target-1",
+        "ext-piperidolate-target-2"
+      ],
       "effectClaims": {}
     },
     "pipradrol": {
@@ -6801,7 +6833,9 @@
       "effectClaims": {}
     },
     "pyrithyldione": {
-      "targetClaims": [],
+      "targetClaims": [
+        "ext-pyrithyldione-target-0"
+      ],
       "effectClaims": {}
     },
     "pyrovalerone": {

@@ -1335,6 +1335,46 @@
       "nTPM": 8.0
     }
   ],
+  "CYP1A2": [
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000140505",
+      "tissue": "bone marrow",
+      "nTPM": 1.0
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000140505",
+      "tissue": "thyroid gland",
+      "nTPM": 1.3
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000140505",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    }
+  ],
+  "CYP2D6": [
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000100197",
+      "tissue": "small intestine",
+      "cell": "enterocytes",
+      "level": "Low",
+      "reliability": "Enhanced"
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000100197",
+      "tissue": "liver",
+      "cell": "hepatocytes",
+      "level": "High",
+      "reliability": "Enhanced"
+    }
+  ],
   "DDC": [
     {
       "region": "blood",
@@ -1943,6 +1983,86 @@
       "ensembl": "ENSG00000101180",
       "tissue": "pituitary gland",
       "nTPM": 2.0
+    }
+  ],
+  "HSP90AA1": [
+    {
+      "region": "bladder",
+      "ensembl": "ENSG00000080824",
+      "tissue": "urinary bladder",
+      "nTPM": 391.8
+    },
+    {
+      "region": "blood",
+      "ensembl": "ENSG00000080824",
+      "tissue": "bone marrow",
+      "nTPM": 453.5
+    },
+    {
+      "region": "brain",
+      "ensembl": "ENSG00000080824",
+      "tissue": "choroid plexus",
+      "nTPM": 922.8
+    },
+    {
+      "region": "endocrine",
+      "ensembl": "ENSG00000080824",
+      "tissue": "adrenal gland",
+      "nTPM": 425.7
+    },
+    {
+      "region": "eye",
+      "ensembl": "ENSG00000080824",
+      "tissue": "retina",
+      "nTPM": 1093.3
+    },
+    {
+      "region": "gut",
+      "ensembl": "ENSG00000080824",
+      "tissue": "tongue",
+      "nTPM": 418.2
+    },
+    {
+      "region": "heart",
+      "ensembl": "ENSG00000080824",
+      "tissue": "heart muscle",
+      "nTPM": 445.7
+    },
+    {
+      "region": "kidney",
+      "ensembl": "ENSG00000080824",
+      "tissue": "kidney",
+      "nTPM": 436.6
+    },
+    {
+      "region": "liver",
+      "ensembl": "ENSG00000080824",
+      "tissue": "liver",
+      "nTPM": 369.3
+    },
+    {
+      "region": "lung",
+      "ensembl": "ENSG00000080824",
+      "tissue": "lung",
+      "nTPM": 364.4
+    },
+    {
+      "region": "muscle",
+      "ensembl": "ENSG00000080824",
+      "tissue": "skeletal muscle",
+      "nTPM": 391.5
+    },
+    {
+      "region": "reproductive",
+      "ensembl": "ENSG00000080824",
+      "tissue": "fallopian tube",
+      "nTPM": 542.4
+    },
+    {
+      "region": "skin",
+      "ensembl": "ENSG00000080824",
+      "tissue": "skin",
+      "nTPM": 217.8
     }
   ],
   "HTR1A": [

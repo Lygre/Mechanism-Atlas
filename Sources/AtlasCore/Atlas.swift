@@ -131,7 +131,12 @@ public struct Atlas {
             let route = drug.claims + refs.compactMap { allClaims[$0] }
             if let gap = drug.targetGap {
                 guard filled([gap]), drug.listing != nil, refs.isEmpty,
-                      route.allSatisfy({ $0.stage == .clinical && $0.from == drug.id }) else {
+                      route.allSatisfy({ claim in
+                          // Isolated tissue can show a response with no resolved
+                          // binding partner. Never upgrade it to a target claim.
+                          claim.from == drug.id && (claim.stage == .clinical ||
+                              (claim.stage == .tissue && claim.evidence.allSatisfy { $0.experiment != nil }))
+                      }) else {
                     throw AtlasError("Inconsistent target gap for \(drug.id)")
                 }
             } else if !drug.claims.contains(where: { $0.from == drug.id }) ||

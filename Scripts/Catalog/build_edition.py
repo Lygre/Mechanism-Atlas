@@ -13,6 +13,7 @@ import re
 
 from combine import CONTENT, WORK, original, read, save
 from pathways import PHYSIOLOGY
+from experimental_studies import PREPARATIONS, SCREENS
 from studies import STUDIES
 from additional_studies import STUDIES as ADDITIONAL
 from label_studies import STUDIES as LABEL_STUDIES
@@ -29,6 +30,8 @@ ENDPOINT = dict(OPRM1="op-mor", OPRK1="op-kor", GRIN1="dis-nmda", SLC6A3="st-dat
                 MAOB="ad-maob", HCRTR1="sed-ox1", HCRTR2="sed-ox2", MTNR1A="sed-mt1",
                 MTNR1B="sed-mt2", GABBR1="sed-gabab", ADORA1="st-a1", ACHE="aut-ache")
 NAMES = {
+    "CYP2D6": "Cytochrome P450 2D6", "CYP1A2": "Cytochrome P450 1A2",
+    "HSP90AA1": "Heat shock protein 90α",
     "CACNA2D1": "Calcium channel subunit α2δ-1", "SLC29A1": "Equilibrative nucleoside transporter 1",
     "SCN9A": "NaV1.7 · sodium channel family example",
     "KCNMA1": "BK calcium-activated potassium channel", "OPRL1": "Nociceptin receptor",
@@ -220,6 +223,80 @@ def study_claim(study):
     return study["gene"], ACTIONS.get(study["action"].upper(), study["action"]), [observation], study["summary"]
 
 
+def add_preparations(drug, record):
+    key = drug["id"]
+    if key not in PREPARATIONS:
+        return
+    pmid, title, model, method, predicate, endpoint, finding = PREPARATIONS[key]
+    ref = source(title, reference(pmid))
+    observation = evidence(ref, "Abstract · results and interpretation", model, method, finding, True)
+    observation["experiment"] = "animal"
+    uid = "ext-" + key + "-experiment"
+    make_node(uid + "-node", endpoint, "Tissue response", model)
+    record["claims"].append(edge(uid, key, uid + "-node", predicate, "Tissue response",
+                                     "Experimental pharmacology", model + " · " + finding,
+                                     "An organ or tissue response can be measured before a molecular target has been identified.",
+                                     [observation]))
+    record["summary"] = model + " · " + finding
+
+
+def add_target_experiments(key):
+    if key in SCREENS:
+        cid, gene, results = SCREENS[key]
+        observations = []
+        for aid, outcome, finding in results:
+            ref = source(f"PubChem BioAssay · {gene} · AID {aid}", f"https://pubchem.ncbi.nlm.nih.gov/bioassay/{aid}")
+            obs = evidence(ref, f"AID {aid} · CID {cid} · {outcome}", f"{gene} activity screen",
+                           "Activity classification", finding, True)
+            obs["experiment"] = "assay"
+            if outcome != "Active":
+                obs["stance"] = "Challenges"
+            observations.append(obs)
+        summary = ("The " + gene + (" screens gave mixed results." if len(results) > 1 else " screen gave an active result.")
+                   + " This does not establish a clinical interaction or explain the intended drug effect.")
+        return [(gene, "was screened against", observations, summary)]
+    if key == "piperidolate":
+        ref = source("BindingDB · Piperidolate (BDBM82378) · PDSP",
+                         "https://bindingdb.org/rwd/bind/chemsearch/marvin/MolStructure.jsp?monomerid=82378")
+        measurements = []
+        for sub, concentration in [(1, "64.6"), (2, "141"), (3, "155")]:
+            title = f"Rat muscarinic M{sub} receptor"
+            finding = (f"BindingDB reports a Kᵢ of {concentration} nM for piperidolate at rat M{sub} receptors. "
+                       "Binding alone does not identify the tissue response or establish a clinical effect.")
+            obs = evidence(ref, f"Affinity data · rat M{sub} · PDSP", title, "Radioligand competition", finding)
+            obs["experiment"] = "animal"
+            measurements.append((f"CHRM{sub}", "binds in a rat assay to", [obs], finding))
+        return measurements
+    if key == "etamivan":
+        ref = source("RCSB Protein Data Bank · 2XDL", "https://www.rcsb.org/structure/2XDL")
+        finding = ("The crystal structure places etamivan in a human Hsp90α domain. The associated binding record "
+                   "reports weak affinity (Kᴅ 790 µM). This result leaves its role in respiratory stimulation unresolved.")
+        obs = evidence(ref, "Small molecules · 2DL and binding affinity", "Human Hsp90α domain",
+                           "X-ray crystallography and reported binding affinity", finding)
+        obs["experiment"] = "assay"
+        return [("HSP90AA1", "binds weakly to", [obs], finding)]
+    return []
+
+
+def add_conversion(key, record, review):
+    if key != "pinazepam":
+        return
+    # The receptor observation belongs to nordazepam. The parent trace
+    # reaches that substance only through the separate plasma study.
+    ref = source("Pinazepam pharmacokinetics in healthy volunteers", reference("6147314"))
+    detail = ("After oral pinazepam, investigators detected nordazepam (N-desmethyldiazepam) in plasma. "
+              "The receptor assay linked on the target map tested nordazepam separately.")
+    obs = evidence(ref, "Abstract · metabolite analysis", "Six healthy men", "Gas chromatography of plasma",
+                       detail, True)
+    uid = "ext-pinazepam-conversion"
+    record["claims"].append(edge(uid, key, "nordazepam", "is converted to", "Target",
+                                     "Metabolism", detail,
+                                     "The parent and its metabolite can differ in affinity and exposure.", [obs]))
+    review["metaboliteTarget"] = dict(conversion=uid, action="ext-nordazepam-target-0")
+    record.pop("targetGap")
+    record["summary"] = detail
+
+
 def compile_entry(drug, existing):
     key, name = drug["id"], drug["name"]
     codes = drug["atc"]
@@ -248,6 +325,7 @@ def compile_entry(drug, existing):
             observations.append(evidence(supporting, title, "Active metabolite study", action, finding))
         claims.append((gene, action, observations, description))
     claims.extend(study_claim(s) for s in studies)
+    claims.extend(add_target_experiments(key))
     if not claims and key != "methocarbamol":
         claims = [drugcentral_claim(drug, gene, row) for gene, row in dc_targets(drug)]
     # Retain both citations when independent references support the same
@@ -280,9 +358,18 @@ def compile_entry(drug, existing):
                        "It does not establish an effect in every tissue expressing the gene.")
         record["claims"].append(edge(uid, key, node, action, "Target", branch, summary, explanation, observations))
         review["targetClaims"].append(uid)
+        if key in SCREENS:
+            if any(e["stance"] == "Challenges" for e in observations):
+                record["claims"][-1]["strength"] = "Uncertain"
+            continue
+        if gene == "HSP90AA1":
+            # Fragment binding alone supplies no drug-specific downstream pathway.
+            continue
         for shared_id in shared_path(gene, node):
             if shared_id not in record["sharedClaims"]:
                 record["sharedClaims"].append(shared_id)
+    add_conversion(key, record, review)
+    add_preparations(drug, record)
     # A term in prescribing information belongs to the drug, not the
     # receptor. Keep its statement separate from the physiology branch.
     if key in labels:

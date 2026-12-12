@@ -816,6 +816,10 @@
       "title": "WHO ATC/DDD Index · N05CA21",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA21"
     },
+    "ext-8ed3c9f76716e612": {
+      "title": "Barbiturates and hepatic enzyme induction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8313534/"
+    },
     "ext-879126ce1b98a56a": {
       "title": "WHO ATC/DDD Index · R07AB07",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R07AB07"
@@ -1316,6 +1320,14 @@
       "title": "WHO ATC/DDD Index · N05CM04",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CM04"
     },
+    "ext-e301927f9bfcc106": {
+      "title": "PubChem BioAssay · CYP2D6 · AID 2284394",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/bioassay/2284394"
+    },
+    "ext-cf78aaea75907827": {
+      "title": "PubChem BioAssay · CYP2D6 · AID 1671196",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/bioassay/1671196"
+    },
     "ext-1f0736cd365f45f8": {
       "title": "WHO ATC/DDD Index · R03AC10",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R03AC10"
@@ -1567,6 +1579,10 @@
     "ext-52a9476aa2ed33f0": {
       "title": "WHO ATC/DDD Index · N05CA10",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CA10"
+    },
+    "ext-61becd8cfc773a33": {
+      "title": "Barbiturates and hepatic cytochrome P450",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8638929/"
     },
     "ext-02aced5ad94e2405": {
       "title": "WHO ATC/DDD Index · R01AA02",
@@ -1847,6 +1863,10 @@
     "ext-2b9a5d13de5cc4f3": {
       "title": "WHO ATC/DDD Index · N06AA18",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N06AA18"
+    },
+    "ext-ad9a2800a85abb31": {
+      "title": "PubChem BioAssay · CYP2D6 · AID 891",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/bioassay/891"
     },
     "ext-0603eafead28f9d7": {
       "title": "WHO ATC/DDD Index · A03AC02",
@@ -2152,6 +2172,10 @@
       "title": "WHO ATC/DDD Index · R07AB04",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R07AB04"
     },
+    "ext-c6670ea0531d7999": {
+      "title": "RCSB Protein Data Bank · 2XDL",
+      "url": "https://www.rcsb.org/structure/2XDL"
+    },
     "ext-4de55d6854b6dc28": {
       "title": "WHO ATC/DDD Index · N04AB01",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N04AB01"
@@ -2239,6 +2263,10 @@
     "ext-a5e22aef908bbd28": {
       "title": "WHO ATC/DDD Index · N04AC30",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N04AC30"
+    },
+    "ext-aa5afe9928e32918": {
+      "title": "Central muscarinic control of heart rate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3757290/"
     },
     "ext-a1bb8124980809a2": {
       "title": "WHO ATC/DDD Index · N05BX04",
@@ -3340,6 +3368,10 @@
       "title": "WHO ATC/DDD Index · N05CM15",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CM15"
     },
+    "ext-ab29913f0f36400c": {
+      "title": "Sympathetic ganglion transmission",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13662589/"
+    },
     "ext-225d3b8e2b6728c1": {
       "title": "WHO ATC/DDD Index · A03BB03",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A03BB03"
@@ -3567,6 +3599,10 @@
     "ext-b10efca19cd6e027": {
       "title": "WHO ATC/DDD Index · R07AB02",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=R07AB02"
+    },
+    "ext-c4d52385e6c544db": {
+      "title": "Nikethamide and respiratory rhythm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18425309/"
     },
     "ext-d76c4a91a75f83d1": {
       "title": "WHO ATC/DDD Index · N05CD15",
@@ -3964,6 +4000,10 @@
       "title": "WHO ATC/DDD Index · N05BA14",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05BA14"
     },
+    "ext-fa98ed3a623deee7": {
+      "title": "Pinazepam pharmacokinetics in healthy volunteers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6147314/"
+    },
     "ext-7d3b715915332550": {
       "title": "WHO ATC/DDD Index · M03AC06",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=M03AC06"
@@ -3987,6 +4027,10 @@
     "ext-382bc553429126df": {
       "title": "WHO ATC/DDD Index · A03AA30",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A03AA30"
+    },
+    "ext-e0677d4a2e4aa72e": {
+      "title": "BindingDB · Piperidolate (BDBM82378) · PDSP",
+      "url": "https://bindingdb.org/rwd/bind/chemsearch/marvin/MolStructure.jsp?monomerid=82378"
     },
     "ext-ca4cf962474644fc": {
       "title": "WHO ATC/DDD Index · N06BX15",
@@ -4287,6 +4331,14 @@
     "ext-83ec830563fd99a8": {
       "title": "WHO ATC/DDD Index · N05CE03",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=N05CE03"
+    },
+    "ext-cc8715371fdf9297": {
+      "title": "PubChem BioAssay · CYP1A2 · AID 1671199",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/bioassay/1671199"
+    },
+    "ext-2a7dd5acb976092e": {
+      "title": "PubChem BioAssay · CYP1A2 · AID 410",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/bioassay/410"
     },
     "ext-0cd6396175c9f9d1": {
       "title": "WHO ATC/DDD Index · N05CD10",
@@ -4759,6 +4811,10 @@
     "ext-1581e75411ccc108": {
       "title": "WHO ATC/DDD Index · A03AC05",
       "url": "https://atcddd.fhi.no/atc_ddd_index/?code=A03AC05"
+    },
+    "ext-4cfa299b635f34e5": {
+      "title": "Tiropramide and smooth muscle relaxation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6114146/"
     },
     "ext-84d520815726a4a8": {
       "title": "WHO ATC/DDD Index · M03BX02",
@@ -5436,6 +5492,11 @@
       "kind": "Tissue response",
       "definition": "An antagonist reaching central H1 receptors can reduce wakefulness. Brain penetration varies by compound."
     },
+    "ext-allobarbital-experiment-node": {
+      "name": "Hepatic enzyme activity",
+      "kind": "Tissue response",
+      "definition": "Male rats without prior experimental initiation"
+    },
     "ext-target-kcnma1": {
       "name": "BK calcium-activated potassium channel",
       "kind": "Molecular target",
@@ -5621,6 +5682,11 @@
       "kind": "Clinical observation",
       "definition": "Finding recorded in product information."
     },
+    "ext-target-cyp2d6": {
+      "name": "Cytochrome P450 2D6",
+      "kind": "Molecular target",
+      "definition": "Human tissue measurements are indexed by CYP2D6."
+    },
     "ext-target-adra2b": {
       "name": "α2B adrenoceptor",
       "kind": "Molecular target",
@@ -5665,6 +5731,11 @@
       "name": "Inhibitory currents",
       "kind": "Tissue response",
       "definition": "Several anesthetics enhanced glycine-evoked currents in the recombinant human α1 receptor preparation."
+    },
+    "ext-cyclobarbital-experiment-node": {
+      "name": "Hepatic enzyme expression",
+      "kind": "Tissue response",
+      "definition": "Cultured rat hepatocytes"
     },
     "ext-target-chrna7": {
       "name": "Nicotinic receptor · α7",
@@ -5801,6 +5872,11 @@
       "kind": "Clinical observation",
       "definition": "Finding recorded in product information."
     },
+    "ext-target-hsp90aa1": {
+      "name": "Heat shock protein 90α",
+      "kind": "Molecular target",
+      "definition": "Human tissue measurements are indexed by HSP90AA1."
+    },
     "ext-target-gabrb2": {
       "name": "GABA-A receptor · β2",
       "kind": "Molecular target",
@@ -5815,6 +5891,11 @@
       "name": "Neuronal inhibition",
       "kind": "Tissue response",
       "definition": "In many mature neurons, increased chloride conductance makes action potentials less likely."
+    },
+    "ext-etybenzatropine-experiment-node": {
+      "name": "Vagally mediated slowing of heart rate",
+      "kind": "Tissue response",
+      "definition": "Cat brainstem stimulation"
     },
     "ext-target-pde4a": {
       "name": "Phosphodiesterase 4A",
@@ -5966,6 +6047,11 @@
       "kind": "Clinical observation",
       "definition": "Finding recorded in product information."
     },
+    "ext-methylpentynol-experiment-node": {
+      "name": "Ganglionic transmission",
+      "kind": "Tissue response",
+      "definition": "Isolated rat superior cervical ganglion"
+    },
     "ext-target-gabra2": {
       "name": "GABA-A receptor · α2",
       "kind": "Molecular target",
@@ -6016,6 +6102,11 @@
       "kind": "Clinical observation",
       "definition": "Finding recorded in product information."
     },
+    "ext-nikethamide-experiment-node": {
+      "name": "Respiratory rhythm",
+      "kind": "Tissue response",
+      "definition": "Medullary slices from neonatal rats"
+    },
     "ext-observation-09417dacb7279d": {
       "name": "Atrial fibrillation",
       "kind": "Clinical observation",
@@ -6040,6 +6131,11 @@
       "name": "Punctate keratitis",
       "kind": "Clinical observation",
       "definition": "Finding recorded in product information."
+    },
+    "ext-paraldehyde-experiment-node": {
+      "name": "Ganglionic transmission",
+      "kind": "Tissue response",
+      "definition": "Isolated rat superior cervical ganglion"
     },
     "ext-target-chrm4": {
       "name": "Muscarinic M4 receptor",
@@ -6085,6 +6181,11 @@
       "name": "Nucleoside uptake",
       "kind": "Tissue response",
       "definition": "Inhibition of ENT1 can reduce uptake of adenosine from the fluid around cells."
+    },
+    "ext-target-cyp1a2": {
+      "name": "Cytochrome P450 1A2",
+      "kind": "Molecular target",
+      "definition": "Human tissue measurements are indexed by CYP1A2."
     },
     "ext-observation-e34ba7ca105d6a": {
       "name": "Deafness",
@@ -6135,6 +6236,11 @@
       "name": "Arousal",
       "kind": "Tissue response",
       "definition": "Relief of tonic adenosine-mediated inhibition can contribute to stimulation and wakefulness."
+    },
+    "ext-tiropramide-experiment-node": {
+      "name": "Colonic smooth muscle",
+      "kind": "Tissue response",
+      "definition": "Isolated rabbit colon"
     },
     "ext-target-chrna4": {
       "name": "Nicotinic receptor · α4",
@@ -22191,8 +22297,32 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Allobarbital as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
+      "summary": "Male rats without prior experimental initiation · Allobarbital produced relatively weak induction of hepatic CYP2B activity in this experiment. An enzyme response in rat liver cannot explain the sedative action in people.",
+      "claims": [
+        {
+          "id": "ext-allobarbital-experiment",
+          "from": "allobarbital",
+          "to": "ext-allobarbital-experiment-node",
+          "predicate": "increased",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Male rats without prior experimental initiation · Allobarbital produced relatively weak induction of hepatic CYP2B activity in this experiment. An enzyme response in rat liver cannot explain the sedative action in people.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-8ed3c9f76716e612",
+              "locator": "Abstract · results and interpretation",
+              "system": "Male rats without prior experimental initiation",
+              "measure": "Liver CYP2B-associated monooxygenase activity",
+              "result": "Allobarbital produced relatively weak induction of hepatic CYP2B activity in this experiment. An enzyme response in rat liver cannot explain the sedative action in people.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
       "sharedClaims": [],
       "targetGap": "The catalog identifies Allobarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
@@ -26347,10 +26477,43 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Carbromal as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
-      "sharedClaims": [],
-      "targetGap": "The catalog identifies Carbromal as an ingredient. Its molecular target remains unresolved in this edition."
+      "summary": "The CYP2D6 screens gave mixed results. This does not establish a clinical interaction or explain the intended drug effect.",
+      "claims": [
+        {
+          "id": "ext-carbromal-target-0",
+          "from": "carbromal",
+          "to": "ext-target-cyp2d6",
+          "predicate": "was screened against",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "The CYP2D6 screens gave mixed results. This does not establish a clinical interaction or explain the intended drug effect.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Uncertain",
+          "evidence": [
+            {
+              "source": "ext-e301927f9bfcc106",
+              "locator": "AID 2284394 · CID 6488 · Active",
+              "system": "CYP2D6 activity screen",
+              "measure": "Activity classification",
+              "result": "Carbromal was active in the CYP2D6 screen.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "assay"
+            },
+            {
+              "source": "ext-cf78aaea75907827",
+              "locator": "AID 1671196 · CID 6488 · Inconclusive",
+              "system": "CYP2D6 activity screen",
+              "measure": "Activity classification",
+              "result": "Another analysis classified the result as inconclusive. The individual replicates included both inhibitor and inactive calls.",
+              "stance": "Challenges",
+              "directness": "Direct",
+              "experiment": "assay"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": []
     },
     {
       "id": "carbuterol",
@@ -28469,8 +28632,32 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Cyclobarbital as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
+      "summary": "Cultured rat hepatocytes · After exposure to 1 mM cyclobarbital, the cells contained more CYP2B1/2 and CYP2C6. This experiment addressed metabolic enzyme regulation. It leaves the mechanism of sedation open.",
+      "claims": [
+        {
+          "id": "ext-cyclobarbital-experiment",
+          "from": "cyclobarbital",
+          "to": "ext-cyclobarbital-experiment-node",
+          "predicate": "increased",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Cultured rat hepatocytes · After exposure to 1 mM cyclobarbital, the cells contained more CYP2B1/2 and CYP2C6. This experiment addressed metabolic enzyme regulation. It leaves the mechanism of sedation open.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-61becd8cfc773a33",
+              "locator": "Abstract · results and interpretation",
+              "system": "Cultured rat hepatocytes",
+              "measure": "Amounts of CYP2B1/2 and CYP2C6",
+              "result": "After exposure to 1 mM cyclobarbital, the cells contained more CYP2B1/2 and CYP2C6. This experiment addressed metabolic enzyme regulation. It leaves the mechanism of sedation open.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
       "sharedClaims": [],
       "targetGap": "The catalog identifies Cyclobarbital as an ingredient. Its molecular target remains unresolved in this edition."
     },
@@ -31034,10 +31221,33 @@
       "collections": [
         "Antidepressants"
       ],
-      "summary": "The catalog identifies Dimetacrine as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
-      "sharedClaims": [],
-      "targetGap": "The catalog identifies Dimetacrine as an ingredient. Its molecular target remains unresolved in this edition."
+      "summary": "The CYP2D6 screen gave an active result. This does not establish a clinical interaction or explain the intended drug effect.",
+      "claims": [
+        {
+          "id": "ext-dimetacrine-target-0",
+          "from": "dimetacrine",
+          "to": "ext-target-cyp2d6",
+          "predicate": "was screened against",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "The CYP2D6 screen gave an active result. This does not establish a clinical interaction or explain the intended drug effect.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-ad9a2800a85abb31",
+              "locator": "AID 891 · CID 94280 · Active",
+              "system": "CYP2D6 activity screen",
+              "measure": "Activity classification",
+              "result": "The screen classified dimetacrine as active with an inhibitor phenotype. The concentration response was partial.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "assay"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": []
     },
     {
       "id": "dimethylaminopropionylphenothiazine",
@@ -33159,10 +33369,33 @@
       "collections": [
         "Stimulants"
       ],
-      "summary": "The catalog identifies Etamivan as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
-      "sharedClaims": [],
-      "targetGap": "The catalog identifies Etamivan as an ingredient. Its molecular target remains unresolved in this edition."
+      "summary": "The crystal structure places etamivan in a human Hsp90α domain. The associated binding record reports weak affinity (Kᴅ 790 µM). This result leaves its role in respiratory stimulation unresolved.",
+      "claims": [
+        {
+          "id": "ext-etamivan-target-0",
+          "from": "etamivan",
+          "to": "ext-target-hsp90aa1",
+          "predicate": "binds weakly to",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "The crystal structure places etamivan in a human Hsp90α domain. The associated binding record reports weak affinity (Kᴅ 790 µM). This result leaves its role in respiratory stimulation unresolved.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-c6670ea0531d7999",
+              "locator": "Small molecules · 2DL and binding affinity",
+              "system": "Human Hsp90α domain",
+              "measure": "X-ray crystallography and reported binding affinity",
+              "result": "The crystal structure places etamivan in a human Hsp90α domain. The associated binding record reports weak affinity (Kᴅ 790 µM). This result leaves its role in respiratory stimulation unresolved.",
+              "stance": "Supports",
+              "directness": "Indirect",
+              "experiment": "assay"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": []
     },
     {
       "id": "etanautine",
@@ -33990,8 +34223,32 @@
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "The catalog identifies Etybenzatropine as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
+      "summary": "Cat brainstem stimulation · Ethylbenztropine opposed the slowing of heart rate after stimulation with carbachol or pilocarpine. This functional evidence suggests a muscarinic component without resolving the subtype or stereochemistry.",
+      "claims": [
+        {
+          "id": "ext-etybenzatropine-experiment",
+          "from": "etybenzatropine",
+          "to": "ext-etybenzatropine-experiment-node",
+          "predicate": "opposed",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Cat brainstem stimulation · Ethylbenztropine opposed the slowing of heart rate after stimulation with carbachol or pilocarpine. This functional evidence suggests a muscarinic component without resolving the subtype or stereochemistry.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-aa5afe9928e32918",
+              "locator": "Abstract · results and interpretation",
+              "system": "Cat brainstem stimulation",
+              "measure": "Heart rate response to cholinergic stimulation of vagal nuclei",
+              "result": "Ethylbenztropine opposed the slowing of heart rate after stimulation with carbachol or pilocarpine. This functional evidence suggests a muscarinic component without resolving the subtype or stereochemistry.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
       "sharedClaims": [],
       "targetGap": "The catalog identifies Etybenzatropine as an ingredient. Its molecular target remains unresolved in this edition."
     },
@@ -42803,8 +43060,32 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Methylpentynol as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
+      "summary": "Isolated rat superior cervical ganglion · Methylpentynol interrupted transmission through the ganglion. The preganglionic nerve fiber still conducted at the concentrations that produced this block.",
+      "claims": [
+        {
+          "id": "ext-methylpentynol-experiment",
+          "from": "methylpentynol",
+          "to": "ext-methylpentynol-experiment-node",
+          "predicate": "reversibly blocked",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Isolated rat superior cervical ganglion · Methylpentynol interrupted transmission through the ganglion. The preganglionic nerve fiber still conducted at the concentrations that produced this block.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-ab29913f0f36400c",
+              "locator": "Abstract · results and interpretation",
+              "system": "Isolated rat superior cervical ganglion",
+              "measure": "Electrical recordings during nerve stimulation",
+              "result": "Methylpentynol interrupted transmission through the ganglion. The preganglionic nerve fiber still conducted at the concentrations that produced this block.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
       "sharedClaims": [],
       "targetGap": "The catalog identifies Methylpentynol as an ingredient. Its molecular target remains unresolved in this edition."
     },
@@ -45868,8 +46149,32 @@
       "collections": [
         "Stimulants"
       ],
-      "summary": "The catalog identifies Nikethamide as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
+      "summary": "Medullary slices from neonatal rats · Ketanserin reversed the change in cycle duration and only partly reversed the amplitude change. The authors proposed a contribution from 5-HT₂A signaling. The experiment did not test direct receptor binding.",
+      "claims": [
+        {
+          "id": "ext-nikethamide-experiment",
+          "from": "nikethamide",
+          "to": "ext-nikethamide-experiment-node",
+          "predicate": "altered",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Medullary slices from neonatal rats · Ketanserin reversed the change in cycle duration and only partly reversed the amplitude change. The authors proposed a contribution from 5-HT₂A signaling. The experiment did not test direct receptor binding.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-c4d52385e6c544db",
+              "locator": "Abstract · results and interpretation",
+              "system": "Medullary slices from neonatal rats",
+              "measure": "Rhythmic discharge before and after ketanserin",
+              "result": "Ketanserin reversed the change in cycle duration and only partly reversed the amplitude change. The authors proposed a contribution from 5-HT₂A signaling. The experiment did not test direct receptor binding.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
       "sharedClaims": [],
       "targetGap": "The catalog identifies Nikethamide as an ingredient. Its molecular target remains unresolved in this edition."
     },
@@ -48239,8 +48544,31 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Paraldehyde as an ingredient. Its molecular target remains unresolved in this edition.",
+      "summary": "Isolated rat superior cervical ganglion · Paraldehyde blocked transmission while the ganglion still responded to added acetylcholine. The investigators proposed reduced transmitter release at the presynaptic terminal.",
       "claims": [
+        {
+          "id": "ext-paraldehyde-experiment",
+          "from": "paraldehyde",
+          "to": "ext-paraldehyde-experiment-node",
+          "predicate": "reversibly blocked",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Isolated rat superior cervical ganglion · Paraldehyde blocked transmission while the ganglion still responded to added acetylcholine. The investigators proposed reduced transmitter release at the presynaptic terminal.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-ab29913f0f36400c",
+              "locator": "Abstract · results and interpretation",
+              "system": "Isolated rat superior cervical ganglion",
+              "measure": "Ganglion response to nerve stimulation and applied acetylcholine",
+              "result": "Paraldehyde blocked transmission while the ganglion still responded to added acetylcholine. The investigators proposed reduced transmitter release at the presynaptic terminal.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        },
         {
           "id": "ext-paraldehyde-label",
           "from": "paraldehyde",
@@ -49723,10 +50051,32 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Pinazepam as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
-      "sharedClaims": [],
-      "targetGap": "The catalog identifies Pinazepam as an ingredient. Its molecular target remains unresolved in this edition."
+      "summary": "After oral pinazepam, investigators detected nordazepam (N-desmethyldiazepam) in plasma. The receptor assay linked on the target map tested nordazepam separately.",
+      "claims": [
+        {
+          "id": "ext-pinazepam-conversion",
+          "from": "pinazepam",
+          "to": "nordazepam",
+          "predicate": "is converted to",
+          "stage": "Target",
+          "branch": "Metabolism",
+          "scope": "After oral pinazepam, investigators detected nordazepam (N-desmethyldiazepam) in plasma. The receptor assay linked on the target map tested nordazepam separately.",
+          "rationale": "The parent and its metabolite can differ in affinity and exposure.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-fa98ed3a623deee7",
+              "locator": "Abstract · metabolite analysis",
+              "system": "Six healthy men",
+              "measure": "Gas chromatography of plasma",
+              "result": "After oral pinazepam, investigators detected nordazepam (N-desmethyldiazepam) in plasma. The receptor assay linked on the target map tested nordazepam separately.",
+              "stance": "Supports",
+              "directness": "Direct"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": []
     },
     {
       "id": "pipecuronium-bromide",
@@ -49821,10 +50171,86 @@
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "The catalog identifies Piperidolate as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
-      "sharedClaims": [],
-      "targetGap": "The catalog identifies Piperidolate as an ingredient. Its molecular target remains unresolved in this edition."
+      "summary": "BindingDB reports a Kᵢ of 64.6 nM for piperidolate at rat M1 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+      "claims": [
+        {
+          "id": "ext-piperidolate-target-0",
+          "from": "piperidolate",
+          "to": "ext-target-chrm1",
+          "predicate": "binds in a rat assay to",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "BindingDB reports a Kᵢ of 64.6 nM for piperidolate at rat M1 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-e0677d4a2e4aa72e",
+              "locator": "Affinity data · rat M1 · PDSP",
+              "system": "Rat muscarinic M1 receptor",
+              "measure": "Radioligand competition",
+              "result": "BindingDB reports a Kᵢ of 64.6 nM for piperidolate at rat M1 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+              "stance": "Supports",
+              "directness": "Indirect",
+              "experiment": "animal"
+            }
+          ]
+        },
+        {
+          "id": "ext-piperidolate-target-1",
+          "from": "piperidolate",
+          "to": "ext-target-chrm2",
+          "predicate": "binds in a rat assay to",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "BindingDB reports a Kᵢ of 141 nM for piperidolate at rat M2 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-e0677d4a2e4aa72e",
+              "locator": "Affinity data · rat M2 · PDSP",
+              "system": "Rat muscarinic M2 receptor",
+              "measure": "Radioligand competition",
+              "result": "BindingDB reports a Kᵢ of 141 nM for piperidolate at rat M2 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+              "stance": "Supports",
+              "directness": "Indirect",
+              "experiment": "animal"
+            }
+          ]
+        },
+        {
+          "id": "ext-piperidolate-target-2",
+          "from": "piperidolate",
+          "to": "ext-target-chrm3",
+          "predicate": "binds in a rat assay to",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "BindingDB reports a Kᵢ of 155 nM for piperidolate at rat M3 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-e0677d4a2e4aa72e",
+              "locator": "Affinity data · rat M3 · PDSP",
+              "system": "Rat muscarinic M3 receptor",
+              "measure": "Radioligand competition",
+              "result": "BindingDB reports a Kᵢ of 155 nM for piperidolate at rat M3 receptors. Binding alone does not identify the tissue response or establish a clinical effect.",
+              "stance": "Supports",
+              "directness": "Indirect",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": [
+        "ext-chrm1-signaling",
+        "ext-chrm1-tissue",
+        "ext-chrm2-signaling",
+        "ext-chrm2-tissue",
+        "ext-chrm3-signaling",
+        "ext-chrm3-tissue"
+      ]
     },
     {
       "id": "pipradrol",
@@ -51923,10 +52349,43 @@
       "collections": [
         "Sedatives"
       ],
-      "summary": "The catalog identifies Pyrithyldione as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
-      "sharedClaims": [],
-      "targetGap": "The catalog identifies Pyrithyldione as an ingredient. Its molecular target remains unresolved in this edition."
+      "summary": "The CYP1A2 screens gave mixed results. This does not establish a clinical interaction or explain the intended drug effect.",
+      "claims": [
+        {
+          "id": "ext-pyrithyldione-target-0",
+          "from": "pyrithyldione",
+          "to": "ext-target-cyp1a2",
+          "predicate": "was screened against",
+          "stage": "Target",
+          "branch": "Receptor pharmacology",
+          "scope": "The CYP1A2 screens gave mixed results. This does not establish a clinical interaction or explain the intended drug effect.",
+          "rationale": "The observation applies to the named target and preparation. It does not establish an effect in every tissue expressing the gene.",
+          "strength": "Uncertain",
+          "evidence": [
+            {
+              "source": "ext-cc8715371fdf9297",
+              "locator": "AID 1671199 · CID 4994 · Active",
+              "system": "CYP1A2 activity screen",
+              "measure": "Activity classification",
+              "result": "The reporter assay classified pyrithyldione as active with an inhibitor phenotype.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "assay"
+            },
+            {
+              "source": "ext-2a7dd5acb976092e",
+              "locator": "AID 410 · CID 4994 · Inactive",
+              "system": "CYP1A2 activity screen",
+              "measure": "Activity classification",
+              "result": "A separate CYP1A2 screen classified the same compound as inactive. Activity depends on assay conditions.",
+              "stance": "Challenges",
+              "directness": "Direct",
+              "experiment": "assay"
+            }
+          ]
+        }
+      ],
+      "sharedClaims": []
     },
     {
       "id": "pyrovalerone",
@@ -55844,8 +56303,32 @@
       "collections": [
         "Autonomic Drugs"
       ],
-      "summary": "The catalog identifies Tiropramide as an ingredient. Its molecular target remains unresolved in this edition.",
-      "claims": [],
+      "summary": "Isolated rabbit colon · Cyclic AMP rose as tiropramide relaxed the preparation. Inhibiting phosphodiesterase in homogenates required about ten times the concentration that relaxed the muscle. This limits a simple enzyme-inhibition explanation.",
+      "claims": [
+        {
+          "id": "ext-tiropramide-experiment",
+          "from": "tiropramide",
+          "to": "ext-tiropramide-experiment-node",
+          "predicate": "relaxed",
+          "stage": "Tissue response",
+          "branch": "Experimental pharmacology",
+          "scope": "Isolated rabbit colon · Cyclic AMP rose as tiropramide relaxed the preparation. Inhibiting phosphodiesterase in homogenates required about ten times the concentration that relaxed the muscle. This limits a simple enzyme-inhibition explanation.",
+          "rationale": "An organ or tissue response can be measured before a molecular target has been identified.",
+          "strength": "Limited",
+          "evidence": [
+            {
+              "source": "ext-4cfa299b635f34e5",
+              "locator": "Abstract · results and interpretation",
+              "system": "Isolated rabbit colon",
+              "measure": "Muscle contraction, cyclic AMP and phosphodiesterase activity",
+              "result": "Cyclic AMP rose as tiropramide relaxed the preparation. Inhibiting phosphodiesterase in homogenates required about ten times the concentration that relaxed the muscle. This limits a simple enzyme-inhibition explanation.",
+              "stance": "Supports",
+              "directness": "Direct",
+              "experiment": "animal"
+            }
+          ]
+        }
+      ],
       "sharedClaims": [],
       "targetGap": "The catalog identifies Tiropramide as an ingredient. Its molecular target remains unresolved in this edition."
     },

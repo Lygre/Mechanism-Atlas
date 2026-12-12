@@ -4,14 +4,14 @@ import SwiftUI
 
 #if os(macOS)
 import AppKit
-private typealias SceneColor = NSColor
+typealias SceneColor = NSColor
 typealias MoleculeRepresentable = NSViewRepresentable
 private typealias OrbitGesture = NSPanGestureRecognizer
 private typealias ZoomGesture = NSMagnificationGestureRecognizer
 private typealias SelectGesture = NSClickGestureRecognizer
 #else
 import UIKit
-private typealias SceneColor = UIColor
+typealias SceneColor = UIColor
 typealias MoleculeRepresentable = UIViewRepresentable
 private typealias OrbitGesture = UIPanGestureRecognizer
 private typealias ZoomGesture = UIPinchGestureRecognizer
@@ -23,6 +23,16 @@ struct MoleculeCamera {
     private(set) var yaw: Float = -0.23
     private(set) var pitch: Float = 0.15
     private(set) var zoom: Float = 1
+
+    var orientation: simd_quatf {
+        simd_quatf(angle: pitch, axis: [1, 0, 0]) * simd_quatf(angle: yaw, axis: [0, 1, 0])
+    }
+
+    func scale(fit: Float, aspectRatio: CGFloat) -> Float {
+        // The camera has a fixed vertical field of view. The width limits
+        // the visible model size when the viewport is tall and narrow.
+        fit * Float(min(1, max(aspectRatio, 0.01))) * zoom
+    }
 
     mutating func rotate(dx: Float, dy: Float) {
         yaw = (yaw + dx).truncatingRemainder(dividingBy: 2 * .pi)
@@ -52,17 +62,17 @@ enum MoleculePalette {
 
     static func name(_ symbol: String) -> String { elements[symbol]?.0 ?? symbol }
 
-    fileprivate static func color(_ symbol: String) -> SceneColor {
+    static func color(_ symbol: String) -> SceneColor {
         color(rgb: elements[symbol]?.1 ?? 0xBDC9CB)
     }
 
-    fileprivate static func color(rgb: UInt32) -> SceneColor {
+    static func color(rgb: UInt32) -> SceneColor {
         SceneColor(red: CGFloat((rgb >> 16) & 255) / 255, green: CGFloat((rgb >> 8) & 255) / 255,
                    blue: CGFloat(rgb & 255) / 255, alpha: 1)
     }
 
     /// A schematic ball-and-stick scale leaves the connections between atoms visible.
-    fileprivate static func radius(_ symbol: String) -> Float {
+    static func radius(_ symbol: String) -> Float {
         switch symbol {
         case "H": 0.23
         case "C", "N", "O", "F": 0.37
@@ -72,7 +82,48 @@ enum MoleculePalette {
     }
 }
 
-/// Uses a non-AR camera so inspection works offline on both the original deployment targets.
+/// Both rendering backends use the original atom order and exactly the same
+/// coordinates. Multiple cylinders retain the index of their parent bond.
+struct MoleculeGeometry {
+    struct Rod {
+        let position: SIMD3<Float>
+        let orientation: simd_quatf
+        let scale: SIMD3<Float>
+    }
+
+    let points: [SIMD3<Float>]
+    let fit: Float
+    let bonds: [[Rod]]
+
+    init(_ molecule: Molecule) {
+        let source = molecule.atoms.map { SIMD3<Float>(Float($0.x), Float($0.y), Float($0.z)) }
+        let first = source.first ?? .zero
+        let center = (source.reduce(first, simd_min) + source.reduce(first, simd_max)) / 2
+        let centered = source.map { $0 - center }
+        let bound = zip(centered, molecule.atoms).map { simd_length($0) + MoleculePalette.radius($1.element) }.max() ?? 1
+        points = centered
+        fit = 1.24 / max(bound, 0.1)
+        bonds = molecule.bonds.map { edge in
+            let start = centered[edge.start], end = centered[edge.end]
+            let vector = end - start
+            let length = simd_length(vector)
+            guard length > 0.0001 else { return [] }
+            let axis = vector / length
+            let reference: SIMD3<Float> = abs(axis.z) < 0.85 ? [0, 0, 1] : [1, 0, 0]
+            let perpendicular = simd_normalize(simd_cross(axis, reference))
+            let count = min(3, max(1, edge.order))
+            let width: Float = count == 1 ? 0.09 : 0.056
+            return (0..<count).map { lane in
+                let offset = (Float(lane) - Float(count - 1) / 2) * 0.16
+                return Rod(position: (start + end) / 2 + offset * perpendicular,
+                           orientation: simd_quatf(from: [0, 1, 0], to: axis),
+                           scale: [width, length, width])
+            }
+        }
+    }
+}
+
+/// The non-AR camera requires no camera permission or network connection.
 struct MoleculeScene: MoleculeRepresentable {
     let molecule: Molecule
     let feature: MolecularFeature?
@@ -156,12 +207,8 @@ struct MoleculeScene: MoleculeRepresentable {
         func update(_ newPanel: MoleculeScene) {
             panel = newPanel
             let pose = newPanel.camera
-            pivot.orientation = simd_quatf(angle: pose.pitch, axis: [1, 0, 0])
-                * simd_quatf(angle: pose.yaw, axis: [0, 1, 0])
-            // The vertical field of view is fixed. A narrow portrait viewport
-            // limits the horizontal fit when the atom panel is collapsed.
-            let fit = fitScale * Float(min(1, max(newPanel.aspectRatio, 0.01)))
-            pivot.scale = SIMD3(repeating: fit * pose.zoom)
+            pivot.orientation = pose.orientation
+            pivot.scale = SIMD3(repeating: pose.scale(fit: fitScale, aspectRatio: newPanel.aspectRatio))
 
             let selection = panel.selectedAtom
             guard selection != highlighted || panel.feature?.id != highlightedFeature else { return }
@@ -191,12 +238,8 @@ struct MoleculeScene: MoleculeRepresentable {
 
         private func buildModel() {
             let molecule = panel.molecule
-            guard !molecule.atoms.isEmpty else { return }
-            let source = molecule.atoms.map { SIMD3<Float>(Float($0.x), Float($0.y), Float($0.z)) }
-            let center = (source.reduce(source[0], simd_min) + source.reduce(source[0], simd_max)) / 2
-            let points = source.map { $0 - center }
-            let bound = zip(points, molecule.atoms).map { simd_length($0) + MoleculePalette.radius($1.element) }.max() ?? 1
-            fitScale = 1.24 / max(bound, 0.1)
+            let geometry = MoleculeGeometry(molecule)
+            fitScale = geometry.fit
 
             // All atoms instance the same mesh and collision shape. Only their transforms and materials vary.
             let sphere = MeshResource.generateSphere(radius: 1)
@@ -204,37 +247,22 @@ struct MoleculeScene: MoleculeRepresentable {
             for (index, atom) in molecule.atoms.enumerated() {
                 let entity = ModelEntity(mesh: sphere, materials: [material(for: atom.element)])
                 entity.name = String(index)
-                entity.position = points[index]
+                entity.position = geometry.points[index]
                 entity.scale = SIMD3(repeating: MoleculePalette.radius(atom.element))
                 entity.collision = CollisionComponent(shapes: [hitShape])
                 pivot.addChild(entity)
                 atoms.append(entity)
             }
             let rod = bondMesh()
-            // Keep the parallel cylinders of a multiple bond under one bond ID.
-            for edge in molecule.bonds {
-                bonds.append(addBond(from: points[edge.start], to: points[edge.end], order: edge.order, mesh: rod))
-            }
-        }
-
-        private func addBond(from start: SIMD3<Float>, to end: SIMD3<Float>, order: Int,
-                             mesh: MeshResource) -> [ModelEntity] {
-            let vector = end - start
-            let length = simd_length(vector)
-            guard length > 0.0001 else { return [] }
-            let axis = vector / length
-            let reference: SIMD3<Float> = abs(axis.z) < 0.85 ? [0, 0, 1] : [1, 0, 0]
-            let perpendicular = simd_normalize(simd_cross(axis, reference))
-            let count = min(3, max(1, order))
-            return (0..<count).map { lane in
-                let entity = ModelEntity(mesh: mesh, materials: [bondMaterial])
-                let offset = (Float(lane) - Float(count - 1) / 2) * 0.16
-                entity.position = (start + end) / 2 + offset * perpendicular
-                entity.orientation = simd_quatf(from: [0, 1, 0], to: axis)
-                let width: Float = count == 1 ? 0.09 : 0.056
-                entity.scale = [width, length, width]
-                pivot.addChild(entity)
-                return entity
+            bonds = geometry.bonds.map { group in
+                group.map { lane in
+                    let entity = ModelEntity(mesh: rod, materials: [bondMaterial])
+                    entity.position = lane.position
+                    entity.orientation = lane.orientation
+                    entity.scale = lane.scale
+                    pivot.addChild(entity)
+                    return entity
+                }
             }
         }
 

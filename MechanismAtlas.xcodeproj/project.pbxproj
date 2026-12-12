@@ -20,6 +20,7 @@
 		9A03F6BFAFB3C237DD41E292 /* AnatomyStudy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D73C58ACAFDC1DF8C01296C /* AnatomyStudy.swift */; };
 		A040C3EDD6155B628565A50C /* AtlasJourneyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D110AAC115C6224543D601C /* AtlasJourneyTests.swift */; };
 		BA927CEA890A0D4062A5CC30 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB38BF927F306A130F0195D1 /* Assets.xcassets */; };
+		C17D8388809693825FC4AB3C /* ClassicMoleculeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B868CCBDB16ABF36759C8157 /* ClassicMoleculeScene.swift */; };
 		C1F904C11F93F83C9905D84F /* PathwayStudy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73283D2443D3EF743F65DB50 /* PathwayStudy.swift */; };
 		C44234F67B244F92D022A1A2 /* GuideStudy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E634DE424D260959AA19C07 /* GuideStudy.swift */; };
 		DCE13FCEFFFB28E2B3276701 /* DrugInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 526BC3D0BB053649DD7622FF /* DrugInspector.swift */; };
@@ -59,6 +60,7 @@
 		99B079DF643BD7B5ED99353F /* MoleculePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleculePanel.swift; sourceTree = "<group>"; };
 		AAB4312CBE8F3F0F3A702E7D /* MoleculeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoleculeScene.swift; sourceTree = "<group>"; };
 		AB3DC9FED9A6F83DCF159054 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		B868CCBDB16ABF36759C8157 /* ClassicMoleculeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassicMoleculeScene.swift; sourceTree = "<group>"; };
 		C39225F566BEC11E04F2F3FB /* AtlasStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasStyle.swift; sourceTree = "<group>"; };
 		C4D584371C5A710D7810DCA2 /* AnatomyFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnatomyFigure.swift; sourceTree = "<group>"; };
 		DB38BF927F306A130F0195D1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -112,6 +114,7 @@
 				0D73C58ACAFDC1DF8C01296C /* AnatomyStudy.swift */,
 				DB38BF927F306A130F0195D1 /* Assets.xcassets */,
 				C39225F566BEC11E04F2F3FB /* AtlasStyle.swift */,
+				B868CCBDB16ABF36759C8157 /* ClassicMoleculeScene.swift */,
 				526BC3D0BB053649DD7622FF /* DrugInspector.swift */,
 				790C2574FEF7C4213CF8E17D /* EditionView.swift */,
 				59AAA913E9DD3A0C3878FAD8 /* EvidenceReader.swift */,
@@ -266,6 +269,7 @@
 				4EC19B5476226D4F311917B5 /* AnatomyFigure.swift in Sources */,
 				9A03F6BFAFB3C237DD41E292 /* AnatomyStudy.swift in Sources */,
 				EA4C1013490B5982250816CB /* AtlasStyle.swift in Sources */,
+				C17D8388809693825FC4AB3C /* ClassicMoleculeScene.swift in Sources */,
 				DCE13FCEFFFB28E2B3276701 /* DrugInspector.swift in Sources */,
 				6D89244F007A954A4A0C38E1 /* EditionView.swift in Sources */,
 				055223A6338E3DF984343FA1 /* EvidenceReader.swift in Sources */,

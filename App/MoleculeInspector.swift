@@ -119,9 +119,18 @@ struct MoleculeInspector: View {
                     MoleculeDiagram(molecule: molecule, image: depiction, feature: feature,
                                     camera: $diagram, selectedAtom: selection)
                 } else {
-                    MoleculeScene(molecule: molecule, feature: feature,
-                                  aspectRatio: proxy.size.width / max(proxy.size.height, 1),
-                                  camera: $camera, selectedAtom: selection)
+                    let model = MoleculeScene(molecule: molecule, feature: feature,
+                                              aspectRatio: proxy.size.width / max(proxy.size.height, 1),
+                                              camera: $camera, selectedAtom: selection)
+                    #if os(iOS)
+                    if #available(iOS 26, *) {
+                        model
+                    } else {
+                        ClassicMoleculeScene(model: model)
+                    }
+                    #else
+                    model
+                    #endif
                 }
             }
             .clipped()

@@ -21,11 +21,14 @@ public enum ReaderRoute: Codable, Hashable, Identifiable {
     public var id: Self { self }
 }
 
+// The index computes one of these IDs per finding. Format each byte only once.
+private let hexBytes = (0...255).map { String(format: "%02x", $0) }
+
 /// Some edition records are numbered by position. Pin the observation itself for
 /// scrolling instead. A reordered or removed finding must never point at a neighbor.
 private func anchor(_ fields: String...) -> String {
     let digest = SHA256.hash(data: Data(fields.joined(separator: "\0").utf8))
-    return digest.prefix(16).map { String(format: "%02x", $0) }.joined()
+    return digest.prefix(16).map { hexBytes[Int($0)] }.joined()
 }
 
 extension Evidence {

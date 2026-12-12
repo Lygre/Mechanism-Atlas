@@ -21,8 +21,11 @@ struct PathwayStudy: View {
     var initialClaim: String?
     var obscured = false
     let read: (ReaderRoute) -> Void
-    @State private var selected: PathwayStep.ID?
-    @State private var branch: String?
+    @Binding var selected: PathwayStep.ID?
+    @Binding var branch: String?
+    @Binding var isGuide: Bool
+
+    // Animation is session-only. Restoring the exact step must never start playback.
     @State private var playing = false
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -53,8 +56,8 @@ struct PathwayStudy: View {
                 Spacer()
                 if branches.count > 1 {
                     Menu {
-                        Button("All branches") { branch = nil }
-                        ForEach(branches, id: \.self) { item in Button(item) { branch = item } }
+                        Button("All branches") { selectBranch(nil) }
+                        ForEach(branches, id: \.self) { item in Button(item) { selectBranch(item) } }
                     } label: { Label(branch ?? "All branches", systemImage: "line.3.horizontal.decrease") }
                         .font(.subheadline)
                 }
@@ -70,7 +73,7 @@ struct PathwayStudy: View {
                             ForEach(steps.filter { $0.id.stage == stage }) { choice in
                                 Button(choice.id.branch.map { $0 + " · " + atlas.label(choice.id.endpoint ?? "") } ?? stage.rawValue) {
                                     playing = false
-                                    selected = choice.id
+                                    selectStep(choice.id)
                                 }
                             }
                         } label: {
@@ -92,6 +95,7 @@ struct PathwayStudy: View {
         }
         .onChange(of: drugID) { playing = false }
         .onChange(of: branch) { playing = false }
+        .onChange(of: isGuide) { if isGuide { playing = false } }
         .onChange(of: obscured) { if obscured { playing = false } }
         .onChange(of: scenePhase) { if scenePhase != .active { playing = false } }
         .onDisappear { playing = false }
@@ -134,7 +138,7 @@ struct PathwayStudy: View {
                 ForEach(Stage.allCases, id: \.self) { item in
                     Button {
                         playing = false
-                        selected = steps.first { $0.id.stage == item }?.id
+                        selectStep(steps.first { $0.id.stage == item }?.id)
                     } label: {
                         VStack(spacing: 5) {
                             Image(systemName: item.symbol).font(.title3)
@@ -154,7 +158,8 @@ struct PathwayStudy: View {
             Divider().overlay(Color.white.opacity(0.36))
             HStack(spacing: 14) {
                 Button {
-                    if !playing && stepIndex == steps.count - 1 { selected = steps.first?.id }
+                    if !playing && stepIndex == steps.count - 1 { selectStep(steps.first?.id) }
+                    isGuide = false
                     playing.toggle()
                 } label: { Label(playing ? "Pause" : "Play pathway", systemImage: playing ? "pause.fill" : "play.fill") }
                     .accessibilityIdentifier("pathway-play")
@@ -170,14 +175,26 @@ struct PathwayStudy: View {
         }.padding(14).foregroundStyle(.white).background(Color.atlasCover, in: RoundedRectangle(cornerRadius: 14))
     }
 
+    private func selectBranch(_ name: String?) {
+        playing = false
+        branch = name
+        selectStep(atlas.pathwaySteps(for: drugID, branch: name).first?.id)
+    }
+
+    private func selectStep(_ id: PathwayStep.ID?) {
+        isGuide = false
+        selected = id
+    }
+
     private func advance(by delta: Int) {
         let next = stepIndex + delta
         guard steps.indices.contains(next) else { return }
-        withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.24)) { selected = steps[next].id }
+        withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.24)) { selectStep(steps[next].id) }
     }
 
     private func open(_ route: ReaderRoute) {
         playing = false
+        isGuide = false
         read(route)
     }
 
@@ -211,8 +228,8 @@ struct PathwayStudy: View {
                         Button {
                             playing = false
                             branch = nil
-                            selected = atlas.pathwaySteps(for: drugID)
-                                .first { $0.claims.contains { $0.id == edge.id } }?.id
+                            selectStep(atlas.pathwaySteps(for: drugID)
+                                .first { $0.claims.contains { $0.id == edge.id } }?.id)
                         } label: {
                             Label(atlas.label(edge.from) + " " + edge.predicate + " " + atlas.label(edge.to),
                                   systemImage: "arrow.turn.down.right")

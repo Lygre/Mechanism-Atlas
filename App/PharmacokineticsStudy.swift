@@ -2,13 +2,12 @@ import AtlasCore
 import Charts
 import SwiftUI
 
-/// Each visit starts with the most detailed source for the drug. A route or
-/// study change replaces every measurement together, including chart selection.
+/// A new study starts at the most detailed source. Route and profile changes
+/// replace the whole selection, so no point moves to a different study.
 struct PharmacokineticsStudy: View {
     let library: PharmacokineticsLibrary
     let drug: Drug
-    @State private var selectedRoute: String?
-    @State private var selectedProfile: String?
+    @Binding var study: StudySnapshot
 
     var body: some View {
         let profiles = library.profiles(for: drug.id)
@@ -18,14 +17,13 @@ struct PharmacokineticsStudy: View {
         VStack(alignment: .leading, spacing: 16) {
             Text("Pharmacokinetics").font(.system(.title2, design: .serif, weight: .semibold))
                 .accessibilityAddTraits(.isHeader)
-            if let route = routes.first(where: { $0 == selectedRoute }) ?? routes.first {
+            if let route = routes.first(where: { $0 == study.route }) ?? routes.first {
                 let choices = profiles.filter { $0.route == route }
-                if let profile = choices.first(where: { $0.id == selectedProfile }) ?? choices.first {
+                if let profile = choices.first(where: { $0.id == study.profileID }) ?? choices.first {
                     VStack(alignment: .leading, spacing: 10) {
                         if routes.count > 1 {
-                            Picker("Route", selection: Binding(get: { route }, set: {
-                                selectedRoute = $0
-                                selectedProfile = nil
+                            Picker("Route", selection: Binding(get: { route }, set: { newRoute in
+                                study.selectProfile(profiles.first { $0.route == newRoute })
                             })) {
                                 ForEach(routes, id: \.self) { Text($0).tag($0) }
                             }.pickerStyle(.menu).accessibilityIdentifier("kinetics-route")
@@ -33,7 +31,9 @@ struct PharmacokineticsStudy: View {
                             Label(route, systemImage: "arrow.right.circle").font(.headline)
                         }
                         if choices.count > 1 {
-                            Picker("Study", selection: Binding(get: { profile.id }, set: { selectedProfile = $0 })) {
+                            Picker("Study", selection: Binding(get: { profile.id }, set: { id in
+                                study.selectProfile(choices.first { $0.id == id })
+                            })) {
                                 ForEach(choices) { item in
                                     Text("\(item.formulation) · \(item.kind.title)").tag(item.id)
                                 }
@@ -41,6 +41,7 @@ struct PharmacokineticsStudy: View {
                         }
                         BookLabel(text: profile.kind.title).foregroundStyle(Color.atlasGreen)
                         Text(profile.formulation).font(.title3.weight(.semibold))
+                            .accessibilityIdentifier("kinetics-profile-" + profile.id)
                         Text(profile.population)
                         Text(profile.context).font(.callout).foregroundStyle(Color.atlasMuted)
                         Link(destination: profile.source.url) {
@@ -53,7 +54,7 @@ struct PharmacokineticsStudy: View {
                         }
                     }.frame(maxWidth: .infinity, alignment: .leading).padding(16).studyCard()
                     if let series = profile.series {
-                        SampleChart(series: series).id(profile.id)
+                        SampleChart(series: series, selectedTime: sampleTime(in: profile)).id(profile.id)
                     }
                     timing(profile)
                     phases(profile)
@@ -70,6 +71,16 @@ struct PharmacokineticsStudy: View {
             Text("Study conditions describe the research protocol. These values cannot predict an individual response or guide dosing.")
                 .font(.footnote).foregroundStyle(Color.atlasMuted)
         }
+    }
+
+    // A final chart gesture can arrive after a profile change. Never let
+    // an outgoing chart attach one study's sample to another study.
+    private func sampleTime(in profile: KineticProfile) -> Binding<Double?> {
+        Binding(get: { study.profileID == profile.id ? study.minutes : nil }, set: { value in
+            guard study.profileID == nil || study.profileID == profile.id else { return }
+            study.selectProfile(profile)
+            study.minutes = value
+        })
     }
 
     @ViewBuilder
@@ -173,12 +184,16 @@ private extension KineticSource {
 /// are drawn between measurements. The table is also a fully accessible control.
 private struct SampleChart: View {
     let series: ConcentrationSeries
-    @State private var selectedTime: Double?
+    @Binding var selectedTime: Double?
     @Environment(\.dynamicTypeSize) private var typeSize
 
-    private var nearest: ConcentrationSample? {
-        guard let selectedTime else { return nil }
-        return series.samples.min { abs($0.minutes - selectedTime) < abs($1.minutes - selectedTime) }
+    // Chart gestures report a continuous coordinate and can reset to nil when
+    // released. Retain only the actual sampled time in the study.
+    private var chartSelection: Binding<Double?> {
+        Binding(get: { selectedTime }, set: { value in
+            guard let value, value.isFinite else { return }
+            selectedTime = series.samples.min { abs($0.minutes - value) < abs($1.minutes - value) }?.minutes
+        })
     }
 
     var body: some View {
@@ -188,7 +203,7 @@ private struct SampleChart: View {
             Chart(series.samples) { sample in
                 PointMark(x: .value("Elapsed time (min)", sample.minutes),
                           y: .value("Concentration (\(series.unit))", sample.value))
-                    .symbolSize(nearest?.id == sample.id ? 150 : 70)
+                    .symbolSize(selectedTime == sample.minutes ? 150 : 70)
                     .foregroundStyle(Color.atlasGreen)
                     .accessibilityLabel("\(number(sample.minutes)) minutes")
                     .accessibilityValue(value(sample))
@@ -196,11 +211,11 @@ private struct SampleChart: View {
             .chartXAxis { AxisMarks(values: series.samples.map(\.minutes)) }
             .chartXAxisLabel("Minutes after administration")
             .chartXScale(domain: 0...((series.samples.last?.minutes ?? 1) * 1.12))
-            .chartXSelection(value: $selectedTime)
+            .chartXSelection(value: chartSelection)
             .frame(height: typeSize.isAccessibilitySize ? 260 : 180)
             .accessibilityIdentifier("kinetics-chart")
             ForEach(series.samples) { sample in
-                let selected = nearest?.id == sample.id
+                let selected = selectedTime == sample.minutes
                 Button {
                     selectedTime = sample.minutes
                 } label: {
@@ -215,6 +230,8 @@ private struct SampleChart: View {
                     .background(selected ? Color.atlasGreen.opacity(0.12) : Color.clear, in: RoundedRectangle(cornerRadius: 8))
                     .contentShape(Rectangle())
                 }.buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
+                    .accessibilityValue(selected ? "Selected" : "")
+                    .accessibilityIdentifier("kinetics-sample-" + String(format: "%g", sample.minutes))
             }
             Text(series.note).font(.callout)
             Text(series.locator).font(.footnote).foregroundStyle(Color.atlasMuted)

@@ -11,10 +11,12 @@ struct AnatomyStudy: View {
     @Binding var targetID: String?
     @Binding var system: BodySystem?
     @Binding var closeUp: Bool
+    @Binding var siteAnchor: String?
     let scroll: ScrollViewProxy
     let read: (ReaderRoute) -> Void
 
     @State private var search = ""
+    @State private var contextVisibility = [String: Bool]()
     @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -95,6 +97,9 @@ struct AnatomyStudy: View {
                 }.frame(maxWidth: .infinity, alignment: .leading).id("organ-detail")
             }
         }
+        .onChange(of: layer) { siteAnchor = nil }
+        .onChange(of: selection) { siteAnchor = nil }
+        .onChange(of: targetID) { siteAnchor = nil }
     }
 
     private var layerPicker: some View {
@@ -113,7 +118,11 @@ struct AnatomyStudy: View {
         Menu {
             Button("All targets") { targetID = nil }
             ForEach(anatomy.targets) { link in
-                Button(targetLabel(link)) { targetID = link.id; selection = nil }
+                Button(targetLabel(link)) {
+                    targetID = link.id
+                    selection = nil
+                    closeUp = false
+                }
             }
         } label: {
             Label(focusedLink.map(targetLabel) ?? "All targets", systemImage: "scope")
@@ -139,7 +148,10 @@ struct AnatomyStudy: View {
             Spacer(minLength: 2)
             if region != .systemic {
                 Button {
-                    withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.18)) { closeUp.toggle() }
+                    withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.18)) {
+                        selection = region
+                        closeUp.toggle()
+                    }
                 } label: {
                     Label(closeUp ? "Body map" : "Focus", systemImage: closeUp ? "figure.stand" : "viewfinder")
                         .frame(minHeight: 44).padding(.horizontal, 6).contentShape(Rectangle())
@@ -231,11 +243,21 @@ struct AnatomyStudy: View {
     }
 
     private func finding(_ site: AnatomySite) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
+        let focused = siteAnchor != nil && site.readerAnchor == siteAnchor
+        let context = Binding(get: { contextVisibility[site.id] ?? focused },
+                              set: { contextVisibility[site.id] = $0 })
+        return VStack(alignment: .leading, spacing: 6) {
+            if focused {
+                Button {
+                    scroll.scrollTo("study-start", anchor: .top)
+                } label: {
+                    Label("Return to map", systemImage: "arrow.up.circle").frame(minHeight: 44)
+                }.buttonStyle(.borderless).accessibilityIdentifier("return-site-map")
+            }
             BookLabel(text: site.evidenceKind.title).foregroundStyle(Color.atlasMuted)
             Text(site.title).font(.body.weight(.semibold))
             if !site.id.contains("/lesson/") { Text(site.detail).font(.callout) }
-            DisclosureGroup("Study context and source") {
+            DisclosureGroup("Study context and source", isExpanded: context) {
                 VStack(alignment: .leading, spacing: 9) {
                     if let setting = site.setting { Text(setting) }
                     if let assay = site.metaboliteAssay {
@@ -254,7 +276,10 @@ struct AnatomyStudy: View {
                     }
                 }.font(.footnote).padding(.top, 6).frame(maxWidth: .infinity, alignment: .leading)
             }.font(.callout)
-        }.padding(.vertical, 4)
+        }
+        .padding(focused ? 10 : 0).padding(.vertical, 4)
+        .background(Color.atlasGreen.opacity(focused ? 0.1 : 0), in: RoundedRectangle(cornerRadius: 10))
+        .id(focused ? site.readerAnchor : site.id)
     }
 
     private var experiments: some View {

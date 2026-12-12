@@ -18,12 +18,7 @@ private typealias ZoomGesture = UIPinchGestureRecognizer
 private typealias SelectGesture = UITapGestureRecognizer
 #endif
 
-/// The camera has no inertia or automatic motion. Discrete controls and gestures edit the same pose.
-struct MoleculeCamera {
-    private(set) var yaw: Float = -0.23
-    private(set) var pitch: Float = 0.15
-    private(set) var zoom: Float = 1
-
+extension MoleculeCamera {
     var orientation: simd_quatf {
         simd_quatf(angle: pitch, axis: [1, 0, 0]) * simd_quatf(angle: yaw, axis: [0, 1, 0])
     }
@@ -32,16 +27,6 @@ struct MoleculeCamera {
         // The camera has a fixed vertical field of view. The width limits
         // the visible model size when the viewport is tall and narrow.
         fit * Float(min(1, max(aspectRatio, 0.01))) * zoom
-    }
-
-    mutating func rotate(dx: Float, dy: Float) {
-        yaw = (yaw + dx).truncatingRemainder(dividingBy: 2 * .pi)
-        pitch = min(.pi / 2, max(-.pi / 2, pitch + dy))
-    }
-
-    mutating func magnify(by factor: Float) {
-        guard factor.isFinite, factor > 0 else { return }
-        zoom = min(2.8, max(0.45, zoom * factor))
     }
 }
 

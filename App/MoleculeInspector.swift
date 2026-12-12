@@ -6,13 +6,18 @@ import SwiftUI
 struct MoleculeInspector: View {
     let molecule: Molecule
     let depiction: CGImage?
-    @Environment(\.dismiss) private var back
-    @State private var spatial = true
-    @State private var camera = MoleculeCamera()
-    @State private var diagram = DiagramCamera()
-    @State private var selectedAtom: Int?
-    @State private var feature: MolecularFeature?
-    @State private var showingPanel = true
+    @Binding var state: MoleculeState
+
+    // Resolve the saved graph membership in this validated structure only.
+    // Keeping a MolecularFeature in the snapshot would copy scientific records.
+    private var feature: MolecularFeature? {
+        guard let occurrence = state.occurrenceID else { return nil }
+        return molecule.features.first { $0.occurrenceID == occurrence }
+    }
+
+    private var selectedFeature: Binding<MolecularFeature?> {
+        Binding(get: { feature }, set: { state.occurrenceID = $0?.occurrenceID })
+    }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -26,9 +31,9 @@ struct MoleculeInspector: View {
                     : AnyLayout(VStackLayout(spacing: 0))
                 layout {
                     stage
-                    if showingPanel {
+                    if state.showingPanel {
                         Divider()
-                        MoleculeAtomPanel(molecule: molecule, selectedAtom: selection, feature: $feature)
+                        MoleculeAtomPanel(molecule: molecule, selectedAtom: selection, feature: selectedFeature)
                             .frame(width: wide ? min(385, max(265, size.width * 0.4)) : nil,
                                    height: wide ? nil : size.height * 0.46)
                     }
@@ -41,29 +46,28 @@ struct MoleculeInspector: View {
         .navigationTitle(molecule.name)
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
-        #else
+        #endif
         .navigationBarBackButtonHidden()
         .toolbar {
             ToolbarItem(placement: .navigation) {
-                Button { back() } label: { Label("Back", systemImage: "chevron.left") }
+                Button { state.inspecting = false } label: { Label("Back", systemImage: "chevron.left") }
                     .keyboardShortcut("[", modifiers: .command)
                     .accessibilityIdentifier("molecule-back")
             }
         }
-        #endif
     }
 
     private var selection: Binding<Int?> {
-        Binding(get: { selectedAtom }, set: { index in
-            selectedAtom = index
-            showingPanel = true
+        Binding(get: { state.selectedAtom }, set: { index in
+            state.selectedAtom = index
+            state.showingPanel = true
             guard let index else {
-                feature = nil
+                state.occurrenceID = nil
                 return
             }
             if feature?.atoms.contains(index) == true { return }
             let matches = molecule.features(at: index)
-            feature = matches.first { $0.relevance != nil } ?? matches.first
+            state.occurrenceID = (matches.first { $0.relevance != nil } ?? matches.first)?.occurrenceID
         })
     }
 
@@ -83,45 +87,46 @@ struct MoleculeInspector: View {
                 EmptyView()
             }
             Spacer(minLength: 0)
-            Button { showingPanel.toggle() } label: {
+            Button { state.showingPanel.toggle() } label: {
                 Image(systemName: "sidebar.right").font(.title3)
                     .frame(width: 44, height: 44)
                     .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
             .keyboardShortcut("i", modifiers: .command)
-            .accessibilityLabel(showingPanel ? "Hide atom inspection" : "Show atom inspection")
+            .accessibilityLabel(state.showingPanel ? "Hide atom inspection" : "Show atom inspection")
             .accessibilityIdentifier("molecule-inspector-toggle")
-            .help(showingPanel ? "Hide atom inspection" : "Show atom inspection")
+            .help(state.showingPanel ? "Hide atom inspection" : "Show atom inspection")
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 5)
     }
 
     private func mode(_ title: String, isSpatial: Bool) -> some View {
-        let active = spatial == isSpatial
-        return Button { spatial = isSpatial } label: {
+        let active = state.spatial == isSpatial
+        return Button { state.spatial = isSpatial } label: {
             Text(title).font(.subheadline.weight(.semibold))
-                .frame(minWidth: 55, minHeight: 36)
+                .frame(minWidth: 55, minHeight: 44)
                 .foregroundStyle(active ? .white : Color.atlasInk)
                 .background(active ? Color.atlasCover : .clear, in: Capsule())
                 .contentShape(Capsule())
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(active ? .isSelected : [])
+        .accessibilityValue(active ? "Selected" : "")
         .accessibilityIdentifier("molecule-" + title.lowercased())
     }
 
     private var stage: some View {
         VStack(spacing: 0) {
             GeometryReader { proxy in
-                if !spatial, let depiction {
+                if !state.spatial, let depiction {
                     MoleculeDiagram(molecule: molecule, image: depiction, feature: feature,
-                                    camera: $diagram, selectedAtom: selection)
+                                    camera: $state.diagram, selectedAtom: selection)
                 } else {
                     let model = MoleculeScene(molecule: molecule, feature: feature,
                                               aspectRatio: proxy.size.width / max(proxy.size.height, 1),
-                                              camera: $camera, selectedAtom: selection)
+                                              camera: $state.camera, selectedAtom: selection)
                     #if os(iOS)
                     if #available(iOS 26, *) {
                         model
@@ -136,15 +141,15 @@ struct MoleculeInspector: View {
             .clipped()
             .accessibilityHidden(true)
             HStack(spacing: 0) {
-                if spatial {
-                    control("Rotate left", symbol: "arrow.left", key: .leftArrow) { camera.rotate(dx: -0.3, dy: 0) }
-                        .accessibilityValue(degrees(camera.yaw))
-                    control("Rotate right", symbol: "arrow.right", key: .rightArrow) { camera.rotate(dx: 0.3, dy: 0) }
-                        .accessibilityValue(degrees(camera.yaw))
-                    control("Rotate up", symbol: "arrow.up", key: .upArrow) { camera.rotate(dx: 0, dy: -0.3) }
-                        .accessibilityValue(degrees(camera.pitch))
-                    control("Rotate down", symbol: "arrow.down", key: .downArrow) { camera.rotate(dx: 0, dy: 0.3) }
-                        .accessibilityValue(degrees(camera.pitch))
+                if state.spatial {
+                    control("Rotate left", symbol: "arrow.left", key: .leftArrow) { state.camera.rotate(dx: -0.3, dy: 0) }
+                        .accessibilityValue(degrees(state.camera.yaw))
+                    control("Rotate right", symbol: "arrow.right", key: .rightArrow) { state.camera.rotate(dx: 0.3, dy: 0) }
+                        .accessibilityValue(degrees(state.camera.yaw))
+                    control("Rotate up", symbol: "arrow.up", key: .upArrow) { state.camera.rotate(dx: 0, dy: -0.3) }
+                        .accessibilityValue(degrees(state.camera.pitch))
+                    control("Rotate down", symbol: "arrow.down", key: .downArrow) { state.camera.rotate(dx: 0, dy: 0.3) }
+                        .accessibilityValue(degrees(state.camera.pitch))
                     Divider().frame(height: 22).overlay(.white.opacity(0.35))
                 }
                 control("Zoom out", symbol: "minus.magnifyingglass", key: "-") { zoom(1 / 1.3) }
@@ -152,7 +157,7 @@ struct MoleculeInspector: View {
                 control("Zoom in", symbol: "plus.magnifyingglass", key: "+") { zoom(1.3) }
                     .accessibilityValue(scale)
                 control("Reset view", symbol: "arrow.counterclockwise", key: "0") {
-                    if spatial { camera = MoleculeCamera() } else { diagram = DiagramCamera() }
+                    if state.spatial { state.camera = MoleculeCamera() } else { state.diagram = DiagramCamera() }
                 }
             }
             .foregroundStyle(.white)
@@ -164,12 +169,12 @@ struct MoleculeInspector: View {
     }
 
     private var scale: String {
-        let zoom = spatial ? Double(camera.zoom) : Double(diagram.zoom)
+        let zoom = state.spatial ? Double(state.camera.zoom) : Double(state.diagram.zoom)
         return zoom.formatted(.percent.precision(.fractionLength(0)))
     }
 
     private func zoom(_ factor: CGFloat) {
-        if spatial { camera.magnify(by: Float(factor)) } else { diagram.magnify(by: factor) }
+        if state.spatial { state.camera.magnify(by: Float(factor)) } else { state.diagram.magnify(by: factor) }
     }
 
     private func degrees(_ radians: Float) -> String { "\(Int((radians * 180 / .pi).rounded()))°" }

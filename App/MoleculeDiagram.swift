@@ -1,29 +1,6 @@
 import AtlasCore
 import SwiftUI
 
-/// Pan is a fraction of the full image, so resizing the window keeps the same
-/// part of the diagram in view. Both gestures and buttons use the same limits.
-struct DiagramCamera {
-    private(set) var zoom: CGFloat = 1
-    private(set) var offset: CGSize = .zero
-
-    mutating func magnify(by factor: CGFloat) {
-        guard factor.isFinite, factor > 0 else { return }
-        zoom = min(6, max(1, zoom * factor))
-        if zoom == 1 { offset = .zero }
-    }
-
-    mutating func pan(by delta: CGSize, in image: CGSize, viewport: CGSize) {
-        let limit = CGSize(width: max(0, image.width - viewport.width) / 2,
-                           height: max(0, image.height - viewport.height) / 2)
-        func shift(_ offset: CGFloat, _ delta: CGFloat, _ size: CGFloat, _ limit: CGFloat) -> CGFloat {
-            size > 0 ? min(limit, max(-limit, offset * size + delta)) / size : 0
-        }
-        offset.width = shift(offset.width, delta.width, image.width, limit.width)
-        offset.height = shift(offset.height, delta.height, image.height, limit.height)
-    }
-}
-
 /// Use the original drawing with its labels and stereochemistry. One transform
 /// positions the drawing, substructure overlay and nearest-atom hit targets.
 struct MoleculeDiagram: View {

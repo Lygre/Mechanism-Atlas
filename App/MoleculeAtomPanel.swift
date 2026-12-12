@@ -49,6 +49,11 @@ struct MoleculeAtomPanel: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(16)
+                .task {
+                    guard let feature else { return }
+                    await Task.yield()
+                    if !Task.isCancelled { scroll.scrollTo(feature.occurrenceID, anchor: .top) }
+                }
                 .onChange(of: selectedAtom) { _, _ in
                     choosingAtom = false
                     scroll.scrollTo("start", anchor: .top)
@@ -162,6 +167,7 @@ struct MoleculeAtomPanel: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityAddTraits(active ? .isSelected : [])
+                    .accessibilityValue(active ? "Selected" : "")
                     .accessibilityIdentifier("molecule-feature-\(group.key)-\(group.id)")
                     if active {
                         Text(group.explanation).font(.subheadline)
@@ -178,6 +184,7 @@ struct MoleculeAtomPanel: View {
                 }
                 .padding(12)
                 .studyCard()
+                .id(group.occurrenceID)
                 .overlay {
                     if active {
                         RoundedRectangle(cornerRadius: 12).strokeBorder(Color.atlasGreen, lineWidth: 2)

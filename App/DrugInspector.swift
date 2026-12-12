@@ -1,18 +1,7 @@
 import AtlasCore
 import SwiftUI
 
-enum StudyTopic: String, CaseIterable, Identifiable {
-    case anatomy, pathway, kinetics, molecule, evidence
-    var id: Self { self }
-    var title: String {
-        switch self {
-        case .kinetics: "Pharmacokinetics"
-        case .anatomy: "Body map"
-        case .pathway: "Mechanism"
-        case .molecule: "Molecule"
-        case .evidence: "Evidence"
-        }
-    }
+extension StudyTopic {
     var symbol: String {
         switch self {
         case .kinetics: "clock"
@@ -72,94 +61,182 @@ struct TopicPicker: View {
     }
 }
 
-/// Keep the organ and layer in the parent. Leaving the map for another section
-/// or a full-window molecule and returning must preserve the student's place.
+/// Own the entire study for this presentation. Entering through a link,
+/// search or Resume supplies the resolved snapshot before the first render.
 struct DrugInspector: View {
     let libraries: StudyLibraries
-    let drugID: String
-    private let guideID: String?
-    @State private var topic = StudyTopic.anatomy
-    @State private var reading: ReaderRoute?
-    @State private var layer: AnatomyLayer
-    @State private var region: BodyRegion?
-    @State private var focusedTarget: String?
-    @State private var system: BodySystem?
-    @State private var closeUp = false
+    @State private var study: StudySnapshot
+    @State private var plate: Result<MoleculePlate, Error>?
+    @Environment(UserLibrary.self) private var userLibrary
+    @Environment(\.dismiss) private var dismiss
     @Environment(\.dynamicTypeSize) private var typeSize
 
-    init(libraries: StudyLibraries, drugID: String, origin: StudyOrigin) {
+    init(libraries: StudyLibraries, initial: StudySnapshot) {
         self.libraries = libraries
-        self.drugID = drugID
-        if case .guide(let id) = origin { guideID = id } else { guideID = nil }
-        let anatomy = libraries.anatomy.entry(for: drugID)
-        switch origin {
-        case .library, .guide:
-            _layer = State(initialValue: anatomy?.initialLayer ?? .humanEffect)
-        case .region(let organ, let evidence):
-            _region = State(initialValue: organ)
-            _layer = State(initialValue: evidence)
-        case .target(let id):
-            _layer = State(initialValue: .targetDistribution)
-            _focusedTarget = State(initialValue: id)
+        _study = State(initialValue: initial)
+    }
+
+    private var drugID: String { study.drugID }
+
+    var body: some View {
+        Group {
+            if study.topic == .molecule && study.molecule.inspecting {
+                MoleculePanel(record: plate, state: $study.molecule)
+            } else {
+                page
+            }
+        }
+        .background(Color.atlasPaper).foregroundStyle(Color.atlasInk)
+        .navigationTitle(libraries.atlas.label(drugID))
+        #if os(iOS)
+        .navigationBarTitleDisplayMode(.inline)
+        #else
+        // Keep Command-[ consistent with the full-window molecule inspector.
+        .navigationBarBackButtonHidden()
+        .toolbar {
+            if !study.molecule.inspecting || study.topic != .molecule {
+                ToolbarItem(placement: .navigation) {
+                    Button { dismiss() } label: { Label("Back", systemImage: "chevron.left") }
+                        .keyboardShortcut("[", modifiers: .command)
+                        .accessibilityIdentifier("study-back")
+                }
+            }
+        }
+        #endif
+        .studyActions(study)
+        .sheet(isPresented: $study.reading) {
+            if let root = study.readerPath.first {
+                EvidenceReader(atlas: libraries.atlas, initial: root, study: $study)
+                    .linkAlerts()
+            }
+        }
+        .onChange(of: study, initial: true) { userLibrary.record(study) }
+        .task(id: study.topic) {
+            guard study.topic == .molecule, plate == nil else { return }
+            let result = await MoleculePlate.load(drugID, from: libraries.molecules)
+            guard !Task.isCancelled else { return }
+            if case .success(let loaded) = result {
+                study.molecule.fingerprint = loaded.molecule.fingerprint
+                if loaded.depiction == nil { study.molecule.spatial = true }
+            } else {
+                // Leave the topic picker available if an optional asset is missing.
+                study.molecule.inspecting = false
+            }
+            plate = result
         }
     }
 
-    private var guideStudy: some View {
-        GuideStudy(guide: libraries.guide, drugID: drugID, targetID: guideID)
-    }
-
-    var body: some View {
-        let atlas = libraries.atlas
+    private var page: some View {
         GeometryReader { geometry in
             let wide = geometry.size.width >= 760 && !typeSize.isAccessibilitySize
             ScrollViewReader { scroll in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
-                        if let drug = atlas.drugs[drugID], let anatomy = libraries.anatomy.entry(for: drugID) {
-                            TopicPicker(selection: $topic, wide: wide, fullTitle: geometry.size.width >= 960)
+                        if let drug = libraries.atlas.drugs[drugID],
+                           let anatomy = libraries.anatomy.entry(for: drugID) {
+                            TopicPicker(selection: topic, wide: wide, fullTitle: geometry.size.width >= 960)
                                 .id("study-start")
-                            switch topic {
-                            case .anatomy:
-                                AnatomyStudy(libraries: libraries, drug: drug, anatomy: anatomy, wide: wide,
-                                             layer: $layer, selection: $region, targetID: $focusedTarget,
-                                             system: $system, closeUp: $closeUp, scroll: scroll) { reading = $0 }
-                            case .pathway:
-                                Text(drug.summary).font(.body).fixedSize(horizontal: false, vertical: true)
-                                if guideID != nil { guideStudy }
-                                let initial = anatomy.targets.first { $0.id == focusedTarget }?.claimID
-                                PathwayStudy(atlas: atlas, drugID: drugID, anatomy: anatomy, openRegion: { organ in
-                                    region = organ
-                                    layer = .humanEffect
-                                    closeUp = false
-                                    system = nil
-                                    topic = .anatomy
-                                }, initialClaim: initial, obscured: reading != nil) {
-                                    reading = $0
-                                }
-                                if guideID == nil { guideStudy }
-                            case .kinetics:
-                                PharmacokineticsStudy(library: libraries.kinetics, drug: drug)
-                            case .molecule:
-                                MoleculePanel(drugID: drugID, library: libraries.molecules)
-                            case .evidence:
-                                EvidenceIndex(libraries: libraries, drug: drug, anatomy: anatomy) { reading = $0 }
-                            }
+                            content(drug: drug, anatomy: anatomy, wide: wide, scroll: scroll)
                         }
                     }.frame(maxWidth: 1100, alignment: .leading).padding(wide ? 24 : 14).frame(maxWidth: .infinity)
                 }
-                // Resolve the anchor after SwiftUI has replaced the previous
-                // study. The two topics can have very different scroll extents.
-                .onChange(of: topic) {
-                    scroll.scrollTo("study-start", anchor: .top)
+                .task(id: study.topic) {
+                    // Wait for the new topic's scroll targets to enter the layout.
+                    await Task.yield()
+                    guard !Task.isCancelled else { return }
+                    if study.topic == .anatomy, let anchor = study.siteAnchor {
+                        scroll.scrollTo(anchor, anchor: .top)
+                    } else if study.topic == .pathway, study.isGuide, let target = study.guideTarget,
+                              typeSize.isAccessibilitySize || geometry.size.height < 540 {
+                        // At large text sizes the topic picker can fill the screen.
+                        scroll.scrollTo("guide-target-" + target, anchor: .top)
+                    } else {
+                        scroll.scrollTo("study-start", anchor: .top)
+                    }
                 }
             }
         }
-        .background(Color.atlasPaper).foregroundStyle(Color.atlasInk)
-        .navigationTitle(atlas.label(drugID))
-        #if os(iOS)
-        .navigationBarTitleDisplayMode(.inline)
-        #endif
-        .sheet(item: $reading) { route in EvidenceReader(atlas: atlas, initial: route, drugID: drugID) }
+    }
+
+    private var topic: Binding<StudyTopic> {
+        Binding(get: { study.topic }, set: { change in
+            if change == .kinetics, study.profileID == nil {
+                study.selectProfile(libraries.kinetics.profiles(for: drugID).first)
+            }
+            study.topic = change
+        })
+    }
+
+    @ViewBuilder
+    private func content(drug: Drug, anatomy: DrugAnatomy, wide: Bool, scroll: ScrollViewProxy) -> some View {
+        switch study.topic {
+        case .anatomy:
+            AnatomyStudy(libraries: libraries, drug: drug, anatomy: anatomy, wide: wide,
+                         layer: $study.layer, selection: $study.region, targetID: $study.focusedTarget,
+                         system: $study.system, closeUp: $study.closeUp,
+                         siteAnchor: $study.siteAnchor, scroll: scroll, read: read)
+                .onChange(of: study.focusedTarget) {
+                    // An explicit map target supersedes a previous pathway focus.
+                    guard let target = anatomy.targets.first(where: { $0.id == study.focusedTarget }) else { return }
+                    study.branch = nil
+                    study.step = libraries.atlas.pathwaySteps(for: drugID)
+                        .first { $0.claims.contains { $0.id == target.claimID } }?.id
+                    study.isGuide = false
+                }
+        case .pathway:
+            MechanismStudy(libraries: libraries, drug: drug, anatomy: anatomy, study: $study, read: read)
+        case .kinetics:
+            PharmacokineticsStudy(library: libraries.kinetics, drug: drug, study: $study)
+        case .molecule:
+            MoleculePanel(record: plate, state: $study.molecule)
+        case .evidence:
+            EvidenceIndex(libraries: libraries, drug: drug, anatomy: anatomy, study: $study, read: read)
+        }
+    }
+
+    private func read(_ route: ReaderRoute) {
+        study.readerPath = [route]
+        study.readerAnchor = nil
+        study.sourceURL = nil
+        study.reading = true
+    }
+}
+
+/// Place the student's last selection first when opening this topic. Keep the
+/// order fixed while reading so selecting a step doesn't move the controls.
+private struct MechanismStudy: View {
+    let libraries: StudyLibraries
+    let drug: Drug
+    let anatomy: DrugAnatomy
+    @Binding var study: StudySnapshot
+    let read: (ReaderRoute) -> Void
+    @State private var guideFirst: Bool
+
+    init(libraries: StudyLibraries, drug: Drug, anatomy: DrugAnatomy, study: Binding<StudySnapshot>,
+         read: @escaping (ReaderRoute) -> Void) {
+        self.libraries = libraries
+        self.drug = drug
+        self.anatomy = anatomy
+        _study = study
+        self.read = read
+        _guideFirst = State(initialValue: study.wrappedValue.isGuide)
+    }
+
+    var body: some View {
+        if guideFirst { GuideStudy(guide: libraries.guide, study: $study) }
+        Text(drug.summary).font(.body).fixedSize(horizontal: false, vertical: true)
+        let initial = anatomy.targets.first { $0.id == study.focusedTarget }?.claimID
+        PathwayStudy(atlas: libraries.atlas, drugID: drug.id, anatomy: anatomy, openRegion: { organ in
+            study.region = organ
+            study.layer = .humanEffect
+            study.closeUp = false
+            study.system = nil
+            study.siteAnchor = nil
+            study.isGuide = false
+            study.topic = .anatomy
+        }, initialClaim: initial, obscured: study.reading, read: read,
+           selected: $study.step, branch: $study.branch, isGuide: $study.isGuide)
+        if !guideFirst { GuideStudy(guide: libraries.guide, study: $study) }
     }
 }
 
@@ -168,12 +245,26 @@ private struct EvidenceIndex: View {
     private var atlas: Atlas { libraries.atlas }
     let drug: Drug
     let anatomy: DrugAnatomy
+    @Binding var study: StudySnapshot
     let read: (ReaderRoute) -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             BookLabel(text: drug.collections.joined(separator: " · ")).foregroundStyle(Color.atlasGreen)
             Text(drug.name).font(.system(.title, design: .serif, weight: .medium))
+            if let selection = study.sourceURL,
+               let source = anatomy.reviewSources.first(where: { $0.url == selection }) {
+                VStack(alignment: .leading, spacing: 6) {
+                    BookLabel(text: "Selected source").foregroundStyle(Color.atlasGreen)
+                    Link(source.title, destination: source.url).font(.headline)
+                }.frame(maxWidth: .infinity, alignment: .leading).padding(14).studyCard()
+            }
+            if let last = study.readerPath.last {
+                Button { study.reading = true } label: {
+                    Label("Continue reading · " + title(last), systemImage: "book")
+                        .multilineTextAlignment(.leading).frame(minHeight: 44)
+                }.buttonStyle(.borderless).accessibilityIdentifier("continue-reader")
+            }
             Text(drug.summary)
             if let record = libraries.research.entry(for: drug.id) {
                 ResearchDisclosure(record: record, anatomy: anatomy, guide: libraries.guide, drugID: drug.id)
@@ -213,6 +304,15 @@ private struct EvidenceIndex: View {
                     ForEach(anatomy.reviewSources, id: \.url) { Link($0.title, destination: $0.url) }
                 }.font(.callout).frame(maxWidth: .infinity, alignment: .leading).padding(.top, 8)
             }
+        }
+    }
+
+    private func title(_ last: ReaderRoute) -> String {
+        switch last {
+        case .node(let id): return atlas.label(id)
+        case .claim(let id):
+            guard let claim = atlas.claims[id] else { return "Evidence" }
+            return atlas.label(claim.from) + " " + claim.predicate + " " + atlas.label(claim.to)
         }
     }
 }

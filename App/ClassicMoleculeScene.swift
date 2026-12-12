@@ -1,4 +1,5 @@
 #if os(iOS)
+import AtlasCore
 import SceneKit
 import SwiftUI
 

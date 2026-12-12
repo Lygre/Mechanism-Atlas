@@ -261,6 +261,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "aclidinium-bromide": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Sustained airway opening in COPD",
+      "detail": "Studies of inhaled aclidinium in chronic obstructive pulmonary disease found improved lung function for 12 hours after one inhalation. Peak improvement in forced expiratory volume was similar on the first day and at week twelve.",
+      "source": {
+        "title": "DailyMed · Tudorza Pressair · 2022-08-01 · SPL v2",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f92cceb-a63f-4470-99b6-56179d98f10f"
+      },
+      "locator": "Clinical Studies §14 · trials B, C and D"
+    }
+  ],
   "acotiamide": [
     {
       "region": "gut",
@@ -317,6 +331,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "agomelatine": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Earlier timing of the circadian rhythm",
+      "detail": "In eight healthy young men, evening oral agomelatine, studied as S-20098, advanced the onset of endogenous melatonin secretion in dim light compared with placebo. The fall in core body temperature also occurred earlier.",
+      "source": {
+        "title": "Agomelatine · PubMed 9140018 (1997)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9140018/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "alaproclate": [
     {
       "region": "brain",
@@ -357,6 +385,34 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/31124836/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "alfentanil": [
+    {
+      "region": "heart",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Heart rate during combined anesthesia",
+      "detail": "In 31 patients having laryngeal surgery with alfentanil and etomidate, both heart rate and systolic pressure fell at some measurements. Other medications and the anesthetic procedure limit attribution to alfentanil.",
+      "source": {
+        "title": "Alfentanil · PubMed 6135369 (1983)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6135369/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "alfuzosin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Reduced urinary symptoms",
+      "detail": "In three 12-week studies of benign prostatic enlargement, men assigned to oral extended-release alfuzosin showed greater reductions in urinary symptom scores than those assigned to placebo.",
+      "source": {
+        "title": "DailyMed · Alfuzosin Hydrochloride · 2026-11-16 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60685615-e075-a80a-e063-6294a90a919d"
+      },
+      "locator": "Clinical Studies §14 · Table 5"
     }
   ],
   "alimemazine": [
@@ -469,6 +525,48 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "alprazolam": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Anxiety symptoms over four weeks",
+      "detail": "In blinded studies of oral alprazolam for anxiety, patients and clinicians rated symptoms as improved more with alprazolam than placebo. The studies measured short-term responses over four weeks.",
+      "source": {
+        "title": "DailyMed · Alprazolam · 2026-11-16 · SPL v22",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7538d0d0-346e-4c3e-8f7a-c1cac8ec8ed3"
+      },
+      "locator": "Clinical Studies §14.1 · generalized anxiety disorder"
+    }
+  ],
+  "alvimopan": [
+    {
+      "region": "gut",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Return of bowel function after surgery",
+      "detail": "Postoperative studies tracked when patients both tolerated solid food and had a bowel movement. Recovery on this combined measure occurred earlier with oral alvimopan than placebo, alongside early feeding and mobilization.",
+      "source": {
+        "title": "DailyMed · Alvimopan · 2026-10-26 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10e39d3b-8621-16f8-e063-6294a90a254e"
+      },
+      "locator": "Clinical Studies §14 · GI2 recovery endpoint, Figures 1 and 2"
+    }
+  ],
+  "amantadine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Fewer troublesome involuntary movements",
+      "detail": "An eight-week trial enrolled 83 people with Parkinson disease and levodopa-induced dyskinesia. Extended-release amantadine improved dyskinesia ratings and increased time when levodopa was working without troublesome movements compared with placebo.",
+      "source": {
+        "title": "Amantadine · PubMed 25650051 (2015)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25650051/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "ambenonium": [
     {
       "region": "systemic",
@@ -488,7 +586,7 @@
       "region": "heart",
       "outcome": "physiological",
       "kind": "clinicalStudy",
-      "title": "Fewer prolonged gaps between heartbeats",
+      "title": "Shorter sinus pauses",
       "detail": "In 15 patients with symptomatic sinus node dysfunction, monitoring showed more heartbeats over 24 hours and shorter sinus pauses during oral amezinium treatment. Observation lasted from one to 40 weeks.",
       "source": {
         "title": "Amezinium metilsulfate · PubMed 9253693 (1997)",
@@ -509,6 +607,34 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/9347672/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "amobarbital": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Testing brain dominance before epilepsy surgery",
+      "detail": "In a retrospective series, 18 patients underwent the Wada test with intracarotid amobarbital before epilepsy surgery. Clinicians could identify hemispheric dominance for language in 94.4% and for memory in 77.7%.",
+      "source": {
+        "title": "Amobarbital · PubMed 24252808 (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24252808/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "amoxapine": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Seizures in acute overdose",
+      "detail": "Two poison centers received reports of 33 amoxapine overdoses over 18 months. Seizures occurred in 36.4% of those reports. This selected group cannot estimate risk during prescribed treatment.",
+      "source": {
+        "title": "Amoxapine · PubMed 6876345 (1983)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6876345/"
+      },
+      "locator": "Abstract · clinical presentation"
     }
   ],
   "anileridine": [
@@ -539,6 +665,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "apraclonidine": [
+    {
+      "region": "eye",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Pressure inside the eye",
+      "detail": "The label describes a fall in intraocular pressure beginning within an hour after a single application of 1% apraclonidine eye drops. The largest decrease usually occurred three to five hours after application.",
+      "source": {
+        "title": "DailyMed · IOPIDINE 1% · 2026-05-08 · SPL v4",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f18845-ccde-8678-e063-6294a90a3374"
+      },
+      "locator": "Clinical Pharmacology · onset and peak effect"
+    }
+  ],
   "arbutamine": [
     {
       "region": "heart",
@@ -551,6 +691,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/7594028/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "arformoterol": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Improved expiratory volume in COPD",
+      "detail": "Two 12-week studies in adults with chronic obstructive pulmonary disease found that inhaled arformoterol improved forced expiratory volume measured across the twelve hours after treatment. The benefit over placebo persisted through week twelve.",
+      "source": {
+        "title": "DailyMed · Arformoterol Tartrate · 2026-12-05 · SPL v4",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9572582e-8cc2-4d3d-b9dc-c2b8159d71d8"
+      },
+      "locator": "Clinical Studies §14.1 · trials A and B"
     }
   ],
   "aticaprant": [
@@ -617,6 +771,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/21265936/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "atracurium": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Onset of muscle paralysis",
+      "detail": "The label reports that intravenous atracurium typically produces maximum neuromuscular block within three to five minutes under the described anesthesia conditions. Greater exposure produced a faster onset and longer maximum effect.",
+      "source": {
+        "title": "DailyMed · Atracurium Besylate · 2024-12-04 · SPL v5",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe90ee2-fe9e-421f-9e54-2961085d3b12"
+      },
+      "locator": "Clinical Pharmacology · neuromuscular blockade"
     }
   ],
   "baclofen": [
@@ -689,6 +857,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "benzatropine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Movement symptoms caused by medication",
+      "detail": "In a controlled trial for drug-induced extrapyramidal symptoms, benzatropine, also called benztropine, had similar symptomatic effects to amantadine. Investigators reported more adverse effects with benzatropine.",
+      "source": {
+        "title": "Benzatropine · PubMed 5066 (1976)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5066/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "benzoctamine": [
     {
       "region": "lung",
@@ -699,6 +881,20 @@
       "source": {
         "title": "Benzoctamine · PubMed 6107057 (1980)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/6107057/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "benzphetamine": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Subjective stimulant effects",
+      "detail": "In a study of 18 volunteers trained to distinguish stimulant effects from placebo, the higher benzphetamine exposure increased ratings of activity and drug liking. The lower exposure did not increase these ratings.",
+      "source": {
+        "title": "Benzphetamine · PubMed 3146764 (1988)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3146764/"
       },
       "locator": "Abstract · study findings"
     }
@@ -785,6 +981,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "bretylium": [
+    {
+      "region": "vessels",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Hypotension during arrhythmia treatment",
+      "detail": "In a blinded study of 302 patients with refractory ventricular tachycardia or fibrillation and unstable circulation, hypotension was more frequent in the bretylium group than in either amiodarone group.",
+      "source": {
+        "title": "Bretylium · PubMed 7586312 (1995)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7586312/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "brexanolone": [
     {
       "region": "systemic",
@@ -795,6 +1005,34 @@
       "source": {
         "title": "Brexanolone · PubMed 30177236 (2018)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30177236/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "brimonidine": [
+    {
+      "region": "eye",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Lower intraocular pressure",
+      "detail": "In patients with open-angle glaucoma or ocular hypertension, brimonidine 0.1% eye drops lowered intraocular pressure by approximately 2 to 6 mm Hg in the studies summarized in the label.",
+      "source": {
+        "title": "DailyMed · Brimonidine Tartrate · 2026-10-20 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146be56d-ba0f-448a-b3b1-61a16c59ae4b"
+      },
+      "locator": "Clinical Studies §14 · intraocular pressure"
+    }
+  ],
+  "bromazepam": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Daytime drowsiness",
+      "detail": "An open study of 35 psychiatric inpatients with marked anxiety reported occasional daytime sleepiness and fatigue during bromazepam treatment. The lack of a placebo arm limits attribution.",
+      "source": {
+        "title": "Bromazepam · PubMed 6124935 (1982)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6124935/"
       },
       "locator": "Abstract · study findings"
     }
@@ -869,6 +1107,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "buspirone": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Motor symptoms during anxiety treatment",
+      "detail": "In a small study of anxiety in Parkinson disease, 9 of 17 people assigned to buspirone had adverse events consistent with worsening motor function. Many participants also used antidepressants or other anxiety medicines.",
+      "source": {
+        "title": "Buspirone · PubMed 33070009 (2020)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33070009/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "butalbital": [
     {
       "region": "brain",
@@ -897,6 +1149,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "butorphanol": [
+    {
+      "region": "systemic",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Pain relief depends on injection route",
+      "detail": "The label describes onset of analgesia within minutes after intravenous butorphanol and within 15 minutes after intramuscular injection. Peak pain relief occurred within 30 to 60 minutes.",
+      "source": {
+        "title": "DailyMed · Butorphanol Tartrate · 2026-11-16 · SPL v30",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9822ca3f-aee2-46e5-8a96-495400e65d10"
+      },
+      "locator": "Clinical Pharmacology · onset and peak of analgesia"
+    }
+  ],
   "butriptyline": [
     {
       "region": "systemic",
@@ -923,6 +1189,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/22160789/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "butylscopolamine": [
+    {
+      "region": "kidney",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Pain and rescue medication in renal colic",
+      "detail": "A randomized study of 128 patients with imaging-confirmed renal colic found similar use of additional opioid pain relief with continuous intravenous butylscopolamine and placebo. Reported pain also did not differ significantly.",
+      "source": {
+        "title": "Butylscopolamine · PubMed 32949255 (2021)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32949255/"
+      },
+      "locator": "Abstract · study findings"
     }
   ],
   "butyrylfentanyl": [
@@ -981,6 +1261,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "carbachol": [
+    {
+      "region": "eye",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Pupil constriction and intraocular pressure",
+      "detail": "Ophthalmic carbachol contracts muscles in the iris and ciliary body. The prescribing information describes a fall in intraocular pressure while noting uncertainty about the exact mechanism of pressure reduction.",
+      "source": {
+        "title": "DailyMed · MIOSTAT · 2023-02-10 · SPL v12",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f28d7a56-e079-4a8b-ad81-9a97c780de67"
+      },
+      "locator": "Clinical Pharmacology · ophthalmic effects"
+    }
+  ],
   "carbromal": [
     {
       "region": "skin",
@@ -1021,6 +1315,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/30508965/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "carisoprodol": [
+    {
+      "region": "muscle",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Backache and short-term function",
+      "detail": "In two seven-day studies of adults with acute mechanical low back pain, patients reported greater relief on day three with oral carisoprodol than with placebo. The studies excluded people with chronic back pain.",
+      "source": {
+        "title": "DailyMed · Carisoprodol · 2026-12-03 · SPL v6",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a44a3dfc-a427-4584-a086-4bc0c538b125"
+      },
+      "locator": "Clinical Studies §14 · studies 1 and 2"
     }
   ],
   "cathine": [
@@ -1065,6 +1373,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "cevimeline": [
+    {
+      "region": "gut",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Less dry mouth in Sjögren disease",
+      "detail": "In a six-week trial of 75 adults, 76% in the lower oral cevimeline group reported an improvement in dry mouth compared with 35% on placebo. The higher exposure showed no further advantage on this measure.",
+      "source": {
+        "title": "DailyMed · Evoxac · 2026-11-09 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dac32a9b-05b8-42c2-9a29-d885a9279456"
+      },
+      "locator": "Clinical Studies §14 · trial 1"
+    }
+  ],
   "chloral-hydrate": [
     {
       "region": "brain",
@@ -1087,6 +1409,20 @@
       "source": {
         "title": "Chloral hydrate · PubMed 624775 (1978)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/624775/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "chlordiazepoxide": [
+    {
+      "region": "brain",
+      "outcome": "uncertain",
+      "kind": "caseReport",
+      "title": "Worsening delirium during alcohol withdrawal",
+      "detail": "A 27-year-old woman with alcohol withdrawal became more delirious after receiving chlordiazepoxide. Her delirium cleared after benzodiazepines were stopped. Withdrawal itself can cause delirium, complicating attribution.",
+      "source": {
+        "title": "Chlordiazepoxide · PubMed 35799217 (2022)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35799217/"
       },
       "locator": "Abstract · clinical presentation"
     }
@@ -1187,6 +1523,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "cisatracurium": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Muscle relaxation during induction",
+      "detail": "Studies in 240 adults assessed intravenous cisatracurium with other anesthetics. Clinicians generally rated conditions for placing a breathing tube as good or excellent within two minutes. The ratings reflect the combined anesthetic regimen.",
+      "source": {
+        "title": "DailyMed · Cisatracurium Besylate · 2026-10-14 · SPL v16",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0"
+      },
+      "locator": "Clinical Studies §14 · intubation in adults"
+    }
+  ],
+  "citalopram": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Relapse following initial response",
+      "detail": "In two studies of people who had responded to citalopram for major depression, those who continued oral citalopram had fewer relapses over six months than those switched to placebo. The trials address maintenance after response.",
+      "source": {
+        "title": "DailyMed · Citalopram · 2026-11-11 · SPL v31",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31a18cdf-b0aa-18f5-e054-00144ff8d46c"
+      },
+      "locator": "Clinical Studies §14 · maintenance of response"
+    }
+  ],
   "clenbuterol": [
     {
       "region": "heart",
@@ -1213,6 +1577,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/19465630/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "clobazam": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Reduced drop seizures",
+      "detail": "A randomized study in people aged 2 to 54 with Lennox–Gastaut syndrome assessed clobazam alongside other antiseizure medicines. All three oral clobazam groups had greater reductions in weekly drop seizures than placebo over the twelve-week maintenance period.",
+      "source": {
+        "title": "DailyMed · Clobazam · 2026-11-16 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e28491e5-188e-40c7-9f38-35e87693eedb"
+      },
+      "locator": "Clinical Studies §14 · study 1, Figure 1"
     }
   ],
   "clobenzorex": [
@@ -1243,6 +1621,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "clomipramine": [
+    {
+      "region": "blood",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Decline in all three blood cell lines",
+      "detail": "A 54-year-old man treated for depression developed pancytopenia. His blood counts improved after clomipramine was withdrawn. This case cannot establish the frequency of that reaction.",
+      "source": {
+        "title": "Clomipramine · PubMed 3572384 (1987)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3572384/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "clonazepam": [
+    {
+      "region": "brain",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Changes in depression scores",
+      "detail": "Of 27 patients with major depression or bipolar disorder, 25 remained for assessment. Depression scores fell during clonazepam treatment. Without a concurrent control group the improvement cannot be assigned to clonazepam alone.",
+      "source": {
+        "title": "Clonazepam · PubMed 3279721 (1988)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3279721/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "clonazolam": [
     {
       "region": "brain",
@@ -1267,6 +1673,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/36988452/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "clorazepate": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Seizure frequency during add-on treatment",
+      "detail": "Among 31 patients with persistent seizures despite other anticonvulsants, 12 had fewer seizures after clorazepate was added. Three became seizure-free. Six patients stopped clorazepate because of drowsiness.",
+      "source": {
+        "title": "Clorazepate · PubMed 2889387 (1987)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2889387/"
+      },
+      "locator": "Abstract · study findings"
     }
   ],
   "clotiazepam": [
@@ -1325,6 +1745,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "cyclopentolate": [
+    {
+      "region": "eye",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Temporary loss of near focus",
+      "detail": "Cyclopentolate eye drops dilate the pupil and temporarily paralyze accommodation. The label reports maximum loss of accommodation after 25 to 75 minutes, with near focusing usually recovering over 6 to 24 hours. Pupil dilation can outlast this effect.",
+      "source": {
+        "title": "DailyMed · Cyclogyl · 2024-06-25 · SPL v15",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e"
+      },
+      "locator": "Clinical Pharmacology · cycloplegia and mydriasis"
+    }
+  ],
   "cyclopropylfentanyl": [
     {
       "region": "lung",
@@ -1365,6 +1799,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/7915025/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "darifenacin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Fewer episodes of urge incontinence",
+      "detail": "Three trials of oral darifenacin found greater reductions in weekly episodes of urinary leakage associated with urgency than placebo. The primary assessment was at week twelve.",
+      "source": {
+        "title": "DailyMed · Darifenacin · 2026-02-10 · SPL v10",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e84f1ae3-b9a2-4a15-a299-c75373891cc1"
+      },
+      "locator": "Clinical Studies §14 · Table 4"
     }
   ],
   "decamethonium": [
@@ -1409,6 +1857,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "desflurane": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Early recovery after anesthesia",
+      "detail": "In an outpatient study of 38 adults, patients followed commands after an average of 6.5 minutes with desflurane and 11.1 minutes with isoflurane. Both groups received nitrous oxide. The time to discharge did not differ significantly.",
+      "source": {
+        "title": "DailyMed · Desflurane · 2026-11-27 · SPL v10",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80883017-6797-43b2-a500-36843e7e1aff"
+      },
+      "locator": "Clinical Studies §14 · Table 5"
+    }
+  ],
+  "desipramine": [
+    {
+      "region": "heart",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Blood levels and cardiac conduction",
+      "detail": "In 119 psychiatric patients spanning childhood to adulthood, desipramine and metabolite concentrations correlated only weakly with the PR and QRS intervals on ECG. The authors considered those associations unlikely to be clinically important.",
+      "source": {
+        "title": "Desipramine · PubMed 8340301 (1993)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8340301/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "desoxypipradrol": [
     {
       "region": "muscle",
@@ -1421,6 +1897,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/27359314/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "desvenlafaxine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Short-term depression ratings",
+      "detail": "Four eight-week trials in adults with major depression found greater improvement on the Hamilton depression scale with oral extended-release desvenlafaxine than placebo. Three of the four also found greater global improvement.",
+      "source": {
+        "title": "DailyMed · DESVENLAFAXINE · 2026-11-03 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=643bfe62-7885-4db4-9fff-5d8552b53d14"
+      },
+      "locator": "Clinical Studies §14 · major depressive disorder"
     }
   ],
   "detomidine": [
@@ -1479,6 +1969,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "dextropropoxyphene": [
+    {
+      "region": "liver",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Recurrent jaundice after re-exposure",
+      "detail": "Three patients had episodes of jaundice with upper abdominal pain and chills. Liver injury recurred on re-exposure to dextropropoxyphene, supporting a drug-related cause in these cases.",
+      "source": {
+        "title": "Dextropropoxyphene · PubMed 3957112 (1986)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3957112/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "dezocine": [
     {
       "region": "bladder",
@@ -1507,6 +2011,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "dicyclomine": [
+    {
+      "region": "gut",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Clinical response in irritable bowel syndrome",
+      "detail": "In controlled trials of oral dicyclomine for functional bowel symptoms, 82% of treated patients met the study criterion for a favorable response compared with 55% of placebo recipients.",
+      "source": {
+        "title": "DailyMed · Dicyclomine hydrochloride · 2026-12-07 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=620f72a9-0ce7-7736-e063-6294a90a1b1d"
+      },
+      "locator": "Clinical Studies §14 · controlled trials"
+    }
+  ],
   "diethyl-ether": [
     {
       "region": "peripheralNerves",
@@ -1517,6 +2035,20 @@
       "source": {
         "title": "Diethyl ether · PubMed 8826489 (1996)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8826489/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "diethylpropion": [
+    {
+      "region": "systemic",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Weight change with calorie restriction",
+      "detail": "Among 69 otherwise healthy adults with obesity following a reduced-calorie diet, average weight loss at six months was 9.8% with diethylpropion and 3.2% with placebo. All participants received the drug during the subsequent six months.",
+      "source": {
+        "title": "Diethylpropion · PubMed 19564877 (2009)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19564877/"
       },
       "locator": "Abstract · study findings"
     }
@@ -1559,6 +2091,20 @@
       "source": {
         "title": "Dihexyverine · PubMed 13944939 (1962)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/13944939/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "dihydrocodeine": [
+    {
+      "region": "systemic",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Jaw pain after oral surgery",
+      "detail": "A blinded single-dose trial in 100 patients found no significant overall difference in pain relief between dihydrocodeine and floctafenine. The subgroup with more severe pain reported greater relief with dihydrocodeine.",
+      "source": {
+        "title": "Dihydrocodeine · PubMed 412800 (1977)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/412800/"
       },
       "locator": "Abstract · study findings"
     }
@@ -1645,6 +2191,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "diphenhydramine": [
+    {
+      "region": "heart",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Slowed ventricular conduction after overdose",
+      "detail": "In a 13-month-old child with suspected tablet ingestion, the QRS duration doubled from 65 to 130 milliseconds. The ECG changes were consistent with sodium channel blockade during overdose.",
+      "source": {
+        "title": "Diphenhydramine · PubMed 22158278 (2011)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22158278/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "diphenidol": [
     {
       "region": "brain",
@@ -1673,6 +2233,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "dipivefrine": [
+    {
+      "region": "eye",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Fall in intraocular pressure",
+      "detail": "Eye pressure fell after two weeks of dipivefrine treatment in a study of two groups of 30 eyes each. The largest change occurred with combination therapy, limiting attribution to dipivefrine alone.",
+      "source": {
+        "title": "Dipivefrine · PubMed 8531459 (1995)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8531459/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "distigmine": [
     {
       "region": "brain",
@@ -1687,6 +2261,60 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "dobutamine": [
+    {
+      "region": "heart",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "More blood pumped per beat",
+      "detail": "In patients with depressed cardiac function, intravenous dobutamine increased cardiac output. Stroke volume usually increased without a large increase in heart rate, although some patients developed tachycardia.",
+      "source": {
+        "title": "DailyMed · Dobutamine in Dextrose · 2026-11-06 · SPL v30",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9943a961-3b50-4847-8a84-d8414ce38daa"
+      },
+      "locator": "Clinical Pharmacology · cardiac output"
+    }
+  ],
+  "donepezil": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Cognitive scores over 24 weeks",
+      "detail": "In people with mild to moderate Alzheimer disease, changes in cognitive scores favored oral donepezil by an average of 2.8 and 3.1 ADAS-Cog points over placebo at two exposures. The clinical advantage of the higher exposure over the lower was unclear.",
+      "source": {
+        "title": "DailyMed · Donepezil Hydrochloride · 2026-09-11 · SPL v24",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693"
+      },
+      "locator": "Clinical Studies §14 · mild to moderate disease, 24-week assessment"
+    }
+  ],
+  "dopamine": [
+    {
+      "region": "heart",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Cardiac response to infusion",
+      "detail": "The intravenous dopamine label describes stimulation of cardiac β₁ receptors as infusion exposure increases, raising heart rate and contractility. The onset of cardiovascular action is within five minutes.",
+      "source": {
+        "title": "DailyMed · Dopamine Hydrochloride · 2026-10-28 · SPL v7",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=460906f7-b532-4ddb-a799-ad7b50488143"
+      },
+      "locator": "Clinical Pharmacology §12.2 · pharmacodynamics"
+    },
+    {
+      "region": "vessels",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Vasoconstriction at higher exposure",
+      "detail": "As the dopamine infusion rate rises, vascular α₁ receptor activation becomes prominent. Narrowing of blood vessels contributes to the increase in blood pressure described in the prescribing information.",
+      "source": {
+        "title": "DailyMed · Dopamine Hydrochloride · 2026-10-28 · SPL v7",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=460906f7-b532-4ddb-a799-ad7b50488143"
+      },
+      "locator": "Clinical Pharmacology §12.2 · pharmacodynamics"
+    }
+  ],
   "dopexamine": [
     {
       "region": "heart",
@@ -1697,6 +2325,20 @@
       "source": {
         "title": "Dopexamine · PubMed 8850384 (1995)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8850384/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "dosulepin": [
+    {
+      "region": "heart",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Greater variation in QT intervals",
+      "detail": "In 28 psychiatric outpatients receiving dosulepin, QT intervals varied more between ECG leads than in 37 healthy controls. Greater dispersion correlated with higher plasma dosulepin concentrations. These measurements do not establish arrhythmia rates.",
+      "source": {
+        "title": "Dosulepin · PubMed 15311996 (2004)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15311996/"
       },
       "locator": "Abstract · study findings"
     }
@@ -1715,6 +2357,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "doxapram": [
+    {
+      "region": "lung",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Deeper breathing after intravenous exposure",
+      "detail": "The label describes respiratory stimulation beginning 20 to 40 seconds after intravenous injection, with peak effect at one to two minutes. The volume of each breath increases, with a smaller rise in breathing frequency.",
+      "source": {
+        "title": "DailyMed · DOXAPRAM HYDROCHLORIDE · 2025-01-08 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=954859c0-a121-34d6-e053-2a95a90a1e19"
+      },
+      "locator": "Clinical Pharmacology · respiratory stimulation"
+    }
+  ],
+  "doxazosin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Improved peak urinary flow",
+      "detail": "In a study of oral doxazosin for prostate enlargement, maximum urinary flow rose by 0.8 mL/s after one week in 173 treated patients. Flow fell by 0.5 mL/s in 41 placebo recipients.",
+      "source": {
+        "title": "DailyMed · Doxazosin · 2026-12-04 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61d56785-637c-c0cf-e063-6294a90a33f8"
+      },
+      "locator": "Clinical Studies §14 · benign prostatic hyperplasia"
+    }
+  ],
   "doxefazepam": [
     {
       "region": "brain",
@@ -1725,6 +2395,20 @@
       "source": {
         "title": "Doxefazepam · PubMed 6483162 (1984)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/6483162/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "doxepin": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Less awake time after falling asleep",
+      "detail": "In a randomized trial of oral therapy for primary insomnia, 109 people completed eight weeks. Sleep recordings showed an average of 80 minutes awake after sleep onset with doxepin and 133 minutes with zolpidem.",
+      "source": {
+        "title": "Doxepin · PubMed 38123719 (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38123719/"
       },
       "locator": "Abstract · study findings"
     }
@@ -1751,6 +2435,34 @@
       "source": {
         "title": "Doxylamine · PubMed 25661472 (2015)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25661472/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "ecothiopate": [
+    {
+      "region": "eye",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Pupil constriction after eye drops",
+      "detail": "In ten healthy volunteers, pupillometry showed that echothiophate eye drops constricted the pupil both alone and after dilation with homatropine. The pupil’s light reflex remained weak after homatropine despite the smaller pupil.",
+      "source": {
+        "title": "Ecothiopate · PubMed 2748511 (1989)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2748511/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "edrophonium": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "caseReport",
+      "title": "Voice change during a diagnostic challenge",
+      "detail": "A 65-year-old woman with hoarseness from laryngeal myasthenia gravis had a clearer voice after intravenous edrophonium. A sound spectrogram documented the change during the diagnostic test.",
+      "source": {
+        "title": "Edrophonium · PubMed 28379106 (2017)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28379106/"
       },
       "locator": "Abstract · clinical presentation"
     }
@@ -1797,6 +2509,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "enflurane": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Analgesia and drowsiness during labor",
+      "detail": "Twenty women inhaled enflurane and a nitrous oxide–oxygen mixture in randomized order during the first stage of labor. Each woman rated pain and drowsiness. On average, pain was lower and drowsiness higher with enflurane.",
+      "source": {
+        "title": "Enflurane · PubMed 6696214 (1984)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6696214/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "ephedrine": [
+    {
+      "region": "vessels",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Blood pressure during anesthesia",
+      "detail": "The injection label summarizes 14 studies reporting higher blood pressure after ephedrine during anesthesia. Nine investigated neuraxial anesthesia for cesarean delivery, limiting generalization to other settings.",
+      "source": {
+        "title": "DailyMed · EPHEDRINE SULFATE · 2026-11-09 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fdf6df2-599c-537f-e063-6294a90a7558"
+      },
+      "locator": "Clinical Studies · anesthesia-related hypotension"
+    }
+  ],
   "esmethadone": [
     {
       "region": "brain",
@@ -1809,6 +2549,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/38917366/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "estazolam": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Falling asleep and staying asleep",
+      "detail": "In three seven-night trials of adults with chronic insomnia, the higher oral estazolam regimen consistently improved self-reported time to fall asleep, sleep duration and awakenings compared with placebo.",
+      "source": {
+        "title": "DailyMed · Estazolam · 2024-06-30 · SPL v23",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1e3b4bf-22e9-430a-a768-4d86ae886c9e"
+      },
+      "locator": "Clinical Studies · controlled trials in adult outpatients"
     }
   ],
   "etamivan": [
@@ -2073,6 +2827,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "fenoldopam": [
+    {
+      "region": "vessels",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Blood pressure during infusion",
+      "detail": "In hospitalized patients with a hypertensive crisis, intravenous fenoldopam controlled blood pressure by the end of the maintenance infusion. Changes in pressure did not differ significantly from those with sodium nitroprusside.",
+      "source": {
+        "title": "Fenoldopam · PubMed 1967592 (1990)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1967592/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "fenoterol": [
     {
       "region": "lung",
@@ -2143,6 +2911,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "fesoterodine": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Daily urge incontinence episodes",
+      "detail": "In a twelve-week study of adults with overactive bladder, episodes of urge incontinence fell by an average of 2.06 and 2.27 per day with two oral extended-release fesoterodine regimens, compared with 1.20 per day with placebo.",
+      "source": {
+        "title": "DailyMed · Fesoterodine fumarate · 2026-11-23 · SPL v4",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5e6e146-d39a-471c-e053-2995a90a7538"
+      },
+      "locator": "Clinical Studies §14.1 · Table 10, study 1"
+    }
+  ],
   "filorexant": [
     {
       "region": "brain",
@@ -2153,6 +2935,20 @@
       "source": {
         "title": "Filorexant · PubMed 26979830 (2016)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26979830/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "flavoxate": [
+    {
+      "region": "bladder",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Involuntary bladder contractions",
+      "detail": "A four-week randomized trial in 27 patients with unstable bladder found better control of involuntary detrusor contractions at the higher of two flavoxate doses. Symptom improvement was similar in the two groups.",
+      "source": {
+        "title": "Flavoxate · PubMed 3044876 (1988)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3044876/"
       },
       "locator": "Abstract · study findings"
     }
@@ -2227,6 +3023,76 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "flunitrazepam": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Sedation during alcohol withdrawal delirium",
+      "detail": "In an open study of 25 patients with withdrawal delirium, sedation began on average 13 minutes after intravenous flunitrazepam infusion started. The study lacked a control group.",
+      "source": {
+        "title": "Flunitrazepam · PubMed 8214408 (1993)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8214408/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "flurazepam": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Changes in sleep stages",
+      "detail": "In nine poor sleepers averaging 61 years of age, sleep recordings showed about 45 minutes more sleep during flurazepam treatment, largely in stage 2. Slow-wave sleep declined. Some effects persisted after treatment ended.",
+      "source": {
+        "title": "Flurazepam · PubMed 6733001 (1984)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6733001/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "fluvoxamine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Obsessive-compulsive symptoms in adults",
+      "detail": "Among adults who completed two studies, clinicians rated 43% receiving oral fluvoxamine as much or very much improved compared with 12% receiving placebo. The analysis included 120 fluvoxamine recipients and 134 placebo recipients.",
+      "source": {
+        "title": "DailyMed · Fluvoxamine Maleate · 2026-10-26 · SPL v18",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9972efbb-46cd-45b7-b71c-35032311b70c"
+      },
+      "locator": "Clinical Studies · Table 6, pooled adult OCD trials"
+    }
+  ],
+  "formoterol": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Bronchodilation in COPD",
+      "detail": "A 12-week study enrolled 351 adults with chronic obstructive pulmonary disease. Serial measurements of forced expiratory volume over twelve hours showed greater bronchodilation with nebulized formoterol than with placebo.",
+      "source": {
+        "title": "DailyMed · Formoterol Fumarate · 2026-12-05 · SPL v5",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=303479a7-80fb-1f6d-e063-6394a90abbda"
+      },
+      "locator": "Clinical Studies §14.1 · adult COPD trial"
+    }
+  ],
+  "fospropofol": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Time within a sedation target",
+      "detail": "During mechanical ventilation, patients receiving continuous fospropofol infusion spent a median of 83% of the observed time within the target sedation range without rescue medication. The propofol group had the same median.",
+      "source": {
+        "title": "Fospropofol · PubMed 38493706 (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38493706/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "furanylfentanyl": [
     {
       "region": "lung",
@@ -2267,6 +3133,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/19346160/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "galantamine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Memory and cognition in Alzheimer disease",
+      "detail": "In a 21-week Alzheimer disease trial, the two higher oral galantamine regimens improved average ADAS-Cog change scores by 3.3 and 3.6 points relative to placebo. This scale includes memory, attention, language and other tasks.",
+      "source": {
+        "title": "DailyMed · Galantamine · 2026-12-03 · SPL v16",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56f365e5-0a23-4f69-e054-00144ff8d46c"
+      },
+      "locator": "Clinical Studies §14 · cognitive assessment at 21 weeks"
     }
   ],
   "gallamine": [
@@ -2311,6 +3191,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "glycopyrronium": [
+    {
+      "region": "skin",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Reduced underarm sweating",
+      "detail": "In an open extension for patients aged nine years and older with primary axillary hyperhidrosis, sweat production after 44 weeks of topical glycopyrronium was 71% below the original trial baseline. The extension had no placebo arm.",
+      "source": {
+        "title": "Glycopyrronium · PubMed 31111409 (2019)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31111409/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "guanabenz": [
     {
       "region": "vessels",
@@ -2351,6 +3245,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/1104667/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "guanfacine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "ADHD ratings in children and adolescents",
+      "detail": "In two short-term studies of patients aged 6 to 17 years, oral extended-release guanfacine alone reduced total ADHD symptom scores more than placebo. Investigators measured change on the ADHD Rating Scale IV.",
+      "source": {
+        "title": "DailyMed · Intuniv · 2026-11-25 · SPL v45",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b972af81-3a37-40be-9fe1-3ddf59852528"
+      },
+      "locator": "Clinical Studies §14 · studies 1 and 2"
     }
   ],
   "halazepam": [
@@ -2461,6 +3369,34 @@
       "locator": "Abstract · clinical studies summarized in a review"
     }
   ],
+  "homatropine": [
+    {
+      "region": "eye",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Pain after a corneal abrasion",
+      "detail": "In a blinded trial of 40 adults, pain scores over 24 hours did not differ significantly between homatropine and placebo eye drops after mechanical corneal injury. The small sample leaves uncertainty about the size of any benefit.",
+      "source": {
+        "title": "Homatropine · PubMed 21143399 (2010)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21143399/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "hydrocodone": [
+    {
+      "region": "systemic",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Fatal toxicity after excessive exposure",
+      "detail": "A five-year-old child died after accidentally receiving high doses of hydrocodone. The report identified reduced CYP2D6 activity and concurrent clarithromycin and valproate as possible contributors to impaired clearance.",
+      "source": {
+        "title": "Hydrocodone · PubMed 20837591 (2010)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20837591/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "hydroxyamfetamine": [
     {
       "region": "eye",
@@ -2471,6 +3407,20 @@
       "source": {
         "title": "Hydroxyamfetamine · PubMed 2368823 (1990)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/2368823/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "hydroxyzine": [
+    {
+      "region": "eye",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Eye symptoms during ragweed season",
+      "detail": "In a randomized study of 43 ragweed-sensitive participants, those receiving hydroxyzine had more days with absent or mild eye symptoms than those receiving placebo. Sneezing and nasal discharge also improved.",
+      "source": {
+        "title": "Hydroxyzine · PubMed 365920 (1979)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/365920/"
       },
       "locator": "Abstract · study findings"
     }
@@ -2609,6 +3559,34 @@
       "locator": "Abstract · trials summarized in a review"
     }
   ],
+  "imipramine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Response in severe depression",
+      "detail": "A blinded trial in 167 hospitalized patients with major depression and melancholia found similar response rates on two depression scales with imipramine and venlafaxine. Among responders on the Hamilton scale, improvement began sooner with venlafaxine.",
+      "source": {
+        "title": "Imipramine · PubMed 9023787 (1996)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9023787/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "indacaterol": [
+    {
+      "region": "lung",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Airflow the day after inhalation",
+      "detail": "In a 28-day trial in persistent asthma, forced expiratory volume in one second was 0.15 to 0.23 liters higher with inhaled indacaterol than with placebo just before dosing on days 14 and 28. The measurements were taken about 24 hours after the preceding dose.",
+      "source": {
+        "title": "Indacaterol · PubMed 18219838 (2007)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18219838/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "indanazoline": [
     {
       "region": "vessels",
@@ -2693,6 +3671,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "isocarboxazid": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Dizziness and involuntary muscle jerks",
+      "detail": "Dizziness and myoclonus were the most common unwanted effects in a double-blind trial of isocarboxazid. The investigators reported poorer tolerability at higher doses.",
+      "source": {
+        "title": "Isocarboxazid · PubMed 6222098 (1983)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6222098/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "isoflurane": [
+    {
+      "region": "vessels",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Pressure falls with anesthetic depth",
+      "detail": "The label describes a fall in blood pressure with deeper isoflurane anesthesia. With controlled ventilation and normal arterial carbon dioxide, a faster heart rate can offset the fall in stroke volume and maintain cardiac output.",
+      "source": {
+        "title": "DailyMed · Terrell · 2026-04-13 · SPL v20",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfb26527-c5ab-44d0-9236-24b1600e0db4"
+      },
+      "locator": "Clinical Pharmacology · cardiovascular effects"
+    }
+  ],
   "isometheptene": [
     {
       "region": "systemic",
@@ -2733,6 +3739,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/33497988/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "isoxsuprine": [
+    {
+      "region": "systemic",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Mouth opening in oral submucous fibrosis",
+      "detail": "A randomized study in 40 people with oral submucous fibrosis paired physiotherapy with one of three treatments. Patients receiving oral isoxsuprine could open their mouths farther and reported a greater reduction in burning than those receiving placebo tablets.",
+      "source": {
+        "title": "Isoxsuprine · PubMed 22893038 (2013)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22893038/"
+      },
+      "locator": "Abstract · study findings"
     }
   ],
   "itopride": [
@@ -2861,6 +3881,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "levomilnacipran": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Depression symptoms and daily function",
+      "detail": "Three eight-week studies in adult outpatients with major depression found greater improvement on the Montgomery–Åsberg depression scale with oral levomilnacipran than placebo. Functional impairment scores also improved more with treatment.",
+      "source": {
+        "title": "DailyMed · Fetzima · 2024-04-30 · SPL v33",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f371258d-91b3-4b6a-ac99-434a1964c3af"
+      },
+      "locator": "Clinical Studies §14.1 · studies 1 to 3"
+    }
+  ],
   "lofepramine": [
     {
       "region": "systemic",
@@ -2903,6 +3937,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "lormetazepam": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Rebound shortening of sleep",
+      "detail": "In nine people with poor sleep, lormetazepam increased sleep duration during a three-week treatment period. After the higher of two doses was stopped, sleep duration fell below baseline for up to three nights.",
+      "source": {
+        "title": "Lormetazepam · PubMed 6733001 (1984)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6733001/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "ly2940094": [
     {
       "region": "brain",
@@ -2939,6 +3987,20 @@
       "source": {
         "title": "Lysergic acid diethylamide · PubMed 36266118 (2023)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36266118/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "maprotiline": [
+    {
+      "region": "brain",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Uncertain improvement in depression",
+      "detail": "A double-blind trial in psychiatric outpatients did not show greater improvement in depression with maprotiline than with placebo. The trial also had design limitations that prevented a reliable assessment of anxiety.",
+      "source": {
+        "title": "Maprotiline · PubMed 1102877 (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1102877/"
       },
       "locator": "Abstract · study findings"
     }
@@ -3119,6 +4181,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "mebeverine": [
+    {
+      "region": "gut",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Functional abdominal pain in children",
+      "detail": "In a placebo-controlled study of 115 children aged six to 18, four weeks of mebeverine did not yield a statistically significant advantage in pain response. Clinician ratings of overall severity were also similar.",
+      "source": {
+        "title": "Mebeverine · PubMed 25089264 (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25089264/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "mebutamate": [
     {
       "region": "vessels",
@@ -3129,6 +4205,20 @@
       "source": {
         "title": "Mebutamate · PubMed 14076168 (1963)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/14076168/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "mecamylamine": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Slower brain rhythms and impaired attention",
+      "detail": "In a blinded crossover study of 33 healthy participants, a single oral dose of mecamylamine slowed the EEG and impaired sustained attention, memory and coordination. Nicotine partially reversed these changes.",
+      "source": {
+        "title": "Mecamylamine · PubMed 29319910 (2018)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29319910/"
       },
       "locator": "Abstract · study findings"
     }
@@ -3203,6 +4293,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "melatonin": [
+    {
+      "region": "endocrine",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Earlier melatonin rhythm",
+      "detail": "In a crossover experiment in eight healthy young men, a single evening oral melatonin exposure advanced the timing of endogenous melatonin onset in dim light compared with placebo. Investigators still detected a timing shift the following day.",
+      "source": {
+        "title": "Melatonin · PubMed 9140018 (1997)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9140018/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "melitracen": [
     {
       "region": "peripheralNerves",
@@ -3215,6 +4319,48 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/38805533/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "memantine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Daily activities in Alzheimer disease",
+      "detail": "In a 28-week trial of moderate to severe Alzheimer disease, the change in ability to perform daily activities favored oral memantine by 3.4 points on the modified ADCS-ADL scale. The analysis carried the last observation forward for missing follow-up data.",
+      "source": {
+        "title": "DailyMed · Memantine Hydrochloride · 2026-11-20 · SPL v2",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e"
+      },
+      "locator": "Clinical Studies §14 · study 1, activities of daily living"
+    }
+  ],
+  "mepenzolate": [
+    {
+      "region": "gut",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Acute travelers’ diarrhea",
+      "detail": "In a blinded study of 70 adults with diarrhea, mepenzolate and placebo produced similar stool frequency and recovery rates over 48 hours. Anticholinergic adverse effects occurred in 51% of participants receiving mepenzolate and 14% receiving placebo.",
+      "source": {
+        "title": "Mepenzolate · PubMed 6345649 (1983)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6345649/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "meperidine": [
+    {
+      "region": "gut",
+      "outcome": "adverse",
+      "kind": "labelPharmacology",
+      "title": "Slower movement through the colon",
+      "detail": "The injectable meperidine label describes fewer waves of contraction pushing contents forward through the colon. Increased muscle tone can produce spasm and contribute to constipation.",
+      "source": {
+        "title": "DailyMed · DEMEROL · 2026-07-20 · SPL v38",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975"
+      },
+      "locator": "Clinical Pharmacology §12.2 · gastrointestinal effects"
     }
   ],
   "mephedrone": [
@@ -3285,6 +4431,32 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "meprobamate": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Deep coma during overdose",
+      "detail": "In a hospital series of 50 overdoses involving meprobamate, 25 patients entered deep coma and 16 required assisted ventilation. Other substances may have contributed in some cases. These observations concern overdose.",
+      "source": {
+        "title": "Meprobamate · PubMed 608316 (1977)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/608316/"
+      },
+      "locator": "Abstract · study findings"
+    },
+    {
+      "region": "vessels",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Low blood pressure during overdose",
+      "detail": "Among 50 hospital admissions for overdoses involving meprobamate, 23 patients developed hypotension. The series includes possible mixed exposures and cannot estimate risk at ordinary doses.",
+      "source": {
+        "title": "Meprobamate · PubMed 608316 (1977)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/608316/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "meptazinol": [
     {
       "region": "systemic",
@@ -3311,6 +4483,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/34620686/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "methacholine": [
+    {
+      "region": "lung",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Increased sensitivity to airway narrowing",
+      "detail": "Inhaled methacholine activates muscarinic receptors and narrows the airways. The product label reports a stronger bronchoconstrictor response in patients with asthma than in healthy participants.",
+      "source": {
+        "title": "DailyMed · Provocholine · 2026-07-15 · SPL v30",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8983096-65e6-41f2-8b6f-bbf0a7227307"
+      },
+      "locator": "Clinical Pharmacology §12.1 and §12.2 · bronchoconstriction"
     }
   ],
   "methantheline": [
@@ -3377,6 +4563,20 @@
       "source": {
         "title": "Methocarbamol · PubMed 26469684 (2017)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26469684/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "methohexital": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Sleep after rectal administration",
+      "detail": "In a prospective series of 648 pediatric anesthesia procedures, children fell asleep after a single rectal dose of methohexital on 553 occasions.",
+      "source": {
+        "title": "Methohexital · PubMed 7486084 (1995)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7486084/"
       },
       "locator": "Abstract · study findings"
     }
@@ -3463,6 +4663,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "methyldopa": [
+    {
+      "region": "vessels",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Timing of the blood pressure response",
+      "detail": "The largest decrease in pressure generally occurs four to six hours after oral methyldopa. The label describes a steadier response within 12 to 24 hours once an effective exposure is reached.",
+      "source": {
+        "title": "DailyMed · Methyldopa · 2025-03-28 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e22e1d8-04ec-4b67-92ea-b09c706f2703"
+      },
+      "locator": "Clinical Pharmacology · pharmacokinetics and metabolism"
+    }
+  ],
+  "methylnaltrexone": [
+    {
+      "region": "gut",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Bowel movement after opioid-related constipation",
+      "detail": "In a trial of 154 patients with advanced illness receiving palliative care, 62% and 58% in two subcutaneous methylnaltrexone groups had a bowel movement without rescue treatment within four hours. The placebo rate was 14%.",
+      "source": {
+        "title": "DailyMed · Relistor · 2024-05-01 · SPL v68",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c488fb7c-0a5b-487c-b452-996809d1cb99"
+      },
+      "locator": "Clinical Studies §14.2 · study 4, Figure 1"
+    }
+  ],
   "methylone": [
     {
       "region": "brain",
@@ -3487,6 +4715,20 @@
       "source": {
         "title": "Methylpentynol · PubMed 3512778 (1986)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3512778/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "methylscopolamine": [
+    {
+      "region": "heart",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Increase in heart rate before surgery",
+      "detail": "In patients awaiting elective surgery, heart rate increased by at least 20% in every participant after the second dose of methscopolamine bromide. The authors also observed disturbances of cardiac conduction.",
+      "source": {
+        "title": "Methylscopolamine · PubMed 1120394 (1975)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1120394/"
       },
       "locator": "Abstract · study findings"
     }
@@ -3561,6 +4803,34 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "mianserin": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "clinicalStudy",
+      "title": "Reduced alertness and impaired driving",
+      "detail": "Seventeen healthy volunteers took part in a blinded crossover study. During eight days of mianserin treatment, participants reported daytime drowsiness and fatigue. Driving and tracking performance worsened.",
+      "source": {
+        "title": "Mianserin · PubMed 1546144 (1992)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1546144/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "midodrine": [
+    {
+      "region": "vessels",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Standing systolic pressure",
+      "detail": "In a three-week study of 170 patients, standing systolic pressure one hour after oral midodrine was about 20 mm Hg higher than with placebo. Investigators measured pressure one minute after standing. This endpoint alone cannot establish symptom relief.",
+      "source": {
+        "title": "DailyMed · Midodrine Hydrochloride · 2026-12-07 · SPL v7",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99d4aa03-81f7-4b43-a7b4-4ecc5ad13304"
+      },
+      "locator": "Clinical Pharmacology · three-week controlled study"
+    }
+  ],
   "minaprine": [
     {
       "region": "brain",
@@ -3575,6 +4845,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "mirabegron": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Fewer daily leakage episodes",
+      "detail": "Across three studies of oral extended-release mirabegron for overactive bladder, the reduction in incontinence exceeded placebo by about 0.34 to 0.42 episodes per day. The analysis included participants with leakage at baseline.",
+      "source": {
+        "title": "DailyMed · MIRABEGRON · 2026-11-23 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0562af5d-1a1a-4174-be46-ca37f9d2bdbe"
+      },
+      "locator": "Clinical Studies §14 · Table 13, studies 1 to 3"
+    }
+  ],
   "mitragynine": [
     {
       "region": "systemic",
@@ -3587,6 +4871,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/35285475/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "mivacurium-chloride": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Recovery of muscle response after infusion",
+      "detail": "In anesthetized adults undergoing oral surgery, researchers recorded thumb muscle responses to four pulses delivered to the ulnar nerve. After mivacurium infusion stopped, the fourth response recovered to 70% of the first in about 17 minutes without a reversal drug. This was a partial recovery endpoint.",
+      "source": {
+        "title": "Mivacurium chloride · PubMed 1832920 (1991)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1832920/"
+      },
+      "locator": "Abstract · study findings"
     }
   ],
   "mk-912": [
@@ -3615,6 +4913,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "moclobemide": [
+    {
+      "region": "brain",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Driving and psychomotor performance",
+      "detail": "In a blinded crossover study of 17 healthy volunteers, the investigators detected no impairment on the performance tests with moclobemide relative to placebo. Testing on days one and eight cannot establish safety for every driver.",
+      "source": {
+        "title": "Moclobemide · PubMed 1546144 (1992)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1546144/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "moxisylyte": [
     {
       "region": "reproductive",
@@ -3625,6 +4937,20 @@
       "source": {
         "title": "Moxisylyte · PubMed 8426406 (1993)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8426406/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "moxonidine": [
+    {
+      "region": "vessels",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Reduced arterial pressure over six weeks",
+      "detail": "In a double-blind trial of mild to moderate hypertension, 122 outpatients receiving moxonidine had average reductions of 25.4 mmHg in systolic pressure and 12.4 mmHg in diastolic pressure. The clonidine group had similar reductions.",
+      "source": {
+        "title": "Moxonidine · PubMed 3316304 (1987)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3316304/"
       },
       "locator": "Abstract · study findings"
     }
@@ -3781,6 +5107,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "nalbuphine": [
+    {
+      "region": "systemic",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Onset of pain relief after injection",
+      "detail": "The label describes an onset of action within two to three minutes after intravenous injection and in less than 15 minutes after intramuscular or subcutaneous injection. These intervals refer to onset, and relief can develop further afterward.",
+      "source": {
+        "title": "DailyMed · Nalbuphine Hydrochloride · 2026-11-09 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd621bfa-ce48-4c27-b247-a6d885f70b72"
+      },
+      "locator": "Clinical Pharmacology · onset of action"
+    }
+  ],
   "nalfurafine": [
     {
       "region": "skin",
@@ -3795,6 +5135,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "nalmefene": [
+    {
+      "region": "lung",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Recovery of ventilation during opioid exposure",
+      "detail": "In 24 opioid-experienced volunteers without dependence, injected nalmefene began reversing fentanyl-related respiratory depression within 2.5 to 5 minutes. Mean minute ventilation rose by 4.42 L/min from its lowest value by five minutes in this controlled model.",
+      "source": {
+        "title": "DailyMed · Zurnai · 2026-07-31 · SPL v8",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a59a5847-9fe4-4341-a203-be0a5e6d3e36"
+      },
+      "locator": "Clinical Pharmacology §12.2 · study NAL1004, Figure 1"
+    }
+  ],
   "nalorphine": [
     {
       "region": "lung",
@@ -3807,6 +5161,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/779523/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "naphazoline": [
+    {
+      "region": "vessels",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "High blood pressure after ingestion",
+      "detail": "Five hours after swallowing an antiseptic containing naphazoline, a 32-year-old man had a blood pressure of 166/122 mmHg, a slow pulse and bluish extremities. The report concerns poisoning after ingestion.",
+      "source": {
+        "title": "Naphazoline · PubMed 38155033 (2024)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38155033/"
+      },
+      "locator": "Abstract · clinical presentation"
     }
   ],
   "naphyrone": [
@@ -3835,6 +5203,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/40199329/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "nefazodone": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Short-term depression ratings",
+      "detail": "Two trials of oral nefazodone in outpatients with depression showed better results than placebo on at least three of four symptom and clinical rating measures. The trials followed patients for six to eight weeks.",
+      "source": {
+        "title": "DailyMed · Nefazodone Hydrochloride · 2025-09-04 · SPL v19",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0bd4c34a-4f43-4c84-8b98-1d074cba97d5"
+      },
+      "locator": "Clinical Efficacy Trial Results · studies in outpatients with depression"
     }
   ],
   "nialamide": [
@@ -3921,6 +5303,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "nitrazepam": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Seizure frequency in Lennox–Gastaut syndrome",
+      "detail": "In 14 children treated under a compassionate-use protocol, the median seizure rate fell 41% over the first year relative to a one-month baseline. Sedation and drooling were also reported. The study used each child’s prior seizure rate as the reference.",
+      "source": {
+        "title": "Nitrazepam · PubMed 12657414 (2003)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12657414/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "nomifensine": [
     {
       "region": "brain",
@@ -3991,6 +5387,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "olodaterol": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Airflow over the first three hours",
+      "detail": "Four 48-week trials in people with COPD assessed inhaled olodaterol using repeated spirometry. At weeks 12 and 24, the volume exhaled in one second measured across the first three hours after inhalation improved more with olodaterol than placebo.",
+      "source": {
+        "title": "DailyMed · Striverdi Respimat · 2025-01-03 · SPL v9",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d9a5433-857e-44ea-b3d6-2a400ca0cef5"
+      },
+      "locator": "Clinical Studies §14 · trials 1 to 4, Table 2"
+    }
+  ],
   "opipramol": [
     {
       "region": "brain",
@@ -4001,6 +5411,34 @@
       "source": {
         "title": "Opipramol · PubMed 11199949 (2001)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11199949/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "orciprenaline": [
+    {
+      "region": "lung",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Improved expiratory airflow after inhalation",
+      "detail": "In eight people with symptomatic asthma, inhaled metaproterenol increased forced expiratory volume in one second by a mean peak of 50% above baseline. Minute ventilation did not change despite the improved airflow.",
+      "source": {
+        "title": "Orciprenaline · PubMed 4019949 (1985)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4019949/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "orphenadrine": [
+    {
+      "region": "muscle",
+      "outcome": "therapeutic",
+      "kind": "clinicalStudy",
+      "title": "Fewer muscle cramps in cirrhosis",
+      "detail": "Among 124 patients with cirrhosis and frequent muscle cramps, those receiving orphenadrine for one month reported shorter, less frequent and less painful cramps than those receiving placebo.",
+      "source": {
+        "title": "Orphenadrine · PubMed 31834056 (2020)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31834056/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4047,6 +5485,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "oxazepam": [
+    {
+      "region": "skin",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Blistering following an overdose",
+      "detail": "A 75-year-old patient admitted in a coma after oxazepam ingestion developed blisters on one forearm the next day. The blisters resolved spontaneously. A single case cannot isolate the cause of the skin injury.",
+      "source": {
+        "title": "Oxazepam · PubMed 2231838 (1990)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2231838/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "oxedrine": [
     {
       "region": "muscle",
@@ -4089,6 +5541,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "oxybutynin": [
+    {
+      "region": "bladder",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Storage during bladder filling",
+      "detail": "In patients with involuntary bladder contractions, bladder pressure studies showed higher capacity and fewer uncontrolled detrusor contractions with oxybutynin. The detrusor is the smooth muscle that contracts to empty the bladder.",
+      "source": {
+        "title": "DailyMed · Oxybutynin Chloride · 2026-11-24 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17b67627-4e0b-4042-a341-1573ffb8d19a"
+      },
+      "locator": "Clinical Pharmacology · cystometric studies"
+    }
+  ],
+  "oxymorphone": [
+    {
+      "region": "systemic",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Pain relief after orthopedic surgery",
+      "detail": "In two controlled studies of acute pain after orthopedic surgery, the higher oral oxymorphone regimen provided more total pain relief over eight hours than placebo. The lower regimen met this endpoint in only one trial.",
+      "source": {
+        "title": "DailyMed · Oxymorphone Hydrochloride · 2026-06-29 · SPL v16",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22c7652a-aa16-4fa8-89d9-517e69059068"
+      },
+      "locator": "Clinical Studies §14.1 · orthopedic surgery"
+    }
+  ],
   "oxyphenonium": [
     {
       "region": "lung",
@@ -4113,6 +5593,34 @@
       "source": {
         "title": "p-Fluoro fentanyl · PubMed 40288941 (2025)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40288941/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "pancuronium": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Movement during halothane anesthesia",
+      "detail": "A study of 35 surgical patients assessed movement in a limb isolated from the circulation. The minimum alveolar concentration of halothane was 0.55% with intravenous pancuronium and 0.73% in controls. The movement test cannot establish awareness.",
+      "source": {
+        "title": "Pancuronium · PubMed 574735 (1979)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/574735/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "paraldehyde": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Serum levels and seizure control in newborns",
+      "detail": "In 14 newborns with seizures from birth asphyxia or other causes, serum paraldehyde concentrations after intravenous administration were higher during periods of seizure control than during periods of poor response. This small study reports an association.",
+      "source": {
+        "title": "Paraldehyde · PubMed 3941764 (1986)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3941764/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4145,6 +5653,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "pentazocine": [
+    {
+      "region": "blood",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Loss of mature neutrophils",
+      "detail": "A 46-year-old man developed complete agranulocytosis during pentazocine exposure. The authors reported no predisposing marrow-suppressing treatment. This report cannot establish the frequency of the reaction.",
+      "source": {
+        "title": "Pentazocine · PubMed 6713337 (1984)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6713337/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "pentedrone": [
     {
       "region": "heart",
@@ -4171,6 +5693,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/8937366/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "pentobarbital": [
+    {
+      "region": "blood",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Lactic acidosis linked to the infusion vehicle",
+      "detail": "A 66-year-old man receiving a pentobarbital infusion for refractory status epilepticus developed lactic acidosis. The authors attributed the acidosis to propylene glycol in the formulation. The case does not establish a direct effect of pentobarbital itself.",
+      "source": {
+        "title": "Pentobarbital · PubMed 29472424 (2018)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29472424/"
+      },
+      "locator": "Abstract · clinical presentation"
     }
   ],
   "pentolonium": [
@@ -4215,6 +5751,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "phendimetrazine": [
+    {
+      "region": "vessels",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Blood pressure elevation",
+      "detail": "The label describes an increase in blood pressure among the sympathomimetic effects of oral phendimetrazine. It does not quantify the expected increase for an individual.",
+      "source": {
+        "title": "DailyMed · Phendimetrazine Tartrate · 2026-11-05 · SPL v21",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=467ae7d7-e342-423b-be89-5d38c1abf3c9"
+      },
+      "locator": "Clinical Pharmacology · sympathomimetic activity"
+    }
+  ],
   "phenibut": [
     {
       "region": "brain",
@@ -4257,6 +5807,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "phentermine": [
+    {
+      "region": "systemic",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Change in BMI with lifestyle intervention",
+      "detail": "A retrospective study followed 30 young people with obesity receiving phentermine and lifestyle advice. In 21, BMI expressed relative to the 95th percentile fell by at least 5%. The study had no untreated control group.",
+      "source": {
+        "title": "Phentermine · PubMed 36576420 (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36576420/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "phentolamine": [
+    {
+      "region": "eye",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Near vision after ophthalmic treatment",
+      "detail": "In two trials of presbyopia enrolling 902 adults aged 40 to 64, more eyes gained at least three lines of near vision with phentolamine drops than with vehicle at day eight. The endpoint also required a loss of fewer than five letters of distance vision.",
+      "source": {
+        "title": "DailyMed · Ryzumvi · 2026-10-09 · SPL v9",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96bb1e53-c2cc-4e60-a21a-db0269c371bf"
+      },
+      "locator": "Clinical Studies §14.1 · VEGA-2 and VEGA-3, Table 1"
+    }
+  ],
   "phenylpropanolamine": [
     {
       "region": "heart",
@@ -4285,6 +5863,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "physostigmine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Reversal of central anticholinergic effects",
+      "detail": "Intravenous physostigmine enters the brain and inhibits acetylcholinesterase, prolonging acetylcholine signaling. The label describes reversal of central anticholinergic toxicity, which can include delirium and disorientation.",
+      "source": {
+        "title": "DailyMed · PHYSOSTIGMINE SALICYLATE · 2023-01-09 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+      },
+      "locator": "Clinical Pharmacology · anticholinergic syndrome"
+    }
+  ],
   "pipecuronium-bromide": [
     {
       "region": "muscle",
@@ -4309,6 +5901,20 @@
       "source": {
         "title": "Pipradrol · PubMed 236337 (1975)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/236337/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "pirbuterol": [
+    {
+      "region": "lung",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Bronchodilation after inhalation",
+      "detail": "In 14 adults with asthma, forced expiratory volume in one second rose by an average of 41.2% after inhaled pirbuterol and 25.4% after placebo. Lung function was monitored for six hours.",
+      "source": {
+        "title": "Pirbuterol · PubMed 7910819 (1994)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7910819/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4383,6 +5989,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "pralidoxime": [
+    {
+      "region": "muscle",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Respiratory muscle paralysis",
+      "detail": "The injection label describes relief of respiratory muscle paralysis in organophosphate poisoning. Reactivating inhibited cholinesterase restores acetylcholine breakdown at neuromuscular junctions. The label describes a weaker effect on respiratory depression originating in the brain.",
+      "source": {
+        "title": "DailyMed · Protopam Chloride · 2026-04-01 · SPL v15",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2741d8fd-51c2-46be-880b-99f2b20a6137"
+      },
+      "locator": "Clinical Pharmacology · neuromuscular function"
+    }
+  ],
   "prazepam": [
     {
       "region": "brain",
@@ -4453,6 +6073,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "primidone": [
+    {
+      "region": "kidney",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Crystals in urine after overdose",
+      "detail": "A case report documented crystalluria after primidone overdose. The authors linked crystal formation to the drug’s limited solubility in water and the amount of unchanged drug passing into the urine.",
+      "source": {
+        "title": "Primidone · PubMed 3312932 (1987)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3312932/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "procaterol": [
     {
       "region": "lung",
@@ -4509,6 +6143,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "promethazine": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Sedation after oral administration",
+      "detail": "Promethazine blocks histamine H1 receptors. The oral product label describes sedation and suppression of nausea and vomiting. Clinical effects generally begin within 20 minutes and last four to six hours.",
+      "source": {
+        "title": "DailyMed · Promethazine Hydrochloride · 2026-11-23 · SPL v4",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cee8622-7d59-4794-8e32-54f7aac1d923"
+      },
+      "locator": "Clinical Pharmacology · oral effects"
+    }
+  ],
+  "propafenone": [
+    {
+      "region": "heart",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Delay before recurrent symptomatic arrhythmia",
+      "detail": "In a placebo-controlled trial, oral extended-release propafenone prolonged the time until the first symptomatic recurrence of an atrial rhythm disturbance. Most recurrences were atrial fibrillation. Treatment continued for up to 39 weeks.",
+      "source": {
+        "title": "DailyMed · propafenone hydrochloride · 2026-06-04 · SPL v5",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42"
+      },
+      "locator": "Clinical Studies §14 · Table 3"
+    }
+  ],
   "propanidid": [
     {
       "region": "brain",
@@ -4519,6 +6181,20 @@
       "source": {
         "title": "Propanidid · PubMed 1229120 (1975)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1229120/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "propantheline": [
+    {
+      "region": "gut",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Slower gastric emptying",
+      "detail": "In a crossover study of 13 healthy participants, the stomach took an average of 135 minutes to empty half of a labeled liquid meal after oral propantheline. The corresponding time with placebo was 68 minutes.",
+      "source": {
+        "title": "Propantheline · PubMed 328210 (1977)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/328210/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4593,6 +6269,34 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "protriptyline": [
+    {
+      "region": "lung",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Oxygenation during sleep",
+      "detail": "In a crossover study of five men with obstructive sleep apnea, nighttime oxygenation improved after two weeks of protriptyline. Neither the frequency nor duration of apnea declined significantly at that point.",
+      "source": {
+        "title": "Protriptyline · PubMed 6750396 (1982)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6750396/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "pseudoephedrine": [
+    {
+      "region": "bladder",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Urinary retention in a child",
+      "detail": "A three-year-old boy developed sudden inability to empty his bladder after pseudoephedrine exposure. The report concerns suspected overdose and cannot establish a typical risk during treatment.",
+      "source": {
+        "title": "Pseudoephedrine · PubMed 18365604 (2008)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18365604/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "psilocybin": [
     {
       "region": "brain",
@@ -4603,6 +6307,20 @@
       "source": {
         "title": "Psilocybin · PubMed 41825921 (2026)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41825921/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "pyridostigmine": [
+    {
+      "region": "gut",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Colonic transit in autonomic neuropathy",
+      "detail": "In a pilot study of ten patients with autonomic neuropathy and constipation, oral pyridostigmine improved symptoms in four. Three had faster passage through the colon on the 24-hour transit measurement.",
+      "source": {
+        "title": "Pyridostigmine · PubMed 18622640 (2008)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18622640/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4619,6 +6337,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/10663456/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "quazepam": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Time asleep in the sleep laboratory",
+      "detail": "In a 28-night study of chronic insomnia, oral quazepam shortened sleep latency and reduced time awake on one or more nights. Total sleep time also increased. The label does not claim a uniform effect every night.",
+      "source": {
+        "title": "DailyMed · Quazepam · 2025-10-23 · SPL v17",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7d63f3f-5303-48ab-bce2-35fd62c45799"
+      },
+      "locator": "Clinical Studies §14 · polysomnographic study"
     }
   ],
   "quinupramine": [
@@ -4649,6 +6381,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "reboxetine": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Altered perception of self and surroundings",
+      "detail": "A 50-year-old woman receiving reboxetine for depression experienced depersonalization and derealization after two administrations. The episode resolved quickly when the drug was stopped.",
+      "source": {
+        "title": "Reboxetine · PubMed 12947529 (2003)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12947529/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
   "reproterol": [
     {
       "region": "lung",
@@ -4659,6 +6405,20 @@
       "source": {
         "title": "Reproterol · PubMed 3084954 (1986)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3084954/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "reserpine": [
+    {
+      "region": "brain",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Cocaine dependence trial",
+      "detail": "A placebo-controlled trial detected no significant benefit of reserpine on measures of cocaine dependence. Only 66% of participants completed the 12-week study, limiting interpretation.",
+      "source": {
+        "title": "Reserpine · PubMed 17628352 (2007)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17628352/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4705,6 +6465,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "rivastigmine": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Cognitive test results in Alzheimer disease",
+      "detail": "In a 26-week study of mild to moderate Alzheimer disease, average changes in cognitive scores favored oral rivastigmine by 1.9 ADAS-Cog points in the lower exposure range and 4.9 points in the higher range relative to placebo.",
+      "source": {
+        "title": "DailyMed · Rivastigmine Tartrate · 2026-11-23 · SPL v5",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39aadc39-0f4f-44f7-88de-83a0ea2ac332"
+      },
+      "locator": "Clinical Studies §14 · study 1, cognitive performance"
+    }
+  ],
   "rociverine": [
     {
       "region": "bladder",
@@ -4719,6 +6493,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "rocuronium-bromide": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Spontaneous recovery of the muscle twitch",
+      "detail": "After intravenous rocuronium, adults took a median of 13 minutes to recover from 25% to 75% of the baseline first twitch response. This interval describes part of recovery and cannot establish when neuromuscular function has fully returned.",
+      "source": {
+        "title": "DailyMed · Rocuronium Bromide · 2026-12-04 · SPL v30",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c"
+      },
+      "locator": "Clinical Pharmacology · recovery of neuromuscular transmission"
+    }
+  ],
+  "salmeterol": [
+    {
+      "region": "heart",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Pulse changes after inhalation",
+      "detail": "In ten healthy men, single high inhaled doses of salmeterol produced dose-related changes in pulse rate compared with placebo. Some participants reported an increased awareness of their heartbeat.",
+      "source": {
+        "title": "Salmeterol · PubMed 1349491 (1992)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1349491/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "salvinorin-a": [
     {
       "region": "brain",
@@ -4729,6 +6531,62 @@
       "source": {
         "title": "Salvinorin A · PubMed 23135605 (2013)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23135605/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "scopolamine": [
+    {
+      "region": "gut",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Motion-induced nausea and vomiting",
+      "detail": "In studies of 195 adults at sea or exposed to controlled motion, the scopolamine skin patch reduced the incidence of motion-related nausea and vomiting by 75%. This is a relative reduction in incidence.",
+      "source": {
+        "title": "DailyMed · Scopolamine · 2026-10-14 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=804f580a-a6b9-4dca-b480-be3576682aa9"
+      },
+      "locator": "Clinical Studies §14.1 · prevention of motion sickness"
+    }
+  ],
+  "secbutabarbital": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Performance during sedative exposure",
+      "detail": "In a blinded crossover study of 14 participants with a history of recreational drug use, increasing doses of butabarbital were associated with worsening scores on objective tests of concentration and motor performance.",
+      "source": {
+        "title": "Secbutabarbital · PubMed 12826989 (2003)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12826989/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "secobarbital": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Sleep effects diminish with time",
+      "detail": "Two sleep laboratory studies each enrolled four people with insomnia. During the first three nights, time awake fell 43% below baseline with secobarbital. At two weeks the 14% reduction was no longer statistically significant.",
+      "source": {
+        "title": "Secobarbital · PubMed 185000 (1976)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/185000/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "selegiline": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Subjective alertness in narcolepsy",
+      "detail": "In a four-week study of 21 people with narcolepsy, participants reported an increase in alertness lasting four to eight hours after oral selegiline. These observations apply to the regimen studied in narcolepsy.",
+      "source": {
+        "title": "Selegiline · PubMed 3120270 (1987)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3120270/"
       },
       "locator": "Abstract · study findings"
     }
@@ -4759,6 +6617,48 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "sevoflurane": [
+    {
+      "region": "vessels",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Blood pressure in pediatric anesthesia",
+      "detail": "In 90 infants and children under inhaled sevoflurane anesthesia at one minimum alveolar concentration, systolic pressure fell by 15% to 20% from awake levels. The study reported no hypotension requiring immediate treatment.",
+      "source": {
+        "title": "DailyMed · Sevoflurane · 2026-06-02 · SPL v6",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c808afe1-ebf1-44cf-9187-09656331bff5"
+      },
+      "locator": "Clinical Pharmacology · pediatric cardiovascular effects"
+    }
+  ],
+  "sibutramine": [
+    {
+      "region": "brain",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Psychotic symptoms during weight-loss treatment",
+      "detail": "A 39-year-old woman gradually developed psychotic symptoms after three weeks of sibutramine use. The authors considered a drug contribution probable. A single case cannot rule out other contributors.",
+      "source": {
+        "title": "Sibutramine · PubMed 18959143 (2008)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18959143/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "silodosin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Better flow with prostate enlargement",
+      "detail": "In two twelve-week studies of oral silodosin for benign prostatic enlargement, urinary symptom scores and maximum flow rates improved more with silodosin than placebo.",
+      "source": {
+        "title": "DailyMed · SILODOSIN · 2026-11-24 · SPL v10",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=365a86b3-748a-465d-b489-dba1479be670"
+      },
+      "locator": "Clinical Studies §14 · Table 4 and flow measurements"
+    }
+  ],
   "solabegron": [
     {
       "region": "bladder",
@@ -4771,6 +6671,48 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/22695239/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "solifenacin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Less frequent urination",
+      "detail": "In overactive bladder trials, daily voids decreased on average by 2.3 and 2.7 with the two oral solifenacin regimens and by 1.4 with placebo. The label also reports fewer episodes of incontinence.",
+      "source": {
+        "title": "DailyMed · solifenacin succinate · 2026-09-22 · SPL v2",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbd6e753-1ed2-418a-8667-c674b215eabb"
+      },
+      "locator": "Clinical Studies §14 · frequency and incontinence"
+    }
+  ],
+  "succinylcholine": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Rapid, brief paralysis",
+      "detail": "The injection label describes flaccid paralysis beginning less than a minute after intravenous succinylcholine. After a single administration, paralysis typically lasts four to six minutes. Sensitivity varies among muscles.",
+      "source": {
+        "title": "DailyMed · SUCCINYLCHOLINE CHLORIDE · 2026-11-12 · SPL v7",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d0f0431-e616-49c2-80d8-0752a45428db"
+      },
+      "locator": "Clinical Pharmacology · onset and duration of paralysis"
+    }
+  ],
+  "sufentanil": [
+    {
+      "region": "systemic",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Labor analgesia with an epidural combination",
+      "detail": "In labor studies, epidural sufentanil with bupivacaine and epinephrine provided pain relief within ten minutes. Initial relief lasted one to two hours. These measurements apply to the combination.",
+      "source": {
+        "title": "DailyMed · Sufentanil Citrate · 2026-06-01 · SPL v32",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20293943-46ff-4345-1aa4-929b4e017a25"
+      },
+      "locator": "Clinical Studies §14 · epidural use in labor and delivery"
     }
   ],
   "sunobinop": [
@@ -4801,6 +6743,62 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "tamsulosin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Urinary urgency and obstruction symptoms",
+      "detail": "Two US studies of oral tamsulosin for benign prostatic enlargement found greater improvement in total urinary symptom scores at week 13 than with placebo. The scale included urgency, weak stream and incomplete emptying.",
+      "source": {
+        "title": "DailyMed · Tamsulosin Hydrochloride · 2026-12-03 · SPL v5",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14db58df-7584-410b-8cf4-4b928dada859"
+      },
+      "locator": "Clinical Studies §14 · American Urological Association symptom scores"
+    }
+  ],
+  "tasimelteon": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Sleep timing in non-24-hour sleep–wake disorder",
+      "detail": "Two trials in totally blind people with non-24-hour sleep–wake disorder found more nighttime sleep and less daytime napping with oral tasimelteon than placebo. Researchers focused on the quarter of nights with least sleep and days with most napping.",
+      "source": {
+        "title": "DailyMed · Tasimelteon · 2026-09-18 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46b09064-a675-92d5-24a7-dac0410f77ae"
+      },
+      "locator": "Clinical Studies §14.1 · Table 3"
+    }
+  ],
+  "terazosin": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Urinary symptoms during prostate treatment",
+      "detail": "In a 12-week study of prostate enlargement, symptom scores on a 27-point scale fell by 4.5 points with oral terazosin and 2.3 with placebo. Lower scores represented fewer urinary symptoms.",
+      "source": {
+        "title": "DailyMed · Terazosin · 2026-12-03 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da4ca0f8-6888-447e-9948-d37196c5a19a"
+      },
+      "locator": "Clinical Pharmacology · prostate symptom scores, study 1"
+    }
+  ],
+  "terbutaline": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Airflow after oral administration",
+      "detail": "Controlled studies in chronic obstructive pulmonary disease found better expiratory airflow with terbutaline. After oral tablets, changes were usually measurable within 30 minutes and the effect was greatest after two to three hours.",
+      "source": {
+        "title": "DailyMed · Terbutaline Sulfate · 2026-12-04 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d810a15b-3e10-4f6c-a36e-8ddecbaba9c3"
+      },
+      "locator": "Clinical Pharmacology · terbutaline sulfate tablets"
+    }
+  ],
   "terodiline": [
     {
       "region": "heart",
@@ -4825,6 +6823,20 @@
       "source": {
         "title": "Tetrazepam · PubMed 21692868 (2012)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21692868/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "tetryzoline": [
+    {
+      "region": "heart",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Slow heart rate following ingestion",
+      "detail": "An adult who swallowed tetrahydrozoline presented with bradycardia, chest pain, reduced alertness and constricted pupils. This poisoning involved ingestion of a topical product.",
+      "source": {
+        "title": "Tetryzoline · PubMed 8530784 (1995)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8530784/"
       },
       "locator": "Abstract · clinical presentation"
     }
@@ -4855,6 +6867,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/30132111/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "theophylline": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Airway relaxation and responsiveness",
+      "detail": "In people with reversible airflow obstruction, the oral theophylline label describes two effects. Airway smooth muscle relaxes, widening the airways. The airways also become less responsive to stimuli that provoke narrowing.",
+      "source": {
+        "title": "DailyMed · Theophylline · 2026-12-03 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9591d4db-2b88-4f0f-b61e-64ba67626e3d"
+      },
+      "locator": "Clinical Pharmacology · Mechanism of Action"
     }
   ],
   "thiamylal": [
@@ -4965,6 +6991,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "tiotropium-bromide": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Airflow after the first inhalation",
+      "detail": "In one-year trials involving patients with COPD, mean forced expiratory volume in one second rose by 130 mL at 30 minutes after the first tiotropium inhalation. The mean peak increase from baseline was 240 mL.",
+      "source": {
+        "title": "DailyMed · Tiotropium Bromide · 2026-10-31 · SPL v10",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=496b38ee-45b6-4bb2-a35e-9023c3b73719"
+      },
+      "locator": "Clinical Studies §14 · six-month to one-year lung function"
+    }
+  ],
   "tiropramide": [
     {
       "region": "gut",
@@ -4977,6 +7017,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/3714757/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "tizanidine": [
+    {
+      "region": "muscle",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Reduced muscle tone in multiple sclerosis",
+      "detail": "In a study of 140 people with multiple sclerosis and spasticity, a single oral exposure to tizanidine reduced resistance to passive movement more than placebo. The difference was significant at one, two and three hours on the Ashworth scale.",
+      "source": {
+        "title": "DailyMed · TIZANIDINE HYDROCHLORIDE · 2026-11-30 · SPL v2",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24d1e408-3184-4270-a35e-2151cf81c8e4"
+      },
+      "locator": "Clinical Studies §14 · study 1, Figure 2"
     }
   ],
   "tofisopam": [
@@ -5021,6 +7075,48 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "tolterodine": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Fewer urine leaks and larger voids",
+      "detail": "In a 12-week study, oral extended-release tolterodine reduced weekly incontinence episodes more than placebo. Participants also urinated less frequently and passed a greater volume at each void on average.",
+      "source": {
+        "title": "DailyMed · Tolterodine Tartrate · 2026-09-28 · SPL v8",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8cd23ff7-71ba-4391-95bd-a3a7f347713d"
+      },
+      "locator": "Clinical Studies §14 · extended-release capsules"
+    }
+  ],
+  "tramazoline": [
+    {
+      "region": "systemic",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Nasal patency in perennial allergy",
+      "detail": "In 30 participants with dust mite allergy and six nonallergic controls, nasal passages opened ten minutes after tramazoline nasal spray. The allergic groups reported greater relief of congestion, although measured changes in nasal patency did not differ significantly between groups.",
+      "source": {
+        "title": "Tramazoline · PubMed 9745265 (1998)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9745265/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "triazolam": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Enhanced inhibitory signaling in insomnia",
+      "detail": "The oral triazolam label links its short-term sleep effect to binding at the benzodiazepine site on brain GABA-A receptors. This strengthens inhibitory signaling by GABA at synapses.",
+      "source": {
+        "title": "DailyMed · Triazolam · 2026-10-30 · SPL v11",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8ca4773-e201-4cb9-8869-5ee07ba1d0bf"
+      },
+      "locator": "Clinical Pharmacology §12.1 · Mechanism of Action"
+    }
+  ],
   "trichloroethylene": [
     {
       "region": "gut",
@@ -5059,6 +7155,20 @@
       "source": {
         "title": "Tridihexethyl · PubMed 1944902 (1991)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1944902/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
+  "trihexyphenidyl": [
+    {
+      "region": "muscle",
+      "outcome": "uncertain",
+      "kind": "clinicalStudy",
+      "title": "Dystonia in children with cerebral palsy",
+      "detail": "A retrospective review of 101 children treated with trihexyphenidyl recorded reductions in arm and leg dystonia. Reports also described less drooling. The review had no untreated comparison group.",
+      "source": {
+        "title": "Trihexyphenidyl · PubMed 21310336 (2011)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21310336/"
       },
       "locator": "Abstract · study findings"
     }
@@ -5105,6 +7215,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "trimipramine": [
+    {
+      "region": "brain",
+      "outcome": "physiological",
+      "kind": "clinicalStudy",
+      "title": "Sleep duration in hospitalized patients",
+      "detail": "In preliminary sleep recordings from seven patients hospitalized with depression, total sleep time and sleep efficiency increased during the first three days of trimipramine and again on days 12 to 14 relative to baseline.",
+      "source": {
+        "title": "Trimipramine · PubMed 2612387 (1989)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2612387/"
+      },
+      "locator": "Abstract · study findings"
+    }
+  ],
   "tropatepine": [
     {
       "region": "brain",
@@ -5117,6 +7241,34 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/33168356/"
       },
       "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "tropicamide": [
+    {
+      "region": "eye",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Pupil dilation and loss of near focus",
+      "detail": "Tropicamide eye drops block cholinergic responses in the iris sphincter, allowing the pupil to widen. The 1% preparation also temporarily disables the ciliary muscle’s ability to adjust focus. Effects generally begin in 15 to 30 minutes.",
+      "source": {
+        "title": "DailyMed · Tropicamide · 2026-09-10 · SPL v1",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d3a2f19-25f6-4903-8b2b-3823591f74a7"
+      },
+      "locator": "Clinical Pharmacology · mydriasis and cycloplegia"
+    }
+  ],
+  "trospium": [
+    {
+      "region": "bladder",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Frequency and volume in overactive bladder",
+      "detail": "In a 12-week study, daily urination frequency fell by 2.4 with oral trospium and by 1.3 with placebo. Average volume per void rose by 32.1 mL with trospium and 7.7 mL with placebo.",
+      "source": {
+        "title": "DailyMed · TROSPIUM CHLORIDE · 2026-12-03 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=801f2143-6816-4f34-b65d-16bb2cf07975"
+      },
+      "locator": "Clinical Studies §14 · Table 3, study 1"
     }
   ],
   "tryptophan": [
@@ -5203,6 +7355,20 @@
       "locator": "Abstract · clinical presentation"
     }
   ],
+  "umeclidinium-bromide": [
+    {
+      "region": "lung",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Respiratory symptoms and quality of life",
+      "detail": "In a COPD study, the average St George’s Respiratory Questionnaire score was 4.69 points lower with inhaled umeclidinium than with placebo at day 168. A lower score indicates less impact of respiratory disease on daily life.",
+      "source": {
+        "title": "DailyMed · Umeclidinium Ellipta · 2025-11-06 · SPL v2",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=763388a5-cc89-4c25-8562-521df679b7e8"
+      },
+      "locator": "Clinical Studies §14 · respiratory questionnaire at 24 weeks"
+    }
+  ],
   "urapidil": [
     {
       "region": "vessels",
@@ -5257,6 +7423,34 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "varenicline": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Abstinence from smoking",
+      "detail": "In a study of 627 people who smoked, continuous abstinence during weeks 9 to 12 occurred in 45% and 51% in two oral varenicline groups, compared with 12% on placebo. Researchers checked self-reports using exhaled carbon monoxide.",
+      "source": {
+        "title": "DailyMed · Varenicline · 2026-11-16 · SPL v4",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38be1217-cd55-416a-bf4b-6ede6bfd3727"
+      },
+      "locator": "Clinical Studies §14 · study 2, Figure 1"
+    }
+  ],
+  "vecuronium": [
+    {
+      "region": "muscle",
+      "outcome": "physiological",
+      "kind": "labelPharmacology",
+      "title": "Progressive loss of muscle response",
+      "detail": "The label reports that intravenous vecuronium typically begins suppressing the muscle twitch response after about one minute under anesthesia. Maximum neuromuscular block usually develops within three to five minutes.",
+      "source": {
+        "title": "DailyMed · Vecuronium Bromide · 2026-10-23 · SPL v7",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b012b1b1-9e59-4525-8f4d-dae98344d15f"
+      },
+      "locator": "Clinical Pharmacology · onset of paralysis"
+    }
+  ],
   "vilanterol": [
     {
       "region": "lung",
@@ -5269,6 +7463,20 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/23232038/"
       },
       "locator": "Abstract · study findings"
+    }
+  ],
+  "vilazodone": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Depressive symptoms in outpatients",
+      "detail": "In randomized studies of adults aged 18 to 70 with major depression, both oral vilazodone regimens studied improved Montgomery–Åsberg depression scores more than placebo. These results concern short-term treatment.",
+      "source": {
+        "title": "DailyMed · vilazodone hydrochloride · 2026-11-02 · SPL v3",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=061efdcc-40ea-4647-8cc8-01cd1ccca68b"
+      },
+      "locator": "Clinical Studies §14 · major depressive disorder"
     }
   ],
   "viminol": [
@@ -5395,6 +7603,20 @@
       "locator": "Abstract · study findings"
     }
   ],
+  "zaleplon": [
+    {
+      "region": "brain",
+      "outcome": "therapeutic",
+      "kind": "labelPharmacology",
+      "title": "Faster sleep onset",
+      "detail": "In three studies of nonelderly adults with chronic insomnia, participants taking the two higher oral zaleplon regimens reported falling asleep about 10 to 20 minutes sooner than those taking placebo. Effects on total sleep and awakenings were inconsistent.",
+      "source": {
+        "title": "DailyMed · Zaleplon · 2026-11-12 · SPL v15",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1277ef5-6072-43ff-a6ce-0a7cea58b7cb"
+      },
+      "locator": "Clinical Pharmacology · chronic insomnia in nonelderly patients"
+    }
+  ],
   "zimeldine": [
     {
       "region": "peripheralNerves",
@@ -5419,6 +7641,20 @@
       "source": {
         "title": "Zolazepam · PubMed 42665695 (2026)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42665695/"
+      },
+      "locator": "Abstract · clinical presentation"
+    }
+  ],
+  "zopiclone": [
+    {
+      "region": "blood",
+      "outcome": "adverse",
+      "kind": "caseReport",
+      "title": "Oxidative red cell injury after overdose",
+      "detail": "A 46-year-old woman developed hemolytic anemia after a large zopiclone overdose. Bite cells on the blood smear and low haptoglobin supported the diagnosis of red blood cell destruction.",
+      "source": {
+        "title": "Zopiclone · PubMed 19821637 (2009)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19821637/"
       },
       "locator": "Abstract · clinical presentation"
     }

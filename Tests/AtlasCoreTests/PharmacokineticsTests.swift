@@ -60,7 +60,16 @@ final class PharmacokineticsTests: XCTestCase {
         XCTAssertNil(capsule.series)
         XCTAssertEqual(Set(library.profiles(for: "methylnaltrexone").map(\.route)), ["Oral", "Subcutaneous"])
         XCTAssertEqual(Set(library.profiles(for: "methylphenidate").map(\.route)), ["Oral", "Transdermal"])
-        XCTAssertTrue(library.profiles(for: "ethanol").isEmpty)
+        let ethanol = library.profiles(for: "ethanol")
+        XCTAssertEqual(Set(ethanol.map(\.route)), ["Oral", "Intravenous"])
+        XCTAssertTrue(ethanol.allSatisfy { $0.series == nil })
+        for drug in ["pentobarbital", "dimefline"] {
+            let urinary = try XCTUnwrap(library.profiles(for: drug).first)
+            XCTAssertEqual(urinary.route, "Oral")
+            XCTAssertTrue(urinary.findings.contains { $0.phase == .recovery })
+            XCTAssertFalse(urinary.findings.contains { $0.phase == .peak || $0.phase == .halfLife })
+            XCTAssertNil(urinary.series)
+        }
     }
 
     func testNasalStudiesDoNotPoolTimePointsOrUseSummaryPeaks() throws {

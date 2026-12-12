@@ -2779,6 +2779,32 @@
     ]
   },
   {
+    "id": "dimefline/pmid-2043718-oral",
+    "drugID": "dimefline",
+    "route": "Oral",
+    "formulation": "Single oral dose",
+    "kind": "study",
+    "population": "Five participants.",
+    "context": "The study quantified conjugated dimefline in urine by gas chromatography. The time of maximum excretion need not coincide with peak blood concentration.",
+    "source": {
+      "title": "Dimefline · PubMed 2043718",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2043718/"
+    },
+    "findings": [
+      {
+        "phase": "elimination",
+        "detail": "The highest urinary excretion rate occurred three hours after administration.",
+        "locator": "Abstract · human pharmacokinetic findings"
+      },
+      {
+        "phase": "recovery",
+        "detail": "Mean recovery of conjugated dimefline was 0.26% of the administered dose (reported variation ±0.16 percentage points).",
+        "locator": "Abstract · human pharmacokinetic findings",
+        "time": "24 h"
+      }
+    ]
+  },
+  {
     "id": "diphenhydramine/spl-d8944f3c-acef-4ebe-9633-7d641ae95edf-oral",
     "drugID": "diphenhydramine",
     "route": "Oral",
@@ -3644,6 +3670,51 @@
         "time": "About 6 h",
         "detail": "Terminal elimination phase.",
         "locator": "§12.3 · Pharmacokinetics"
+      }
+    ]
+  },
+  {
+    "id": "ethanol/pmid-9431825-oral",
+    "drugID": "ethanol",
+    "route": "Oral",
+    "formulation": "Oral ethanol, fed and fasted study periods",
+    "kind": "study",
+    "population": "Nine healthy men in a randomized crossover study.",
+    "context": "Participants received the same amount in each study period. Exposure varied substantially both within and between participants.",
+    "source": {
+      "title": "Ethanol · PubMed 9431825",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9431825/"
+    },
+    "findings": [
+      {
+        "phase": "absorption",
+        "detail": "The mean peak blood concentration was 30.8 mg/dL after fasting. The three breakfast conditions gave means between 13.3 and 17.7 mg/dL.",
+        "locator": "Abstract · human pharmacokinetic findings"
+      },
+      {
+        "phase": "elimination",
+        "detail": "Time until ethanol cleared from the blood was one to two hours shorter in the fed study periods. This group result cannot establish an individual clearance time.",
+        "locator": "Abstract · human pharmacokinetic findings"
+      }
+    ]
+  },
+  {
+    "id": "ethanol/pmid-9431825-intravenous",
+    "drugID": "ethanol",
+    "route": "Intravenous",
+    "formulation": "Intravenous infusion over 30 minutes",
+    "kind": "study",
+    "population": "Nine healthy men in a randomized crossover study.",
+    "context": "The authors reported summary peaks and areas under the curve. The abstract gives no series of measured concentrations at specified times.",
+    "source": {
+      "title": "Ethanol · PubMed 9431825",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9431825/"
+    },
+    "findings": [
+      {
+        "phase": "absorption",
+        "detail": "The infusion delivered ethanol directly to the circulation. The mean peak blood concentration was 54.3 mg/dL with a standard deviation of 6.4 mg/dL.",
+        "locator": "Abstract · human pharmacokinetic findings"
       }
     ]
   },
@@ -7638,6 +7709,37 @@
         "time": "21 h",
         "detail": "Mean plasma elimination half-life after repeated administration.",
         "locator": "§12.3 · Pharmacokinetics"
+      }
+    ]
+  },
+  {
+    "id": "pentobarbital/pmid-13978-oral",
+    "drugID": "pentobarbital",
+    "route": "Oral",
+    "formulation": "Carbon-14 tracer study",
+    "kind": "study",
+    "population": "Healthy volunteers.",
+    "context": "Radioactivity includes metabolites. It cannot be interpreted as circulating parent drug.",
+    "source": {
+      "title": "Pentobarbital · PubMed 13978",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13978/"
+    },
+    "findings": [
+      {
+        "phase": "metabolism",
+        "detail": "Investigators identified N-hydroxy and 3′-hydroxy metabolites among four major products in urine.",
+        "locator": "Abstract · human pharmacokinetic findings"
+      },
+      {
+        "phase": "elimination",
+        "detail": "Only about 1% was recovered unchanged in urine.",
+        "locator": "Abstract · human pharmacokinetic findings"
+      },
+      {
+        "phase": "recovery",
+        "detail": "Most of the radioactive label was recovered in urine during the collection interval.",
+        "locator": "Abstract · human pharmacokinetic findings",
+        "time": "6 days"
       }
     ]
   },

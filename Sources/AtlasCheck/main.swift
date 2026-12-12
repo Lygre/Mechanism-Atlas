@@ -12,9 +12,20 @@ do {
     print("Reconciled \(audit.candidates.count) clinical beta-blocker candidates.")
     let ids = atlas.sortedDrugs.map(\.id)
     let drugIDs = Set(ids)
-    try MoleculeLibrary(directory: directory).validate(drugIDs: drugIDs)
+    let molecules = try MoleculeLibrary(directory: directory)
+    let guide = try GuideLibrary(directory: directory, atlas: atlas)
+    try molecules.validate(drugIDs: drugIDs)
     try AnatomyLibrary(directory: directory, atlas: atlas).validate(drugIDs: drugIDs)
+    let kinetics = try PharmacokineticsLibrary(directory: directory, atlas: atlas)
+    print("Verified pharmacokinetics for \(kinetics.coveredDrugCount) substances.")
     for id in ids {
+        let interactions = guide.interactions(for: id)
+        if !interactions.isEmpty {
+            let model = try molecules.molecule(for: id)
+            guard interactions.allSatisfy({ $0.key == model.inchiKey }) else {
+                throw AtlasError("Guide identity mismatch for \(id)")
+            }
+        }
         let steps = atlas.pathwaySteps(for: id)
         guard Set(steps.map(\.id.stage)) == Set(Stage.allCases),
               steps.flatMap(\.claims).map(\.id).sorted() == atlas.trace(id).map(\.id).sorted() else {

@@ -97,7 +97,7 @@ final class AtlasJourneyTests: XCTestCase {
         node.clickOrTap()
         XCTAssertTrue(app.staticTexts["Documented connections"].waitForExistence(timeout: 5))
         app.buttons["close-reader"].clickOrTap()
-        XCTAssertTrue(app.buttons["topic-pathway"].exists)
+        XCTAssertTrue(node.waitForExistence(timeout: 5))
     }
 
     @MainActor
@@ -137,8 +137,49 @@ final class AtlasJourneyTests: XCTestCase {
         XCTAssertTrue(atom.waitForExistence(timeout: 5))
         atom.clickOrTap()
         XCTAssertTrue(app.staticTexts["Formal charge 0"].waitForExistence(timeout: 5))
-        app.buttons["close-molecule"].clickOrTap()
+        let feature = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "molecule-feature-")).firstMatch
+        XCTAssertTrue(feature.waitForExistence(timeout: 5))
+        app.buttons["molecule-2d"].clickOrTap()
+        XCTAssertTrue(feature.waitForExistence(timeout: 5))
+        capture("Atom in a substructure", app: app)
+        let panel = app.buttons["molecule-inspector-toggle"]
+        panel.clickOrTap()
+        XCTAssertFalse(atomPicker.exists)
+        panel.clickOrTap()
+        app.buttons["molecule-3d"].clickOrTap()
+        XCTAssertTrue(app.staticTexts["Formal charge 0"].waitForExistence(timeout: 5))
+        #if os(macOS)
+        app.typeKey("[", modifierFlags: .command)
+        #else
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        #endif
+        XCTAssertTrue(molecule.waitForExistence(timeout: 5))
+    }
 
+    @MainActor
+    func testHumanTimeCourse() throws {
+        let app = XCUIApplication()
+        launch(app)
+        openLibrarySearch(app)
+        search("caffeine", choose: "choose-caffeine", app: app)
+        app.buttons["topic-kinetics"].clickOrTap()
+        XCTAssertTrue(app.descendants(matching: .any)["kinetics-chart"].firstMatch.waitForExistence(timeout: 8))
+        capture("Pharmacokinetics", app: app)
+    }
+
+    @MainActor
+    func testOpenGuideTarget() throws {
+        let app = XCUIApplication()
+        launch(app)
+        let targets = app.buttons["library-targets"]
+        XCTAssertTrue(targets.waitForExistence(timeout: 15))
+        targets.clickOrTap()
+        search("ADRB1", choose: "guide-28", app: app)
+        search("salbutamol", choose: "choose-albuterol", app: app)
+        XCTAssertTrue(app.buttons["map-lung"].waitForExistence(timeout: 8))
+        app.buttons["topic-pathway"].clickOrTap()
+        XCTAssertTrue(app.descendants(matching: .any)["guide-interactions"].firstMatch.waitForExistence(timeout: 8))
+        capture("Cited assay", app: app)
     }
 
     @MainActor
@@ -150,7 +191,7 @@ final class AtlasJourneyTests: XCTestCase {
         targets.clickOrTap()
         search("ADRB2", choose: "target-aut-beta2", app: app)
         search("salbutamol", choose: "choose-albuterol", app: app)
-        XCTAssertTrue(app.buttons["All targets"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.descendants(matching: .any)["target-focus"].firstMatch.waitForExistence(timeout: 8))
         app.buttons["topic-pathway"].clickOrTap()
         XCTAssertTrue(app.buttons["edge-aut-albuterol-target-beta2"].waitForExistence(timeout: 8))
     }
@@ -187,6 +228,11 @@ final class AtlasJourneyTests: XCTestCase {
         app.buttons["topic-anatomy"].clickOrTap()
         XCTAssertTrue(app.buttons["map-heart"].waitForExistence(timeout: 8))
         capture("Heart findings", app: app)
+        app.buttons["organ-focus"].clickOrTap()
+        XCTAssertFalse(app.buttons["map-heart"].exists)
+        capture("Focused organ", app: app)
+        app.buttons["organ-focus"].clickOrTap()
+        XCTAssertTrue(app.buttons["map-heart"].waitForExistence(timeout: 8))
     }
 
     @MainActor

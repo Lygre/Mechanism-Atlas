@@ -42,6 +42,21 @@ struct EditionView: View {
                     Text("Each molecular model identifies the chemical form and the source of its coordinates. A flexible molecule can adopt many conformations.")
                     Text("Target locations distinguish RNA measurements from protein localization. Observed effects link to human studies, prescribing information, or individual reports. An empty organ entry marks a gap in the sources reviewed for this edition.")
                 }
+                Section("Guide to PHARMACOLOGY") {
+                    Text("The separate interaction file adapts IUPHAR/BPS Guide to PHARMACOLOGY release 2026.4. We matched full InChIKeys and PubChem identifiers, excluded flagged tracers, selected cited rows, formatted target names and actions, and rounded reported log values.")
+                    Link("IUPHAR/BPS Guide to PHARMACOLOGY", destination: URL(string: "https://www.guidetopharmacology.org/")!)
+                    Link("Interaction data · CC BY-SA 4.0", destination: URL(string: "https://creativecommons.org/licenses/by-sa/4.0/")!)
+                    Link("Database · Open Database License 1.0", destination: URL(string: "https://opendatacommons.org/licenses/odbl/1-0/")!)
+                    Link("Guide licensing and attribution", destination: URL(string: "https://www.guidetopharmacology.org/gtopdbAccessPolicy.jsp")!)
+                }
+                Section("Anatomical illustrations") {
+                    Text("Organ images are adapted and repositioned on a schematic figure. A marker represents a region or system, including tissues outside the illustrated section.")
+                    Link("Mikael Häggström · Human body diagrams (CC0)", destination: URL(string: "https://commons.wikimedia.org/wiki/File:Female_template_with_organs.svg")!)
+                    Link("Wikimedia Commons · Lungs", destination: URL(string: "https://commons.wikimedia.org/wiki/File:Lungs.gif")!)
+                    Link("Wikimedia Commons · Kidneys", destination: URL(string: "https://commons.wikimedia.org/wiki/File:Kidneys.gif")!)
+                    Link("National Cancer Institute · Skin", destination: URL(string: "https://commons.wikimedia.org/wiki/File:Anatomy_The_Skin_-_NCI_Visuals_Online.jpg")!)
+                    Link("NIH BioArt Source · Inner ear, nerve, blood vessels and red blood cell (256, 909, 798, 444)", destination: URL(string: "https://bioart.niaid.nih.gov/")!)
+                }
                 if let references = atlas.edition.references {
                     Section("Edition references") {
                         Text("The ATC index is maintained by the WHO Collaborating Centre for Drug Statistics Methodology in Oslo, Norway. DrugCentral target annotations and SIDER 4.1 label terms were selected, summarized and grouped for this atlas. These adapted data are shared under CC BY-SA 4.0.")

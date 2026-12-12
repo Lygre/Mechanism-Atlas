@@ -7,6 +7,7 @@ enum StudyOrigin: Hashable {
     case library
     case region(BodyRegion, AnatomyLayer)
     case target(String)
+    case guide(String)
 }
 
 private enum LibraryRoute: Hashable {
@@ -65,7 +66,7 @@ struct LibraryView: View {
             .navigationDestination(for: LibraryRoute.self) { route in
                 switch route {
                 case .systems: RegionDirectory(anatomy: libraries.anatomy) { path.append($0) }
-                case .targets: TargetDirectory(anatomy: libraries.anatomy) { path.append($0) }
+                case .targets: TargetDirectory(anatomy: libraries.anatomy, guide: libraries.guide) { path.append($0) }
                 case .drugs(let collection, let origin):
                     DrugDirectory(libraries: libraries, collection: collection, origin: origin) { path.append($0) }
                 case .study(let id, let origin):
@@ -94,6 +95,8 @@ struct LibraryView: View {
         }
         .foregroundStyle(.white).padding(wide ? 28 : 20).frame(maxWidth: .infinity, alignment: .leading)
         .background(Color.atlasCover, in: RoundedRectangle(cornerRadius: 16))
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
     }
 
     private func entry(_ title: String, _ detail: String, _ symbol: String, _ route: LibraryRoute,
@@ -172,18 +175,36 @@ private struct RegionDirectory: View {
 
 private struct TargetDirectory: View {
     let anatomy: AnatomyLibrary
+    let guide: GuideLibrary
     let show: (LibraryRoute) -> Void
     @State private var query = ""
 
     var body: some View {
         let matches = anatomy.targets(matching: query)
-        List(matches) { target in
-            let detail = target.role == "Family example" ? "Receptor family" : target.genes.joined(separator: " · ")
-            DirectoryButton(title: target.name, detail: detail, count: anatomy.drugIDs(target: target.id).count) {
-                show(.drugs(origin: .target(target.id)))
-            }.accessibilityIdentifier("target-" + target.id)
+        let assays = guide.targets(matching: query)
+        List {
+            if !matches.isEmpty {
+                Section("Mechanism pathways") {
+                    ForEach(matches) { target in
+                        let detail = target.role == "Family example" ? "Receptor family" : target.genes.joined(separator: " · ")
+                        DirectoryButton(title: target.name, detail: detail, count: anatomy.drugIDs(target: target.id).count) {
+                            show(.drugs(origin: .target(target.id)))
+                        }.accessibilityIdentifier("target-" + target.id)
+                    }
+                }
+            }
+            if !assays.isEmpty {
+                Section("Guide to PHARMACOLOGY · Target interactions") {
+                    ForEach(assays) { target in
+                        DirectoryButton(title: target.name, detail: target.genes.joined(separator: " · "),
+                                        count: guide.drugIDs(for: target.id).count) {
+                            show(.drugs(origin: .guide(target.id)))
+                        }.accessibilityIdentifier("guide-" + target.id)
+                    }
+                }
+            }
+            if matches.isEmpty && assays.isEmpty { ContentUnavailableView.search(text: query) }
         }
-        .overlay { if matches.isEmpty { ContentUnavailableView.search(text: query) } }
         .navigationTitle("Molecular targets").studySearch($query, prompt: "Target name or gene symbol")
     }
 }
@@ -222,6 +243,9 @@ private struct DrugDirectory: View {
     private var scope: (title: String, ids: Set<String>?, note: String?) {
         switch origin {
         case .library: (collection ?? "Drugs", nil, nil)
+        case .guide(let id):
+            (libraries.guide.targets().first { $0.id == id }?.name ?? "Guide interactions",
+             libraries.guide.drugIDs(for: id), "Open Mechanism to see the selected interaction. An assay alone cannot establish a clinical effect.")
         case .region(let region, let layer):
             (region.title, libraries.anatomy.drugIDs(region: region, layer: layer), layer.title)
         case .target(let id):

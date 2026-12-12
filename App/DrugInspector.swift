@@ -2,10 +2,11 @@ import AtlasCore
 import SwiftUI
 
 enum StudyTopic: String, CaseIterable, Identifiable {
-    case anatomy, pathway, molecule, evidence
+    case anatomy, pathway, kinetics, molecule, evidence
     var id: Self { self }
     var title: String {
         switch self {
+        case .kinetics: "Pharmacokinetics"
         case .anatomy: "Body map"
         case .pathway: "Mechanism"
         case .molecule: "Molecule"
@@ -14,11 +15,20 @@ enum StudyTopic: String, CaseIterable, Identifiable {
     }
     var symbol: String {
         switch self {
+        case .kinetics: "clock"
         case .molecule: "atom"
         case .pathway: "point.3.connected.trianglepath.dotted"
         case .anatomy: "figure.stand"
         case .evidence: "text.book.closed"
         }
+    }
+}
+
+private struct TopicStyle: LabelStyle {
+    let compact: Bool
+    func makeBody(configuration: Configuration) -> some View {
+        if compact { configuration.title }
+        else { HStack(spacing: 5) { configuration.icon; configuration.title } }
     }
 }
 
@@ -28,23 +38,35 @@ struct TopicPicker: View {
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        let columns = typeSize.isAccessibilitySize ? 1 : wide ? StudyTopic.allCases.count : 2
-        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: columns), spacing: 4) {
-            ForEach(StudyTopic.allCases) { topic in
-                let selected = selection == topic
-                Button { selection = topic } label: {
-                    Label(topic.title, systemImage: topic.symbol)
-                        .font(.subheadline.weight(.semibold)).multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .frame(maxWidth: .infinity, minHeight: 44)
-                        .foregroundStyle(selected ? Color.white : Color.atlasInk)
-                        .background(selected ? Color.atlasCover : Color.clear, in: RoundedRectangle(cornerRadius: 9))
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
-                .accessibilityIdentifier("topic-" + topic.rawValue)
+        VStack(spacing: 4) {
+            if typeSize.isAccessibilitySize {
+                ForEach(StudyTopic.allCases) { topicButton($0) }
+            } else if wide {
+                HStack(spacing: 4) { ForEach(StudyTopic.allCases) { topicButton($0) } }
+            } else {
+                HStack(spacing: 4) { ForEach(StudyTopic.allCases.prefix(3)) { topicButton($0) } }
+                HStack(spacing: 4) { ForEach(StudyTopic.allCases.suffix(2)) { topicButton($0) } }
             }
         }.padding(3).studyCard()
+    }
+
+    private func topicButton(_ topic: StudyTopic) -> some View {
+        let selected = selection == topic
+        return Button { selection = topic } label: {
+            Label(!wide && !typeSize.isAccessibilitySize && topic == .kinetics ? "Kinetics" : topic.title, systemImage: topic.symbol)
+                .labelStyle(TopicStyle(compact: !wide && !typeSize.isAccessibilitySize))
+                .accessibilityLabel(topic.title)
+                .font(.subheadline.weight(.semibold)).multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .foregroundStyle(selected ? Color.white : Color.atlasInk)
+                .background(selected ? Color.atlasCover : Color.clear, in: RoundedRectangle(cornerRadius: 9))
+                .overlay(RoundedRectangle(cornerRadius: 9)
+                    .strokeBorder(selected ? Color.atlasGreen : Color.clear, lineWidth: 1.5))
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain).accessibilityAddTraits(selected ? .isSelected : [])
+        .accessibilityIdentifier("topic-" + topic.rawValue)
     }
 }
 
@@ -53,21 +75,23 @@ struct TopicPicker: View {
 struct DrugInspector: View {
     let libraries: StudyLibraries
     let drugID: String
-    let origin: StudyOrigin
+    private let guideID: String?
     @State private var topic = StudyTopic.anatomy
     @State private var reading: ReaderRoute?
     @State private var layer: AnatomyLayer
     @State private var region: BodyRegion?
     @State private var focusedTarget: String?
+    @State private var system: BodySystem?
+    @State private var closeUp = false
     @Environment(\.dynamicTypeSize) private var typeSize
 
     init(libraries: StudyLibraries, drugID: String, origin: StudyOrigin) {
         self.libraries = libraries
         self.drugID = drugID
-        self.origin = origin
+        if case .guide(let id) = origin { guideID = id } else { guideID = nil }
         let anatomy = libraries.anatomy.entry(for: drugID)
         switch origin {
-        case .library:
+        case .library, .guide:
             _layer = State(initialValue: anatomy?.initialLayer ?? .humanEffect)
         case .region(let organ, let evidence):
             _region = State(initialValue: organ)
@@ -78,31 +102,42 @@ struct DrugInspector: View {
         }
     }
 
+    private var guideStudy: some View {
+        GuideStudy(guide: libraries.guide, drugID: drugID, targetID: guideID)
+    }
+
     var body: some View {
         let atlas = libraries.atlas
         GeometryReader { geometry in
             let wide = geometry.size.width >= 760 && !typeSize.isAccessibilitySize
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    if let drug = atlas.drugs[drugID], let anatomy = libraries.anatomy.entry(for: drugID) {
-                        TopicPicker(selection: $topic, wide: wide)
-                        switch topic {
-                        case .anatomy:
-                            AnatomyStudy(libraries: libraries, drug: drug, anatomy: anatomy, wide: wide,
-                                         layer: $layer, selection: $region, targetID: $focusedTarget) { reading = $0 }
-                        case .pathway:
-                            Text(drug.summary).font(.body).fixedSize(horizontal: false, vertical: true)
-                            let initial = anatomy.targets.first { $0.id == focusedTarget }?.claimID
-                            PathwayStudy(atlas: atlas, drugID: drugID, initialClaim: initial, obscured: reading != nil) {
-                                reading = $0
+            ScrollViewReader { scroll in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 16) {
+                        if let drug = atlas.drugs[drugID], let anatomy = libraries.anatomy.entry(for: drugID) {
+                            TopicPicker(selection: $topic, wide: wide).id("study-start")
+                            switch topic {
+                            case .anatomy:
+                                AnatomyStudy(libraries: libraries, drug: drug, anatomy: anatomy, wide: wide,
+                                             layer: $layer, selection: $region, targetID: $focusedTarget,
+                                             system: $system, closeUp: $closeUp, scroll: scroll) { reading = $0 }
+                            case .pathway:
+                                Text(drug.summary).font(.body).fixedSize(horizontal: false, vertical: true)
+                                if guideID != nil { guideStudy }
+                                let initial = anatomy.targets.first { $0.id == focusedTarget }?.claimID
+                                PathwayStudy(atlas: atlas, drugID: drugID, initialClaim: initial, obscured: reading != nil) {
+                                    reading = $0
+                                }
+                                if guideID == nil { guideStudy }
+                            case .kinetics:
+                                PharmacokineticsStudy(library: libraries.kinetics, drug: drug)
+                            case .molecule:
+                                MoleculePanel(drugID: drugID, library: libraries.molecules)
+                            case .evidence:
+                                EvidenceIndex(atlas: atlas, drug: drug, anatomy: anatomy) { reading = $0 }
                             }
-                        case .molecule:
-                            MoleculePanel(drugID: drugID, library: libraries.molecules)
-                        case .evidence:
-                            EvidenceIndex(atlas: atlas, drug: drug, anatomy: anatomy) { reading = $0 }
                         }
-                    }
-                }.frame(maxWidth: 1100, alignment: .leading).padding(wide ? 24 : 14).frame(maxWidth: .infinity)
+                    }.frame(maxWidth: 1100, alignment: .leading).padding(wide ? 24 : 14).frame(maxWidth: .infinity)
+                }
             }
         }
         .background(Color.atlasPaper).foregroundStyle(Color.atlasInk)

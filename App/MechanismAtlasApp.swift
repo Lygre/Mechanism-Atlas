@@ -6,11 +6,15 @@ struct StudyLibraries {
     let atlas: Atlas
     let molecules: MoleculeLibrary
     let anatomy: AnatomyLibrary
+    let guide: GuideLibrary
+    let kinetics: PharmacokineticsLibrary
 
     init(directory: URL) throws {
         atlas = try Atlas.load(directory: directory)
         molecules = try MoleculeLibrary(directory: directory)
         anatomy = try AnatomyLibrary(directory: directory, atlas: atlas)
+        guide = try GuideLibrary(directory: directory, atlas: atlas)
+        kinetics = try PharmacokineticsLibrary(directory: directory, atlas: atlas)
     }
 }
 

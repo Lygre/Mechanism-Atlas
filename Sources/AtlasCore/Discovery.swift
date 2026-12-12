@@ -97,7 +97,7 @@ public struct StudyTarget: Identifiable {
 
     // Accept Greek letters and subscripted textbook notation, as well as
     // keyboard equivalents such as "beta 2", "β₂" and "beta-2".
-    private static func normalize(_ text: String) -> String {
+    static func normalize(_ text: String) -> String {
         var key = text.lowercased().precomposedStringWithCompatibilityMapping
         for (letter, word) in [("α", "alpha"), ("β", "beta"), ("γ", "gamma"),
                                ("μ", "mu"), ("κ", "kappa"), ("δ", "delta")] {

@@ -6,6 +6,7 @@ import SwiftUI
 struct MoleculeInspector: View {
     let molecule: Molecule
     let depiction: CGImage?
+    @Environment(\.dismiss) private var back
     @State private var spatial = true
     @State private var camera = MoleculeCamera()
     @State private var diagram = DiagramCamera()
@@ -40,6 +41,15 @@ struct MoleculeInspector: View {
         .navigationTitle(molecule.name)
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
+        #else
+        .navigationBarBackButtonHidden()
+        .toolbar {
+            ToolbarItem(placement: .navigation) {
+                Button { back() } label: { Label("Back", systemImage: "chevron.left") }
+                    .keyboardShortcut("[", modifiers: .command)
+                    .accessibilityIdentifier("molecule-back")
+            }
+        }
         #endif
     }
 

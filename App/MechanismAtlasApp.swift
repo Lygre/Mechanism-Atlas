@@ -35,6 +35,12 @@ struct MechanismAtlasApp: App {
             case .success(let libraries):
                 LibraryView(libraries: libraries)
                     #if os(macOS) && DEBUG
+                    // Exercise a desktop-width layout on the left of the test
+                    // Space. Floating desktop controls can otherwise obscure the
+                    // study navigator and invalidate the contrast measurements.
+                    .frame(maxWidth: ProcessInfo.processInfo.environment["ATLAS_TEST_WINDOW"] == "1" ? 1200 : .infinity)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Color.atlasPaper)
                     .task {
                         // A separate full-screen Space isolates this test window from
                         // desktop widgets that XCTest otherwise mistakes for interruptions.

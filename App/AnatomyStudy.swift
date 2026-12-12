@@ -20,8 +20,7 @@ struct AnatomyStudy: View {
 
     private var focusedLink: TargetLink? { anatomy.targets.first { $0.id == targetID } }
     private var sites: [AnatomySite] {
-        let claim = layer == .targetDistribution ? focusedLink?.claimID : nil
-        return anatomy.sites.filter { $0.layer == layer && (claim == nil || $0.claimID == claim) }
+        anatomy.sites(in: layer, focusedOn: focusedLink)
     }
 
     private var region: BodyRegion {
@@ -40,6 +39,10 @@ struct AnatomyStudy: View {
                     .font(.callout.weight(.semibold)).accessibilityIdentifier("human-gap")
             }
             if let gap = drug.targetGap { Text(gap).font(.callout) }
+            if layer == .targetDistribution, (focusedLink.map { [$0] } ?? anatomy.targets).contains(where: \.isExample) {
+                Text("Pathway examples show where a representative protein was measured. Its role as a specific target of this drug is unresolved.")
+                    .font(.callout.weight(.medium))
+            }
             let controls = wide ? AnyLayout(HStackLayout(spacing: 16)) : AnyLayout(VStackLayout(alignment: .leading, spacing: 8))
             controls {
                 if typeSize.isAccessibilitySize { layerPicker.pickerStyle(.menu) }
@@ -101,14 +104,19 @@ struct AnatomyStudy: View {
         }.accessibilityIdentifier("anatomy-layer")
     }
 
+    private func targetLabel(_ link: TargetLink) -> String {
+        let name = libraries.atlas.label(link.id)
+        return link.isExample ? name + " · Pathway example" : name
+    }
+
     private var targetMenu: some View {
         Menu {
             Button("All targets") { targetID = nil }
             ForEach(anatomy.targets) { link in
-                Button(libraries.atlas.label(link.id)) { targetID = link.id; selection = nil }
+                Button(targetLabel(link)) { targetID = link.id; selection = nil }
             }
         } label: {
-            Label(focusedLink.map { libraries.atlas.label($0.id) } ?? "All targets", systemImage: "scope")
+            Label(focusedLink.map(targetLabel) ?? "All targets", systemImage: "scope")
                 .multilineTextAlignment(.leading)
         }.accessibilityIdentifier("target-focus")
     }
@@ -134,8 +142,8 @@ struct AnatomyStudy: View {
                     withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.18)) { closeUp.toggle() }
                 } label: {
                     Label(closeUp ? "Body map" : "Focus", systemImage: closeUp ? "figure.stand" : "viewfinder")
-                        .frame(minHeight: 40)
-                }.buttonStyle(.borderless).accessibilityIdentifier("organ-focus")
+                        .frame(minHeight: 44).padding(.horizontal, 6).contentShape(Rectangle())
+                }.buttonStyle(.plain).accessibilityIdentifier("organ-focus")
             }
         }.font(.subheadline.weight(.medium))
     }
@@ -230,10 +238,17 @@ struct AnatomyStudy: View {
             DisclosureGroup("Study context and source") {
                 VStack(alignment: .leading, spacing: 9) {
                     if let setting = site.setting { Text(setting) }
-                    Text(site.locator).foregroundStyle(Color.atlasMuted)
-                    if let claim = site.claimID {
-                        Button { read(.claim(claim)) } label: { Label("Inspect evidence", systemImage: "text.magnifyingglass") }
+                    if let assay = site.metaboliteAssay {
+                        Text("Active metabolite assay").font(.subheadline.bold())
+                        citation(assay)
                     }
+                    if let claim = site.claimID {
+                        Button { read(.claim(claim)) } label: {
+                            Label(site.metaboliteAssay == nil ? "Inspect evidence" : "Inspect parent drug conversion",
+                                  systemImage: "text.magnifyingglass")
+                        }
+                    }
+                    Text(site.locator).foregroundStyle(Color.atlasMuted)
                     Link(destination: site.source.url) {
                         Label(site.source.title, systemImage: "arrow.up.right.square").multilineTextAlignment(.leading)
                     }

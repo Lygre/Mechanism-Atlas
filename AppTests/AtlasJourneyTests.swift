@@ -247,7 +247,10 @@ final class AtlasJourneyTests: XCTestCase {
         XCTAssertTrue(app.buttons["map-heart"].waitForExistence(timeout: 8))
         capture("Heart findings", app: app)
         app.buttons["organ-focus"].clickOrTap()
-        XCTAssertFalse(app.buttons["map-heart"].exists)
+        // Both views can coexist in the accessibility tree during the crossfade.
+        let detail = app.descendants(matching: .any)["organ-closeup"].firstMatch
+        XCTAssertTrue(detail.waitForExistence(timeout: 5))
+        XCTAssertTrue(detail.readableText.localizedCaseInsensitiveContains("Heart"), detail.readableText)
         capture("Focused organ", app: app)
         app.buttons["organ-focus"].clickOrTap()
         XCTAssertTrue(app.buttons["map-heart"].waitForExistence(timeout: 8))

@@ -133,7 +133,6 @@ struct DrugInspector: View {
                                     closeUp = false
                                     system = nil
                                     topic = .anatomy
-                                    scroll.scrollTo("study-start", anchor: .top)
                                 }, initialClaim: initial, obscured: reading != nil) {
                                     reading = $0
                                 }
@@ -147,6 +146,11 @@ struct DrugInspector: View {
                             }
                         }
                     }.frame(maxWidth: 1100, alignment: .leading).padding(wide ? 24 : 14).frame(maxWidth: .infinity)
+                }
+                // Resolve the anchor after SwiftUI has replaced the previous
+                // study. The two topics can have very different scroll extents.
+                .onChange(of: topic) {
+                    scroll.scrollTo("study-start", anchor: .top)
                 }
             }
         }

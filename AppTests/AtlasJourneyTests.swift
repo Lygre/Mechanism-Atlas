@@ -108,11 +108,10 @@ final class AtlasJourneyTests: XCTestCase {
         let app = XCUIApplication()
         launch(app)
         openLibrarySearch(app)
-        let search = app.searchFields.firstMatch
-        search.clickOrTap()
-        search.typeText("morphine")
-        app.buttons["choose-morphine"].clickOrTap()
-        app.buttons["topic-molecule"].clickOrTap()
+        search("morphine", choose: "choose-morphine", app: app)
+        let topic = app.buttons["topic-molecule"]
+        XCTAssertTrue(topic.waitForExistence(timeout: 8))
+        topic.clickOrTap()
         let molecule = app.buttons["inspect-molecule-morphine"]
         XCTAssertTrue(molecule.waitForExistence(timeout: 8))
         molecule.clickOrTap()
@@ -154,7 +153,7 @@ final class AtlasJourneyTests: XCTestCase {
         #if os(macOS)
         app.typeKey("[", modifierFlags: .command)
         #else
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.buttons["molecule-back"].tap()
         #endif
         XCTAssertTrue(molecule.waitForExistence(timeout: 5))
     }
@@ -318,6 +317,26 @@ final class AtlasJourneyTests: XCTestCase {
         XCTAssertEqual(app.searchFields.firstMatch.value as? String, id)
     }
 
+    #if os(iOS)
+    @MainActor
+    func testLargeTypeFilterControls() {
+        let app = XCUIApplication()
+        app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        launch(app)
+        openLibrarySearch(app)
+        let button = app.buttons["coverage-filters"]
+        let total = element("scope-total", in: app)
+        XCTAssertTrue(button.waitForExistence(timeout: 8))
+        XCTAssertTrue(total.waitForExistence(timeout: 8))
+        XCTAssertGreaterThanOrEqual(total.frame.minY, button.frame.maxY)
+        capture("Large text filters", app: app)
+        button.tap()
+        XCTAssertTrue(app.buttons["filters-done"].waitForExistence(timeout: 6))
+        app.buttons["filters-done"].tap()
+        XCTAssertTrue(button.waitForExistence(timeout: 6))
+    }
+    #endif
+
     @MainActor
     func testCoverageIntersectionAndReset() throws {
         let app = XCUIApplication()
@@ -329,16 +348,29 @@ final class AtlasJourneyTests: XCTestCase {
         for flag in ["guide", "organLesson", "fullADME"] {
             let toggle = element("filter-" + flag, in: app)
             XCTAssertTrue(toggle.waitForExistence(timeout: 5))
+            #if os(iOS)
+            // SwiftUI can expose both the full row and its trailing UISwitch
+            // as switches. A tap in the middle of the row misses the control.
+            let control = toggle.switches.firstMatch
+            let actualSwitch = control.exists ? control : toggle
+            actualSwitch.tap()
+            XCTAssertEqual(actualSwitch.value as? String, "1", toggle.debugDescription)
+            #else
             toggle.clickOrTap()
+            #endif
         }
         app.buttons["filters-done"].clickOrTap()
-        let total = element("scope-total", in: app)
-        XCTAssertTrue(total.waitForExistence(timeout: 8))
-        XCTAssertTrue(total.readableText.contains("34 substances"), total.readableText)
+        // The count stays mounted while asynchronous filtering shows “Updating…”.
+        // Wait for the final value on both platforms before capturing the list.
+        func showsTotal(_ expected: String) -> Bool {
+            let predicate = NSPredicate(format: "identifier == 'scope-total' AND (label == %@ OR value == %@)",
+                                        expected, expected)
+            return app.descendants(matching: .any).matching(predicate).firstMatch.waitForExistence(timeout: 8)
+        }
+        XCTAssertTrue(showsTotal("34 substances"))
         capture("Filtered drugs", app: app)
         app.buttons["clear-filters"].firstMatch.clickOrTap()
-        XCTAssertTrue(app.buttons["coverage-filters"].waitForExistence(timeout: 5))
-        XCTAssertTrue(total.readableText.contains("990 substances"), total.readableText)
+        XCTAssertTrue(showsTotal("990 substances"))
     }
 
     @MainActor
@@ -410,7 +442,7 @@ final class AtlasJourneyTests: XCTestCase {
     @MainActor
     func testStudyLinksAndInvalidSelection() async throws {
         let app = XCUIApplication()
-        app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
+        configureLibrary(app)
         let base = "mechanismatlas://v1/drug/"
         let guide = try XCTUnwrap(URL(string: base + "albuterol/guide?target=28&row=3564"))
         let claim = try XCTUnwrap(URL(string: base + "propranolol/claim?id=aut-propranolol-atrial-camp"))
@@ -418,23 +450,23 @@ final class AtlasJourneyTests: XCTestCase {
         app.terminate()
         app.open(claim)
         XCTAssertTrue(app.buttons["close-reader"].firstMatch.waitForExistence(timeout: 15))
-        try await deliver(guide, to: app)
+        try await deliver(guide)
         XCTAssertTrue(app.buttons["close-reader"].firstMatch.waitForNonExistence(timeout: 8))
         let row = app.buttons["guide-row-3564"].firstMatch
         assertSelected(row)
-        try await deliver(wrongDrug, to: app)
+        try await deliver(wrongDrug)
         app.activate()
         let dismiss = app.buttons["dismiss-link-error"].firstMatch
         XCTAssertTrue(dismiss.waitForExistence(timeout: 6))
         dismiss.clickOrTap()
         assertSelected(row)
         app.buttons["topic-anatomy"].firstMatch.clickOrTap()
-        try await deliver(guide, to: app)
+        try await deliver(guide)
         assertSelected(row)
     }
 
     @MainActor
-    private func deliver(_ url: URL, to app: XCUIApplication) async throws {
+    private func deliver(_ url: URL) async throws {
         #if os(macOS)
         // XCUIApplication.open launches a separate Mac process each time.
         // Deliver subsequent URLs to the running build beside this test runner.
@@ -443,7 +475,9 @@ final class AtlasJourneyTests: XCTestCase {
         configuration.createsNewApplicationInstance = false
         _ = try await NSWorkspace.shared.open([url], withApplicationAt: bundle, configuration: configuration)
         #else
-        app.open(url)
+        // Use the system handler so this tests delivery to the running scene
+        // and the registration of the scheme in the installed app.
+        XCUIDevice.shared.system.open(url)
         #endif
     }
 
@@ -479,7 +513,7 @@ final class AtlasJourneyTests: XCTestCase {
     @MainActor
     func testProcessLaunchToResponsiveFrame() {
         let app = XCUIApplication()
-        app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
+        configureLibrary(app)
         let options = XCTMeasureOptions()
         options.iterationCount = 3
         // The first frame may show the loading indicator. The Guide journey
@@ -565,10 +599,22 @@ final class AtlasJourneyTests: XCTestCase {
     }
 
     @MainActor
-    private func launch(_ app: XCUIApplication) {
+    private func configureLibrary(_ app: XCUIApplication) {
         if app.launchEnvironment["ATLAS_TEST_LIBRARY"] == nil {
             app.launchEnvironment["ATLAS_TEST_LIBRARY"] = UUID().uuidString
         }
+        #if os(iOS)
+        // Baseline journeys use standard text regardless of the simulator's
+        // previous settings. Dedicated accessibility journeys set larger sizes.
+        if !app.launchArguments.contains("-UIPreferredContentSizeCategoryName") {
+            app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
+        }
+        #endif
+    }
+
+    @MainActor
+    private func launch(_ app: XCUIApplication) {
+        configureLibrary(app)
         #if os(macOS)
         app.launchEnvironment["ATLAS_TEST_WINDOW"] = "1"
         #endif

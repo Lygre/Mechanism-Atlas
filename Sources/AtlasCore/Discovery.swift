@@ -77,6 +77,8 @@ public struct StudyTarget: Identifiable {
     public let genes: [String]
     public let role: String?
 
+    var searchGenes: [String] { role == "Family example" ? [] : genes }
+
     var synonyms: [String] {
         switch id {
         case "op-mor": ["MOR", "mu opioid receptor", "MOP"]
@@ -98,18 +100,44 @@ public struct StudyTarget: Identifiable {
     // Accept Greek letters and subscripted textbook notation, as well as
     // keyboard equivalents such as "beta 2", "β₂" and "beta-2".
     static func normalize(_ text: String) -> String {
-        var key = text.lowercased().precomposedStringWithCompatibilityMapping
-        for (letter, word) in [("α", "alpha"), ("β", "beta"), ("γ", "gamma"),
-                               ("μ", "mu"), ("κ", "kappa"), ("δ", "delta")] {
-            key = key.replacingOccurrences(of: letter, with: word)
+        // Most indexed fields are ASCII. Fold A-Z and retain a-z and digits
+        // directly, falling back to the full Unicode rules on the first
+        // non-ASCII byte. Both search surfaces use these same rules.
+        var bytes = [UInt8]()
+        bytes.reserveCapacity(text.utf8.count)
+        for byte in text.utf8 {
+            switch byte {
+            case 48...57, 97...122: bytes.append(byte)
+            case 65...90: bytes.append(byte + 32)
+            case 128...: return normalizeUnicode(text)
+            default: break
+            }
         }
-        return key.filter { $0.isNumber || $0.isLetter }
+        return String(decoding: bytes, as: UTF8.self)
+    }
+
+    private static func normalizeUnicode(_ text: String) -> String {
+        var key = ""
+        key.reserveCapacity(text.utf8.count)
+        for character in text.lowercased().precomposedStringWithCompatibilityMapping {
+            switch character {
+            case "α": key += "alpha"
+            case "β": key += "beta"
+            case "γ": key += "gamma"
+            case "μ": key += "mu"
+            case "κ": key += "kappa"
+            case "δ": key += "delta"
+            default:
+                if character.isNumber || character.isLetter { key.append(character) }
+            }
+        }
+        return key
     }
 
     func match(_ query: String) -> Bool {
         let needle = Self.normalize(query)
         if needle.isEmpty { return query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
-        let terms = [name] + synonyms + (role == "Family example" ? [] : genes)
+        let terms = [name] + synonyms + searchGenes
         return terms.contains { Self.normalize($0).contains(needle) }
     }
 }

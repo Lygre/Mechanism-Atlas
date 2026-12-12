@@ -148,13 +148,15 @@ struct LibraryView: View {
                        _ identifier: String) -> some View {
         Button { navigation.path.append(route) } label: {
             HStack(spacing: 12) {
-                Image(systemName: symbol).font(.title2).frame(width: 32).foregroundStyle(Color.atlasGreen)
+                Image(systemName: symbol).font(.title2).frame(minWidth: 32).foregroundStyle(Color.atlasGreen)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.headline)
                     Text(detail).font(.subheadline).foregroundStyle(Color.atlasMuted)
                 }.fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 2)
-                Image(systemName: "chevron.right").font(.caption).foregroundStyle(Color.atlasMuted)
+                if !typeSize.isAccessibilitySize {
+                    Image(systemName: "chevron.right").font(.caption).foregroundStyle(Color.atlasMuted)
+                }
             }.padding(14).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                 .contentShape(Rectangle()).studyCard()
         }.buttonStyle(.plain).accessibilityIdentifier(identifier)
@@ -259,21 +261,27 @@ struct DirectoryButton: View {
     let detail: String?
     var count: Int?
     let choose: () -> Void
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         Button(action: choose) {
-            HStack {
+            let layout = typeSize.isAccessibilitySize
+                ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4)) : AnyLayout(HStackLayout())
+            layout {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.headline)
                     if let detail, !detail.isEmpty { Text(detail).font(.subheadline).foregroundStyle(.secondary) }
                 }.multilineTextAlignment(.leading)
-                Spacer()
+                if !typeSize.isAccessibilitySize { Spacer() }
                 if let count {
-                    Text(count.formatted()).font(.callout.monospacedDigit()).foregroundStyle(.secondary)
-                        .accessibilityLabel("\(count) substances")
+                    Text(typeSize.isAccessibilitySize ? substanceCount(count) : count.formatted())
+                        .font(.callout.monospacedDigit()).foregroundStyle(.secondary)
+                        .accessibilityLabel(substanceCount(count))
                 }
-                Image(systemName: "chevron.right").font(.caption).foregroundStyle(.secondary)
-            }.frame(minHeight: 44).contentShape(Rectangle())
+                if !typeSize.isAccessibilitySize {
+                    Image(systemName: "chevron.right").font(.caption).foregroundStyle(.secondary)
+                }
+            }.frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).contentShape(Rectangle())
         }.buttonStyle(.plain)
     }
 }

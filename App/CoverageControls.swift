@@ -8,21 +8,27 @@ struct CoverageControls: View {
     @Binding var filter: CoverageFilter
     let count: Int?
     @State private var showing = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     private var total: String { count.map(substanceCount) ?? "Updating…" }
 
     var body: some View {
+        // At accessibility sizes the count and button need the full row.
+        // Keep both visible, including during a live count update.
+        let compact = typeSize.isAccessibilitySize
+        let header = compact ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4)) : AnyLayout(HStackLayout())
         VStack(alignment: .leading, spacing: 0) {
-            HStack {
+            header {
                 Button { showing = true } label: {
                     Label("Filters", systemImage: filter.isEmpty ? "line.3.horizontal.decrease.circle" :
                           "line.3.horizontal.decrease.circle.fill")
                         .frame(minHeight: 44)
                 }.buttonStyle(.borderless).accessibilityIdentifier("coverage-filters")
-                Spacer()
+                if !compact { Spacer() }
                 Text(total).font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                     .accessibilityIdentifier("scope-total")
-            }
+            }.frame(maxWidth: .infinity, alignment: .leading)
             if !filter.isEmpty {
                 ScrollView(.horizontal) {
                     HStack {
@@ -70,13 +76,18 @@ struct CoverageControls: View {
                 }.navigationTitle("Coverage filters")
             }
             .safeAreaInset(edge: .bottom) {
-                HStack {
-                    clear.disabled(filter.isEmpty)
-                    Spacer()
-                    Text(total).font(.subheadline.monospacedDigit()).accessibilityIdentifier("filter-total")
-                    Spacer()
-                    Button("Done") { showing = false }.keyboardShortcut(.defaultAction)
-                        .accessibilityIdentifier("filters-done")
+                VStack {
+                    if compact { filterTotal }
+                    HStack {
+                        clear.disabled(filter.isEmpty)
+                        Spacer()
+                        if !compact {
+                            filterTotal
+                            Spacer()
+                        }
+                        Button("Done") { showing = false }.keyboardShortcut(.defaultAction)
+                            .accessibilityIdentifier("filters-done")
+                    }
                 }.padding().background(.regularMaterial)
             }
             .linkAlerts()
@@ -84,6 +95,11 @@ struct CoverageControls: View {
             .frame(minWidth: 460, minHeight: 500)
             #endif
         }
+    }
+
+    private var filterTotal: some View {
+        Text(total).font(.subheadline.monospacedDigit()).fixedSize(horizontal: false, vertical: true)
+            .accessibilityIdentifier("filter-total")
     }
 
     private var clear: some View {

@@ -37,6 +37,7 @@ final class AtlasJourneyTests: XCTestCase {
         launch(app)
         let opioids = app.buttons["browse-Opioids"]
         XCTAssertTrue(opioids.waitForExistence(timeout: 15), app.debugDescription)
+        capture("Collection library", app: app)
         #if os(macOS)
         try app.performAccessibilityAudit(for: [.contrast, .sufficientElementDescription]) { issue in
             // AppKit supplies the titlebar and Touch Bar; their appearance and
@@ -53,7 +54,6 @@ final class AtlasJourneyTests: XCTestCase {
         #else
         try app.performAccessibilityAudit(for: [.contrast, .trait, .sufficientElementDescription])
         #endif
-        capture("Collection library", app: app)
         opioids.clickOrTap()
         search("morphine", choose: "choose-morphine", app: app)
         app.buttons["topic-pathway"].clickOrTap()

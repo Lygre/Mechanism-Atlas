@@ -1,12 +1,14 @@
 import AtlasCore
 import SwiftUI
 
-/// The atom menu and member lists let students inspect the full graph even
+/// The atom selector and member lists let students inspect the full graph even
 /// when an atom is obscured, or the drawing is too dense to select by touch.
 struct MoleculeAtomPanel: View {
     let molecule: Molecule
     @Binding var selectedAtom: Int?
     @Binding var feature: MolecularFeature?
+
+    @State private var choosingAtom = false
 
     var body: some View {
         ScrollViewReader { scroll in
@@ -19,6 +21,7 @@ struct MoleculeAtomPanel: View {
                             Button("Clear") { selectedAtom = nil }.buttonStyle(.borderless)
                         }
                     }.id("start")
+                    #if os(macOS)
                     Picker("Selected atom", selection: $selectedAtom) {
                         Text("Select an atom").tag(Int?.none)
                         ForEach(molecule.atoms.indices, id: \.self) { index in
@@ -28,10 +31,13 @@ struct MoleculeAtomPanel: View {
                     .pickerStyle(.menu)
                     .labelsHidden()
                     .accessibilityIdentifier("molecule-atom-picker")
+                    #else
+                    atomGrid
+                    #endif
                     if let index = selectedAtom {
                         atomDetails(at: index)
                     } else {
-                        Text("Select an atom in either view or use the menu. Drag to rotate in 3D or pan a magnified drawing in 2D.")
+                        Text("Select an atom in either view or use the atom selector. Drag to rotate in 3D or pan a magnified drawing in 2D.")
                             .font(.subheadline)
                         if !molecule.features.isEmpty {
                             Text("Explore a structure").font(.headline).accessibilityAddTraits(.isHeader)
@@ -43,10 +49,50 @@ struct MoleculeAtomPanel: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(16)
-                .onChange(of: selectedAtom) { _, _ in scroll.scrollTo("start", anchor: .top) }
+                .onChange(of: selectedAtom) { _, _ in
+                    choosingAtom = false
+                    scroll.scrollTo("start", anchor: .top)
+                }
             }
         }
     }
+
+    #if os(iOS)
+    // A large structure can have dozens of sites. Keep the numbered grid in
+    // the reader's panel so selecting an atom never covers the model.
+    @ViewBuilder private var atomGrid: some View {
+        Button {
+            choosingAtom.toggle()
+        } label: {
+            HStack {
+                Text(selectedAtom.map(atomName) ?? "Select an atom")
+                Spacer()
+                Image(systemName: choosingAtom ? "chevron.up" : "chevron.down").font(.caption.bold())
+            }.frame(minHeight: 44).contentShape(Rectangle())
+        }
+        .accessibilityIdentifier("molecule-atom-picker")
+        .accessibilityValue(choosingAtom ? "Expanded" : "Collapsed")
+        if choosingAtom {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 68), spacing: 6)], spacing: 6) {
+                ForEach(molecule.atoms.indices, id: \.self) { index in
+                    Button {
+                        choosingAtom = false
+                        selectedAtom = index
+                    } label: {
+                        Text("\(molecule.atoms[index].element) \(index + 1)")
+                            .font(.subheadline.monospacedDigit().weight(.medium))
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .foregroundStyle(selectedAtom == index ? Color.white : .atlasInk)
+                            .background(selectedAtom == index ? Color.atlasCover : Color.atlasCard,
+                                        in: RoundedRectangle(cornerRadius: 8))
+                            .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Color.atlasRule))
+                    }.buttonStyle(.plain).accessibilityLabel(atomName(index))
+                        .accessibilityAddTraits(selectedAtom == index ? .isSelected : [])
+                }
+            }
+        }
+    }
+    #endif
 
     @ViewBuilder private func atomDetails(at index: Int) -> some View {
         let position = molecule.positions[index]

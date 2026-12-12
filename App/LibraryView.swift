@@ -43,10 +43,16 @@ struct LibraryView: View {
                             Text("\(atlas.sortedDrugs.count) substances").font(.subheadline).foregroundStyle(Color.atlasMuted)
                         }
                         let count = typeSize.isAccessibilitySize ? 1 : geometry.size.width >= 950 ? 3 : wide ? 2 : 1
-                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12, alignment: .top), count: count),
-                                  spacing: 12) {
-                            ForEach(atlas.edition.collections) { section in
-                                collection(section)
+                        // All six collections fit in memory. Use a regular grid
+                        // so VoiceOver sees each button even outside the viewport.
+                        Grid(horizontalSpacing: 12, verticalSpacing: 12) {
+                            let items = atlas.edition.collections
+                            ForEach(Array(stride(from: 0, to: items.count, by: count)), id: \.self) { start in
+                                GridRow(alignment: .top) {
+                                    ForEach(items[start..<min(start + count, items.count)]) { section in
+                                        collection(section)
+                                    }
+                                }
                             }
                         }
                     }

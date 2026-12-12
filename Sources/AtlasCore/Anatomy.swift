@@ -66,6 +66,8 @@ public struct AnatomySite: Identifiable {
     public let claimID: String?
     public var outcome: Outcome? = nil
     public var setting: String? = nil
+    /// The parent's conversion and the metabolite's assay are distinct observations.
+    public var metaboliteAssay: StudyCitation? = nil
 }
 
 public struct OrganSurvey: Identifiable {
@@ -86,6 +88,20 @@ public struct DrugAnatomy {
         (hasHumanFindings && !hasOnlyIndexedTerms) || targets.isEmpty ? .humanEffect : .targetDistribution
     }
     public let sites: [AnatomySite]
+    /// Focused views need their own claim context, even when a family and
+    /// one of its subtypes share the same tissue measurement. Only collapse
+    /// repeated measurements in the overview, preferring the specific link.
+    public func sites(in layer: AnatomyLayer, focusedOn link: TargetLink? = nil) -> [AnatomySite] {
+        if layer == .humanEffect { return sites.filter { $0.layer == .humanEffect } }
+        var seen = Set<String>()
+        return sites.filter { site in
+            guard site.layer == layer else { return false }
+            if let link { return site.claimID == link.claimID }
+            let key = [site.region.rawValue, site.source.url.absoluteString, site.locator].joined(separator: "\n")
+            return seen.insert(key).inserted
+        }
+    }
+
     public let survey: [OrganSurvey]
     /// These are the sources used for this edition's maps. A gap states the limits of
     /// this review; it cannot rule out tissue expression or an effect in that organ.
@@ -101,6 +117,12 @@ private struct TargetContext: Decodable {
 
     func title(_ value: String) -> String {
         role.map { $0 + " · " + value } ?? value
+    }
+
+    func metaboliteCitation(_ claim: Claim, conversion: Claim?, atlas: Atlas) -> StudyCitation? {
+        guard conversion != nil, let first = claim.evidence.first,
+              let source = atlas.sources[first.source] else { return nil }
+        return StudyCitation(source: source, locator: first.locator)
     }
 
     func drugEvidence(claim: Claim, conversion: Claim?, atlas: Atlas) -> String {
@@ -184,7 +206,8 @@ private struct TissueSample: Decodable {
                            layer: .targetDistribution, evidenceKind: kind,
                            title: context.title("\(gene) · \(tissue.capitalized)"), detail: detail, locator: locator,
                            source: Source(title: "Human Protein Atlas v24.1 · \(gene) · \(kind.title)", url: url),
-                           claimID: conversion?.id ?? claim.id)
+                           claimID: conversion?.id ?? claim.id,
+                           metaboliteAssay: context.metaboliteCitation(claim, conversion: conversion, atlas: atlas))
     }
 }
 
@@ -253,7 +276,6 @@ public struct AnatomyLibrary {
             guard targetClaims.isEmpty == (drug.targetGap != nil) else {
                 throw AtlasError("Inconsistent target survey for \(drugID)")
             }
-            var mappedGenes = Set<String>()
             var links = [TargetLink]()
             // Prefer subtype-specific claims over family examples when both describe a gene.
             targetClaims.sort {
@@ -263,12 +285,16 @@ public struct AnatomyLibrary {
                 guard claim.stage == .target, let target = edition.targets[claim.to], !target.genes.isEmpty else {
                     throw AtlasError("Unresolved target anatomy: \(drugID)/\(claim.id)")
                 }
-                let context = target
-                if !links.contains(where: { $0.id == claim.to }) {
-                    links.append(TargetLink(id: claim.to, claimID: conversion?.id ?? claim.id,
-                        via: claim.from == drugID ? nil : claim.from, action: claim.predicate))
-                }
-                for gene in context.genes where mappedGenes.insert(gene).inserted {
+                let example = claim.pathwayExample == true
+                let context = example ? TargetContext(
+                    genes: target.genes,
+                    note: "This protein illustrates the pathway. The cited evidence does not establish it as the drug’s specific target. " + target.note,
+                    role: "Pathway example"
+                ) : target
+                guard !links.contains(where: { $0.id == claim.to }) else { continue }
+                links.append(TargetLink(id: claim.to, claimID: conversion?.id ?? claim.id,
+                    via: claim.from == drugID ? nil : claim.from, action: claim.predicate, isExample: example))
+                for gene in context.genes {
                     guard let rows = tissues[gene], !rows.isEmpty else { throw AtlasError("Missing tissue survey: \(gene)") }
                     for (index, study) in (targetStudies[gene] ?? []).enumerated() {
                         guard study.source.url.scheme == "https", study.source.url.host != nil else {
@@ -276,9 +302,10 @@ public struct AnatomyLibrary {
                         }
                         let detail = [study.detail, context.note, context.drugEvidence(claim: claim, conversion: conversion, atlas: atlas)]
                             .filter { !$0.isEmpty }.joined(separator: "\n\n")
-                        sites.append(AnatomySite(id: "\(gene)/study/\(index)", region: study.region,
+                        sites.append(AnatomySite(id: "\(claim.id)/\(gene)/study/\(index)", region: study.region,
                             layer: .targetDistribution, evidenceKind: .targetStudy, title: context.title(study.title), detail: detail,
-                            locator: study.locator, source: study.source, claimID: conversion?.id ?? claim.id))
+                            locator: study.locator, source: study.source, claimID: conversion?.id ?? claim.id,
+                            metaboliteAssay: context.metaboliteCitation(claim, conversion: conversion, atlas: atlas)))
                     }
                     sites += try rows.map { try $0.site(gene: gene, claim: claim, context: context, atlas: atlas, conversion: conversion) }
                 }
@@ -347,7 +374,8 @@ public struct AnatomyLibrary {
             }
             let scopedSources = trace.values.flatMap(\.evidence).compactMap { atlas.sources[$0.source] }
             let listingSources = (drug.listing?.sources ?? []).compactMap { atlas.sources[$0] }
-            let localSources = sites.map(\.source) + scopedSources + listingSources
+            let assaySources = sites.compactMap { $0.metaboliteAssay?.source }
+            let localSources = sites.map(\.source) + scopedSources + listingSources + assaySources
             let allSources = (links.isEmpty ? [] : Self.attribution) + localSources + organLessons.values.map(\.citation.source)
             let uniqueSources = Dictionary(grouping: allSources, by: \.url).compactMap { $0.value.first }
             built[drugID] = DrugAnatomy(targets: links, experiments: experiments, lessons: organLessons, sites: sites,
@@ -379,6 +407,7 @@ public struct AnatomyLibrary {
         guard Set(entries.keys) == drugIDs else { throw AtlasError("Anatomy survey does not match the drug roster.") }
         for (id, entry) in entries {
             guard entry.targets.isEmpty == !entry.sites.contains(where: { $0.layer == .targetDistribution }),
+                  entry.targets.allSatisfy({ !entry.sites(in: .targetDistribution, focusedOn: $0).isEmpty }),
                   !entry.reviewSources.isEmpty,
                   entry.sites.allSatisfy({ ($0.layer == .humanEffect) == ($0.outcome != nil) }),
                   Set(entry.sites.map(\.id)).count == entry.sites.count,

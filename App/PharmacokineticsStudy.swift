@@ -59,7 +59,7 @@ struct PharmacokineticsStudy: View {
                     phases(profile)
                 }
             } else {
-                Label("No route-specific human measurements for \(drug.name) are included in this edition.",
+                Label("This edition has no route-specific pharmacokinetic profile for \(drug.name).",
                       systemImage: "text.magnifyingglass")
                     .font(.headline).fixedSize(horizontal: false, vertical: true)
                     .accessibilityIdentifier("kinetics-gap")

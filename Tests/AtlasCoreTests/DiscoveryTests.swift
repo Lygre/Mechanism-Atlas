@@ -40,6 +40,16 @@ final class DiscoveryTests: XCTestCase {
         XCTAssertTrue(library.targets(matching: "serotonin transporter").contains { $0.id == "ad-sert" })
         XCTAssertTrue(library.drugIDs(target: target.id).contains("albuterol"))
         XCTAssertFalse(library.drugIDs(target: target.id).contains("proxodolol"))
+        for id in ["cafedrine", "cyclopentamine", "bietaserpine", "guanoclor", "guanazodine", "methoserpidine"] {
+            let entry = try XCTUnwrap(library.entry(for: id))
+            let example = try XCTUnwrap(entry.targets.first)
+            XCTAssertFalse(library.drugIDs(target: example.id).contains(id), id)
+            let measurements = entry.sites(in: .targetDistribution, focusedOn: example)
+            XCTAssertFalse(measurements.isEmpty)
+            XCTAssertTrue(measurements.allSatisfy { $0.title.hasPrefix("Pathway example") })
+        }
+        XCTAssertTrue(library.drugIDs(target: "aut-beta2").contains("dopexamine"))
+        XCTAssertFalse(library.drugIDs(target: "ext-target-drd1").contains("dopexamine"))
         XCTAssertTrue(library.drugIDs(target: "st-dat").contains("lisdexamfetamine"))
         let link = try XCTUnwrap(library.entry(for: "lisdexamfetamine")?.targets.first { $0.id == "st-dat" })
         XCTAssertEqual(link.claimID, "st-lisdexamfetamine-conversion")

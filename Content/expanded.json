@@ -18734,7 +18734,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -21146,7 +21147,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-aceclidine-label",
@@ -21757,7 +21759,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -22395,7 +22398,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -23894,7 +23898,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -24008,7 +24013,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -24084,7 +24090,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -24346,7 +24353,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -24654,7 +24662,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -24769,7 +24778,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -25202,7 +25212,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -26287,7 +26298,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -26363,7 +26375,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -26681,7 +26694,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -27310,7 +27324,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -27960,7 +27975,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -28730,7 +28746,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -29670,7 +29687,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -30961,7 +30979,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -31085,7 +31104,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -31417,7 +31437,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -32092,7 +32113,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -33011,7 +33033,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -33833,7 +33856,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -34320,7 +34344,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -34551,7 +34576,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -34589,7 +34615,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-fenozolone-target-1",
@@ -34611,7 +34638,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -34651,7 +34679,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -34689,7 +34718,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -35809,7 +35839,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -36014,7 +36045,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -36410,7 +36442,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -36556,7 +36589,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -36594,7 +36628,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -36632,7 +36667,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -37159,7 +37195,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -37305,7 +37342,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -37536,7 +37574,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -37984,7 +38023,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -38223,7 +38263,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -38631,7 +38672,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-isometheptene-target-1",
@@ -38653,7 +38695,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -38889,7 +38932,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-isoxsuprine-label",
@@ -39669,7 +39713,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -40160,7 +40205,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -41066,7 +41112,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-mebeverine-label",
@@ -42400,7 +42447,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -42634,7 +42682,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -43345,7 +43394,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -44173,7 +44223,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -46602,7 +46653,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -47266,7 +47318,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -47732,7 +47785,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -50155,7 +50209,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -51629,7 +51684,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -52563,7 +52619,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -52747,7 +52804,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-remimazolam-label",
@@ -53326,7 +53384,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -55508,7 +55567,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -56104,7 +56164,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -56499,7 +56560,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -57117,7 +57179,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -57358,7 +57421,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -57728,7 +57792,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -58764,7 +58829,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         }
       ],
       "sharedClaims": [
@@ -59113,7 +59179,8 @@
               "stance": "Supports",
               "directness": "Indirect"
             }
-          ]
+          ],
+          "pathwayExample": true
         },
         {
           "id": "ext-xylazine-target-1",

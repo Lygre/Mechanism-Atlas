@@ -105,7 +105,7 @@
     "title": "1,4-Benzodiazepine"
   },
   "benzodioxole": {
-    "explanation": "An O–CH₂–O bridge joins adjacent aromatic carbons, creating a fused five-membered ring.",
+    "explanation": "An O–C–O bridge joins adjacent aromatic carbons, creating a fused five-membered ring.",
     "kind": "scaffold",
     "title": "Benzodioxole"
   },

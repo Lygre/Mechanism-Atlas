@@ -26,7 +26,9 @@ do {
     let indexed = entries.filter(\.hasOnlyIndexedTerms).count
     let series = ids.flatMap { kinetics.profiles(for: $0) }.compactMap(\.series)
     print("Checked \(ids.compactMap { research.entry(for: $0) }.flatMap(\.searches).count) source searches.")
-    print("Target pathways for \(entries.filter { !$0.targets.isEmpty }.count) substances and \(guide.coveredDrugCount) with Guide interactions.")
+    let linked = entries.filter { $0.targets.contains { !$0.isExample } }.count
+    let illustrative = entries.filter { !$0.targets.isEmpty }.count - linked
+    print("Target links for \(linked), illustrative pathways only for \(illustrative), Guide interactions for \(guide.coveredDrugCount).")
     print("Human findings beyond indexed terms for \(observed), indexed terms only for \(indexed), no human entries for \(ids.count - observed - indexed).")
     print("Reviewed \(entries.flatMap(\.lessons).count) organ lessons and \(series.count) concentration series.")
     // Use the same resolved fields as the UI, including all exclusions.
@@ -50,8 +52,9 @@ do {
             let routes = Set(profiles.map(\.route)).sorted().joined(separator: " / ")
             let pk = profiles.isEmpty ? "Gap" : profiles.allSatisfy { $0.kind == .index } ? "Index only" : "Label or study"
             let status = human.isEmpty ? "Gap" : entry.hasOnlyIndexedTerms ? "Index only" : "Study, report or label"
+            let target = drug.targetGap ?? (entry.targets.allSatisfy(\.isExample) ? "Pathway example only" : "See scoped evidence")
             let row = [drug.name, id, review.key, drug.collections.joined(separator: " / "),
-                       drug.targetGap ?? "See scoped evidence", String(interactions.count),
+                       target, String(interactions.count),
                        String(human.count - terms), String(terms), status, String(entry.experiments.count),
                        String(entry.lessons.count), String(profiles.count), pk, routes,
                        String(profiles.compactMap(\.series).count), String(review.searches.count)]

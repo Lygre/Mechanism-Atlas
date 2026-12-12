@@ -219,7 +219,7 @@ scaffold("indole", "c1ccc2[nH0,nH]ccc2c1", "Indole",
 scaffold("naphthalene", "c1ccc2ccccc2c1", "Naphthalene",
          "Two fused six-membered rings share ten aromatic carbons. The π electrons extend across the shared edge.")
 scaffold("benzodioxole", "c1ccc2OCOc2c1", "Benzodioxole",
-         "An O–CH₂–O bridge joins adjacent aromatic carbons, creating a fused five-membered ring.")
+         "An O–C–O bridge joins adjacent aromatic carbons, creating a fused five-membered ring.")
 scaffold("quinoline", "c1ccc2ncccc2c1", "Quinoline",
          "A benzene ring shares an edge with a pyridine ring. The pyridine-like nitrogen has a lone pair outside the aromatic π system.")
 scaffold("isoquinoline", "c1ccc2cnccc2c1", "Isoquinoline",

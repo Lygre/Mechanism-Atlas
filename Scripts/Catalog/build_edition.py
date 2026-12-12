@@ -13,7 +13,7 @@ import re
 
 from combine import CONTENT, WORK, original, read, save
 from pathways import PHYSIOLOGY
-from experimental_studies import PREPARATIONS, SCREENS
+from experimental_studies import PATHWAY_EXAMPLES, PREPARATIONS, SCREENS
 from studies import STUDIES
 from additional_studies import STUDIES as ADDITIONAL
 from label_studies import STUDIES as LABEL_STUDIES
@@ -357,6 +357,8 @@ def compile_entry(drug, existing):
         explanation = ("The observation applies to the named target and preparation. "
                        "It does not establish an effect in every tissue expressing the gene.")
         record["claims"].append(edge(uid, key, node, action, "Target", branch, summary, explanation, observations))
+        if (key, node) in PATHWAY_EXAMPLES:
+            record["claims"][-1]["pathwayExample"] = True
         review["targetClaims"].append(uid)
         if key in SCREENS:
             if any(e["stance"] == "Challenges" for e in observations):

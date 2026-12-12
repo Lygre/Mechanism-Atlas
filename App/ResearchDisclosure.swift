@@ -15,7 +15,9 @@ struct ResearchDisclosure: View {
                 Text("Evidence in this edition").font(.headline)
                 let mapped = anatomy.sites.filter { $0.layer == .humanEffect && $0.evidenceKind != .indexedLabel }
                 amount("Human observations and reports", mapped.count)
-                amount("Target links", anatomy.targets.count)
+                let examples = anatomy.targets.filter(\.isExample).count
+                amount("Target links", anatomy.targets.count - examples)
+                if examples > 0 { amount("Pathway examples", examples) }
                 amount("Guide interactions", guide.interactions(for: drugID).count)
                 amount("Pharmacokinetic profiles", record.profiles.count)
                 if anatomy.hasOnlyIndexedTerms {
@@ -40,6 +42,8 @@ struct ResearchDisclosure: View {
                         Text(query.kind.title).font(.subheadline.bold())
                         if query.kind == .pubchem {
                             Text("\(query.total) relevant fields in the compound record")
+                        } else if query.kind == .fda {
+                            Text("\(query.candidates.count) labels sampled · \(query.nameHits) name matches")
                         } else {
                             Text("\(query.total) results · \(query.candidates.count) sampled · \(query.nameHits) name matches")
                         }

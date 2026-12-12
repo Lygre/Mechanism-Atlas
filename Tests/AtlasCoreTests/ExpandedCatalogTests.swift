@@ -19,7 +19,17 @@ final class ExpandedCatalogTests: XCTestCase {
             XCTAssertTrue(keys.insert(model.inchiKey).inserted, drug.id)
             if drug.targetGap == nil, drug.claims.first?.id.hasPrefix("ext-") == true {
                 let stages = Set(atlas.trace(drug.id).map(\.stage))
-                XCTAssertTrue(stages.isSuperset(of: [.target, .signaling, .tissue]), drug.id)
+                // The new assay-only observations and metabolite link have
+                // no downstream response in this compound's evidence trace.
+                let limited = ["carbromal", "dimetacrine", "etamivan", "pinazepam", "pyrithyldione"]
+                if limited.contains(drug.id) {
+                    XCTAssertTrue(stages.contains(.target))
+                    XCTAssertTrue(stages.isDisjoint(with: [.signaling, .tissue]))
+                    let target = try XCTUnwrap(drug.claims.first { $0.stage == .target })
+                    XCTAssertTrue(target.to == "nordazepam" || target.evidence.allSatisfy { $0.experiment == .assay })
+                } else {
+                    XCTAssertTrue(stages.isSuperset(of: [.target, .signaling, .tissue]), drug.id)
+                }
                 XCTAssertNotNil(drug.listing, drug.id)
             }
         }

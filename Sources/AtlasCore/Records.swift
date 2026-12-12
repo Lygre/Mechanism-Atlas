@@ -79,6 +79,9 @@ public struct Claim: Decodable, Identifiable {
     public let stage: Stage
     public let strength: Strength
     public let evidence: [Evidence]
+    /// The cited preparation did not resolve this specific gene. Its tissue
+    /// measurements provide context only and cannot support a target lookup.
+    public var pathwayExample: Bool? = nil
     public var hasChallenge: Bool { evidence.contains { $0.stance == .challenges } }
 }
 

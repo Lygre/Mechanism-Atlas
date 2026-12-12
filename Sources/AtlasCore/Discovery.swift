@@ -121,6 +121,7 @@ public struct TargetLink: Identifiable {
     public let claimID: String
     public let via: String?
     public let action: String
+    public let isExample: Bool
 }
 
 struct DiscoveryIndex {
@@ -130,7 +131,7 @@ struct DiscoveryIndex {
 
     init(targets: [StudyTarget], entries: [String: DrugAnatomy]) {
         for (id, entry) in entries {
-            for target in entry.targets { byTarget[target.id, default: []].insert(id) }
+            for target in entry.targets where !target.isExample { byTarget[target.id, default: []].insert(id) }
             for site in entry.sites {
                 byRegion[site.region, default: [:]][site.layer, default: []].insert(id)
             }

@@ -14,6 +14,10 @@ final class AnatomyTests: XCTestCase {
             let entry = try XCTUnwrap(library.entry(for: id))
             XCTAssertEqual(entry.survey.map(\.region), BodyRegion.allCases)
             XCTAssertFalse(entry.reviewSources.isEmpty)
+            for link in entry.targets {
+                XCTAssertTrue(entry.sites.contains { $0.layer == .targetDistribution && $0.claimID == link.claimID },
+                              "\(id) lacks measurements when focused on \(link.id)")
+            }
             let localClaims = Set(atlas.trace(id).map(\.id))
             for finding in entry.sites {
                 XCTAssertTrue(finding.claimID.map(localClaims.contains) ?? true)
@@ -44,6 +48,14 @@ final class AnatomyTests: XCTestCase {
         let targets = prodrug.sites.filter { $0.layer == .targetDistribution }
         XCTAssertFalse(targets.isEmpty)
         XCTAssertTrue(targets.allSatisfy { $0.claimID == "st-lisdexamfetamine-conversion" && $0.detail.contains("Dextroamphetamine") })
+        for (id, sourceID) in [("lisdexamfetamine", "st-simmler"), ("pinazepam", "ext-e56edd958949ed77")] {
+            let drug = try XCTUnwrap(library.entry(for: id))
+            let source = try XCTUnwrap(atlas.sources[sourceID])
+            let map = drug.sites(in: .targetDistribution)
+            XCTAssertTrue(drug.reviewSources.contains { $0.url == source.url })
+            XCTAssertTrue(map.allSatisfy { $0.metaboliteAssay?.source.url == source.url &&
+                                            $0.metaboliteAssay?.locator.isEmpty == false })
+        }
         let signal = try XCTUnwrap(library.entry(for: "bupropion")?.sites.first { $0.region == .blood && $0.evidenceKind == .postmarketingReport })
         XCTAssertTrue(signal.locator.contains("Postmarketing"))
         XCTAssertNil(signal.claimID)
@@ -53,6 +65,13 @@ final class AnatomyTests: XCTestCase {
     func testReviewedSubtypeAndFamilyAttribution() throws {
         let atlas = try Atlas.load(directory: content)
         let library = try AnatomyLibrary(directory: content, atlas: atlas)
+        let beta = try XCTUnwrap(library.entry(for: "propranolol"))
+        let family = try XCTUnwrap(beta.targets.first { $0.id == "aut-beta" })
+        let selected = beta.sites(in: .targetDistribution, focusedOn: family)
+        XCTAssertTrue(selected.contains { $0.title.contains("ADRB1") })
+        XCTAssertTrue(selected.contains { $0.title.contains("ADRB2") })
+        let overview = beta.sites(in: .targetDistribution)
+        XCTAssertLessThan(overview.count, beta.sites.filter { $0.layer == .targetDistribution }.count)
         let cocaine = try XCTUnwrap(library.entry(for: "cocaine"))
         let sodium = cocaine.sites.filter { $0.claimID == "st-cocaine-nav15-block" }
         XCTAssertFalse(sodium.isEmpty)

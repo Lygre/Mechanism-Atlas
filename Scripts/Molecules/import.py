@@ -2,8 +2,8 @@
 """Rebuild offline molecular assets with RDKit 2026.09.3.
 
 Run with a scratch coordinate directory as the argument, adding --download to
-populate the pinned PubChem and wwPDB inputs. Use --check to compare the two
-outputs per compound without changing the app bundle. During catalog preparation
+populate the pinned PubChem and wwPDB inputs. Use --check to verify the drawings,
+3D models, atom annotations and glossary without changing the app bundle. During catalog preparation
 --roster can supply the pending expansion instead of Content/expanded.json.
 Xcode and SwiftPM consume the resulting assets directly without Python, a network
 connection or a chemistry toolkit.
@@ -20,6 +20,7 @@ from rdkit.Chem import AllChem, rdMolDescriptors
 from rdkit.Chem.Draw import rdMolDraw2D
 
 from experimental import deposited_structure
+from annotations import annotation, GLOSSARY, NOTES
 
 HERE = Path(__file__).resolve().parent
 CONTENT = HERE.parents[1] / "Content"
@@ -50,7 +51,10 @@ def draw_structure(mol):
                           16: (0.55, 0.33, 0.06), 17: (0.11, 0.39, 0.25)})
     rdMolDraw2D.PrepareAndDrawMolecule(drawing, mol)
     drawing.FinishDrawing()
-    return drawing.GetDrawingText()
+    # Read the actual transform chosen by the drawer. Recomputing coordinates
+    # from a bounding box would lose padding and label-dependent translations.
+    points = [drawing.GetDrawCoords(i) for i in range(mol.GetNumAtoms())]
+    return drawing.GetDrawingText(), [(p.x / (760 * scale), p.y / (460 * scale)) for p in points]
 
 
 def deposited_model(spec, cache, download):
@@ -165,7 +169,7 @@ def make_record(did, drug_name, spec, cache, download, experimental):
                   order=int(bond.GetBondTypeAsDouble())) for bond in mol.GetBonds()]
     return dict(drugID=did, name=drug_name, formula=spec["formula"], inchiKey=spec["key"],
                 sourceURL=url, modelSourceURL=source, chemicalForm=spec.get("form", "Molecular form shown in the linked PubChem record."),
-                modelDescription=description, atoms=atoms, bonds=bonds), reference
+                modelDescription=description, atoms=atoms, bonds=bonds), reference, spatial
 
 
 def edition_names(roster):
@@ -204,27 +208,42 @@ def main():
         raise ValueError("Multiple entries share a chemical identity. Review aliases before rebuilding.")
     images = OUTPUT / "Depictions"
     models = OUTPUT / "Models"
+    annotations = OUTPUT / "Annotations"
+    if not set(NOTES).issubset(specs):
+        raise ValueError("Note attached to an unknown compound.")
     if not args.check:
+        annotations.mkdir(exist_ok=True, parents=True)
         images.mkdir(exist_ok=True, parents=True)
         models.mkdir(exist_ok=True, parents=True)
-    mismatches = [path for directory, suffix in [(images, "png"), (models, "json")]
+    mismatches = [path for directory, suffix in [(images, "png"), (models, "json"), (annotations, "json")]
                   for path in directory.glob(f"*.{suffix}") if path.stem not in specs]
     for did, spec in sorted(specs.items()):
-        record, reference = make_record(did, names[did], spec, args.cache, args.download,
-                                        review["models"])
+        record, reference, spatial = make_record(did, names[did], spec, args.cache, args.download,
+                                                 review["models"])
         encoded = json.dumps(record, separators=(",", ":"), ensure_ascii=False) + "\n"
-        for path, data in [(images / f"{did}.png", draw_structure(reference)),
-                           (models / f"{did}.json", encoded.encode())]:
+        image, points = draw_structure(reference)
+        study = annotation(did, spec["key"], reference, spatial, points, encoded.encode(), image)
+        notes = json.dumps(study, separators=(",", ":"), ensure_ascii=False) + "\n"
+        for path, data in [(images / f"{did}.png", image), (models / f"{did}.json", encoded.encode()),
+                           (annotations / f"{did}.json", notes.encode())]:
+            if path.is_file() and path.read_bytes() == data:
+                continue
             if args.check:
-                if not path.is_file() or path.read_bytes() != data:
-                    mismatches.append(path)
+                mismatches.append(path)
             else:
                 path.write_bytes(data)
+    glossary = OUTPUT / "Glossary.json"
+    definitions = json.dumps(GLOSSARY, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
+    if args.check:
+        if not glossary.is_file() or glossary.read_text() != definitions:
+            mismatches.append(glossary)
+    else:
+        glossary.write_text(definitions)
     if mismatches:
         raise ValueError("Review missing, changed or orphaned assets: " +
                          ", ".join(str(path.relative_to(OUTPUT)) for path in sorted(mismatches)))
     action = "Verified" if args.check else "Produced"
-    print(f"{action} structures and conformers for {len(specs)} compounds.")
+    print(f"{action} structures, conformers and atom annotations for {len(specs)} compounds.")
 
 
 if __name__ == "__main__":

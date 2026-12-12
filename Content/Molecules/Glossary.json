@@ -1,0 +1,627 @@
+{
+  "acid": {
+    "explanation": "The hydroxyl and carbonyl share a carbon. After loss of a proton the resulting carboxylate spreads its charge over both oxygens.",
+    "kind": "function",
+    "title": "Carboxylic acid"
+  },
+  "alcohol": {
+    "explanation": "The hydroxyl group sits on a saturated carbon. Its O–H bond can donate a hydrogen bond and the oxygen has lone pairs.",
+    "kind": "function",
+    "title": "Alcohol"
+  },
+  "aldehyde": {
+    "explanation": "A hydrogen and a carbon group are attached to this carbonyl carbon. Aldehydes can undergo oxidation to carboxylic acids.",
+    "kind": "function",
+    "title": "Aldehyde"
+  },
+  "alkene": {
+    "explanation": "The π bond restricts rotation. Each alkene carbon has a locally planar arrangement of bonds.",
+    "kind": "function",
+    "title": "Carbon–carbon double bond"
+  },
+  "alkyne": {
+    "explanation": "Two π bonds and one σ bond join the carbons. Each triple-bonded carbon has a linear arrangement of bonds.",
+    "kind": "function",
+    "title": "Carbon–carbon triple bond"
+  },
+  "amide": {
+    "explanation": "The nitrogen lone pair can delocalize toward the carbonyl. This restricts rotation about C–N and reduces the basicity of nitrogen.",
+    "kind": "function",
+    "title": "Amide"
+  },
+  "amidine": {
+    "explanation": "Two nitrogens share a carbon center. Delocalization can stabilize positive charge when this unit gains a proton.",
+    "kind": "function",
+    "title": "Amidine unit"
+  },
+  "amineOxide": {
+    "explanation": "Nitrogen and oxygen carry opposite formal charges in this strongly polar N–O bond.",
+    "kind": "function",
+    "title": "Amine oxide"
+  },
+  "ammonium": {
+    "explanation": "Four organic groups surround this nitrogen. The formal positive charge stays on the nitrogen without an N–H proton to lose.",
+    "kind": "function",
+    "title": "Quaternary ammonium"
+  },
+  "amphetamine": {
+    "explanation": "A methyl substituent branches from the side-chain carbon next to nitrogen. That carbon is a stereocenter in this skeleton.",
+    "kind": "scaffold",
+    "title": "α-Methylphenethylamine skeleton"
+  },
+  "anilidopiperidine": {
+    "explanation": "An amide nitrogen carries a phenyl ring and binds the carbon opposite the nitrogen of a piperidine ring.",
+    "kind": "scaffold",
+    "title": "4-Anilidopiperidine"
+  },
+  "aniline": {
+    "explanation": "Nitrogen attaches directly to an aromatic carbon. The lone pair can delocalize into the ring, affecting basicity.",
+    "kind": "function",
+    "title": "Arylamine"
+  },
+  "aromatic-heterocycle-5": {
+    "explanation": "Its atoms participate in a delocalized π system. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "5-membered aromatic heterocycle"
+  },
+  "aromatic-heterocycle-6": {
+    "explanation": "Its atoms participate in a delocalized π system. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "6-membered aromatic heterocycle"
+  },
+  "arylcyclohexylamine": {
+    "explanation": "A carbon of the six-membered ring bears both an aromatic group and nitrogen. The ring can also carry other functional groups.",
+    "kind": "scaffold",
+    "title": "Arylcyclohexylamine skeleton"
+  },
+  "arylethanolamine": {
+    "explanation": "The carbon bearing the hydroxyl group sits next to the aromatic ring. A second carbon links that center to nitrogen.",
+    "kind": "scaffold",
+    "title": "Phenylethanolamine skeleton"
+  },
+  "aryloxypropanolamine": {
+    "explanation": "An aryl ether joins a three-carbon chain. Its middle carbon bears a hydroxyl group and the terminal carbon binds nitrogen.",
+    "kind": "scaffold",
+    "title": "Aryloxypropanolamine"
+  },
+  "azo": {
+    "explanation": "A double bond joins two nitrogens. The π component restricts rotation between the two ends.",
+    "kind": "function",
+    "title": "Nitrogen–nitrogen double bond"
+  },
+  "barbiturate": {
+    "explanation": "This six-membered ring contains two nitrogens and three carbonyl groups. Substituents can attach at the remaining carbon.",
+    "kind": "scaffold",
+    "title": "Barbituric acid skeleton"
+  },
+  "benzene": {
+    "explanation": "Six aromatic carbon atoms share a delocalized π system. Alternating single and double bonds are one way to draw it.",
+    "kind": "ring",
+    "title": "Benzene ring"
+  },
+  "benzodiazepine": {
+    "explanation": "A benzene ring shares a bond with a seven-membered ring containing two nitrogens in a 1,4 arrangement.",
+    "kind": "scaffold",
+    "title": "1,4-Benzodiazepine"
+  },
+  "benzodioxole": {
+    "explanation": "An O–CH₂–O bridge joins adjacent aromatic carbons, creating a fused five-membered ring.",
+    "kind": "scaffold",
+    "title": "Benzodioxole"
+  },
+  "bridged": {
+    "explanation": "Rings share a path containing more than one bond. Multiple paths between bridgeheads constrain this three-dimensional framework.",
+    "kind": "system",
+    "title": "Bridged ring system"
+  },
+  "carbamate": {
+    "explanation": "A nitrogen and an ester oxygen share one carbonyl carbon. Both can participate in resonance with that carbonyl.",
+    "kind": "function",
+    "title": "Carbamate"
+  },
+  "carbonyl": {
+    "explanation": "Oxygen pulls electron density away from carbon in the C=O bond. The neighboring atoms determine how this carbonyl reacts.",
+    "kind": "function",
+    "title": "Carbonyl"
+  },
+  "carboxylate": {
+    "explanation": "The two oxygens share negative charge by resonance. A single drawing places the formal charge on one oxygen.",
+    "kind": "function",
+    "title": "Carboxylate"
+  },
+  "catechol": {
+    "explanation": "Adjacent phenolic hydroxyl groups form this aromatic diol. Both sites participate in hydrogen bonding.",
+    "kind": "scaffold",
+    "title": "Catechol"
+  },
+  "counterion": {
+    "explanation": "This ion is a separate component of the depicted salt. Its position relative to the organic component is schematic.",
+    "kind": "function",
+    "title": "Counterion"
+  },
+  "cyclobutane": {
+    "explanation": "This four-carbon ring can pucker to reduce eclipsing interactions while retaining angle strain.",
+    "kind": "ring",
+    "title": "Cyclobutane ring"
+  },
+  "cyclohexane": {
+    "explanation": "The six carbons of a saturated ring can form a chair with approximately tetrahedral bond angles.",
+    "kind": "ring",
+    "title": "Cyclohexane ring"
+  },
+  "cyclopentane": {
+    "explanation": "This five-carbon skeleton can adopt puckered shapes that reduce torsional strain.",
+    "kind": "ring",
+    "title": "Cyclopentane ring"
+  },
+  "cyclopropane": {
+    "explanation": "The three carbon atoms must fit unusually small bond angles. This geometry creates substantial ring strain.",
+    "kind": "ring",
+    "title": "Cyclopropane ring"
+  },
+  "disulfide": {
+    "explanation": "Two sulfur atoms share a single bond. Reduction of a disulfide can yield two thiol groups.",
+    "kind": "function",
+    "title": "Disulfide"
+  },
+  "enol": {
+    "explanation": "The hydroxyl group sits on one end of a carbon–carbon double bond. A lone pair on oxygen can donate electron density into the π system.",
+    "kind": "function",
+    "title": "Enol"
+  },
+  "epoxide": {
+    "explanation": "An oxygen and two carbons form a three-membered ring. Small bond angles create ring strain.",
+    "kind": "ring",
+    "title": "Epoxide"
+  },
+  "ester": {
+    "explanation": "An oxygen connects an acyl group to a carbon substituent. Hydrolysis can produce an acid and an alcohol or phenol.",
+    "kind": "function",
+    "title": "Carboxylic ester"
+  },
+  "ether": {
+    "explanation": "Oxygen links two carbon groups. Its lone pairs can accept hydrogen bonds. An ether lacks the O–H bond of an alcohol.",
+    "kind": "function",
+    "title": "Ether"
+  },
+  "furan": {
+    "explanation": "One oxygen lone pair contributes two electrons to the aromatic π system of this five-membered ring.",
+    "kind": "ring",
+    "title": "Furan ring"
+  },
+  "fused": {
+    "explanation": "Adjacent rings share an edge. The atoms along the common edge belong to more than one ring.",
+    "kind": "system",
+    "title": "Fused ring system"
+  },
+  "guanidine": {
+    "explanation": "Three nitrogens surround the same carbon. A protonated guanidinium group spreads positive charge over the nitrogens.",
+    "kind": "function",
+    "title": "Guanidine unit"
+  },
+  "halogen": {
+    "explanation": "A halogen is bonded directly to carbon. The element and the carbon’s bonding environment both influence polarity and reactivity.",
+    "kind": "function",
+    "title": "Carbon–halogen bond"
+  },
+  "hydrazine": {
+    "explanation": "Two trivalent nitrogens share a single bond. Substituents on each nitrogen affect the availability of the two lone pairs.",
+    "kind": "function",
+    "title": "Hydrazine unit"
+  },
+  "hydrazone": {
+    "explanation": "The C=N–N unit permits delocalization of electron density across the linked nitrogens.",
+    "kind": "function",
+    "title": "Hydrazone skeleton"
+  },
+  "hydrochloride": {
+    "explanation": "The drawing represents this hydrochloride component separately as HCl. The geometry does not specify where a proton resides in solution.",
+    "kind": "function",
+    "title": "Hydrogen chloride component"
+  },
+  "hydroxylamine": {
+    "explanation": "The hydroxyl group is attached directly to nitrogen. Its local environment differs from an alcohol on a carbon chain.",
+    "kind": "function",
+    "title": "N–OH group"
+  },
+  "imidate": {
+    "explanation": "Carbon forms a double bond to nitrogen and a single bond to an ether oxygen in this unit.",
+    "kind": "function",
+    "title": "Imidate unit"
+  },
+  "imidazole": {
+    "explanation": "A five-membered aromatic ring has nitrogen atoms in positions 1 and 3. Substitution and protonation affect their hydrogen bonding.",
+    "kind": "ring",
+    "title": "Imidazole ring"
+  },
+  "imide": {
+    "explanation": "A nitrogen lies between two carbonyl groups. Both carbonyls can stabilize charge after loss of a proton from an N–H group.",
+    "kind": "function",
+    "title": "Imide unit"
+  },
+  "imine": {
+    "explanation": "The C=N double bond restricts rotation. Nitrogen has a lone pair available for protonation in a neutral imine.",
+    "kind": "function",
+    "title": "Imine"
+  },
+  "indole": {
+    "explanation": "A benzene ring shares a bond with a pyrrole ring. The pyrrole nitrogen contributes a lone pair to the aromatic system.",
+    "kind": "scaffold",
+    "title": "Indole"
+  },
+  "isoquinoline": {
+    "explanation": "The nitrogen sits one carbon away from a fusion point in this benzene–pyridine framework.",
+    "kind": "scaffold",
+    "title": "Isoquinoline"
+  },
+  "isoxazole": {
+    "explanation": "Oxygen and nitrogen occupy adjacent positions in this five-membered aromatic ring.",
+    "kind": "ring",
+    "title": "Isoxazole ring"
+  },
+  "ketone": {
+    "explanation": "Two carbons flank the carbonyl carbon. The polar C=O bond can accept hydrogen bonds at oxygen.",
+    "kind": "function",
+    "title": "Ketone"
+  },
+  "methine": {
+    "explanation": "This saturated carbon bears one hydrogen and connects three other atoms. Follow the three bonds to see how the chain branches.",
+    "kind": "fragment",
+    "title": "Methine unit"
+  },
+  "methoxy": {
+    "explanation": "One side of this ether is a methyl group. Cleavage of the O–methyl bond can uncover a hydroxyl group.",
+    "kind": "function",
+    "title": "Methoxy group"
+  },
+  "methyl": {
+    "explanation": "This carbon has three hydrogens and a single bond to another carbon. It forms a small, largely nonpolar end group.",
+    "kind": "substituent",
+    "title": "Methyl substituent"
+  },
+  "methylEster": {
+    "explanation": "The ester oxygen carries a methyl group. Hydrolysis can release methanol and expose a carboxylic acid.",
+    "kind": "function",
+    "title": "Methyl ester"
+  },
+  "methylSulfate": {
+    "explanation": "A methyl group attaches through oxygen to sulfate. This C–O–S linkage distinguishes it from a sulfonate with a direct C–S bond.",
+    "kind": "function",
+    "title": "Methyl sulfate unit"
+  },
+  "methylene": {
+    "explanation": "This –CH₂– unit has two hydrogens and joins two other atoms by single bonds. Its four bonds point in approximately tetrahedral directions.",
+    "kind": "fragment",
+    "title": "Methylene unit"
+  },
+  "morphinan": {
+    "explanation": "Four connected rings include an aromatic ring and a nitrogen-containing bridge. Extra substituents and bridges distinguish derivatives.",
+    "kind": "scaffold",
+    "title": "Morphinan skeleton"
+  },
+  "morpholine": {
+    "explanation": "Oxygen and nitrogen occupy opposite positions in a six-membered ring. Both heteroatoms affect its polarity.",
+    "kind": "ring",
+    "title": "Morpholine ring"
+  },
+  "nMethyl": {
+    "explanation": "A methyl carbon is attached directly to nitrogen. This substituent occupies a position that could otherwise carry hydrogen.",
+    "kind": "substituent",
+    "title": "N-methyl group"
+  },
+  "naphthalene": {
+    "explanation": "Two fused six-membered rings share ten aromatic carbons. The π electrons extend across the shared edge.",
+    "kind": "scaffold",
+    "title": "Naphthalene"
+  },
+  "nitrate": {
+    "explanation": "An oxygen links an organic group to the nitrate unit. Nitrogen is formally positive and the terminal oxygens share negative charge.",
+    "kind": "function",
+    "title": "Nitrate ester"
+  },
+  "nitrile": {
+    "explanation": "A carbon–nitrogen triple bond forms a narrow, strongly polar group with a linear carbon center.",
+    "kind": "function",
+    "title": "Nitrile"
+  },
+  "nitro": {
+    "explanation": "The charge-separated drawing represents resonance between the two N–O bonds. This group withdraws electron density.",
+    "kind": "function",
+    "title": "Nitro group"
+  },
+  "nitrone": {
+    "explanation": "A charge-separated N–O bond is conjugated with a C=N bond. Resonance distributes charge over the unit.",
+    "kind": "function",
+    "title": "Imine N-oxide"
+  },
+  "nitrousOxide": {
+    "explanation": "The three atoms form one linear molecule. The formal charges and bond orders here represent one resonance contributor.",
+    "kind": "function",
+    "title": "Linear N₂O"
+  },
+  "nonaromatic-carbocycle-5": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. Every atom of this ring is carbon.",
+    "kind": "ring",
+    "title": "5-membered nonaromatic carbocycle"
+  },
+  "nonaromatic-carbocycle-6": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. Every atom of this ring is carbon.",
+    "kind": "ring",
+    "title": "6-membered nonaromatic carbocycle"
+  },
+  "nonaromatic-carbocycle-7": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. Every atom of this ring is carbon.",
+    "kind": "ring",
+    "title": "7-membered nonaromatic carbocycle"
+  },
+  "nonaromatic-carbocycle-8": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. Every atom of this ring is carbon.",
+    "kind": "ring",
+    "title": "8-membered nonaromatic carbocycle"
+  },
+  "nonaromatic-heterocycle-14": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "14-membered nonaromatic heterocycle"
+  },
+  "nonaromatic-heterocycle-18": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "18-membered nonaromatic heterocycle"
+  },
+  "nonaromatic-heterocycle-20": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "20-membered nonaromatic heterocycle"
+  },
+  "nonaromatic-heterocycle-5": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "5-membered nonaromatic heterocycle"
+  },
+  "nonaromatic-heterocycle-6": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "6-membered nonaromatic heterocycle"
+  },
+  "nonaromatic-heterocycle-7": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "7-membered nonaromatic heterocycle"
+  },
+  "nonaromatic-heterocycle-8": {
+    "explanation": "Closing a chain into a ring restricts bond rotations and the shapes available to it. At least one ring atom is an element other than carbon.",
+    "kind": "ring",
+    "title": "8-membered nonaromatic heterocycle"
+  },
+  "oxazole": {
+    "explanation": "Oxygen and nitrogen share this five-membered aromatic ring, separated by one carbon.",
+    "kind": "ring",
+    "title": "Oxazole ring"
+  },
+  "oxime": {
+    "explanation": "A C=N bond connects to oxygen through nitrogen. Oxygen can carry hydrogen in an oxime or carbon in an oxime ether.",
+    "kind": "function",
+    "title": "Oxime skeleton"
+  },
+  "oxolane": {
+    "explanation": "An oxygen and four carbon atoms form a five-membered cyclic ether skeleton.",
+    "kind": "ring",
+    "title": "Tetrahydrofuran ring"
+  },
+  "peptide": {
+    "explanation": "This segment has the Cα–C(=O)–N–Cα connectivity of a peptide bond. Partial double-bond character favors a planar amide.",
+    "kind": "function",
+    "title": "Peptide-like amide"
+  },
+  "phenethylamine": {
+    "explanation": "A two-carbon saturated segment connects a benzene ring to nitrogen. Additional groups may modify the side chain or the nitrogen.",
+    "kind": "scaffold",
+    "title": "Phenethylamine skeleton"
+  },
+  "phenol": {
+    "explanation": "The hydroxyl group sits directly on an aromatic carbon. The ring can stabilize the negative charge formed on loss of a proton.",
+    "kind": "function",
+    "title": "Phenol"
+  },
+  "phenothiazine": {
+    "explanation": "Two benzene rings fuse to a central six-membered ring with sulfur opposite nitrogen.",
+    "kind": "scaffold",
+    "title": "Phenothiazine"
+  },
+  "phosphate": {
+    "explanation": "Four oxygen atoms surround phosphorus. Unesterified oxygen sites can carry negative charge depending on protonation.",
+    "kind": "function",
+    "title": "Phosphate unit"
+  },
+  "phosphinicAcid": {
+    "explanation": "Two carbon substituents bind directly to phosphorus. The hydroxyl group can lose a proton to give a phosphinate ion.",
+    "kind": "function",
+    "title": "Phosphinic acid"
+  },
+  "phosphorus": {
+    "explanation": "The central phosphorus bonds to several heteroatoms. Inspect each neighbor to distinguish the substituents and their bond orders.",
+    "kind": "function",
+    "title": "Organophosphorus unit"
+  },
+  "phosphoryl": {
+    "explanation": "The phosphorus–oxygen bond shown as P=O is highly polarized. Inspect the other bonds to identify the phosphorus derivative.",
+    "kind": "function",
+    "title": "Phosphoryl unit"
+  },
+  "piperazine": {
+    "explanation": "Two nitrogen atoms lie opposite each other in a six-membered ring. Substituents influence their individual basicity.",
+    "kind": "ring",
+    "title": "Piperazine ring"
+  },
+  "piperidine": {
+    "explanation": "One nitrogen and five carbons make up this six-membered skeleton. A chair-like shape can reduce torsional strain.",
+    "kind": "ring",
+    "title": "Piperidine ring"
+  },
+  "primaryAmine": {
+    "explanation": "This neutral nitrogen has 1 carbon neighbor and a lone pair. Its surroundings influence how readily it accepts a proton.",
+    "kind": "function",
+    "title": "Primary amine"
+  },
+  "propanoate": {
+    "explanation": "This methyl ester belongs to a side chain. Two saturated carbons connect its carbonyl carbon to a nitrogen.",
+    "kind": "function",
+    "title": "Side-chain methyl ester"
+  },
+  "protonated": {
+    "explanation": "This tetravalent nitrogen bears a formal positive charge and at least one hydrogen. Protonation can change with the surroundings.",
+    "kind": "function",
+    "title": "Protonated nitrogen"
+  },
+  "pyrazine": {
+    "explanation": "Two nitrogen atoms sit opposite one another in a six-membered aromatic ring.",
+    "kind": "ring",
+    "title": "Pyrazine ring"
+  },
+  "pyrazole": {
+    "explanation": "Two nitrogen atoms are neighbors in this five-membered aromatic ring.",
+    "kind": "ring",
+    "title": "Pyrazole ring"
+  },
+  "pyridazine": {
+    "explanation": "Two nitrogen atoms sit next to one another in a six-membered aromatic ring.",
+    "kind": "ring",
+    "title": "Pyridazine ring"
+  },
+  "pyridine": {
+    "explanation": "One nitrogen replaces a carbon in an aromatic six-membered ring. A neutral pyridine nitrogen has a lone pair outside the π system.",
+    "kind": "ring",
+    "title": "Pyridine ring"
+  },
+  "pyrimidine": {
+    "explanation": "Two nitrogen atoms occupy the 1 and 3 positions of this six-membered aromatic skeleton.",
+    "kind": "ring",
+    "title": "Pyrimidine ring"
+  },
+  "pyrrole": {
+    "explanation": "One nitrogen and four carbons form a five-membered aromatic ring. Pyrrole nitrogen contributes two π electrons.",
+    "kind": "ring",
+    "title": "Pyrrole ring"
+  },
+  "pyrrolidine": {
+    "explanation": "One nitrogen and four carbons form this five-membered skeleton. The ring can pucker to reduce eclipsing interactions.",
+    "kind": "ring",
+    "title": "Pyrrolidine ring"
+  },
+  "quaternaryCarbon": {
+    "explanation": "This carbon bonds to four other carbons, leaving no attached hydrogen. It forms a branching point in the carbon skeleton.",
+    "kind": "fragment",
+    "title": "Quaternary carbon"
+  },
+  "quinoline": {
+    "explanation": "A benzene ring shares an edge with a pyridine ring. The pyridine-like nitrogen has a lone pair outside the aromatic π system.",
+    "kind": "scaffold",
+    "title": "Quinoline"
+  },
+  "saligenin": {
+    "explanation": "A phenolic hydroxyl and a hydroxymethyl substituent sit at adjacent positions on a benzene ring.",
+    "kind": "scaffold",
+    "title": "Saligenin skeleton"
+  },
+  "secondaryAmine": {
+    "explanation": "This neutral nitrogen has 2 carbon neighbors and a lone pair. Its surroundings influence how readily it accepts a proton.",
+    "kind": "function",
+    "title": "Secondary amine"
+  },
+  "spiro": {
+    "explanation": "Two rings meet at one shared atom. They share no bond at the spiro junction.",
+    "kind": "system",
+    "title": "Spiro ring system"
+  },
+  "sulfamide": {
+    "explanation": "Two nitrogen atoms are directly attached to one electron-withdrawing sulfonyl group.",
+    "kind": "function",
+    "title": "Sulfamide unit"
+  },
+  "sulfate": {
+    "explanation": "Four oxygen atoms surround sulfur. Substitution and protonation determine the formal charge on this unit.",
+    "kind": "function",
+    "title": "Sulfate unit"
+  },
+  "sulfonamide": {
+    "explanation": "Nitrogen attaches directly to a sulfonyl group. The electron-withdrawing group lowers nitrogen basicity.",
+    "kind": "function",
+    "title": "Sulfonamide"
+  },
+  "sulfone": {
+    "explanation": "Two oxygens and two carbon substituents surround sulfur. The sulfonyl unit is strongly polar.",
+    "kind": "function",
+    "title": "Sulfone"
+  },
+  "sulfoxide": {
+    "explanation": "Sulfur carries oxygen and two carbon substituents. Different carbon substituents can make the pyramidal sulfur stereogenic.",
+    "kind": "function",
+    "title": "Sulfoxide"
+  },
+  "tertButyl": {
+    "explanation": "Three methyl groups branch from a single carbon, creating a bulky substituent.",
+    "kind": "substituent",
+    "title": "tert-Butyl group"
+  },
+  "tertiaryAmine": {
+    "explanation": "This neutral nitrogen has 3 carbon neighbors and a lone pair. Its surroundings influence how readily it accepts a proton.",
+    "kind": "function",
+    "title": "Tertiary amine"
+  },
+  "thiazole": {
+    "explanation": "Sulfur and nitrogen share this five-membered aromatic ring, separated by one carbon.",
+    "kind": "ring",
+    "title": "Thiazole ring"
+  },
+  "thiocarbonyl": {
+    "explanation": "A C=S double bond replaces the oxygen of a carbonyl with a larger, more polarizable sulfur atom.",
+    "kind": "function",
+    "title": "Thiocarbonyl"
+  },
+  "thioether": {
+    "explanation": "Sulfur links two carbon groups. Oxidation at this sulfur can produce a sulfoxide and then a sulfone.",
+    "kind": "function",
+    "title": "Thioether"
+  },
+  "thiophene": {
+    "explanation": "One sulfur lone pair participates in the aromatic π system of this five-membered ring.",
+    "kind": "ring",
+    "title": "Thiophene ring"
+  },
+  "triazole123": {
+    "explanation": "Three adjacent nitrogen atoms form part of this five-membered aromatic ring.",
+    "kind": "ring",
+    "title": "1,2,3-Triazole ring"
+  },
+  "triazole124": {
+    "explanation": "Three nitrogens share a five-membered aromatic ring. Two are directly bonded to one another.",
+    "kind": "ring",
+    "title": "1,2,4-Triazole ring"
+  },
+  "trifluoromethyl": {
+    "explanation": "Three fluorines pull electron density through the bonds of this –CF₃ substituent.",
+    "kind": "function",
+    "title": "Trifluoromethyl group"
+  },
+  "tropane": {
+    "explanation": "A nitrogen bridge joins two positions of a seven-carbon ring, producing a rigid bicyclic framework.",
+    "kind": "scaffold",
+    "title": "Tropane skeleton"
+  },
+  "urea": {
+    "explanation": "Two nitrogens flank one carbonyl. Delocalization of their lone pairs into the carbonyl influences rotation and basicity.",
+    "kind": "function",
+    "title": "Urea unit"
+  },
+  "xanthine": {
+    "explanation": "A five-membered ring and a six-membered ring share a bond. Four ring nitrogens and two carbonyl groups characterize this purine derivative.",
+    "kind": "scaffold",
+    "title": "Xanthine skeleton"
+  },
+  "xanthineN3": {
+    "explanation": "N3 is the ring nitrogen between the carbonyl at C2 and the ring junction at C4. The number refers to standard purine numbering.",
+    "kind": "function",
+    "title": "Xanthine N3 methyl"
+  }
+}

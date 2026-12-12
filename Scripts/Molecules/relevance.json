@@ -1,0 +1,282 @@
+{
+  "codeine": [
+    {
+      "feature": "methoxy",
+      "text": "O-demethylation of codeine removes the methyl group from this oxygen. The product, morphine, has a phenol at position 3.",
+      "title": "DailyMed · Codeine prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293"
+    }
+  ],
+  "morphine": [
+    {
+      "feature": "phenol",
+      "text": "Conjugation at this phenolic oxygen gives morphine-3-glucuronide, a major metabolite.",
+      "title": "DailyMed · Morphine prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9405556c-20e0-4e47-b1b0-7872bcc6517e"
+    },
+    {
+      "feature": "alcohol",
+      "text": "Conjugation at this alcohol gives morphine-6-glucuronide. The 6 in its name refers to the conventional morphine numbering.",
+      "title": "DailyMed · Morphine prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9405556c-20e0-4e47-b1b0-7872bcc6517e"
+    }
+  ],
+  "remifentanil": [
+    {
+      "feature": "propanoate",
+      "text": "The structure contains two methyl esters. Blood and tissue esterases rapidly hydrolyze this side-chain ester, a key step in remifentanil metabolism.",
+      "title": "DailyMed · Remifentanil prescribing information",
+      "locator": "§12 · Clinical pharmacology, propanoic acid methyl ester linkage",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39284dec-b9bc-4fc8-b2d3-f1ef1323e5d4"
+    }
+  ],
+  "methylphenidate": [
+    {
+      "feature": "methylEster",
+      "text": "Hydrolysis of this ester forms ritalinic acid. The label reports little or no pharmacologic activity for the acid.",
+      "title": "DailyMed · Methylphenidate prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+    }
+  ],
+  "dexmethylphenidate": [
+    {
+      "feature": "methylEster",
+      "text": "Hydrolysis at this methyl ester is the main route to d-ritalinic acid in humans.",
+      "title": "DailyMed · Dexmethylphenidate prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=830df993-db01-40df-beef-90af6b86f561"
+    }
+  ],
+  "tramadol": [
+    {
+      "feature": "methoxy",
+      "text": "O-demethylation at this ether produces O-desmethyltramadol (M1). Both tramadol and M1 contribute to analgesic activity.",
+      "title": "DailyMed · Tramadol prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccb3e0f9-57db-40bc-84d2-b66a827a5b96"
+    }
+  ],
+  "lisdexamfetamine": [
+    {
+      "feature": "amide",
+      "text": "This bond connects the lysine portion to dextroamphetamine. After oral administration, hydrolysis mainly in red blood cells releases L-lysine and dextroamphetamine.",
+      "title": "DailyMed · Lisdexamfetamine prescribing information",
+      "locator": "§12.3 · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=704e4378-ca83-445c-8b45-3cfa51c1ecad"
+    }
+  ],
+  "diazepam": [
+    {
+      "feature": "nMethyl",
+      "text": "CYP3A4 and CYP2C19 can remove this methyl group from nitrogen. The product, N-desmethyldiazepam, is active.",
+      "title": "DailyMed · Diazepam prescribing information",
+      "locator": "Clinical pharmacology · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84cecab3-d0e6-436b-996b-0b598e972308"
+    }
+  ],
+  "lorazepam": [
+    {
+      "feature": "alcohol",
+      "text": "The hydroxyl group at position 3 undergoes conjugation to form lorazepam glucuronide, which is excreted in urine.",
+      "title": "DailyMed · Lorazepam prescribing information",
+      "locator": "Clinical pharmacology · Lorazepam glucuronide",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50379c41-2676-590c-e054-00144ff8d46c"
+    }
+  ],
+  "bupropion": [
+    {
+      "feature": "tertButyl",
+      "text": "Hydroxylation of this bulky substituent leads to hydroxybupropion, an active metabolite.",
+      "title": "DailyMed · Bupropion prescribing information",
+      "locator": "Clinical pharmacology · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e636f4a-e649-426d-ae34-e599e3f9c926"
+    },
+    {
+      "feature": "ketone",
+      "text": "Reduction changes the ketone to an alcohol and creates another stereocenter. The label describes two amino alcohol products, threohydrobupropion and erythrohydrobupropion.",
+      "title": "DailyMed · Bupropion prescribing information",
+      "locator": "Clinical pharmacology · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e636f4a-e649-426d-ae34-e599e3f9c926"
+    }
+  ],
+  "oxycodone": [
+    {
+      "feature": "methoxy",
+      "text": "CYP2D6 can remove this methyl group from oxygen to produce oxymorphone. This is a minor metabolic pathway.",
+      "title": "DailyMed · Oxycodone prescribing information",
+      "locator": "Clinical pharmacology · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3745020d-df8c-7209-e063-6394a90aabd7"
+    },
+    {
+      "feature": "nMethyl",
+      "text": "CYP3A4 removes this methyl group from nitrogen to form noroxycodone, a major metabolic pathway.",
+      "title": "DailyMed · Oxycodone prescribing information",
+      "locator": "Clinical pharmacology · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3745020d-df8c-7209-e063-6394a90aabd7"
+    }
+  ],
+  "ketamine": [
+    {
+      "feature": "nMethyl",
+      "text": "Loss of this N-methyl group produces norketamine. The prescribing information identifies CYP2B6 and CYP3A4 as the main enzymes involved.",
+      "title": "DailyMed · Ketamine prescribing information",
+      "locator": "Clinical pharmacology · Metabolism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8b01c77-620d-4734-a771-b8524b65bcca"
+    }
+  ],
+  "dextromethorphan": [
+    {
+      "feature": "methoxy",
+      "text": "O-demethylation of this ether forms dextrorphan. The human metabolism study linked that step to CYP2D6 activity.",
+      "title": "Dextromethorphan metabolism study · PMID 8220439",
+      "locator": "Abstract · O-demethylation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8220439/"
+    }
+  ],
+  "damgo": [
+    {
+      "feature": "primaryAmine",
+      "text": "In simulations of DAMGO bound to the μ-opioid receptor, the N-terminus maintained an ionic interaction with Asp147. The displayed formal charge describes the source drawing.",
+      "title": "Koehl et al. · μ-opioid receptor–Gi complex",
+      "locator": "Figure 1e and accompanying molecular dynamics analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317904/"
+    }
+  ],
+  "albuterol": [
+    {
+      "feature": "saligenin",
+      "text": "In a simulation of salbutamol (albuterol) at the β₂ receptor, these two hydroxyl groups formed hydrogen bonds with Ser203 and Ser207. The displayed 3D coordinates come from a separate β₁ receptor experiment.",
+      "title": "Receptor access and binding of β₂ agonists",
+      "locator": "Results · Simulated salbutamol binding pose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8626642/"
+    },
+    {
+      "feature": "secondaryAmine",
+      "text": "In a crystal structure of salbutamol (albuterol) bound to a stabilized turkey β₁ receptor, the amine and neighboring hydroxyl are positioned for potential hydrogen bonds with Asp121 and Asn329.",
+      "title": "Structural basis of agonist action at a β₁ receptor",
+      "locator": "Results · Agonist contacts at the binding site",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023143/"
+    }
+  ],
+  "caffeine": [
+    {
+      "feature": "xanthineN3",
+      "text": "Removal of this methyl group forms paraxanthine, the main route of caffeine demethylation in humans.",
+      "title": "Caffeine pharmacokinetics · Systematic analysis",
+      "locator": "Introduction · N-3 demethylation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914174/"
+    }
+  ],
+  "sertraline": [
+    {
+      "feature": "secondaryAmine",
+      "text": "In an X-ray structure of an engineered human serotonin transporter, this amine sits in subsite A of the central binding site and contacts Asp98.",
+      "title": "Recognition of antidepressants by the human serotonin transporter",
+      "locator": "Figure 3c–d · Central binding site",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5962350/"
+    }
+  ],
+  "fluvoxamine": [
+    {
+      "feature": "primaryAmine",
+      "text": "In an X-ray structure of an engineered human serotonin transporter, this amine sits in subsite A of the central binding site and contacts Asp98.",
+      "title": "Recognition of antidepressants by the human serotonin transporter",
+      "locator": "Figure 3c–d · Central binding site",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5962350/"
+    }
+  ],
+  "paroxetine": [
+    {
+      "feature": "secondaryAmine",
+      "text": "In the engineered human serotonin transporter crystal structure, the amine of paroxetine lies 3.1 Å from the carboxylate of Asp98 in subsite A.",
+      "title": "X-ray structures and mechanism of the human serotonin transporter",
+      "locator": "Figure 2f–g · Central binding site",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4898786/"
+    }
+  ],
+  "escitalopram": [
+    {
+      "feature": "tertiaryAmine",
+      "text": "In the engineered human serotonin transporter crystal structure, the amine of escitalopram lies 4.1 Å from the carboxylate of Asp98 in subsite A.",
+      "title": "X-ray structures and mechanism of the human serotonin transporter",
+      "locator": "Figure 2f–g · Central binding site",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4898786/"
+    }
+  ],
+  "isoproterenol": [
+    {
+      "feature": "secondaryAmine",
+      "text": "In a crystal structure of isoprenaline (isoproterenol) bound to a stabilized turkey β₁ receptor, the amine and neighboring hydroxyl are positioned for potential hydrogen bonds with Asp121 and Asn329.",
+      "title": "Structural basis of agonist action at a β₁ receptor",
+      "locator": "Results · Agonist contacts at the binding site",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023143/"
+    }
+  ],
+  "dobutamine": [
+    {
+      "feature": "secondaryAmine",
+      "text": "The crystal structure of dobutamine bound to a stabilized turkey β₁ receptor shows this secondary amine in the binding pocket. The neighboring carbon lacks a β-hydroxyl group.",
+      "title": "Structural basis of agonist action at a β₁ receptor",
+      "locator": "Results · Agonist contacts and supplementary figure 4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023143/"
+    }
+  ],
+  "esmolol": [
+    {
+      "feature": "methylEster",
+      "text": "Esterases in the cytosol of red blood cells rapidly cleave this ester. The label reports an elimination half-life of about nine minutes for esmolol.",
+      "title": "DailyMed · Esmolol prescribing information",
+      "locator": "§12.3 · Pharmacokinetics",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac22475d-2d78-469f-9435-b403ac4ee380"
+    }
+  ],
+  "propranolol": [
+    {
+      "feature": "naphthalene",
+      "text": "A human study using isotope-labeled propranolol examined hydroxylation at the 4′ position of this aromatic ring system, forming 4′-hydroxypropranolol.",
+      "title": "Propranolol 4′-hydroxylation in rats and humans",
+      "locator": "Abstract · In vivo isotope study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218/"
+    }
+  ],
+  "metoprolol": [
+    {
+      "feature": "methoxy",
+      "text": "O-demethylation removes the methyl group from this ether. In human liver microsomes, CYP3A4, CYP2B6 and CYP2C9 contributed to this reaction alongside CYP2D6.",
+      "title": "Cytochrome P450 enzymes in metoprolol metabolism",
+      "locator": "Abstract · Human liver microsomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30087611/"
+    }
+  ],
+  "acetylcholine": [
+    {
+      "feature": "ester",
+      "text": "Acetylcholinesterase uses a catalytic triad that includes serine to hydrolyze this ester, breaking acetylcholine into acetate and choline.",
+      "title": "Metabolic serine hydrolases in mammalian physiology",
+      "locator": "Choline ester hydrolases · Acetylcholinesterase",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3192302/"
+    }
+  ],
+  "venlafaxine": [
+    {
+      "feature": "methoxy",
+      "text": "CYP2D6 can remove this methyl group from oxygen, forming the active metabolite O-desmethylvenlafaxine.",
+      "title": "DailyMed · Venlafaxine prescribing information",
+      "locator": "§12.3 · Pharmacokinetics",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=074f4478-e81b-45a2-ae85-ffd27bed940f"
+    }
+  ],
+  "fentanyl": [
+    {
+      "feature": "tertiaryAmine",
+      "text": "Oxidative N-dealkylation at the piperidine nitrogen removes the phenethyl side chain to form norfentanyl.",
+      "title": "DailyMed · Fentanyl prescribing information",
+      "locator": "§12.3 · Pharmacokinetics",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcf3d225-2404-4cf5-8a58-bb8f27fe2a35"
+    }
+  ]
+}

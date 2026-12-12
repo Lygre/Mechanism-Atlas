@@ -75,6 +75,8 @@ enum MoleculePalette {
 /// Uses a non-AR camera so inspection works offline on both the original deployment targets.
 struct MoleculeScene: MoleculeRepresentable {
     let molecule: Molecule
+    let feature: MolecularFeature?
+    let aspectRatio: CGFloat
     @Binding var camera: MoleculeCamera
     @Binding var selectedAtom: Int?
 
@@ -104,8 +106,14 @@ struct MoleculeScene: MoleculeRepresentable {
         private weak var view: ARView?
         private let pivot = Entity()
         private var atoms = [ModelEntity]()
+        private var bonds = [[ModelEntity]]()
         private var fitScale: Float = 1
         private var highlighted: Int?
+        private var highlightedFeature: Int?
+        private let groupMaterial = SimpleMaterial(color: MoleculePalette.color(rgb: 0x45E5C1),
+                                                   roughness: 0.40, isMetallic: false)
+        private let bondMaterial = SimpleMaterial(color: MoleculePalette.color(rgb: 0xA2B4B8),
+                                                  roughness: 0.60, isMetallic: false)
         private let highlightMaterial = SimpleMaterial(color: MoleculePalette.color(rgb: 0xFFD36B),
                                                        roughness: 0.32, isMetallic: false)
         private var elementMaterials: [String: SimpleMaterial] = [:]
@@ -150,21 +158,28 @@ struct MoleculeScene: MoleculeRepresentable {
             let pose = newPanel.camera
             pivot.orientation = simd_quatf(angle: pose.pitch, axis: [1, 0, 0])
                 * simd_quatf(angle: pose.yaw, axis: [0, 1, 0])
-            pivot.scale = SIMD3(repeating: fitScale * pose.zoom)
+            // The vertical field of view is fixed. A narrow portrait viewport
+            // limits the horizontal fit when the atom panel is collapsed.
+            let fit = fitScale * Float(min(1, max(newPanel.aspectRatio, 0.01)))
+            pivot.scale = SIMD3(repeating: fit * pose.zoom)
 
             let selection = panel.selectedAtom
-            guard selection != highlighted else { return }
-            if let old = highlighted, atoms.indices.contains(old) {
-                let symbol = panel.molecule.atoms[old].element
-                atoms[old].scale = SIMD3(repeating: MoleculePalette.radius(symbol))
-                atoms[old].model?.materials = [material(for: symbol)]
+            guard selection != highlighted || panel.feature?.id != highlightedFeature else { return }
+            let members = Set(panel.feature?.atoms ?? [])
+            let edges = Set(panel.feature?.bonds ?? [])
+            for (index, entity) in atoms.enumerated() {
+                let symbol = panel.molecule.atoms[index].element
+                let base = members.contains(index) ? groupMaterial : material(for: symbol)
+                let selected = index == selection
+                entity.scale = SIMD3(repeating: MoleculePalette.radius(symbol) * (selected ? 1.22 : 1))
+                entity.model?.materials = [selected ? highlightMaterial : base]
             }
-            if let selection, atoms.indices.contains(selection) {
-                let symbol = panel.molecule.atoms[selection].element
-                atoms[selection].scale = SIMD3(repeating: MoleculePalette.radius(symbol) * 1.22)
-                atoms[selection].model?.materials = [highlightMaterial]
+            for (index, lanes) in bonds.enumerated() {
+                let color = edges.contains(index) ? groupMaterial : bondMaterial
+                for lane in lanes { lane.model?.materials = [color] }
             }
             highlighted = selection
+            highlightedFeature = panel.feature?.id
         }
 
         private func material(for symbol: String) -> SimpleMaterial {
@@ -195,30 +210,31 @@ struct MoleculeScene: MoleculeRepresentable {
                 pivot.addChild(entity)
                 atoms.append(entity)
             }
-            let bond = SimpleMaterial(color: MoleculePalette.color(rgb: 0xA2B4B8), roughness: 0.60, isMetallic: false)
             let rod = bondMesh()
-            for edge in molecule.bonds where points.indices.contains(edge.start) && points.indices.contains(edge.end) {
-                addBond(from: points[edge.start], to: points[edge.end], order: edge.order, mesh: rod, material: bond)
+            // Keep the parallel cylinders of a multiple bond under one bond ID.
+            for edge in molecule.bonds {
+                bonds.append(addBond(from: points[edge.start], to: points[edge.end], order: edge.order, mesh: rod))
             }
         }
 
         private func addBond(from start: SIMD3<Float>, to end: SIMD3<Float>, order: Int,
-                             mesh: MeshResource, material: SimpleMaterial) {
+                             mesh: MeshResource) -> [ModelEntity] {
             let vector = end - start
             let length = simd_length(vector)
-            guard length > 0.0001 else { return }
+            guard length > 0.0001 else { return [] }
             let axis = vector / length
             let reference: SIMD3<Float> = abs(axis.z) < 0.85 ? [0, 0, 1] : [1, 0, 0]
             let perpendicular = simd_normalize(simd_cross(axis, reference))
             let count = min(3, max(1, order))
-            for lane in 0..<count {
-                let entity = ModelEntity(mesh: mesh, materials: [material])
+            return (0..<count).map { lane in
+                let entity = ModelEntity(mesh: mesh, materials: [bondMaterial])
                 let offset = (Float(lane) - Float(count - 1) / 2) * 0.16
                 entity.position = (start + end) / 2 + offset * perpendicular
                 entity.orientation = simd_quatf(from: [0, 1, 0], to: axis)
                 let width: Float = count == 1 ? 0.09 : 0.056
                 entity.scale = [width, length, width]
                 pivot.addChild(entity)
+                return entity
             }
         }
 

@@ -23,6 +23,8 @@ public struct Molecule: Decodable {
     public let sourceURL, modelSourceURL: URL
     public let atoms: [MoleculeAtom]
     public let bonds: [MoleculeBond]
+    public fileprivate(set) var positions = [MoleculePosition]()
+    public fileprivate(set) var features = [MolecularFeature]()
     public fileprivate(set) var depictionURL = URL(fileURLWithPath: "/")
 
     private enum CodingKeys: String, CodingKey {
@@ -33,6 +35,7 @@ public struct Molecule: Decodable {
 public struct MoleculeLibrary {
     private let folder: URL
     private let files: [String: URL]
+    private let glossary: [String: FeatureDefinition]
 
     /// Index only file names at launch. Inspecting a compound loads its own atom and
     /// bond geometry, while the release validator exercises every bundled model.
@@ -51,15 +54,25 @@ public struct MoleculeLibrary {
             indexed[id] = file
         }
         files = indexed
+        // Leave malformed or missing assets to inspection and publication checks.
+        // A glossary problem must not prevent students from opening the body maps.
+        glossary = (try? JSONDecoder().decode([String: FeatureDefinition].self,
+            from: Data(contentsOf: folder.appendingPathComponent("Glossary.json")))) ?? [:]
     }
 
     public func molecule(for drugID: String) throws -> Molecule {
         guard let file = files[drugID] else { throw AtlasError("Missing molecular structure for \(drugID).") }
-        var row = try JSONDecoder().decode(Molecule.self, from: Data(contentsOf: file))
+        let data = try Data(contentsOf: file)
+        var row = try JSONDecoder().decode(Molecule.self, from: data)
         guard row.drugID == drugID else { throw AtlasError("Mismatched structure in \(file.lastPathComponent).") }
         row.depictionURL = folder.appendingPathComponent("Depictions", isDirectory: true)
             .appendingPathComponent(drugID + ".png")
         try validateRecord(row)
+        let annotations = folder.appendingPathComponent("Annotations", isDirectory: true)
+            .appendingPathComponent(drugID + ".json")
+        let study = try JSONDecoder().decode(MoleculeAnnotations.self, from: Data(contentsOf: annotations))
+        row.features = try study.validatedFeatures(for: row, modelData: data, glossary: glossary)
+        row.positions = study.positions
         return row
     }
 
@@ -101,6 +114,16 @@ public struct MoleculeLibrary {
         let differences = drugIDs.symmetricDifference(files.keys)
         guard differences.isEmpty else {
             throw AtlasError("Molecular coverage differs from the drug roster: \(differences.sorted().joined(separator: ", ")).")
+        }
+        for (subdirectory, suffix) in [("Annotations", "json"), ("Depictions", "png")] {
+            let resources = try FileManager.default.contentsOfDirectory(
+                at: folder.appendingPathComponent(subdirectory), includingPropertiesForKeys: nil,
+                options: [.skipsHiddenFiles])
+            let identifiers = resources.filter { $0.pathExtension == suffix }
+                .map { $0.deletingPathExtension().lastPathComponent }
+            guard Set(identifiers) == drugIDs else {
+                throw AtlasError("The molecular \(subdirectory) directory differs from the drug roster.")
+            }
         }
         for drugID in files.keys.sorted() {
             let row = try molecule(for: drugID)
